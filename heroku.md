@@ -1,5 +1,7 @@
 Voir aussi [[appli web]], [[serveur]], [[node.js]]...
 
+Site officiel https://www.heroku.com/
+
 ## Introduction
 
 Tutoriels :
@@ -8,10 +10,21 @@ Tutoriels :
 
 ## Utilisation
 
-### toolbelt
+### installation de la « toolbelt »
 https://toolbelt.heroku.com/debian
 ```bash
  wget -qO- https://toolbelt.heroku.com/install-ubuntu.sh | sh
+```
+puis `heroku login`
+
+### déployer
+Si nécessaire, ajouter le remote :
+```bash
+heroku git:remote -a html-tests
+```
+Puis pousser vers le remote heroku :
+```bash
+git push heroku master
 ```
 
 ## node
