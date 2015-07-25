@@ -34,6 +34,8 @@ git push heroku master
 
  heroku ps
  heroku logs
+ heroku logs --num 1500
+ heroku logs --tail
 ```
 * https://devcenter.heroku.com/articles/node-cluster
 * https://discussion.heroku.com/t/recommended-use-of-nodes-cluster-module/96
