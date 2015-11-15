@@ -1,0 +1,72 @@
+Voir aussi [[serveur]], [[navigateur]]...
+
+## Introduction
+
+### Références
+* codes d'erreur :
+  * http://www.w3.org/Protocols/rfc2616/rfc2616-sec10.html
+  * carte graphique : http://viswaug.wordpress.com/2008/11/26/http-header-status/
+
+## Résumé des paramètres
+
+```
+champ               requête                   réponse           change la requête ? (cache)
+url                                                             OUI !
+paramètres                                                      OUI !
+H Content-Range                               'items 0-10/100'  OUI ! XXX (see also 'vary')
+H Accept            application/xhtml+xml,...
+H Accept-Language   en-US
+H User-Agent        Mozilla/5.0...
+H Accept-Encoding   gzip, deflate
+H Proxy-Connection  Keep-Alive
+H Host              microsoft.com
+```
+
+
+## Content type
+http://apple.stackexchange.com/questions/136884/safari-appending-exe-to-the-end-of-pdf
+
+## cache
+* http://www.mobify.com/blog/beginners-guide-to-http-cache-headers/
+* https://www.mnot.net/cache_docs/
+
+Basic headers:
+```
+cache-control
+cache-control: private, max-age=0, no-cache, no-store
+               private | public --> private = specific to the end user and should not be cached (NOT for security)
+               no-cache --> caches should revalidate this resource every time, typically using the "etag"
+               no-store --> caches should not store this response, designed for sensitive infos
+               max-age  --> overrides the "expires" header, max-age, in seconds, when an asset is expired
+               s-maxage --> "shared cache" (= CDN) max-age, overrides both max-age and expires header
+               must-revalidate
+               no-transform
+               proxy-revalidate
+
+expires
+expires: Thu, 01 Dec 1983 20:00:00 GMT
+     Try to avoid setting the value to more than one year out as that breaks the specification
+
+etag
+
+vary
+vary: Accept-Encoding
+vary: User-Agent
+     lets the caches know which of the headers to use to figure out if they have a valid cache for a request
+
+Last-Modified
+```
+
+* http://blog.cloudfour.com/should-i-remove-etags-from-my-headers/ ?
+* http://www.yuiblog.com/blog/2007/01/04/performance-research-part-2/
+
+## code
+
+### javascript
+* module node http
+* [[express.js]]
+
+### C++
+Voir aussi [[pion]]
+* http://prog-xp.blogspot.co.uk/2011/01/creating-simple-web-server-with-pion.html
+* http://prog-xp.blogspot.co.uk/2011/01/performing-http-post-request-on-distant.html
