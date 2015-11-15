@@ -765,7 +765,7 @@ http://ponyfoo.com/articles/cross-tab-communication
 * https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/prototype#Methods
 * [[semver]] http://semver.org/
 * [[bower]] components http://sindresorhus.com/bower-components/
-* [[requireJS]]  http://requirejs.org/docs/api.html
+* [[require.js]]  http://requirejs.org/docs/api.html
 * [[AngularJS]]  http://angularjs.org/
 * [[bootstrap]] http://getbootstrap.com/components/
 
