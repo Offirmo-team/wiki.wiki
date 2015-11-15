@@ -1,0 +1,162 @@
+Voir aussi [[intégration continue]], [[design patterns]], [[concurrence]]
+
+
+## [[Sécurité]]
+Voir page dédiée [[Sécurité]].
+
+
+## [[licences|licence]]
+Voir page dédiée [[licence]].
+
+
+## Principes
+* Basics of the Unix Philosophy http://www.faqs.org/docs/artu/ch01s06.html
+  1. Rule of Modularity: Write simple parts connected by clean interfaces.
+  1. Rule of Clarity: Clarity is better than cleverness.
+  1. Rule of Composition: Design programs to be connected to other programs.
+  1. Rule of Separation: Separate policy from mechanism; separate interfaces from engines.
+  1. Rule of Simplicity: Design for simplicity; add complexity only where you must.
+  1. Rule of Parsimony: Write a big program only when it is clear by demonstration that nothing else will do.
+  1. Rule of Transparency: Design for visibility to make inspection and debugging easier.
+  1. Rule of Robustness: Robustness is the child of transparency and simplicity.
+  1. Rule of Representation: Fold knowledge into data so program logic can be stupid and robust.
+  1. Rule of Least Surprise: In interface design, always do the least surprising thing.
+  1. Rule of Silence: When a program has nothing surprising to say, it should say nothing.
+  1. Rule of Repair: When you must fail, fail noisily and as soon as possible.
+  1. Rule of Economy: Programmer time is expensive; conserve it in preference to machine time.
+  1. Rule of Generation: Avoid hand-hacking; write programs to write programs when you can.
+  1. Rule of Optimization: Prototype before polishing. Get it working before you optimize it.
+  1. Rule of Diversity: Distrust all claims for “one true way”.
+  1. Rule of Extensibility: Design for the future, because it will be here sooner than you think.
+* SOLID (object-oriented design) http://en.wikipedia.org/wiki/SOLID_(object-oriented_design)
+  * S - SRP - Single responsibility principle
+  * O - OCP - Open/closed principle
+  * L - LSP - Liskov substitution principle
+  * I - ISP - Interface segregation principle
+  * D - DIP - Dependency inversion principle
+* ...
+
+
+## Paradigmes
+* Six programming paradigms that will change how you think about coding http://brikis98.blogspot.co.uk/2014/04/six-programming-paradigms-that-will.html
+* http://know.cujojs.com/tutorials/aop/intro-to-aspect-oriented-programming
+
+
+## Langages
+* https://wiki.theory.org/YourLanguageSucks
+* http://stackoverflow.com/questions/1995113/strangest-language-feature
+
+
+## Apprentissage
+* http://learncodethehardway.org/
+* interactif http://jsrobot.tk/
+* http://www.trueventurestec.com/2014/06/26/some-useful-info-for-tech-interns/
+* http://play.elevatorsaga.com/
+* http://codegolf.stackexchange.com/questions/45285/cod%C3%A9mon-i-choose-you
+* https://www.quora.com/What-was-the-one-line-JavaScript-that-president-Obama-wrote-as-part-of-the-Hour-of-Code-2014
+* http://dailyjs.com/2015/02/16/tryjs-mightyeditor/
+
+## Techniques
+* Dependency injection
+  * http://www.jamesshore.com/Blog/Dependency-Injection-Demystified.html
+  * http://martinfowler.com/articles/injection.html
+* [[regexp]]
+
+
+## Bonnes pratiques
+Nommage ! À éviter :
+* filterString -> filtre quoi ?
+* effets de bord
+* manager
+
+* switch -> "falltrough"
+* espaces
+* commentaires /* */ à limiter, seulement jsdoc (aide à comenter rapidement une partie de code)
+* toujours traiter les cas rares en premier
+* indentation sur chaînage (.truc) et html
+
+## Méthodologie
+* multi-tâches http://blog.valtech.fr/wp-content/uploads/Multitasking-Name-Game-FR.pdf
+* http://xprogramming.com/articles/refactoring-not-on-the-backlog/
+
+
+## expérience
+
+### patterns
+https://medium.com/@joaomilho/festina-lente-e29070811b84
+
+### facts
+* http://en.wikipedia.org/wiki/Unusual_software_bug#Heisenbug
+* http://ftp.sunet.se/jargon/html/magic-story.html
+* print on tuesday https://bugs.launchpad.net/ubuntu/+source/cupsys/+bug/255161
+* static analysis http://www.altdevblogaday.com/2011/12/24/static-code-analysis/
+* XP épisode http://www.objectmentor.com/resources/articles/xpepisode.htm
+* exemple de difficulté d'évolution des langages : http://blog.xebia.fr/2007/05/10/des-closures-en-java/
+
+
+## Modèle économique
+* http://blog.whatsapp.com/index.php/2012/06/why-we-dont-sell-ads/
+* Erreur Adobe http://designinthebrowser.com/adobes-epic-fail-sparks-fireworks-and-competition/
+
+
+## Légal
+* https://www.dropbox.com/transparency/principles
+
+
+## Culture
+* http://fr.wikipedia.org/wiki/Guru_Meditation
+* agile http://www.commitstrip.com/fr/2014/03/20/new-dev-model/
+
+commitstrip
+* http://www.commitstrip.com/fr/2012/07/20/mise-en-prod/
+* http://www.commitstrip.com/fr/2012/08/03/la-fille-codeur/
+* http://www.commitstrip.com/fr/2012/08/09/le-dilemne-de-la-reprise-de-projet/
+* http://www.commitstrip.com/fr/2012/08/13/un-projet-comme-les-autres/
+* http://www.commitstrip.com/fr/2013/08/26/juste-un-hobby-quil-disait/
+* http://www.commitstrip.com/wp-content/uploads/2013/03/Ne-pas-pousser-en-prod-le-vendredi-print1.jpg
+* http://www.commitstrip.com/fr/2012/09/10/tu-vas-pas-faire-ca-manuellement/
+* http://www.commitstrip.com/fr/2012/09/07/looking-for-a-job-level-coder/
+* http://www.commitstrip.com/fr/2012/09/18/cest-toujours-une-histoire-de-contexte/
+
+## Divers
+Règles de codage
+* http://jscode.org/ http://jscode.org/8d1f68
+Développeurs marquants (fr)
+* https://www.slideshare.net/secret/DpLoHnP4yKHsJc
+
+
+## à trier
+* http://en.wikipedia.org/wiki/Programmer
+  * typologies :
+    * http://stevenbenner.com/2010/07/the-5-types-of-programmers/
+    * http://www.techrepublic.com/blog/10things/10-types-of-programmers-youll-encounter-in-the-field/262
+    * http://www.codinghorror.com/blog/2007/11/the-two-types-of-programmers.html
+    * http://www.webdesignerdepot.com/2010/05/7-personality-types-of-developers-today/
+    * http://codeutopia.net/blog/2009/08/09/the-three-types-of-programmers/
+    * http://members.adug.org.au/2011/12/04/programmer-types/
+    * http://www.infoworld.com/d/application-development/programmer-personality-types-13-profiles-in-code-185343?page=0,0
+    * http://www.makinggoodsoftware.com/2010/01/27/types-of-programmer-or-%E2%80%9Cwhy-can%E2%80%99t-we-be-friends%E2%80%9D/
+  * Tests :
+    * http://www.doolwind.com/blog/programmer-personality-test/
+    * http://www.infoworld.com/d/developer-world/programming-iq-test-round-1-166
+    * http://www.infoworld.com/d/adventures-in-it/programming-iq-test-round-2-224
+
+Blogs
+* http://www.codinghorror.com/blog/
+* http://thedailywtf.com/
+
+Divers :
+* http://www.einarsen.no/programmer-personality-types-and-why-it-matters-at-all/
+* [[design patterns]]
+* http://www.cheat-sheets.org
+
+* semantic versionning : http://semver.org/
+* streams : http://howtonode.org/streams-explained
+* logging : http://www.faqs.org/rfcs/rfc3164.html, https://github.com/bevry/caterpillar
+* http://www.dev.gd/20130122-the-joys-of-having-a-forever-project.html
+
+
+Vu :
+* dans une fonction "save" : ifHasBeenUpdated then error. En fait, isHasBeenUpdatedBySomeoneElse
+
+https://www.bountysource.com/
