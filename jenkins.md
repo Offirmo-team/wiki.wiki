@@ -74,7 +74,7 @@ http://strongloop.com/strongblog/roll-your-own-node-js-ci-server-with-jenkins-pa
 
 ### construire automatiquement toutes les branches, sur création et modification
 se fait en cochant bien le plugin SCM git :
-[[File:Config_jenkins_git.png]]
+![config_jenkins_git](https://cloud.githubusercontent.com/assets/603503/11169492/f9780d36-8bb9-11e5-9540-333897b4604b.png)
 
 ## Avancé
 
