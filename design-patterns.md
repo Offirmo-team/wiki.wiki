@@ -1,4 +1,4 @@
 Voir aussi [[concurrence]]
 
 * Injection de dépendances
-* [[proacteur]]
+* [[réacteur]], [[proacteur]]
