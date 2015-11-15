@@ -109,6 +109,8 @@ voir [[svg]]
 * http://www.sitepoint.com/html5-full-screen-api
 
 ### favicones
+https://epicfavicongenerator.com/
+
 ```html
    <!-- Fav and touch icons -->
    <link rel="apple-touch-icon-precomposed" sizes="144x144" href="../assets/ico/apple-touch-icon-144-precomposed.png">
@@ -117,7 +119,11 @@ voir [[svg]]
                    <link rel="apple-touch-icon-precomposed" href="../assets/ico/apple-touch-icon-57-precomposed.png">
                                   <link rel="shortcut icon" href="../assets/ico/favicon.png">
 ```
-https://epicfavicongenerator.com/
+
+* http://www.w3.org/2005/10/howto-favicon
+* http://www.alsacreations.com/astuce/lire/59-icon-link-rel-favicon-ico-navigateur.html
+* http://www.rw-designer.com/favicon
+* http://www.sitepoint.com/favicon-a-changing-role/
 
 ### formulaires
 Voir http://getbootstrap.com/css/#forms
