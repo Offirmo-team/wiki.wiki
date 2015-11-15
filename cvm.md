@@ -1,4 +1,4 @@
-[[C]]/[[C++]] Version Manager
+[[C]]/[[Cplusplus]] Version Manager
 
 inspiré de [[Ruby Version Manager|rvm]] https://rvm.io// + bundler http://gembundler.com/gemfile.html .
 
