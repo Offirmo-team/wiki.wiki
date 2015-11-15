@@ -1,4 +1,4 @@
-Voir aussi [[Ruby on Rails]] et [[rvm]]
+Voir aussi [[gemme]], [[Ruby on Rails]] et [[rvm]]
 
 ## Introduction
 
