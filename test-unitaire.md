@@ -1,0 +1,11 @@
+Voir aussi [[Intégration continue]]
+
+À quoi servent vraiment les tests unitaires ?
+* http://programmers.stackexchange.com/questions/210641/good-unit-testing-story-for-a-unit-test-training
+
+* The way of testivius : http://www.agitar.com/downloads/TheWayOfTestivus.pdf
+
+* Remise en cause ? https://meta.discourse.org/t/how-can-we-speed-up-our-test-suite/3531
+
+* [[test-driven development]] ([[TDD]])
+* [[behaviour-driven development]] ([[BDD]])
