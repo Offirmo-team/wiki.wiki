@@ -1,0 +1,210 @@
+**H**yper**T**ext **M**arkup **L**anguage, le [[langage de balisage]] majoritairement utilisé pour représenter une page web.
+
+Voir aussi : [[css]], [[appli web]], [[javascript]], [[famo.us]], [[http]]...
+
+
+## Introduction
+
+Références :
+* <strike>http://joshduck.com/periodic-table.html</strike> https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/HTML5/HTML5_element_list
+* http://html5doctor.com/
+
+HTML5
+* http://www.html5rocks.com
+* http://www.alsacreations.com/article/lire/750-HTML5-nouveautes.html
+* http://fr.wikipedia.org/wiki/HTML5
+
+
+## Style
+
+### Base template
+* http://fr.html5boilerplate.com/
+* http://blogs.sitepoint.com/a-basic-html5-template/
+```html
+
+<!doctype html>
+<html>
+  <head>
+	<meta charset="utf-8">
+	<title>Test CSS</title>
+	<link rel="stylesheet" href="css/styles.css?v=1.0">
+	<!--[if lt IE 9]>
+	<script src="http://html5shiv.googlecode.com/svn/trunk/html5.js"></script>
+	<![endif]-->
+  </head>
+  <body>
+	<script src="js/scripts.js"></script>
+  </body>
+</html>
+```
+* http://msdn.microsoft.com/en-us/library/cc288325%28v=vs.85%29.aspx
+* http://www.webdesignerdepot.com/2012/03/back-to-basics-how-to-code-an-html5-template/
+
+### style guide
+http://www.w3schools.com/html/html5_syntax.asp
+
+
+## Chargement d'une page
+
+* "Script-injected Async Scripts Considered Harmful" http://dailyjs.com/2014/05/21/async-scripts/
+
+1. Chargement du html
+1. Parsing du head...
+  1. Chargement des scripts et CSS, + ou - en parallèle
+1. ...
+
+
+## syntaxe
+
+### balises
+
+Le HTML est un langage structuré et sémantique. Une page web doit donc être écrite en se focalisant sur le contenu uniquement : titre, parties, séquence de paragraphes... et non sur l'apparence. Le rendu visuel d'une page web est le rôle d'autres technologies comme [[CSS]].
+
+`
+/* tags HTML5 qui se comportent comme des blocs */
+, canvas, datagrid, datalist, details,  { display: block; }
+/* tags de type en ligne */
+abbr, eventsource, mark, meter, time, progress, output, bb { display:inline; }
+`
+-> Si seulement c'était si simple ! [[http://www.alsacreations.com/article/lire/626-impact-rendu-indentation-code.html Impact sur le rendu de la mise en forme du code HTML]]
+
+### balises sémantiques
+http://playground.html5rocks.com/#semantic_markup
+* **article** + **header**, **section** : article représente un texte indépendant, une portion de contenu, comme par exemple un article de journal, de blog ou de forum
+* **aside** est destiné au contenu tangentiel, une sorte de bonus au contenu principal, que ce soit pour un article ou l'ensemble d'un document HTML.
+* **dialog**
+* **figure**
+* **header** / **hgroup**, **footer**
+* **menu**
+* **nav / ul**
+* **h1...h6**
+* **small/strong**
+* **em** (emphasis)
+* ...
+
+#### balises "techniques"
+* **img** (positionnement : http://www.htmlcodetutorial.com/images/_IMG_ALIGN.html)
+* **video** http://www.alsacreations.com/article/lire/1125-introduction-balise-video-html5-mp4-h264-webm-ogg-theora.html
+* **audio**
+* ...
+
+#### Conteneurs discutés
+* div
+* span
+* ...
+
+
+## Intégration avec d'autres technos
+
+### javascript
+
+
+
+### [[SVG]]
+voir [[svg]]
+
+
+## Recettes
+* http://mdo.github.io/wtf-html-css/
+* http://www.sitepoint.com/html5-full-screen-api
+
+### favicones
+```html
+   <!-- Fav and touch icons -->
+   <link rel="apple-touch-icon-precomposed" sizes="144x144" href="../assets/ico/apple-touch-icon-144-precomposed.png">
+   <link rel="apple-touch-icon-precomposed" sizes="114x114" href="../assets/ico/apple-touch-icon-114-precomposed.png">
+     <link rel="apple-touch-icon-precomposed" sizes="72x72" href="../assets/ico/apple-touch-icon-72-precomposed.png">
+                   <link rel="apple-touch-icon-precomposed" href="../assets/ico/apple-touch-icon-57-precomposed.png">
+                                  <link rel="shortcut icon" href="../assets/ico/favicon.png">
+```
+https://epicfavicongenerator.com/
+
+### formulaires
+Voir http://getbootstrap.com/css/#forms
+
+```html
+<input type="email" placeholder="Enter email">
+```
+<input type="password" placeholder="Password" readonly>
+<input type="text" placeholder="disabled !" disabled>
+
+all HTML5 types :
+* text
+* password
+* datetime
+* datetime-local
+* date
+* month
+* time
+* week
+* number
+* email
+* url
+* search
+* tel
+* color
+
+```html
+
+```
+<input type="file">
+
+<label>
+```html
+  <input type="checkbox" value="" disabled>
+  Option two is disabled
+```
+</label>
+
+<label>
+```html
+  <input type="radio" name="optionsRadios" id="optionsRadios3" value="option3" disabled>
+  Option three is disabled
+```
+</label>
+
+<textarea rows="3"></textarea>
+
+<select multiple class="form-control">
+```html
+ <option>1</option>
+ <option>2</option>
+ <option>3</option>
+ <option>4</option>
+ <option>5</option>
+```
+</select>
+
+<button type="submit">Submit</button>
+
+http://www.sitepoint.com/html5-forms-javascript-constraint-validation-api/
+
+#### select
+https://developer.mozilla.org/fr/docs/Web/HTML/Element/select
+
+### alignement
+Voir [[CSS]] ;)
+
+### drag and drop
+http://www.quirksmode.org/blog/archives/2009/09/the_html5_drag.html
+
+
+## Compatibilité
+What’s the Best Source for Browser Usage Stats? http://www.impressivewebs.com/browser-usage-stats/
+* http://gs.statcounter.com/
+* http://gs.statcounter.com/#mobile+tablet-browser-eu-monthly-201304-201404
+
+* iOS 5 (iPad 1)
+  * safari ?
+* Android X
+  * android navigator ?
+
+
+## problèmes rencontrés
+...
+
+
+## à trier
+
+* https://developers.google.com/speed/libraries/devguide
+* https://developers.google.com/webmasters/state-of-the-web/2005/classes?hl=fr
