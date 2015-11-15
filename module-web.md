@@ -1,0 +1,166 @@
+Voir aussi [[npm]], [[bower]], [[git]]...
+
+## Conception / code
+
+### npm
+http://h3manth.com/new/blog/2015/authoring-node-modules/
+
+### node + browser
+xxx
+
+### exports
+http://darrenderidder.github.io/talks/ModulePatterns/#/
+
+### AMD
+* http://requirejs.org/docs/whyamd.html
+* http://dojotoolkit.org/blog/learn-more-about-amd
+* discussion support multiple http://ifandelse.com/its-not-hard-making-your-library-support-amd-and-commonjs/
+* spec https://github.com/amdjs/amdjs-api/blob/master/AMD.md
+* controverse http://tomdale.net/2012/01/amd-is-not-the-answer/
+
+## Contenu
+
+### Création et <bases>.json
+```bash
+mkdir lib
+npm init
+bower init
+```
+puis ajouter :
+```bash
+touch package.json.txt bower.json.txt
+```
+
+Rappels sur package.json et bower.json
+* package.json https://npmjs.org/doc/files/package.json.html
+  * http://fredkschott.com/post/2014/02/npm-no-longer-defaults-to-tildes/
+* bower.json http://bower.io/#defining-a-package
+
+Ajouter des modules de base
+```bash
+npm install --save lodash
+npm install --save-dev pre-commit bower eslint nsp
+npm install --save-dev mocha chai
+npm install --save-dev karma karma-requirejs karma-mocha karma-phantomjs-launcher karma-chrome-launcher karma-firefox-launcher
+```
+
+Finir les inits
+```bash
+karma init
+```
+
+Ajouter des infos et des hooks :
+```bash
+"scripts": {
+  "bower": "bower update --config.interactive=false",
+  "postinstall": "npm run bower",
+  "lint": "eslint .",
+  "nsp": "nsp audit-package",
+  "test": "mocha blah blah"
+},
+"pre-commit": [
+  "lint"
+]
+
+```
+
+### Fichiers de base
+https://github.com/rafalchmiel/friction/wiki
+
+* Readme.md [[markdown]] http://tom.preston-werner.com/2010/08/23/readme-driven-development.html
+* http://doctoc.herokuapp.com/
+```bash
+touch CONTRIBUTING.md
+```
+Licence [[licence]] https://github.com/Offirmo/html_tests/blob/master/LICENSE
+```bash
+touch LICENSE
+```
+* base .gitignore https://github.com/Offirmo/online-adventur.es/blob/master/.gitignore
+```bash
+touch .gitignore
+```
+* editorconfig https://github.com/Offirmo/online-adventur.es/blob/master/.editorconfig
+```bash
+touch .editorconfig
+```
+* .eslintignore https://github.com/Offirmo/online-adventur.es/blob/master/.eslintignore
+```bash
+touch .eslintignore
+```
+* .eslintrc https://github.com/Offirmo/online-adventur.es/blob/master/.eslintrc
+```bash
+touch .eslintrc
+```
+
+### enregistrement
+À faire une seule fois.
+
+http://devhike.blogspot.fr/2013/06/how-to-register-your-library-or.html
+```bash
+bower register [app name] [git endpoint]
+// example:
+bower register raphael.backbone git://github.com/tomasAlabes/backbone.raphael.git
+Registering a package will make it visible and installable via the registry.
+Proceed (y/n)? y
+registered backbone.raphael to git://github.com/tomasAlabes/backbone.raphael.git
+```
+
+## Vérifs
+
+```bash
+npm outdated
+npm-check-updates
+npm test
+travis lint
+```
+
+## Versionage
+
+https://github.com/mikaelbr/mversion
+```bash
+git checkout master
+git fetch && git pull
+  1. status must be clear !
+mversion build -m
+mversion patch -m
+mversion minor -m
+mversion major -m
+```
+
+## envoi
+
+```bash
+git push
+git push --tags
+npm publish
+```
+
+## divers
+
+Other interesting commands :
+```bash
+node --debug restlink_server.js
+```
+
+```bash
+node tcpproxy.js 5858 localhost 8585
+node --debug-brk=8585 --debug restlink_server.js
+```
+
+```bash
+./node_modules/.bin/semver 0.9.2 -i minor
+git add -u
+```
+
+*mversion* tague le repo. Mais si besoin de le faire manuellement :
+
+```bash
+git tag -a v0.9.1 -m 'version 0.9.1'
+git tag -a v1.0.0 -m 'version 1.0.0'
+git tag -a v2.0.0 -m 'version 2.0.0'
+git tag -a v -m 'v'
+```
+
+
+http://packagequality.com/#?package=restlink
