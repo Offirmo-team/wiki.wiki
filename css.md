@@ -1,0 +1,327 @@
+**C**ascading **S**tyle **S**heets : feuilles de style en cascade. Voir aussi [[html]], [[javascript]], [[bootstrap]], [[famo.us]], [[blueprint-css]], [[sass]], [[less]]...
+
+
+## Introduction
+* http://fr.wikipedia.org/wiki/Feuilles_de_style_en_cascade
+* +++ http://iamvdo.me/blog/ce-que-vous-avez-toujours-voulu-savoir-sur-css
+* Réflexion http://motherfuckingwebsite.com/
+  * et http://bettermotherfuckingwebsite.com/
+
+Références :
+* http://tympanus.net/codrops/css_reference/
+* http://www.cssdebutant.com/les-marges-margins-css.html
+* http://cdn.dzone.com/sites/all/files/refcardz/rc019-corecss1_online.pdf
+* http://cdn.dzone.com/sites/all/files/refcardz/rc025-corecss2_online.pdf
+* http://cdn.dzone.com/sites/all/files/refcardz/rc034-010d-css3.pdf
+
+* ;-) http://saijogeorge.com/css-puns/
+* https://css-tricks.com/snippets/css/
+
+## Bases
+
+### Déclarer les styles
+Il y a 3 moyens, cf. http://www.w3schools.com/css/css_howto.asp :
+* utiliser une feuille de style '*.css' et la référencer dans le document HTML par :
+```css
+`<link rel="stylesheet" type="text/css" href="style.css" />`
+```
+* Déclarer les styles directement dans la page html :
+```css
+`<style type="text/css">
+...
+</style>`
+```
+* Déclarer le style à l'intérieur de l'élément à styler :
+```css
+<p style="color:sienna;margin-left:20px">This is a paragraph.</p>
+```
+
+### Unités
+px, %, em, **rem**
+* http://www.sitepoint.com/new-css3-relative-font-size/
+
+
+## Sélecteurs
+* http://www.sitepoint.com/getting-to-know-css3-selectors-other-pseudo-classes/
+
+### Identifier les éléments
+Classes et IDs :
+```css
+`<div class="hentry" id="post-777">`
+```
+On peut aussi donner plusieurs classes :
+```css
+`<span class="meta-prep meta-prep-author">Publié le</span>`
+```
+
+### Retrouver les éléments
+Les sélecteurs [[http://yoyodesign.org/doc/w3c/css2/selector.html doc complète]] [[http://yoyodesign.org/doc/w3c/css2/selector.html#q1 tableau récapitulatif]]
+* Le sélecteur universel : *
+* Le sélecteur id : P#id
+* Le sélecteur de type : P
+* Le sélecteur de classe : P.toto (raccourci, [[HTML]] uniquement)
+* Le sélecteur d'enfants directs : chevron >
+* Le sélecteur d'enfants quelconques : espace " "
+* Le sélecteur CSS3 général d'adjacence : ~
+* Le sélecteur CSS3 : +
+* le sélecteur quantième http://www.marevueweb.com/css-html/liste-nth-child-propriete/
+  * li:nth-child(<1..n>)
+  * seulement le 5e élément li:nth-child(5)
+  * 1er élément de la liste li:first-child ou tout simplement li:nth-child(1)
+  * Tout sélectionner sauf les cinq premiers li:nth-child(n+6)
+  * seulement les cinq premiers li:nth-child(-n+5)
+  * Selectionner à chaque quatre éléments, en comment par le premier li:nth-child(4n-7) /* or 4n+1 */
+  * seulement les positions paires ou les impaires li:nth-child(odd) li:nth-child(even)
+  * le dernier élément de la liste  li:last-child
+  * l’avant-dernier élément de la liste li:nth-last-child(2)
+
+
+## javascript
+http://davidwalsh.name/css-animation-callback
+
+
+## Grands classiques
+
+### border
+```css
+border: solid 1px gray;
+```
+ou
+```css
+border-style: solid;
+border-color: gray;
+border-width: 1px 0px 0px 1px;
+```
+
+### centrage
+* http://www.alsacreations.com/article/lire/539-Centrer-les-elements-ou-un-site-web-en-CSS.html
+* http://stackoverflow.com/questions/1062783/css-left-and-right-alignment-on-the-same-line
+* http://zerosixthree.se/vertical-align-anything-with-just-3-lines-of-css/
+
+#### horizontal
+text-align: center ok avec display: block
+
+
+#### vertical
+...
+
+### alignements droite et gauche
+http://stackoverflow.com/questions/1062783/css-left-and-right-alignment-on-the-same-line/5329340
+
+### stylage des liens
+http://www.alsacreations.com/astuce/lire/43-comment-dfinir-lapparence-de-ses-liens.html
+
+* enlever le soulignement
+```css
+a:hover {
+  text-decoration: none;
+}
+```
+
+### liste plate
+```css
+ul {
+  list-style-type: none;
+  display: inline;
+}
+li {
+  width: 50px;
+  display: inline-block;
+  text-align: center;
+}
+```
+
+### Typographie
+
+
+#### police, taille
+* https://developer.mozilla.org/fr/docs/Web/CSS/font
+* http://craigmod.com/journal/font-face/
+
+```css
+font-family: Arial,"sans-serif";
+font-size: medium;
+color: red;
+```
+
+#### bold & italic
+**gras** et *italique*, malgré leur apparente proximité, sont gérés par des balises CSS totalement différentes : http://archivist.incutio.com/viewlist/css-discuss/6136
+```css
+font-style:italic;
+font-weight:bold;
+```
+
+#### caps
+http://stackoverflow.com/questions/2438122/font-variantsmall-caps-vs-text-transformcapitalize
+```css
+font-variant:small-caps;
+text-transform:capitalize;
+```
+
+#### text transform
+http://reference.sitepoint.com/css/text-transform
+```css
+text-transform:capitalize
+   transforms the first character in each word to uppercase; all other characters remain unaffected—they’re not transformed to lowercase, but will appear as written in the document
+text-transform:lowercase
+   transforms all characters to lowercase
+text-transform:none
+   produces no capitalization effect at all
+text-transform:uppercase
+   transforms all characters to uppercase
+```
+
+#### bonne fontes
+* custom http://www.fontsquirrel.com/fontface/generator
+* Sans serif :
+```css
+"Lucida Sans Unicode", "Lucida Grande", sans-serif
+```
+
+* Microsoft :
+```css
+font-family: "Segoe UI", "Segoe UI Web Regular", "Segoe UI Symbol", "Helvetica Neue", "BBAlpha Sans", "S60 Sans", Arial,"sans-serif";
+```
+
+#### outils
+convertiseur de fontes http://www.fontsquirrel.com/tools/webfont-generator
+
+#### à trier
+```css
+font-stretch: normal
+line-height: normal
+```
+
+* mode qualité : http://www.webdesignerdepot.com/2013/05/how-to-optimize-for-legibility-using-text-rendering/
+```css
+text-rendering: optimizeLegibility;
+```
+* http://font-to-width.com/
+* http://fittextjs.com/
+
+### scroll interne
+http://css-tricks.com/almanac/properties/o/overflow/
+
+bien utilisé en conjonction avec display flex
+
+### curseurs
+http://www.commentcamarche.net/faq/9119-changer-l-aspect-du-curseur-en-css
+
+```css
+.clickable {
+  cursor:  pointer;
+}
+```
+
+* auto : Aspect identique à celui du curseur par défaut sur la balise qui possède l'attribut, ne change rien.
+* default : Curseur par défaut du navigateur.
+* pointer : Curseur en forme de main avec le doigt déplié.
+* text : Curseur d'édition de texte.
+* help : Curseur d'aide.
+* wait : Curseur d'attente
+* progress : Curseur de progression.
+* move : Curseur de déplacement.
+* crosshair : Curseur en forme de croix.
+
+### Tables
+...
+
+
+## Avancé
+
+### Belle typographie
+* retina-pixel underlining http://codepen.io/ghepting/pen/tLnHK/
+* http://typecast.com/blog/readable-fluid-type-with-basic-css-smarts
+* https://medium.com/@fat/mediums-css-is-actually-pretty-fucking-good-b8e2a6c78b06
+* http://www.smashingmagazine.com/blog/2014/09/29/balancing-line-length-font-size-responsive-web-design/
+
+### détection d'erreur en CSS
+https://css-tricks.com/snippets/css/css-diagnostics/
+
+
+## Outils
+* http://www.sitepoint.com/csscomb-css-property-sorting/
+* http://www.sitepoint.com/cssrefresh-instant-css-testing/
+
+
+## À trier
+
+* http://alistapart.com/blog/post/ten-css-one-liners-to-replace-native-apps
+* http://alistapart.com/blog/post/css-regions-considered-harmful
+* http://dev.opera.com/articles/responsive-images/
+
+### mode d'affichage (display)
+
+* http://www.quirksmode.org/css/display.html
+* http://www.brunildo.org/test/inline-block.html
+* http://www.w3schools.com/css/pr_class_display.asp
+* http://www.alsacreations.com/actu/lire/111-display-vous-connaissez.html
+* ...
+
+#### flex
+* +++ http://jonibologna.com/flexbox-cheatsheet/
+* http://www.alsacreations.com/tuto/lire/1493-css3-flexbox-layout-module.html
+* http://css-tricks.com/snippets/css/a-guide-to-flexbox/
+
+### Positionnement
+* +++ http://www.barelyfitz.com/screencast/html-training/css/positioning/
+* http://www.alsacreations.com/article/lire/539-Centrer-les-elements-ou-un-site-web-en-CSS.html
+* centrer un objet http://www.w3.org/Style/Examples/007/center
+* z-index http://philipwalton.com/articles/what-no-one-told-you-about-z-index/
+* [[richui.js]]
+* ...
+
+### Dimensions
+
+#### Pleine page
+Difficile d'occuper toute la page par défaut. Pose particulièrement problème avec chrome.
+Solution : http://www.geekicon.net/thinktank/index.shtml/article/643
+
+##### images
+http://www.alsacreations.com/astuce/lire/1662-conserver-ratio-16-9-images-videos.html
+
+### Couleurs
+* noms des couleurs : http://www.w3schools.com/cssref/css_colornames.asp
+* Une page permettant de générer facilement n'importe quelle couleur : http://html-color-codes.info/
+* et pareil pour les gradients : http://www.colorzilla.com/gradient-editor/ ou http://gradients.glrzad.com/
+* bonnes pratiques pour les gradients : http://babylon-design.com/bonnes-pratiques-degrades-css3/
+
+### background
+* http://www.pompage.net/traduction/les-bases-du-background
+* http://css-tricks.com/perfect-full-page-background-image/
+
+### espacements
+marge, padding et spacing
+* http://www.cssdebutant.com/les-marges-margins-css.html
+* ...
+![marges](https://cloud.githubusercontent.com/assets/603503/11169497/02b97ec0-8bba-11e5-93e1-0f345ac73a8d.gif)
+
+Def
+```css
+padding: tous;
+padding: haut/bas gauche/droite;
+padding: haut     gauche/droite   bas;
+padding: haut     droite          bas   gauche;  (sens des aiguilles d'une montre)
+```
+
+### bords
+```css
+border: width style colo
+```
+* http://css.mammouthland.net/border-css.php
+* http://chrisbewick.com/blog/css/generating-double-borders-with-css/
+
+#### Coins arrondis
+* http://www.css3.info/preview/rounded-border/
+* ...
+
+### À trier
+Bulles en javascript : http://blogs.sitepoint.com/pure-css3-speech-bubbles/
+
+Générateur automatique de CSS pour boutons : http://www.essexseo.co.uk/call_to_action.php
+
+### !important
+http://babylon-design.com/le-hack-css-important/
+
+
+## Problèmes rencontrés
