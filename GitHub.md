@@ -1,0 +1,95 @@
+Voir aussi [[git]], [[module web]].
+
+## Introduction
+* Très bonne doc https://github.com/tiimgreen/github-cheat-sheet
+
+* http://tom.preston-werner.com/2011/03/29/ten-lessons-from-githubs-first-year.html
+* https://github.com/creationix/js-git
+* http://stackoverflow.com/questions/11301244/web-api-like-github-rest-api-for-a-personal-git-server-repo-to-enable-git-log
+  * http://wiki.eclipse.org/Orion/Server_API/Git_API
+
+
+## Repo Git
+https://help.github.com/articles/github-flavored-markdown
+
+
+## Wiki
+Fonctions manquantes :
+* TOC
+* anchors
+* section modification
+
+
+## Pages
+https://pages.github.com/
+
+outils :
+* http://developmentseed.org/blog/2012/june/25/prose-a-content-editor-for-github/
+
+## Contribuer
+https://help.github.com/articles/be-social#pull-requests
+
+
+## Avancé
+
+### récupérer des commits d'autres forks
+Git cherry-pick from another repository  https://coderwall.com/p/sgpksw
+
+### Utiliser plusieurs identités
+1. avoir une deuxième paire de clés dans .ssh
+1. trafiquer son .git/config
+
+Plusieurs clés :
+```bash
+-rw-------  1  id_rsa
+-rw-r--r--  1  id_rsa.pub
+-rw-------  1  id_rsa_offirmo
+-rw-r--r--  1  id_rsa_offirmo.pub
+```
+
+Puis dans .ssh/config :
+```bash
+1. pro account
+Host pro.github.com
+   HostName github.com
+   User git
+   IdentityFile ~/.ssh/id_rsa
+   IdentitiesOnly yes
+
+1. offirmo account
+Host offirmo.github.com
+   HostName github.com
+   User git
+   IdentityFile ~/.ssh/id_rsa_offirmo
+   IdentitiesOnly yes
+```
+
+Trafiquer son git/config :
+```bash
+[remote "origin"]
+	url = git@offirmo.github.com:Offirmo/html_tests.git
+	fetch = +refs/heads/*:refs/remotes/origin/*
+[branch "master"]
+	remote = origin
+	merge = refs/heads/master
+[submodule "incubator/base-objects.js"]
+	url = git@offirmo.github.com:Offirmo/base-objects.js.git
+[user]
+	name = Offirmo
+	email = offirmo.net@gmail.com
+[github]
+	user = Offirmo
+```
+
+
+## Problèmes rencontrés
+
+### Diagnostic général
+```bash
+ssh -T git@github.com
+Hi Offirmo! You've successfully authenticated, but GitHub does not provide shell access.
+```
+Tant que ça ne marche pas, pas la peine d'aller plus loin.
+
+### error: The requested URL returned error: 403 while accessing https://github.com/Offirmo/offirmo-shell-lib.git/info/refs
+solution : http://stackoverflow.com/questions/7438313/pushing-to-git-returning-error-code-403-fatal-http-request-failed
