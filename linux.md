@@ -1,0 +1,38 @@
+Voir aussi [[administration unix]], [[unix]], [[maintenance linux]], [[debian]], [[Ubuntu]], [[Raspbian]]
+
+
+## Bases
+
+### signaux
+http://man7.org/linux/man-pages/man7/signal.7.html
+
+
+
+## Commandes
+
+### su sudo
+Bon récapitulatif http://askubuntu.com/questions/376199/sudo-su-vs-sudo-i-vs-sudo-bin-bash-when-does-it-matter-which-is-used
+
+
+## Fonctions avancées
+
+### remote display
+D'abord ***débloquer nolisten tcp*** sur le serveur
+
+Puis soit
+```bash
+ssh -Y
+ssh -X
+```
+
+ou soit
+```bash
+ssh ...
+export DISPLAY
+```
+
+### xvfb - X virtual frame buffer
+TODO
+
+### tmux - terminal multiplexing
+TODO https://github.com/tmuxinator/tmuxinator
