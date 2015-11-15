@@ -320,6 +320,9 @@ Bulles en javascript : http://blogs.sitepoint.com/pure-css3-speech-bubbles/
 
 Générateur automatique de CSS pour boutons : http://www.essexseo.co.uk/call_to_action.php
 
+conformité http://jigsaw.w3.org/css-validator/
+
+
 ### !important
 http://babylon-design.com/le-hack-css-important/
 
