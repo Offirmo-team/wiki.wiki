@@ -34,6 +34,39 @@ Intéressants :
 * http://cpp.developpez.com/redaction/data/pages/rubrique/cpp/gotw/index/
 * wikipédia : http://en.wikipedia.org/wiki/C%2B%2B
 
+## C++ 2011
+{{À migrer}}
+
+Voir aussi [[C++]], [[gcc]], [[clang]].
+
+### Introduction
+
+### Fonctionnalités
+
+#### intégration de boost
+* std::shared_ptr cf. http://stackoverflow.com/questions/6322245/should-i-switch-from-using-boostshared-ptr-to-stdshared-ptr
+
+### à trier
+* http://fr.slideshare.net/adankevich/c11-15621074
+* http://www.aristeia.com/C++11.html
+* http://www.artima.com/samples/cpp11NotesSample.pdf
+* http://en.wikipedia.org/wiki/C%2B%2B11
+* http://www2.research.att.com/~bs/C++0xFAQ.html
+
+Disponibilité :
+* [[gcc]] : http://gcc.gnu.org/projects/cxx0x.html
+* [[clang]] : http://clang.llvm.org/cxx_status.html#cxx0x
+* divers : http://www.aristeia.com/C++11/C++11FeatureAvailability.htm
+
+Divers
+* http://stackoverflow.com/questions/7879630/using-c0x-in-xcode-4-2-project-via-cmake
+* http://stackoverflow.com/questions/4850473/pretty-print-c-stl-containers
+* http://stackoverflow.com/questions/2887707/how-to-build-boost-with-c0x-support
+* http://stackoverflow.com/questions/1252841/what-are-concepts
+* http://stackoverflow.com/questions/137812/whats-your-favorite-c0x-feature
+* http://stackoverflow.com/questions/4782757/rule-of-three-becomes-rule-of-five-with-c11
+*
+
 ## Installation
 
 ### gcc
