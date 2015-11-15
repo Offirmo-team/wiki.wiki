@@ -1,0 +1,699 @@
+Voir aussi [[appli web]], [[node.js]], [[express.js]], [[AngularJS]], [[primus]], [[grunt]], [[mocha]], [[serveur]], [[backbone]], [[jQuery]]...
+
+## Introduction
+Excellent point de départ :
+* http://jstherightway.org/
+* https://github.com/bebraw/jswiki/wiki/Beginner%27s-Resources
+* http://www.siteduzero.com/informatique/tutoriels/dynamisez-vos-sites-web-avec-javascript
+* http://www.sitepoint.com/learn-javascript-online/
+
+Base
+* http://bonsaiden.github.com/JavaScript-Garden/
+* https://developer.mozilla.org/en/JavaScript/Guide
+* http://en.wikipedia.org/wiki/JavaScript   http://fr.wikipedia.org/wiki/JavaScript
+* https://developer.mozilla.org/fr/Une_r%C3%A9introduction_%C3%A0_JavaScript
+* JavaScript: The World's Most Misunderstood Programming Language http://www.crockford.com/javascript/javascript.html
+
+Avancé
+* http://javascript.crockford.com/
+* http://code.google.com/p/jslibs/wiki/JavascriptTips
+* https://developer.mozilla.org/fr/JavaScript
+* http://www.codeproject.com/Articles/580165/JavaScript-Best-Practices
+* http://contribute.jquery.org/style-guide/js/
+* http://addyosmani.com/resources/essentialjsdesignpatterns/book/
+* http://stackoverflow.com/questions/61088/hidden-features-of-javascript
+
+Blogs
+* http://dailyjs.com/
+
+Livres
+* http://blog.mediumequalsmessage.com/book-of-the-day-effective-javascript
+
+Tests
+* http://toys.usvsth3m.com/javascript-under-pressure/
+
+Advocacy
+* http://programming.oreilly.com/2013/04/will-javascript-take-over-the-programming-world.html
+* http://readwrite.com/2013/08/09/why-javascript-will-become-the-dominant-programming-language-of-the-enterprise
+* http://blog.codinghorror.com/javascript-the-lingua-franca-of-the-web/
+* The JavaScript World Domination https://medium.com/@slsoftworks/javascript-world-domination-af9ca2ee5070
+* language trends https://github.com/blog/2047-language-trends-on-github
+* The JavaScript Monster- eating the world  http://slides.com/flaki/js-eating-the-world#/
+
+### Références
+* http://lodash.com/docs
+* http://backbonejs.org/
+* http://api.jquery.com/  http://learn.jquery.com/using-jquery-core/
+  * http://keith-wood.name/svg.html
+* bootstrap http://twitter.github.io/bootstrap/getting-started.html
+* jquery UI http://learn.jquery.com/jquery-ui/how-jquery-ui-works/
+* outils
+  * http://jsonformatter.curiousconcept.com/
+
+## Sécurité
+* exercice http://escape.alf.nu/
+* voir aussi [[Node.js#Sécurité]] et [[Appli web#Sécurité]]e
+* ECMAScript 6 from an Attacker's Perspectiv http://www.slideshare.net/x00mario/es6-en
+* http://davidwalsh.name/clickjacking
+
+Libs
+* Stanford Javascript Crypto Library http://crypto.stanford.edu/sjcl/
+
+## Installation
+[[node.js]] ou simple navigateur
+
+
+## Exécution
+
+### [[node.js]]
+...
+
+### page web
+* http://learn.jquery.com/javascript-101/running-code/
+```javascript
+<!DOCTYPE html>
+```
+<html lang=en>
+<head>
+	<meta charset="utf-8">
+	<title>JS base 2</title>
+	<script src="http://ajax.googleapis.com/ajax/libs/jquery/1.9.1/jquery.js"></script>
+</head>
+<body>
+	<p>Javascript enabled page</p>
+	<script>
+		console.log("hello world");
+	</script>
+	<noscript>Your browser either does not support JavaScript, or has it turned off.</noscript>
+</body>
+</html>
+* séquence d'exécution :
+  * http://stackoverflow.com/questions/1795438/load-and-execution-sequence-of-a-web-page
+  * http://stackoverflow.com/questions/8996852/load-and-execute-order-of-scripts
+
+
+## Conception
+
+TRÈS intéressant
+* https://medium.com/javascript-scene/the-two-pillars-of-javascript-ee6f3281e7f3
+* https://medium.com/javascript-scene/the-two-pillars-of-javascript-pt-2-functional-programming-a63aa53a41a4
+
+Best practices
+http://blog.risingstack.com/node-js-best-practices/
+* Always check for errors in callbacks
+* Return on callbacks
+* Use try-catch in sync code only
+* Try to avoid this and new
+* Create small modules
+* Use good async patterns
+* Handling operational errors : whatever, but log everything
+* Handling programmer errors : Crash immediately
+* Do not reinvent the wheel
+* Use a style guide https://github.com/RisingStack/node-style-guide
+http://blog.risingstack.com/node-js-best-practices-part-2/
+* Consistent Style
+* Enforce JSHint / JSCS Rules
+* JS over JSON for configuration
+* Dependency Injection
+http://thenodeway.io/introduction/
+* Structure
+  * Build Small Modules
+  * Build Modules to Serve a Single Purpose
+  * ... But Don't Get Carried Away
+  * Complexity via Composition
+* Async
+  * Leverage I/O, Avoid Heavy Computation
+  * Invest in Clean Async
+  * Return Early
+  * Follow Standard Callback Patterns
+  * Get Help With Control Flow
+* Community
+  * Leverage the Ecosystem (or: There’s a Module for That)
+  * Use the Best Tool for the Job
+  * Write Modules for Others to Read
+  * Build Modules for Others to Use
+  * Embrace the Community
+
+
+## langage
+* language guide : https://github.com/airbnb/javascript
+* http://www.codethinked.com/preparing-yourself-for-modern-javascript-development
+* keywords http://mathiasbynens.be/notes/reserved-keywords
+* conseils http://net.tutsplus.com/tutorials/javascript-ajax/the-essentials-of-writing-high-quality-javascript/
+
+### Subtilités
+
+#### this
+* http://stackoverflow.com/questions/3127429/javascript-this-keyword
+
+#### Truth, Equality
+* http://javascriptweblog.wordpress.com/2011/02/07/truth-equality-and-javascript/
+
+#### strict
+* http://stackoverflow.com/questions/1335851/what-does-use-strict-do-in-javascript-and-what-is-the-reasoning-behind-it
+
+#### delete
+http://perfectionkills.com/understanding-delete/
+
+#### timers
+http://blog.getify.com/on-the-nature-of-timers/
+
+#### questions d'entretien
+* http://www.toptal.com/javascript/interview-questions
+
+### OO / héritage
+
+#### Constructeur
+* Note : Meilleur exemple actuel : server_adapter_base
+* http://raganwald.com/2014/07/09/javascript-constructor-problem.html
+
+```javascript
+var ShutdownAgent = function ShutdownAgent(options) {
+	this.config = _.defaults({}, options, DEFAULT_CONFIG);
+	this.shutdown_steps = [];
+};
+
+ShutdownAgent.prototype.start = function() {
+
+};
+```
+
+Discussion
+* http://ericleads.com/2012/09/stop-using-constructor-functions-in-javascript/
+
+#### Héritage
+```javascript
+function Derived() {
+  // Call the parent constructor
+  Parent.prototype.constructor.apply(this, arguments);
+}
+Derived.prototype = Object.create(Parent.prototype);
+Derived.prototype.constructor = Derived;
+```
+
+Chaîne de prototypes :
+* http://dailyjs.com/2012/05/28/js101-prototype-chains/
+* https://developer.mozilla.org/en-US/docs/Web/JavaScript/Introduction_to_Object-Oriented_JavaScript#Inheritance
+* https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/create#Classical_inheritance_with_Object.create
+
+Discussion
+* http://alexsexton.com/blog/2013/04/understanding-javascript-inheritance
+* http://ericleads.com/2013/02/fluent-javascript-three-different-kinds-of-prototypal-oo/
+
+#### à trier
+* http://ericleads.com/2013/01/javascript-constructor-functions-vs-factory-functions/
+* private members http://javascript.crockford.com/private.html
+
+### delete
+http://blogs.codes-sources.com/cyril/archive/2008/01/26/javascript-mot-cle-delete-supprimer-propriete-objet-expando-attribute.aspx
+
+### modules
+* http://alistapart.com/article/the-design-of-code-organizing-javascript
+
+### Spécialités
+
+#### IIFE
+* http://www.elijahmanor.com/2013/03/angry-birds-of-javascript-red-bird.html
+
+#### call / apply
+* http://stackoverflow.com/questions/296667/overriding-a-javascript-function-while-referencing-the-original
+* https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function/call
+```javascript
+fun.call(thisArg[, arg1[, arg2[, ...]]])
+```
+* https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function/apply
+```javascript
+fun.apply(thisArg[, argsArray])
+```
+* https://variadic.me/posts/2013-10-22-bind-call-and-apply-in-javascript.html
+
+#### event loop / async
+http://blog.carbonfive.com/2013/10/27/the-javascript-event-loop-explained/
+
+#### à trier
+* http://tech.pro/tutorial/1453/7-javascript-basics-many-developers-aren-t-using-properly
+* http://know.cujojs.com/tutorials/aop/intro-to-aspect-oriented-programming
+
+## Tests unitaires
+Voir [[mocha]], [[chai]]
+* http://net.tutsplus.com/tutorials/javascript-ajax/advanced-unit-testing-techniques-in-javascript/
+* http://pixelhunter.me/post/54753803233/end-to-end-testing-with-zombie-js-mocha-js-and
+
+## Débug
+
+http://berzniz.com/post/78260747646/5-javascript-debugging-tips-youll-start-using-today
+
+### logging / console
+* https://getfirebug.com/logging
+```javascript
+console.log("hello world");
+var bar = {name: 'kitten', status: 'playful'}
+console.log(2,4,6,8,"foo",bar);
+console.log("%s is %d years old.", "Bob", 42);
+console.group("console levels tests");
+ console.log(  "console.log");
+ console.debug("console.debug");
+ console.info( "console.info");
+ console.warn( "console.warn");
+ console.error("console.error");
+console.groupEnd();
+console.trace();
+console.dir(bar);
+console.assert(false);
+```
+
+### débogueur chrome
+http://www.html5rocks.com/en/tutorials/developertools/async-call-stack/
+
+## DOM
+
+### DOM Manipulation
+* http://www.leebrimelow.com/native-methods-jquery/
+
+#### javascript brut
+```javascript
+
+```
+var para = document.getElementsByTagName('p')[0];
+para.style.display = 'none';
+
+getElementsByName
+
+nodeName, nodeValue, nodeType, innerHTML, outerHTML
+
+document.getElementById('mini-loader-errors').appendChild(document.createTextNode('Error loading the page !'));
+
+document.getElementById('expected-rsrc-count').innerHTML = this.expected_rsrc_count;
+
+document.getElementById('connected-rsrc-pane').style.display = 'none'; // 'block';
+```javascript
+
+```
+
+#### jQuery
+* http://learn.jquery.com/using-jquery-core/selecting-elements/
+* http://learn.jquery.com/using-jquery-core/manipulating-elements/
+```javascript
+
+```
+// Selecting elements by attribute
+$("input[name='first_name']"); // beware, this can be very slow in older browsers
+// Selecting elements by compound CSS selector
+$("#contents ul.people li");
+
+// disable input field while connecting
+$('#landing-input-server-adress').disabled = true;
+// disable the connect button too
+$('#landing-button-connect').button('loading');
+// and disable everything anyway...
+$('#landing-pane').style.display = 'none';
+
+// Setting attributes
+$("a").attr( "href", "allMyHrefsAreTheSameNow.html" );
+$("a").attr({
+title: "all titles are the same too!",
+href: "somethingNew.html"
+});
+
+rsrcpick.empty();
+var myItems = [];
+this.resources.each(function(element, index, list) {
+```javascript
+ post_process_element(element);
+ myItems.push( "<li><a id=\"connected-rsrc-pick-" + element.get('name') + "\" href=\"#\">" + element.get('name') + "</a></li>" );
+```
+});
+rsrcpick.append( myItems.join("") );
+```javascript
+
+```
+
+#### Direct
+https://developer.mozilla.org/en/The_DOM_and_JavaScript
+```javascript
+getElementById
+```
+
+#### [[XPath]]
+Voir page dédiée : [[XPath]]
+
+### Events
+* http://bitovi.com/blog/2010/10/a-crash-course-in-how-dom-events-work.html
+* https://developer.mozilla.org/en-US/docs/Web/Guide/API/DOM/Events/Creating_and_triggering_events
+
+### Dynamic styling
+* http://www.gchagnon.fr/cours/dhtml/modifs.html
+
+## Asynchronicité
+
+* http://tech.pro/blog/1402/five-patterns-to-help-you-tame-asynchronous-javascript
+* http://rowanmanning.com/posts/javascript-for-beginners-async/
+* timeline http://animej.codeplex.com/
+* later http://bunkat.github.io/later/
+* ...
+
+### debounce / throttling
++++ http://drupalmotion.com/article/debounce-and-throttle-visual-explanation
+
+### async
+https://github.com/caolan/async
+
+```javascript
+fs.stat(param, callback(err, result))
+async.map(['file1','file2','file3'], fs.stat, function(err, results){
+   // results is now an array of stats for each file
+});
+```
+
+```javascript
+fs.exists(param, callback(err, result))
+async.filter(['file1','file2','file3'], fs.exists, function(results){
+   // results now equals an array of the existing files
+});
+```
+
+```javascript
+async.parallel([
+   function(){ ... },
+   function(){ ... }
+], callback);
+```
+
+```javascript
+async.series([
+   function(){ ... },
+   function(){ ... }
+]);
+```
+
+```javascript
+async.waterfall([
+   function(callback){
+       callback(null, 'one', 'two');
+   },
+   function(arg1, arg2, callback){
+     // arg1 now equals 'one' and arg2 now equals 'two'
+       callback(null, 'three');
+   },
+   function(arg1, callback){
+       // arg1 now equals 'three'
+       callback(null, 'done');
+   }
+], function (err, result) {
+  // result now equals 'done'
+});
+```
+
+### promises
+
+#### Doc
+* intro "Asynchronous Control Flow with Promises" http://howtonode.org/promises
+* http://taoofcode.net/promise-anti-patterns/
+* perfs et choix : http://thanpol.as/javascript/promises-a-performance-hits-you-should-be-aware-of/
+* patterns : http://modernjavascript.blogspot.co.uk/2013/09/promise-patterns.html
+* http://blog.mediumequalsmessage.com/promise-deferred-objects-in-javascript-pt1-theory-and-semantics
+* "An algebraic, Promises/A+ compliant implementation of Promises in node.js" https://github.com/mudge/pacta
+* jquery deferred object / promise : http://api.jquery.com/category/deferred-object/
+
+#### standard
+TODO
+
+#### minimal / no deps
+http://dailyjs.com/2014/06/16/thenable/
+
+#### jQuery
+```javascript
+var deferred = jQuery.Deferred();
+deferred.resolve(request, response); // also : reject, resolveWith, rejectWith
+return deferred.promise();
+Callbacks : always, done, fail, then, when...
+```
+
+#### when
+https://github.com/cujojs/when
+```javascript
+when.resolve(x)
+when.reject(error)
+var deferred = when.defer();
+return deferred.promise;
+deferred.resolve(promiseOrValue);
+deferred.reject(reason);
+deferred.notify(update);
+```
+
+```javascript
+promise.then(onFulfilled, onRejected, onProgress);
+promise.done(handleValue, handleError);
+promise.otherwise(onRejected);
+promise.ensure(onFulfilledOrRejected);
+originalPromise.yield(promiseOrValue);
+promise.tap(onFulfilledSideEffect);
+promise.spread(variadicOnFulfilled);
+-> def.resolve( [a, b, c] ) --> promise.spread( a, b, c )
+```
+
+```javascript
+var status = promise.inspect();
+var joinedPromise = when.join(promiseOrValue1, promiseOrValue2, ...);
+var promise = when.all(array)
+var promise = when.map(array, mapFunc)
+var promise = when.reduce(array, reduceFunc [, initialValue])
+var promise = when.settle(array);
+```
+
+#### [[AngularJS]] $q
+* https://docs.angularjs.org/api/ng/service/$q
+* http://www.frangular.com/2012/12/api-promise-angularjs.html
+
+```javascript
+var deferred = $q.defer()
+return deferred.promise;
+deferred.resolve('Hello, ' + name + '!');
+deferred.reject('Greeting ' + name + ' is not allowed.');
+deferred.notify(value)
+
+promise.then(successCallback, errorCallback, notifyCallback)
+promise.catch(errorCallback)
+promise.finally(...)
+
+$q.when(valueOrPromise);
+$q.all([promises]);
+$q.reject(cause);
+```
+
+#### [[protractor|AngularJS]]
+basique. http://stackoverflow.com/a/21055627/587407
+
+
+### Reactive
+voir [[flux#Reactive extensions]]
+
+## Avancé
+
+* http://tech.pro/tutorial/1669/21-javascript-parts-i-struggle-to-remember-
+* http://mathiasbynens.be/notes/javascript-unicode
+
+### accesseurs
+http://www.2ality.com/2015/08/object-literals-es5.html
+```javascript
+   var obj = {
+       get foo() {
+           return Math.random();
+       },
+       set foo(value) {
+           console.log('SET foo = '+value);
+       },
+   };
+```
+
+Let’s use obj in a REPL:
+
+```javascript
+   > obj.foo
+   0.6029663002118468
+   > obj.foo
+   0.99780507478863
+   > obj.foo = 123;
+   SET foo = 123
+```
+
+
+### Ajax
+Mieux vaut utiliser https://github.com/visionmedia/superagent et tests avec supertest
+* http://fcargoet.evolix.net/2009/02/jsonp-avec-jquery/
+```javascript
+  var jqxhr = $.ajax({
+      url: "http://tu1.utp.boursedeparis.fr:8081",
+      /*beforeSend: function ( xhr ) {
+            xhr.overrideMimeType("text/plain; charset=x-user-defined");
+         },*/
+         function( data, textStatus, jqXHR ) {
+            Q.error("[global_state_machine] success..." + textStatus);
+            ccf_client.attempt_event('_connection_success');
+         }*/
+         dataType: "jsonp",
+      })
+      //.always(function() { alert("complete"); })
+      //.done(function() { alert("success"); })
+      .fail(function( jqXHR, textStatus, errorThrown ) {
+         Q.error("[global_state_machine] error... " + textStatus + errorThrown);
+         ccf_client.attempt_event('_connection_failed');
+      });
+```
+
+### cache
+??
+
+### web workers
+
+* spec https://html.spec.whatwg.org/multipage/workers.html
+* https://developer.mozilla.org/en-US/docs/Web/API/Worker
+  * https://developer.mozilla.org/en-US/docs/Web/API/Worker/Functions_and_classes_available_to_workers
+  * https://developer.mozilla.org/en-US/docs/Web/Guide/Performance/Using_web_workers
+* https://www.inkling.com/read/javascript-definitive-guide-david-flanagan-6th/chapter-22/web-workers
+
+*"Worker threads run their code (and all imported scripts) synchronously from top to bottom, and then enter an asynchronous phase in which they respond to events and timers. If a worker registers an onmessage event handler, it will never exit as long as there is a possibility that message events will still arrive. But if a worker doesn’t listen for messages, it will run until there are no further pending tasks (such as download and timers) and all task-related callbacks have been called."*
+
+Page side :
+```javascript
+var worker = new Worker("utils/loader.js");
+worker.onmessage = function(e) {
+  var message = e.data;                    // Get message from event
+  console.log("URL contents: " + message); // Do something with it
+}
+worker.onerror = function(e) {
+  // Log the error message, including worker filename and line number
+  console.log("Error at " + e.filename + ":" + e.lineno + ": " +
+               e.message);
+}
+```
+
+Worker side
+```javascript
+// NOTE : Relative URLs are resolved relative to the URL that was passed to the Worker() constructor.
+// importScripts() does not try to keep track of what scripts have already loaded and does nothing to prevent dependency cycles.
+// importScripts() is a synchronous function: it does not return until all of the scripts have loaded and executed
+importScripts("collections/Set.js", "collections/Map.js", "utils/base64.js");
+postMessage()
+onmessage
+close()
+```
+
+Notes
+* ***Vu expérimentalement : console.log() avec plusieurs paramètres ne fonctionne pas !***
+
+Utiliser require.js : http://requirejs.org/docs/api.html#webworker
+
+### Libs (browser + node)
+
+* [[underscore.js]] / [[lo-dash]] / https://github.com/dtao/lazy.js
+  * http://stackoverflow.com/questions/1353408/messageformat-in-javascript-parameters-in-localized-ui-strings
+* conteneurs optimisés : http://monmohan.github.io/dsjslib/
+* filtrage de tables https://github.com/crcn/sift.js
+* hash maps https://github.com/flesler/hashmap
+* https://github.com/bestiejs/json3
+* https://github.com/airbnb/polyglot.js
+* an arbitrary-precision integer arithmetic library https://github.com/vukicevic/crunch
+
+Unicode
+* https://github.com/bestiejs/punycode.js
+
+### ECMA 6
+
+#### features
+général
+* https://speakerdeck.com/rauschma/ecmascript-6-whats-next-for-javascript-august-2014
+* http://colintoh.com/blog/lightweight-es6-features
+précis
+* http://www.2ality.com/2014/06/es6-multiple-return-values.html
+* classes (WARNING considered harmful) http://javascriptplayground.com/blog/2014/07/introduction-to-es6-classes-tutorial/
+* http://www.2ality.com/2014/09/es6-modules-final.html
+* http://www.2ality.com/2014/10/es6-promises-api.html
+* http://gajus.com/blog/2/the-definitive-guide-to-the-javascript-generators
+* http://www.2ality.com/2014/12/es6-symbols.html
+
+#### support
+http://kangax.github.io/compat-table/es6/
+
+Node
+* https://github.com/seegno/io.js/wiki/The-state-of-ES6-on-io.js
+
+Browsers
+*
+
+* http://misterdai.yougeezer.co.uk/posts/2014/11/20/the-world-of-javascript-tomorrow-today/
+* Get ready for ECMAScript 6 http://k33g.github.io/2014/06/26/ES6-READY.html
+
+* http://jsmodules.io/
+
+### refacto / conception / bonnes pratiques
+* http://javascriptplayground.com/the-refactoring-tales/
+* http://journal.crushlovely.com/post/88286828068/7-patterns-to-refactor-javascript-applications-value
+
+### optimisation
+* https://medium.com/the-javascript-collection/lets-write-fast-javascript-2b03c5575d9e
+* http://arewefastyet.com/
+
+### à traiter
+http://robots.thoughtbot.com/replace-coffeescript-with-es6
+
+## outils
+
+### analyse statique
+* [[jshint]]
+* jslint (utiliser plutôt jshint)
+  * http://www.jslint.com/
+  * http://jslinterrors.com
+* couverture
+  * http://gotwarlost.github.io/istanbul/
+* conformité
+  * https://github.com/mdevils/node-jscs/
+* erreurs
+  * http://flowtype.org/docs/about-flow.html
+
+### documentation
+* JSDoc http://usejsdoc.org/about-getting-started.html
+
+### analyse dynamique et traque fuites mémoire
+webkit-devtools-agent is king, node and browser. https://github.com/c4milo/node-webkit-agent
+* Interface bien expliquée ici http://addyosmani.com/blog/taming-the-unicorn-easing-javascript-memory-profiling-in-devtools/
+* Accès : http://c4milo.github.io/node-webkit-agent/26.0.1410.65/inspector.html?host=localhost:9999&page=0
+
+Node
+* https://hacks.mozilla.org/2012/11/tracking-down-memory-leaks-in-node-js-a-node-js-holiday-season/
+
+### divers
+* libs
+  * http://blog.jetienne.com/blog/2013/04/23/debug-dot-js-global-detection/
+* détection d'erreurs
+  * http://ariya.ofilabs.com/2013/09/scope-analysis-for-javascript-code.html
+  * type-check https://github.com/gkz/type-check#type-check
+  * https://code.prod.facebook.com/posts/1505962329687926/flow-a-new-static-type-checker-for-javascript/
+
+* en ligne :
+  * http://jsoneditoronline.org/
+
+## à trier
+* http://www.jslint.com/
+* http://blog.nodejitsu.com/scaling-isomorphic-javascript-code
+* http://www.elijahmanor.com/2013/03/angry-birds-of-javascript-series.html
+* http://ejohn.org/blog/ecmascript-5-strict-mode-json-and-more/
+* http://berzniz.com/post/68001735765/javascript-hacks-for-hipsters
+* http://flippinawesome.org/2013/11/25/fun-with-javascript-native-array-functions/
+* http://www.cambus.net/emulators-written-in-javascript/
+* http://flippinawesome.org/2013/06/03/javascript-inheritance-how-to-shoot-yourself-in-the-foot-with-prototypes/
+* http://www.2ality.com/2013/06/triggering-events.html
+* http://stackoverflow.com/questions/296667/overriding-a-javascript-function-while-referencing-the-original
+* http://mathiasbynens.be/notes/reserved-keywords
+* http://blog.pluralsight.com/2013/06/12/23-different-values-vs-underscore-js-is-functions/
+* http://www.sitepoint.com/html5-summary-and-details/
+* https://github.com/nbubna/grunt-init-vanilla
+* http://dailyjs.com/tags.html#backgoog
+* http://jcreamer898.github.io/bindr/
+* http://flippinawesome.org/2013/07/29/creating-multi-step-forms-with-jquery-and-promin/
+* http://calculist.org/blog/2011/12/14/why-coroutines-wont-work-on-the-web/
+* http://javascript.developpez.com/cours/outils-vraiment-utiles-pour-developpeurs-javascript/
+* http://net.tutsplus.com/tutorials/javascript-ajax/cargo-culting-in-javascript/
+
+[[Category:Technologie web]]
+[[Category:Technologie web majeure]]
