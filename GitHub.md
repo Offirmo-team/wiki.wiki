@@ -18,6 +18,8 @@ Fonctions manquantes :
 * TOC
 * anchors
 * section modification
+* alias/redirection
+* d' [[i18n]]
 
 
 ## Pages
