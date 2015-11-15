@@ -160,3 +160,11 @@ Vu :
 * dans une fonction "save" : ifHasBeenUpdated then error. En fait, isHasBeenUpdatedBySomeoneElse
 
 https://www.bountysource.com/
+
+* http://blog.jooq.org/2014/09/12/why-you-should-not-implement-layered-architecture/
+* http://colinm.org/language_checklist.html
+* http://blog.jooq.org/2014/07/25/top-10-very-very-very-important-topics-to-discuss/
+* http://afsy.fr/avent/2013/02-principes-stupid-solid-poo
+
+Techniques :
+* "la rache" http://byatoo.com/la-rache/index.php?p=page&name=presentation
