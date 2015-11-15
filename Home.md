@@ -1,4 +1,4 @@
-== Bienvenue ! ==
+## Bienvenue !
 
 Ce wiki contient mes notes personnelles sur différentes technologies de l'information :
 * présentations
@@ -7,11 +7,11 @@ Ce wiki contient mes notes personnelles sur différentes technologies de l'infor
 * etc.
 Ce wiki complète mon blog : http://offirmo.net et d'ailleurs [[idées de posts de blog]]
 
-== Points d'entrée ==
+## Points d'entrée
 * [https://docs.google.com/spreadsheet/ccc?key=0AtLHgwXYff3zdDk3a3ZUdHRIWnNzbWl0S1hxQ0NHWXc syntaxe des principaux langages de programmation]
 
 * Développement général : [[Sécurité]], [[serveur]], [[i18n]], [[regex]], [[licence]], [[design patterns]], [[git]], [[développement logiciel]], [[test unitaire]], [[intégration continue]], [[concurrence]], [[conventions de codage]]...
-* Développement web : [[appli web]], [[module web]], [[check-list d'un site web]], [[hébergement]], [[nom de domaine]], [[flux]], [[react]]...
+* Développement web : [[appli web]], [[javascript]], [[dustjs]], [[formatJS]], [[Check-list d'un site web]], [[hébergement]], [[nom de domaine]]...
 * Développement javascript / full stack : [[javascript]], [[mocha]], [[chai]], [[http]], [[JSON]], [[REST]], [[HATEOAS]], [[webstorm]]...
 * Développement [[node.js]] : [[npm]], [[serveur]], [[express.js]]...
 * Développement front : [[bower]], [[html]], [[css]], [[bootstrap]], [[AngularJS]], [[react/flux]], [[famo.us]], [[svg]], [[jQuery]], [[courriel]], [[Géolocalisation]], [[expériences]], [[Google]], [[heroku]]...
@@ -24,10 +24,12 @@ Ce wiki complète mon blog : http://offirmo.net et d'ailleurs [[idées de posts 
 * Divers : [[python]], [[zmq]], [[Qt]], [[expérience de projet]], [[anglais]], [[java]], [[Mediawiki]], [[wikipédia]], [[Android]], [[iOS]], [[firefox]], [[Windows]], [[Ubuntu]], [[Raspberry Pi]], [[graphviz]], [[flex]], [[wordpress]], [[divers]]...
 * Projets [[entrepreneuriat]], [[freelancing]], [[co-working]], [[statuts d'entreprise]], [[international]], [[présentation technique]], [[Idées de posts de blog]], [[base de données collaborative multi-lingue et versionable]]
 
-== FAQ ==
-* ''Puis-je modifier le contenu ?''
-** Non. Ce wiki contient mes notes personnelles. Je veux qu'il reste comme je le souhaite. Je le partage en lecture uniquement.
-* ''Puis-je réutiliser le contenu ?''
-** Oui, sans restriction ! Licence [[copyfree]] creative commons 0
-* ''Do you have an english version ?''
-** No. This wiki is mainly for my personal use, and I also want to support my native language. But an "abstract" in english is available. Coupled with google translate, that should make this wiki usable by everyone.
+## FAQ
+* *Puis-je modifier le contenu ?*
+ * Non. Ce wiki contient mes notes personnelles. Je veux qu'il reste comme je le souhaite. Je le partage en lecture uniquement.
+* *Puis-je réutiliser le contenu ?*
+ * Oui, sans restriction ! Licence [[copyfree]] creative commons 0
+* *Do you have an english version ?*
+ * No. This wiki is mainly for my personal use, and I also want to support my native language. But an "abstract" in english is available. Coupled with google translate, that should make this wiki usable by everyone.
+
+*italique* **gras**
