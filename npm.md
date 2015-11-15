@@ -1,0 +1,265 @@
+Voir aussi [[node.js]], [[module web]], [[grunt]], [[bower]]
+
+## Introduction
+Repo
+* https://npmjs.org/
+* autre moteur de recherche http://node-modules.com/
+
+Site officiel
+* https://npmjs.org/doc
+* https://npmjs.org/doc/README.html
+
+Conseils
+* http://blog.ponyfoo.com/2013/12/14/9-quick-tips-about-npm
+* http://dontkry.com/posts/code/modules-the-right-way.html
+
+Advocacy / controversy
+* http://www.jongleberry.com/why-i-hate-npm.html
+
+Fondamentaux
+* http://dontkry.com/posts/code/modules-the-right-way.html
+
+
+## Utilisation
+
+### package.json
+écrire un package.json pour déclarer ses dépendances :
+* https://npmjs.org/doc/files/package.json.html
+* http://fredkschott.com/post/2014/02/npm-no-longer-defaults-to-tildes/
+
+```javascript
+~1.2.3 will match all 1.2.x versions but will miss 1.3.0
+The caret, on the other hand, is more relaxed.
+^1.2.3 will match any 1.x.x release including 1.3.0, but will hold off on 2.0.0
+npm’s semantic versioning parser clarifies the distinction:
+   ~1.2.3 := >=1.2.3-0 <1.3.0-0 “Reasonably close to 1.2.3”.
+   ^1.2.3 := >=1.2.3-0 <2.0.0-0 “Compatible with 1.2.3”.
+```
+
+github
+```javascript
+"foo": "git://github.com/user/foo.git#commit-ish"
+```
+
+installer
+```javascript
+npm install   https://www.npmjs.org/doc/cli/npm-install.html
+npm update    also install missing package https://www.npmjs.org/doc/cli/npm-update.html
+npm prune     https://www.npmjs.org/doc/cli/npm-prune.html
+```
+
+```javascript
+npm install toto --save
+npm prune --production
+```
+
+### scripts
+* http://blog.keithcirkel.co.uk/how-to-use-npm-as-a-build-tool/
+* http://substack.net/task_automation_with_npm_run
+* https://www.npmjs.org/doc/misc/npm-scripts.html
+
+Les scripts suivants sont appelables sans "run" :
+* "test" et "tst" (alias qui appelle "test") https://docs.npmjs.com/cli/test
+
+
+* Le script "install" ou "postinstall" (si présent) est appelé automatiquement après npm install
+* appelable sans "run" : install, test
+
+```javascript
+"scripts": {
+  "i": "npm install --global grunt-cli bower; npm prune; npm update; bower prune; bower install; bower update;"
+}
+```
+
+```javascript
+npm run i
+```
+
+## avancé
+
+### shrinkwrap
+npm shrinkwrap   https://www.npmjs.org/doc/cli/npm-shrinkwrap.html
+* https://npmjs.org/doc/shrinkwrap.html
+
+### peerDependencies
+Utilisé pour les dépendences inversées. Non pas "j'utilise X" mais "je suis un plugin de X"
+
+https://github.com/npm/npm/issues/5080
+
+### npm dedupe
+https://www.npmjs.org/doc/cli/npm-dedupe.html
+
+### npm link
+outil d'aide https://www.npmjs.org/package/npm-workspace
+
+### accélération
+Cache local des node_modules avec symlink https://github.com/vvo/npm-pkgr
+
+### changer le repository
+* par défaut :
+```javascript
+https://registry.npmjs.org/
+```
+* miroir europe http://npmjs.eu/
+```javascript
+http://registry.npmjs.eu/
+```
+* custom : voir ci-dessous "client relai local"
+
+### client relai local + optimisation
+Avec résistance à l'indisponibilité de npm
+
+Archi conseillée :
+```javascript
+npm-pkgr
+   |
+  npm
+   |
+local registry = lazy_npm
+   |
+lazy_npm
+   |
+real registry https://registry.npmjs.org/
+```
+http://mixu.net/npm_lazy/
+```javascript
+npm install -g npm_lazy
+npm_lazy --init > ~/npm_lazy.config.js
+npm_lazy --config ~/npm_lazy.config.js  (interactive)
+npm config set registry http://localhost:8080/
+npm cache clean
+```
+Rappel en cas de besoin :
+```javascript
+npm config set registry https://registry.npmjs.org/
+```
+
+* voir aussi, quand bug corrigés, https://github.com/dominictarr/npmd
+
+### licences
+https://www.npmjs.org/package/nlf
+
+### erreurs de conception
+Attention aux singletons déguisés. npm n'est pas pour l'injection de dépendances ! http://bites.goodeggs.com/posts/commonjs-modules-make-brittle-singletons/
+
+
+## Analyse
+
+### npm outdated
+TODO
+
+### npm unused
+https://github.com/mirek/node-unused-deps
+```javascript
+npm install -g unused-deps
+unused-deps
+```
+
+### graphe
+https://github.com/pahen/madge/
+
+## Création d'un module
+Voir aussi [[module web]].
+
+### package.json
+* ref https://npmjs.org/doc/files/package.json.html
+```javascript
+npm init
+```
+
+https://github.com/substack/pkginit
+
+### publier
+```javascript
+npm publish .
+```
+Et aussi :
+* *npm-check-updates* https://github.com/tjunnone/npm-check-updates
+* vérif des matching de version semver :
+```javascript
+ npm install semver
+ ./node_modules/.bin/semver 0.2.0 -r ~0.2
+```
+
+
+## Avancé
+
+### miroir npm
+* http://stackoverflow.com/questions/7575627/can-you-host-a-private-repository-for-your-organization-to-use-with-npm
+* http://mixu.net/npm_lazy/
+* https://github.com/nolanlawson/local-npm
+* https://www.npmjs.com/package/npm-lazy-mirror
+* https://github.com/rlidwka/sinopia http://thejackalofjavascript.com/maintaining-a-private-npm-registry/
+
+
+## problèmes rencontrés
+
+### solution générale
+
+1. Effacer la cache npm : https://www.npmjs.org/doc/cli/npm-cache.html
+```javascript
+npm cache clean
+rm -rf ~/.npm
+```
+
+2. Réinstaller un npm stable ; un *npm update -g* a tendance à mettre à jour npm, ce qui n'est pas forcément une bonne idée.
+```javascript
+node      npm
+0.10.28   1.4.9
+0.10.29   1.4.14
+0.11.13   1.4.9
+0.10.31   1.4.23
+```
+
+```javascript
+npm install -g npm@x.y.z
+```
+
+3. effacer la cache npm-pkgr et autres
+```javascript
+rm -rf ~/.npm-pkgr/
+rm -rf ~/.npm_lazy
+```
+
+Réinstaller les modules généraux
+```javascript
+npm install -g npm-pkgr npm_lazy
+```
+
+###  ERR! Additional logging details can be found in
+Voir solution générale.
+
+## à trier
+* doit-on ajouter node_modules dans git ou pas ? http://www.futurealoof.com/posts/nodemodules-in-git.html
+
+
+```javascript
+npm search xyz
+```
+
+```javascript
+npm install
+```
+
+```javascript
+npm install --global
+```
+
+```javascript
+npm ls
+```
+
+```javascript
+--carefully
+```
+
+safe :
+```javascript
+npm config set unsafe-perm false
+```
+
+maintenance :
+```javascript
+npm update -g
+npm update
+npm prune
