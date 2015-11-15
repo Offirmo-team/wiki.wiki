@@ -27,7 +27,7 @@ Fondamentaux
 * https://npmjs.org/doc/files/package.json.html
 * http://fredkschott.com/post/2014/02/npm-no-longer-defaults-to-tildes/
 
-```javascript
+```bash
 ~1.2.3 will match all 1.2.x versions but will miss 1.3.0
 The caret, on the other hand, is more relaxed.
 ^1.2.3 will match any 1.x.x release including 1.3.0, but will hold off on 2.0.0
@@ -37,18 +37,18 @@ npm’s semantic versioning parser clarifies the distinction:
 ```
 
 github
-```javascript
+```bash
 "foo": "git://github.com/user/foo.git#commit-ish"
 ```
 
 installer
-```javascript
+```bash
 npm install   https://www.npmjs.org/doc/cli/npm-install.html
 npm update    also install missing package https://www.npmjs.org/doc/cli/npm-update.html
 npm prune     https://www.npmjs.org/doc/cli/npm-prune.html
 ```
 
-```javascript
+```bash
 npm install toto --save
 npm prune --production
 ```
@@ -65,13 +65,13 @@ Les scripts suivants sont appelables sans "run" :
 * Le script "install" ou "postinstall" (si présent) est appelé automatiquement après npm install
 * appelable sans "run" : install, test
 
-```javascript
+```bash
 "scripts": {
   "i": "npm install --global grunt-cli bower; npm prune; npm update; bower prune; bower install; bower update;"
 }
 ```
 
-```javascript
+```bash
 npm run i
 ```
 
@@ -97,11 +97,11 @@ Cache local des node_modules avec symlink https://github.com/vvo/npm-pkgr
 
 ### changer le repository
 * par défaut :
-```javascript
+```bash
 https://registry.npmjs.org/
 ```
 * miroir europe http://npmjs.eu/
-```javascript
+```bash
 http://registry.npmjs.eu/
 ```
 * custom : voir ci-dessous "client relai local"
@@ -110,7 +110,7 @@ http://registry.npmjs.eu/
 Avec résistance à l'indisponibilité de npm
 
 Archi conseillée :
-```javascript
+```bash
 npm-pkgr
    |
   npm
@@ -122,7 +122,7 @@ lazy_npm
 real registry https://registry.npmjs.org/
 ```
 http://mixu.net/npm_lazy/
-```javascript
+```bash
 npm install -g npm_lazy
 npm_lazy --init > ~/npm_lazy.config.js
 npm_lazy --config ~/npm_lazy.config.js  (interactive)
@@ -130,7 +130,7 @@ npm config set registry http://localhost:8080/
 npm cache clean
 ```
 Rappel en cas de besoin :
-```javascript
+```bash
 npm config set registry https://registry.npmjs.org/
 ```
 
@@ -150,7 +150,7 @@ TODO
 
 ### npm unused
 https://github.com/mirek/node-unused-deps
-```javascript
+```bash
 npm install -g unused-deps
 unused-deps
 ```
@@ -163,20 +163,20 @@ Voir aussi [[module web]].
 
 ### package.json
 * ref https://npmjs.org/doc/files/package.json.html
-```javascript
+```bash
 npm init
 ```
 
 https://github.com/substack/pkginit
 
 ### publier
-```javascript
+```bash
 npm publish .
 ```
 Et aussi :
 * *npm-check-updates* https://github.com/tjunnone/npm-check-updates
 * vérif des matching de version semver :
-```javascript
+```bash
  npm install semver
  ./node_modules/.bin/semver 0.2.0 -r ~0.2
 ```
@@ -197,13 +197,13 @@ Et aussi :
 ### solution générale
 
 1. Effacer la cache npm : https://www.npmjs.org/doc/cli/npm-cache.html
-```javascript
+```bash
 npm cache clean
 rm -rf ~/.npm
 ```
 
 2. Réinstaller un npm stable ; un *npm update -g* a tendance à mettre à jour npm, ce qui n'est pas forcément une bonne idée.
-```javascript
+```bash
 node      npm
 0.10.28   1.4.9
 0.10.29   1.4.14
@@ -211,18 +211,18 @@ node      npm
 0.10.31   1.4.23
 ```
 
-```javascript
+```bash
 npm install -g npm@x.y.z
 ```
 
 3. effacer la cache npm-pkgr et autres
-```javascript
+```bash
 rm -rf ~/.npm-pkgr/
 rm -rf ~/.npm_lazy
 ```
 
 Réinstaller les modules généraux
-```javascript
+```bash
 npm install -g npm-pkgr npm_lazy
 ```
 
@@ -233,33 +233,33 @@ Voir solution générale.
 * doit-on ajouter node_modules dans git ou pas ? http://www.futurealoof.com/posts/nodemodules-in-git.html
 
 
-```javascript
+```bash
 npm search xyz
 ```
 
-```javascript
+```bash
 npm install
 ```
 
-```javascript
+```bash
 npm install --global
 ```
 
-```javascript
+```bash
 npm ls
 ```
 
-```javascript
+```bash
 --carefully
 ```
 
 safe :
-```javascript
+```bash
 npm config set unsafe-perm false
 ```
 
 maintenance :
-```javascript
+```bash
 npm update -g
 npm update
 npm prune
