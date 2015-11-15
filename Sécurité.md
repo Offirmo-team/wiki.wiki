@@ -1,0 +1,93 @@
+Voir aussi [[développement logiciel]]
+
+## Introduction
+* http://en.wikipedia.org/wiki/Computer_security
+
+## Concepts
+![pyramide-auth](https://cloud.githubusercontent.com/assets/603503/11169495/fdef1210-8bb9-11e5-9c22-7e75036ad939.png)
+
+**Authentification** : vérifier l'identité d'une personne ou d'un ordinateur afin d'autoriser l'accès de cette entité à des ressources (systèmes, réseaux, applications...)
+* facteur d'authentification
+* authentification simple / forte (2+ facteurs) https://fr.wikipedia.org/wiki/Authentification_forte
+* Bonnes pratiques :
+ * http://stackoverflow.com/questions/549/the-definitive-guide-to-form-based-website-authentication
+ * https://developer.mozilla.org/fr/Persona
+ * http://fishbowl.pastiche.org/2004/01/19/persistent_login_cookie_best_practice/
+ * http://www.sitepoint.com/strengthen-user-authentication-and-preserve-user-experience/
+ * http://codingkilledthecat.wordpress.com/2012/09/04/some-best-practices-for-web-app-authentication/
+
+
+**Identification** : connaître l'identité d'une entité alors que l'authentification permet de vérifier cette identité
+
+* http://en.wikipedia.org/wiki/Login
+* http://en.wikipedia.org/wiki/Secure_attention_key
+* http://en.wikipedia.org/wiki/Self_Service_Password_Reset
+* http://en.wikipedia.org/wiki/Dancing_pigs
+* http://en.wikipedia.org/wiki/File:Identity-concept.svg
+
+**RBAC** Role-based access control https://en.wikipedia.org/wiki/Role-based_access_control
+
+### DREAD Risk assessment model
+https://en.wikipedia.org/wiki/DREAD:_Risk_assessment_model
+* **D**amage - how bad would an attack be?
+* **R**eproducibility - how easy is it to reproduce the attack?
+* **E**xploitability - how much work is it to launch the attack?
+* **A**ffected users - how many people will be impacted?
+* **D**iscoverability - how easy is it to discover the threat?
+
+### STRIDE
+https://en.wikipedia.org/wiki/STRIDE_(security)
+* Spoofing of user identity
+* Tampering
+* Repudiation
+* Information disclosure (privacy breach or data leak)
+* Denial of service (D.o.S)
+* Elevation of privilege
+
+
+## Bonnes pratiques
+
+### sécurisation globale d'un ordi
+https://github.com/drduh/OS-X-Yosemite-Security-and-Privacy-Guide
+
+### Mots de passe
+http://blog.codinghorror.com/your-password-is-too-damn-short/
+
+## Attaques
+* http://en.wikipedia.org/wiki/Session_hijacking
+*
+
+
+## Cas réels
+* https://www.offensive-security.com/reports/penetration-testing-sample-report-2013.pdf
+Mots de passe sur post-its :
+* http://tempsreel.nouvelobs.com/tech/20150410.OBS6850/tv5-monde-laisse-trainer-ses-mots-de-passe-devant-les-cameras.html
+* https://twitter.com/mmu_man/status/586207516549328899/photo/1
+
+
+## Crypto
+* mélange  http://en.wikipedia.org/wiki/Fisher-Yates_shuffle
+* http://en.wikipedia.org/wiki/One-time_password
+* hash chain  http://en.wikipedia.org/wiki/Hash_chain
+* http://en.wikipedia.org/wiki/Initiative_For_Open_Authentication
+
+
+## Erreurs simulables
+* concours X
+* http://en.wikipedia.org/wiki/Fisher-Yates_shuffle  /  http://www.robweir.com/blog/2010/02/microsoft-random-browser-ballot.html
+* https://underhandedcrypto.com/2015/03/07/announcing-the-underhanded-champs/
+* PIN number analysis http://www.datagenetics.com/blog/september32012/index.html
+
+Outils
+* nessus http://www.tenable.com/products/nessus
+* Nikto2 https://www.cirt.net/Nikto2
+
+
+## Outils
+
+### matériel
+* https://www.crowdsupply.com/xipiter/usbcondom
+* https://www.crowdsupply.com/inverse-path/usb-armory
+
+### logiciel
+* ...
