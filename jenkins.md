@@ -1,4 +1,4 @@
-Outil d'[[intégration continue]]. Voir aussi [[Travis]], [[Java]]
+Outil d' [[intégration continue]]. Voir aussi [[Travis]], [[Java]]
 
 
 ## Introduction
