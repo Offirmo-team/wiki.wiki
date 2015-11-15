@@ -1,3 +1,3 @@
 * base : threads, green threads, fibres, fork, etc.
-* [[degin patterns]] : [[réacteur]], [[proacteur]]
+* [[design patterns]] : [[réacteur]], [[proacteur]]
 * outils : [[Delayed job]]
