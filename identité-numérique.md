@@ -1,0 +1,3 @@
+Voir aussi [[facebook]], [[twitter]], [[instagram]], [[pinterest]]...
+
+* http://www.les-pieds-dans-la-toile.fr/2009/05/cultivez-votre-identite-numerique/
