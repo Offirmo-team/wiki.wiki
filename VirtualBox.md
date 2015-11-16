@@ -1,4 +1,4 @@
-Outil de [[virtualisation]] libre.
+Outil de [[virtualisation]] libre. Voir aussi [[virtualisation]], [[vmware]]
 
 ## Introduction
 * site officiel : https://www.virtualbox.org/
@@ -7,6 +7,12 @@ Outil de [[virtualisation]] libre.
 ## Installation
 * page de téléchargement : https://www.virtualbox.org/wiki/Downloads
 * lancer l'exe, répondre oui aux demandes d'install de drivers
+
+## Installation d'un OS
+Voir :
+* [[Installation d'un serveur unix]]
+* [[Activation de l'interface réseau host-only de la machine virtuelle]]
+* [[Finalisations virtualbox pour Ubuntu]]
 
 ## Utilisation (graphique)
 ...
