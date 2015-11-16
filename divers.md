@@ -18,3 +18,9 @@ Liens shopping
 ## Matériel
 * [[WRT1900AC]]
 * [[WRT54GL]]
+
+## cadeaux
+* http://www.amazon.fr/registry/wishlist/KPBXK87ZFZNQ
+* https://store.lytro.com/
+* https://www.leapmotion.com/
+* https://gettingthingsdone.com/store/product.php
