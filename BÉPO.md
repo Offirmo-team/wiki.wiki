@@ -4,9 +4,9 @@
 
 ## Installation
 
-### Windows
+### [[Windows]]
 
-### Ubuntu
+### [[Ubuntu]]
 
 #### 10.04 LTS
 * irstall xorg (nécessaire ?)
