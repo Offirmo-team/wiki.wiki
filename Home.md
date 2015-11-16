@@ -22,7 +22,7 @@ Ce wiki complète mon blog : http://offirmo.net et d'ailleurs [[idées de posts 
 * Développement [[Ruby on Rails]] : [[ruby]], [[Création d'une nouvelle application RoR]], [[gemme]], [[devise]]
 * organisation : [[GitHub]], [[jenkins]], [[slack]]...
 * Divers : [[python]], [[zmq]], [[Qt]], [[expérience de projet]], [[anglais]], [[java]], [[Mediawiki]], [[wikipédia]], [[Android]], [[iOS]], [[firefox]], [[Windows]], [[Ubuntu]], [[Raspberry Pi]], [[graphviz]], [[flex]], [[wordpress]], [[divers]]...
-* Projets [[entrepreneuriat]], [[freelancing]], [[co-working]], [[statuts d'entreprise]], [[international]], [[présentation technique]], [[Idées de posts de blog]], [[base de données collaborative multi-lingue et versionable]]
+* Projets [[entrepreneuriat]], [[freelancing]], [[coworking]], [[statuts d'entreprise]], [[international]], [[présentation technique]], [[Idées de posts de blog]], [[base de données collaborative multi-lingue et versionable]]
 
 ## FAQ
 * *Puis-je modifier le contenu ?*
