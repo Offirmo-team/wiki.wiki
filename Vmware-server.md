@@ -21,6 +21,7 @@
 ### installation d'un OS hôte
 c'est ici que ça se passe : http://blogs.vmware.com/guestosguide/
 * [[Finalisations vmware server pour Ubuntu]]
+* [[Activation de l'interface réseau host-only de la machine virtuelle]]
 
 ## Problèmes rencontrés
 
