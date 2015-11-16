@@ -1,4 +1,4 @@
-(arrivée sur cette page depuis [[Installation d'un serveur unix]])
+**XXX périmé XXX**
 
 ## Installation du système
 C'est le premier boot. Attention à ne pas se tromper.
