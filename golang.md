@@ -1,0 +1,3 @@
+Nouveau langage de [[développement logiciel|programmation]] de [[google]]. Voir aussi [[serveur]], [[javascript]]...
+
+https://gobyexample.com/
