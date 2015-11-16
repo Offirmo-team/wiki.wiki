@@ -2,11 +2,11 @@
 
 Tests unitaires pour [[javascript]] http://theintern.io/
 
-== Introduction ==
+## Introduction
 
 * tutoriel
-** https://github.com/theintern/intern-tutorial
+  * https://github.com/theintern/intern-tutorial
 
-== Utilisation ==
+## Utilisation
 
-== Installation ==
+## Installation
