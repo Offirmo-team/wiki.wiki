@@ -1,5 +1,7 @@
 (arrivée sur cette page depuis [[Installation d'un serveur unix]])
 
+Voir aussi [[VirtualBox]]
+
 Références :
 * https://www.virtualbox.org/manual/ch04.html#idp11577648
 
