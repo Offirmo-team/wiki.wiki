@@ -179,6 +179,15 @@ sudo dhclient -r
 sudo dhclient
 ```
 
+#### host
+* linux :
+ /etc/hosts
+* windows : (http://www.windowsreference.com/windows-7/edit-hosts-file-in-windows-7-windows-vista/)
+ %systemroot%\system32\drivers\etc\
+ C:\windows\system32\drivers\etc\
+* ...
+
+
 ### Surveillance des ressources
 http://www.linux.com/news/enterprise/systems-management/785426-a-template-for-monitoring-linux-performance-tools-like-from-netflix-
 ![linux_observability_tools](https://cloud.githubusercontent.com/assets/603503/11169478/d13ebe0a-8bb9-11e5-8e1b-5847af304799.png)
