@@ -18,7 +18,9 @@
   1. Avec IE ***32bits*** uniquement
   1. que le plugin de navigateur correspondant soit installé (ce sera proposé automatiquement quand vous tenterez de voir l'écran)
 
-Ensuite, c'est ici que ça se passe : http://blogs.vmware.com/guestosguide/
+### installation d'un OS hôte
+c'est ici que ça se passe : http://blogs.vmware.com/guestosguide/
+* [[Finalisations vmware server pour Ubuntu]]
 
 ## Problèmes rencontrés
 
