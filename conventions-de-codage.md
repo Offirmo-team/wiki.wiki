@@ -27,6 +27,21 @@ Il est permis de faire des modifications de masse sous certaines conditions :
 * Symboles en anglais (correct !)
 * Commentaires en anglais (de préférence)
 
+create / destroy
+* new / delete
+* create / destroy
+* terminate ? disable ?
+* ...
+
+start / stop
+* start / stop / is_started
+  * feel like stop/start is like pause / unpause
+* startup / shutdown / is_started
+  * correctly convey the feeling that a lot is done in both methods
+* ...
+
+
+
 ## Conventions particulières Ruby
 * utiliser do...end de préférence à {}
 * utiliser then même si pas obligatoire
