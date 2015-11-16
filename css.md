@@ -23,13 +23,13 @@ Références :
 Il y a 3 moyens, cf. http://www.w3schools.com/css/css_howto.asp :
 * utiliser une feuille de style '*.css' et la référencer dans le document HTML par :
 ```css
-`<link rel="stylesheet" type="text/css" href="style.css" />`
+<link rel="stylesheet" type="text/css" href="style.css" />
 ```
 * Déclarer les styles directement dans la page html :
 ```css
-`<style type="text/css">
+<style type="text/css">
 ...
-</style>`
+</style>
 ```
 * Déclarer le style à l'intérieur de l'élément à styler :
 ```css
@@ -47,11 +47,11 @@ px, %, em, **rem**
 ### Identifier les éléments
 Classes et IDs :
 ```css
-`<div class="hentry" id="post-777">`
+<div class="hentry" id="post-777">
 ```
 On peut aussi donner plusieurs classes :
 ```css
-`<span class="meta-prep meta-prep-author">Publié le</span>`
+<span class="meta-prep meta-prep-author">Publié le</span>
 ```
 
 ### Retrouver les éléments
@@ -65,15 +65,15 @@ Les sélecteurs [[http://yoyodesign.org/doc/w3c/css2/selector.html doc complète
 * Le sélecteur CSS3 général d'adjacence : ~
 * Le sélecteur CSS3 : +
 * le sélecteur quantième http://www.marevueweb.com/css-html/liste-nth-child-propriete/
-  * li:nth-child(<1..n>)
-  * seulement le 5e élément li:nth-child(5)
-  * 1er élément de la liste li:first-child ou tout simplement li:nth-child(1)
-  * Tout sélectionner sauf les cinq premiers li:nth-child(n+6)
-  * seulement les cinq premiers li:nth-child(-n+5)
-  * Selectionner à chaque quatre éléments, en comment par le premier li:nth-child(4n-7) /* or 4n+1 */
-  * seulement les positions paires ou les impaires li:nth-child(odd) li:nth-child(even)
-  * le dernier élément de la liste  li:last-child
-  * l’avant-dernier élément de la liste li:nth-last-child(2)
+  * `li:nth-child(<1..n>)`
+  * seulement le 5e élément `li:nth-child(5)`
+  * 1er élément de la liste `li:first-child` ou tout simplement `li:nth-child(1)`
+  * Tout sélectionner sauf les cinq premiers `li:nth-child(n+6)`
+  * seulement les cinq premiers `li:nth-child(-n+5)`
+  * Selectionner à chaque quatre éléments, en comment par le premier `li:nth-child(4n-7)` /* or 4n+1 */
+  * seulement les positions paires ou les impaires `li:nth-child(odd)` `li:nth-child(even)`
+  * le dernier élément de la liste `li:last-child`
+  * l’avant-dernier élément de la liste `li:nth-last-child(2)`
 
 
 ## javascript
@@ -133,13 +133,30 @@ li {
 
 ### Typographie
 
+#### police
+* https://developer.mozilla.org/fr/docs/Web/CSS/font-family
+* `serif, sans-serif, cursive, fantasy, monospace`
+
+Bonnes combos :
+. monospaced
+```css
+font-family: "Consolas", "Lucida console", monospace;
+```
+* Sans serif :
+```css
+"Lucida Sans Unicode", "Lucida Grande", sans-serif
+```
+* Microsoft :
+```css
+font-family: "Segoe UI", "Segoe UI Web Regular", "Segoe UI Symbol", "Helvetica Neue", "BBAlpha Sans", "S60 Sans", "Arial", sans-serif;
+```
 
 #### police, taille
 * https://developer.mozilla.org/fr/docs/Web/CSS/font
 * http://craigmod.com/journal/font-face/
 
 ```css
-font-family: Arial,"sans-serif";
+font-family: "Arial", sans-serif;
 font-size: medium;
 color: red;
 ```
@@ -171,20 +188,10 @@ text-transform:uppercase
    transforms all characters to uppercase
 ```
 
-#### bonne fontes
-* custom http://www.fontsquirrel.com/fontface/generator
-* Sans serif :
-```css
-"Lucida Sans Unicode", "Lucida Grande", sans-serif
-```
-
-* Microsoft :
-```css
-font-family: "Segoe UI", "Segoe UI Web Regular", "Segoe UI Symbol", "Helvetica Neue", "BBAlpha Sans", "S60 Sans", Arial,"sans-serif";
-```
-
 #### outils
-convertiseur de fontes http://www.fontsquirrel.com/tools/webfont-generator
+* convertisseur de fontes http://www.fontsquirrel.com/tools/webfont-generator
+* custom http://www.fontsquirrel.com/fontface/generator
+
 
 #### à trier
 ```css
