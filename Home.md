@@ -47,5 +47,3 @@ Ce wiki complète mon blog : http://offirmo.net et d'ailleurs [[idées de posts 
  * Oui, sans restriction ! Licence [[copyfree]] creative commons 0
 * *Do you have an english version ?*
  * No. This wiki is mainly for my personal use, and I also want to support my native language. But an "abstract" in english is available. Coupled with google translate, that should make this wiki usable by everyone.
-
-*italique* **gras**
