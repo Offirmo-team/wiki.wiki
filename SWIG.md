@@ -1,0 +1,3 @@
+Voir aussi [[FFI]], [[node-gyp]]...
+
+http://www.swig.org/
