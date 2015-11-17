@@ -34,6 +34,14 @@ Pour http://offirmo.net/
 * serveur REST
 * prez node angular
 * mes contribs
+* ~~utf8-binary-cutter~~
+
+## jeux
+* Magic Rush: Heroes
+* Colossatron
+* Galaxy Legend
+* Legends of Atlantis: Exodus
+
+
 
 ## fait !
-* utf8-binary-cutter
