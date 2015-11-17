@@ -7,6 +7,12 @@ Voir aussi [[serveur]], [[navigateur]]...
   * http://www.w3.org/Protocols/rfc2616/rfc2616-sec10.html
   * carte graphique : http://viswaug.wordpress.com/2008/11/26/http-header-status/
 
+## construction d'une URL
+* avec ou sans www ?
+  * http://www.tricksbag.com/domain-name-with-without-www-seo/
+  * https://github.com/vincentwoo/connect-no-www
+* / ou pas slash ?
+
 ## Résumé des paramètres
 
 ```
