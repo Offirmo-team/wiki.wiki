@@ -5,3 +5,6 @@
 éditeur markdown https://github.com/pandao/editor.md
 
 loggeur markdown ! https://github.com/caiogondim/logdown
+
+* GitHub Flavored Markdown https://help.github.com/articles/github-flavored-markdown/
+* Markdown Basics https://help.github.com/articles/markdown-basics/
