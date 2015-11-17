@@ -18,7 +18,7 @@ Concepts
   * http://www.mongodb.com/enterprise-big-data
 
 Types
-* Relationelles
+* Relationelles [[modèle relationnel]]
 * Document stores http://off-scale.com/2012/05/nosql-data-versioning/
 
 Réflexion
