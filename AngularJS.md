@@ -588,7 +588,7 @@ Puis pour un élément complet
 ou pour une directive (isolateScope)
 ```javascript
     var $compile = $injector.get('$compile');
-    element = $compile('<div ma-tempdate>)(parentScope);
+    element = $compile('<div ma-template></div>')(parentScope);
     childScope = element.isolateScope();
     parentScope.$digest();
 ```
