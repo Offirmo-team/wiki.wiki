@@ -187,7 +187,7 @@ http://sinonjs.org/docs/#clock-api
 ```javascript
 var clock;
 beforeEach(function (done) {
-  clock = sinon.useFakeTimers(0, 'Date'); // needed to have a reproductible timestamp
+  clock = sinon.useFakeTimers(0, 'Date'); // needed to have a reproducible timestamp
   …
 
 clock.tick(ms);
