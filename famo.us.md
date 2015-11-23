@@ -6,6 +6,7 @@ Voir aussi [[javascript]], [[html]], [[css]], [[svg]]...
 * https://github.com/Famous/famous
 * ...
 
+* XXX pivot :-( http://techcrunch.com/2015/11/06/nopen-source/
 
 ## 0.3.5
 * http://deprecated.famous.org (anciennement https://famo.us/)
