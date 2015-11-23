@@ -19,6 +19,9 @@ Advocacy / controversy
 Fondamentaux
 * http://dontkry.com/posts/code/modules-the-right-way.html
 
+Intéressant
+* outil alternatif http://gugel.io/ied/
+
 
 ## Utilisation
 
