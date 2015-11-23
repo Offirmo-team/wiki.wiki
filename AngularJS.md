@@ -57,6 +57,8 @@ directives
 * https://docs.google.com/presentation/d/1XQP0_NTzCUcFweauLlkZpbbhNVYbYy156oD--KLmXsk/preview?sle=true&slide=id.p
 * http://eisenbergeffect.bluespire.com/all-about-angular-2-0/
 * http://victorsavkin.com/post/118372404541/the-core-concepts-of-angular-2
+* http://developer.telerik.com/featured/will-angular-2-be-a-success-you-bet/
+
 
 ## Sécurité
 * Avec [[express.js]] : http://www.mircozeiss.com/using-csrf-with-express-and-angular/
