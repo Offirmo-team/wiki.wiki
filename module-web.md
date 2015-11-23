@@ -110,7 +110,8 @@ registered backbone.raphael to git://github.com/tomasAlabes/backbone.raphael.git
 
 ```bash
 npm outdated
-npm-check-updates
+npm run lint
+npm run nsp
 npm test
 travis lint
 ```
