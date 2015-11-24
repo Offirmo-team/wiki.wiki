@@ -93,6 +93,9 @@ touch .eslintignore
 touch .eslintrc
 ```
 
+* .travis.yml pour tests unitaires gem install travis --no-rdoc --no-ri
+
+
 ### enregistrement
 À faire une seule fois.
 
@@ -113,6 +116,8 @@ npm outdated
 npm run lint
 npm run nsp
 npm test
+# https://docs.travis-ci.com/user/travis-lint
+# gem install travis --no-rdoc --no-ri
 travis lint
 ```
 
