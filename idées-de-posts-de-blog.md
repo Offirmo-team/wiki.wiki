@@ -43,6 +43,9 @@ Pour http://offirmo.net/
 * Legends of Atlantis: Exodus
 * https://twitter.com/leonsintro
 
+## strips
+* gf et socket.io
+* bug -> test désactivé -> test instable -> etc.
 
 
 ## fait !
