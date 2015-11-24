@@ -46,6 +46,7 @@ Pour http://offirmo.net/
 ## strips
 * gf et socket.io
 * bug -> test désactivé -> test instable -> etc.
+* fondante croustillante
 
 
 ## fait !
