@@ -37,6 +37,10 @@ http://jshint.com/docs/#inline-configuration
 ```javascript
 /* jshint nonew: false */
 ```
+* *Identifier 'x_y' is not in camel case
+```javascript
+/*jshint camelcase: false */
+```
 
 Si rien d'autre possible :
 
