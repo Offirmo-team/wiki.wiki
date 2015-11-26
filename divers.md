@@ -15,10 +15,10 @@ Liens shopping
 * Planète Océan
   * https://www.youtube.com/watch?v=QWn6ttf9NRg
 
-
 ## webcomics
 * http://www.forthewicked.net
-* sarah andersen
+* http://inverloch.seraph-inn.com/volume1.html
+* http://sarahcandersen.com/page/108
 * xkcd
 
 ## Mangas
