@@ -7,6 +7,15 @@ Liens shopping
 * http://www.rue-montgallet.com/
 * ...
 
+## films
+* Human
+  * https://www.youtube.com/watch?v=FLqft-ICVQo
+  * https://www.youtube.com/watch?v=ZoHWcpz5oZM
+  * https://www.youtube.com/watch?v=IPW_jYHZ45Y
+* Planète Océan
+  * https://www.youtube.com/watch?v=QWn6ttf9NRg
+
+
 ## webcomics
 * http://www.forthewicked.net
 * sarah andersen
