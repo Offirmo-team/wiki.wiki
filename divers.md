@@ -7,6 +7,11 @@ Liens shopping
 * http://www.rue-montgallet.com/
 * ...
 
+## webcomics
+* http://www.forthewicked.net
+* sarah andersen
+* xkcd
+
 ## Mangas
 * Nausicaa (finished)
 * Doraemon (finished)
