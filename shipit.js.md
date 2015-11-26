@@ -23,41 +23,44 @@ ssh-copy-id -i ~/.ssh/id_rsa.pub <remote host>
 
 ## Workflow tasks
 
-- deploy
-  - deploy:init
-    - Emit event "deploy".
-  - deploy:fetch
-    - Create workspace.
-    - Initialize repository.
-    - Add remote.
-    - Fetch repository.
-    - Checkout commit-ish.
-    - Merge remote branch in local branch.
-    - Emit event "fetched".
-  - deploy:update
-    - Create and define release path.
-    - Remote copy project.
-    - Emit event "updated".
-  - deploy:publish
-    - Update symlink.
-    - Emit event "published".
-  - deploy:clean
-    - Remove old releases.
-    - Emit event "cleaned".
-  - deploy:finish
-    - Emit event "deployed".
-- rollback
-  - rollback:init
-    - Define release path.
-    - Emit event "rollback".
-  - deploy:publish
-    - Update symlink.
-    - Emit event "published".
-  - deploy:clean
-    - Remove old releases.
-    - Emit event "cleaned".
-  - rollback:finish
-    - Emit event "rollbacked".
-- pending
-  - pending:log
-    - Log pending commits (diff between HEAD and currently deployed revision) to console.
+### deploy
+- :ballot_box_with_check: task `deploy:init`
+  - :zap: Emit event `deploy`
+- :ballot_box_with_check: task `deploy:fetch`
+  - Create workspace.
+  - Initialize repository.
+  - Add remote.
+  - Fetch repository.
+  - Checkout commit-ish.
+  - Merge remote branch in local branch.
+  - :zap: Emit event `fetched`
+- :ballot_box_with_check: task `deploy:update`
+  - Create and define release path.
+  - Remote copy project.
+  - :zap: Emit event `updated`
+- :ballot_box_with_check: task `deploy:publish`
+  - Update symlink.
+  - :zap: Emit event `published`
+- :ballot_box_with_check: task `deploy:clean`
+  - Remove old releases.
+  - :zap: Emit event `cleaned`
+- :ballot_box_with_check: task `deploy:finish`
+  - :zap: Emit event `deployed`
+
+### rollback
+- rollback:init
+  - Define release path.
+  - :zap: Emit event "rollback".
+- deploy:publish
+  - Update symlink.
+  - :zap: Emit event "published".
+- deploy:clean
+  - Remove old releases.
+  - :zap: Emit event "cleaned".
+- rollback:finish
+  - :zap: Emit event "rollbacked".
+
+
+### pending
+- pending:log
+  - Log pending commits (diff between HEAD and currently deployed revision) to console.
