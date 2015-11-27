@@ -93,7 +93,10 @@ touch .eslintignore
 touch .eslintrc
 ```
 
-* .travis.yml pour tests unitaires gem install travis --no-rdoc --no-ri
+* .travis.yml pour tests unitaires, cf. [[Travis#travisyml]]
+```
+touch .travis.yml
+```
 
 
 ### enregistrement
