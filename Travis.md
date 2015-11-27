@@ -9,7 +9,9 @@
 ## Utilisation
 
 ### .travis.yml
-linter en ligne http://lint.travis-ci.org/
+linteur
+* en ligne http://lint.travis-ci.org/
+* `gem install travis --no-rdoc --no-ri`
 
 ## À trier
 * http://about.travis-ci.org/blog/support_for_go_c_and_cpp/
