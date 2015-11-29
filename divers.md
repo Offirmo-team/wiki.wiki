@@ -37,12 +37,13 @@ Liens shopping
 
 ## cadeaux
 * http://www.amazon.fr/registry/wishlist/KPBXK87ZFZNQ
-* https://store.lytro.com/
+* http://www.commitstrip.com/shop/fr/livres/8-commitstrip-le-livre.html
+* ~~https://store.lytro.com/~~
 * https://www.leapmotion.com/
 * https://gettingthingsdone.com/store/product.php
 * https://www.google.com/get/cardboard/get-cardboard/
 
-
+## à trier
 * http://stackexchange.com/filters/49020/offirmo-filter-v3
 * markdown parser https://github.com/vmg/sundown
 * C++ debug lib http://libcwd.sourceforge.net/index.html
