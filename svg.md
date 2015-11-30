@@ -1,12 +1,19 @@
 Voir aussi [[html]], [[css]]
 
+## Introduction
+* advocacy http://sarasoueidan.com/blog/svg-vs-gif/
+
+
 ## Intégration
+
 
 ## Techniques
 http://www.der-schepp.de/css-masking/mouse.html
 
+
 ## [[Inkscape]]
 ...
+
 
 ## à trier
 * http://svground.fr/main.php
