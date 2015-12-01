@@ -42,6 +42,8 @@ Liens shopping
 * https://www.leapmotion.com/
 * https://gettingthingsdone.com/store/product.php
 * https://www.google.com/get/cardboard/get-cardboard/
+* https://light.co/gallery
+
 
 ## à trier
 * http://stackexchange.com/filters/49020/offirmo-filter-v3
