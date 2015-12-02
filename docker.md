@@ -2,6 +2,7 @@ Voir aussi [[serveur]], [[appli web]], [[vagrant]]
 
 
 ## Introduction
+
 officiel
 * https://www.docker.io/
 * doc https://docs.docker.com/userguide/
@@ -17,6 +18,7 @@ Autres
 
 Concurrent ?
 * https://coreos.com/blog/app-container-and-docker/
+
 
 ## Sécurité
 Subtil. D'une manière générale, la machine hôte doit être bien protégée aussi. Virtualisation != conteneurisation.
@@ -172,10 +174,17 @@ sudo docker rm -f nostalgic_morse
 http://stackoverflow.com/questions/17236796/how-to-remove-old-docker-containers
 
 ## Avancé
+
+### microservices / orchestration
+* https://www.joyent.com/blog/how-to-dockerize-a-complete-application
+* https://www.joyent.com/blog/container-native-discovery
+* https://github.com/ahmetalpbalkan/wagl/
+
+### divers
 Comment ne plus être root : il suffit, dans le dockerfile :
 ```bash
-
 ## create a user
+
 RUN adduser --disabled-password --gecos * user && adduser user sudo && adduser user root && echo '%sudo ALL=(ALL) NOPASSWD:ALL' >> /etc/sudoers
 
 USER user
@@ -191,6 +200,7 @@ inspiré de http://www.yegor256.com/2014/08/29/docker-non-root.html
 
 ## Problèmes rencontrés
 Bug docker sur droit des fichiers avec COPY.
+
 
 ## à trier
 * http://5pi.de/2015/01/26/monitor-docker-containers-with-prometheus/
