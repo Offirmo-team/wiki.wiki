@@ -18,6 +18,7 @@ https://hynek.me/articles/hardening-your-web-servers-ssl-ciphers/
 ### micro-services
 * http://www.infoq.com/research/adopting-microservice-architecture
 * https://www.joyent.com/blog/how-to-dockerize-a-complete-application
+* Vois aussi [[docker]]
 
 API
 
