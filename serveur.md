@@ -9,6 +9,8 @@ https://hynek.me/articles/hardening-your-web-servers-ssl-ciphers/
 
 ## Conception
 
+http://highscalability.com/blog/2015/11/9/a-360-degree-view-of-the-entire-netflix-stack.html
+
 #### C10K / C1M / C1Mavail
 * http://www.kegel.com/c10k.html#top
 * http://bulk.fefe.de/scalable-networking.pdf
