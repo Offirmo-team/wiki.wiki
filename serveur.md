@@ -14,6 +14,7 @@ https://hynek.me/articles/hardening-your-web-servers-ssl-ciphers/
 * http://bulk.fefe.de/scalable-networking.pdf
 * `The C10k problem is so last century` http://googlecloudplatform.blogspot.fr/2013/11/compute-engine-load-balancing-hits-1-million-requests-per-second.html
 * `Serving 1 million requests per second isn’t really that exciting. In fact, it’s really so very 2013` http://blog.kubernetes.io/2015/11/one-million-requests-per-second-dependable-and-dynamic-distributed-systems-at-scale.html
+* +++ https://medium.com/swlh/scaling-on-the-cheap-933e46944886
 
 ### micro-services
 * http://www.infoq.com/research/adopting-microservice-architecture
