@@ -51,6 +51,7 @@ intéressant
 ### général
 * https://nodesecurity.io/
 * http://nodesecurity.io/resources
+* http://stackabuse.com/securing-your-node-js-app/
 * https://blog.codeship.com/node-js-security-tips/
 * ssjs injection https://medium.com/@indepthtechio/node-js-server-side-javascript-injection-detection-exploitation-5ec2491f9535
 * https://blog.risingstack.com/node-js-security-checklist/
