@@ -1,4 +1,4 @@
-Voir aussi [[appli web]], [[node.js]], [[express.js]], [[AngularJS]], [[primus]], [[grunt]], [[mocha]], [[serveur]], [[backbone]], [[jQuery]]...
+Voir aussi [[appli web]], [[node.js]], [[express.js]], [[AngularJS]], [[primus]], [[grunt]], [[mocha]], [[serveur]], [[backbone]], [[jQuery]], [[babel]]...
 
 ## Introduction
 Excellent point de départ :
@@ -636,6 +636,10 @@ Browsers
 
 ### à traiter
 http://robots.thoughtbot.com/replace-coffeescript-with-es6
+
+### asm.js
+démo https://dev.windows.com/en-us/microsoft-edge/testdrive/demos/chess/
+
 
 ## outils
 
