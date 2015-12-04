@@ -643,6 +643,7 @@ démo https://dev.windows.com/en-us/microsoft-edge/testdrive/demos/chess/
 
 
 ## outils
+https://medium.com/javascript-scene/must-see-javascript-dev-tools-that-put-other-dev-tools-to-shame-aca6d3e3d925
 
 ### analyse statique
 * [[jshint]]
