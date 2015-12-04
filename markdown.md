@@ -8,3 +8,8 @@ loggeur markdown ! https://github.com/caiogondim/logdown
 
 * GitHub Flavored Markdown https://help.github.com/articles/github-flavored-markdown/
 * Markdown Basics https://help.github.com/articles/markdown-basics/
+
+## commonmark
+http://commonmark.org/
+* https://github.com/jgm/commonmark.js
+* en [[C]] https://github.com/jgm/cmark
