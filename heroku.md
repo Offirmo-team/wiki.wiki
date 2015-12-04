@@ -28,6 +28,7 @@ git push heroku master
 ```
 
 ## node
+https://devcenter.heroku.com/articles/getting-started-with-nodejs#introduction
 ```bash
  heroku create --region eu
  git push heroku master
@@ -45,12 +46,14 @@ git push heroku master
 Données secrètes
 * http://stackoverflow.com/questions/7908667/how-to-deploy-heroku-app-with-secret-yaml-configuration-file-without-committing
 ** https://devcenter.heroku.com/articles/config-vars
-
 Worker
 * https://devcenter.heroku.com/articles/asynchronous-web-worker-model-using-rabbitmq-in-node
 
+
 ## Problèmes rencontrés
-...
+
+### plantages
+sur manque de ressources : voir l'ajustement proposé par heroku http://blog.heroku.com/archives/2015/11/10/node-habits-2016#7-avoid-garbage
 
 ## à trier
 http://niel.delarouviere.com/2012/03/the-really-absolute-beginners-guide-to-host-node-js-on-heroku/
