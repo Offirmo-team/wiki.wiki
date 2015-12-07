@@ -43,7 +43,7 @@ dans l'ordre :
 ### BackupBuddy
 BackupBuddy est capital pour à la fois sauvegarder et dupliquer / copier le site. Si l'installation ou le Backup ne fonctionnent pas, inutile d'aller plus loin.
 * installer le plugin (manuellement depuis archive)
-* saisir les infos de licence
+* saisir les infos de licence (**note : il faut les re-saisir à chaque restauration**)
 * configurer :
   * Create a password for restoring or migrating your backups.
   * Where do you want to send your backups (scheduled or manually sent)? : local
@@ -63,7 +63,7 @@ Advanced
 
 
 ### Jetpack
-Si basique et si pratique que, de même, inutile d'aller plus loin si l'installation ou l'activation ne fonctionnent pas.
+Pas si pratique, assez gros. À voir.
 * activer : Icône de site
 * activer : Monitor
 * désactiver : Publier par Email
