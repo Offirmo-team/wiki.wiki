@@ -159,8 +159,15 @@ http://perfectionkills.com/understanding-delete/
 #### timers
 http://blog.getify.com/on-the-nature-of-timers/
 
+#### Erreurs
+Objet très spécial
+* https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Error#Custom_Error_Types
+* http://stackoverflow.com/questions/1382107/whats-a-good-way-to-extend-error-in-javascript
+* http://www.ecma-international.org/ecma-262/5.1/#sec-15.11.1
+
 #### questions d'entretien
 * http://www.toptal.com/javascript/interview-questions
+
 
 ### OO / héritage
 
