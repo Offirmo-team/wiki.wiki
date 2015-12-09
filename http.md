@@ -12,6 +12,8 @@ Voir aussi [[serveur]], [[navigateur]]...
   * http://www.tricksbag.com/domain-name-with-without-www-seo/
   * https://github.com/vincentwoo/connect-no-www
 * / ou pas slash ?
+  * du point de vue SEO http://googlewebmastercentral.blogspot.fr/2010/04/to-slash-or-not-to-slash.html
+  * http://magicseoball.com/non-trailing-slash-urls-redirect/
 
 ## Résumé des paramètres
 
