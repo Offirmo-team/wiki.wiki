@@ -31,10 +31,20 @@ Signed cookies
 obfuscation
 * x-powered by ?
 
+### https
+Voir aussi [[http]]
+* https://www.npmjs.com/package/node-letsencrypt
+* https://community.letsencrypt.org/t/node-js-configuration/5175
+
 ### authentification
-voir [[Passport]]
-* http://matthewtyler.io/handling-oauth2-with-node-js-and-angular-js-passport-to-the-rescue/
+* [[Passport]]
+* http://guardianjs.com/
+* http://dailyjs.com/2014/11/14/grant/
+* https://hacks.mozilla.org/2014/10/passwordless-authentication-secure-simple-and-fast-to-deploy/
+* https://stormpath.com/blog/token-auth-spa/
+* AUTH https://github.com/sahat/satellizer
 * https://github.com/rbudiharso/smsauth-example
+
 
 ## Utilisation
 
