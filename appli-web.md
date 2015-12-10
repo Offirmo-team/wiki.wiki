@@ -45,10 +45,7 @@ Voir aussi [[sécurité]] et [[javascript#sécurité]].
 
 #### check list
 tous les classiques :
-* SSL / TLS / HTTPS
-  * bonne intro https://confs.imirhil.fr/20141116_ubuntu_chiffrofete/tls.html
-  * https://www.howsmyssl.com/
-  * security headers http://cyh.herokuapp.com/cyh
+* SSL / TLS / HTTPS : voir [[http#ssltls]]
 * SQL, OS, LDAP injections
 * broken auth and security
 * XSS and clickjacking
