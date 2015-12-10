@@ -261,17 +261,10 @@ conf.file('envFile', __dirname + '/config.' + conf.get('NODE_ENV') + '.json');
 conf.file(__dirname + '/config.json');
 ```
 
-### auth
-* http://handsontable.com/index.html
-* http://matthewtyler.io/handling-oauth2-with-node-js-and-angular-js-passport-to-the-rescue/
-* https://passwordless.net/
-* https://medium.com/@ninjudd/passwords-are-obsolete-9ed56d483eb
-* https://github.com/jaredhanson/oauth2orize
-* https://github.com/rbudiharso/smsauth-example
-
 ### divers
 * https://github.com/hackedy/node-xxxtreme
 * utile pour emails ? http://nodetoolbox.com/packages/inliner
+
 
 ## production
 
@@ -283,6 +276,7 @@ http://www.linkedin.com/groups/I-am-planning-deploy-Nodejs-2906459.S.58660314320
 * [[Heroku]]
 * [[Openshift]]
 * DigitalOcean
+* platform.sh
 * OVH http://pem-musing.blogspot.fr/2014/05/devops-on-ovhs-cloud-with-saltstack.html
 * manuel * http://blog.carbonfive.com/2014/06/02/node-js-in-production/
 
