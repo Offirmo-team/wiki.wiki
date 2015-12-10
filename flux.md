@@ -1,6 +1,9 @@
 Voir aussi [[react]], [[appli web]], [[AngularJS]], [[javascript]], [[node.js]]...
 
+Pattern de conception clarifié par facebook.
+
 ## introduction
+* https://facebook.github.io/flux/docs/overview.html#content
 
 * décantage http://christianalfoni.github.io/javascript/2015/02/06/plant-a-baobab-tree-in-your-flux-application.html
 
@@ -22,6 +25,8 @@ Tutos
 * https://medium.com/@andrestaltz/2-minute-introduction-to-rx-24c8ca793877
 * https://github.com/Reactive-Extensions/RxJS/tree/master/doc#getting-started-with-rxjs
 
+### Redux
+http://rackt.org/redux/docs/introduction/index.html
 
 ### Baobab
 * https://github.com/Yomguithereal/baobab
