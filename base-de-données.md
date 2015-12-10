@@ -1,6 +1,6 @@
 Techno en pleine évolution.
 
-Voir aussi [[SQL]], [[NoSQL]], [[ORM]], [[ActiveRecord]]...
+Voir aussi [[schemas]], [[SQL]], [[NoSQL]], [[ORM]], [[ActiveRecord]]...
 
 Classements : http://db-engines.com/en/ranking
 
