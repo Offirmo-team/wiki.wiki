@@ -68,6 +68,8 @@ directives
 * Google's Angular Best Practice for App Structure https://docs.google.com/a/lemonde.fr/document/d/1XXMvReO8-Awi1EZXAXS4PzDzdNvV6pGcuaF4Q9821Es/pub
 * Google's AngularJS Style Guide https://google-styleguide.googlecode.com/svn/trunk/angularjs-google-style.html
 * REM Google JavaScript Style Guide http://google-styleguide.googlecode.com/svn/trunk/javascriptguide.xml
+* https://medium.com/@bluepnume/sane-scalable-angular-apps-are-tricky-but-not-impossible-lessons-learned-from-paypal-checkout-c5320558d4ef#.naosrr376
+* https://medium.com/@bojzi/anatomy-of-a-large-angular-application-f098e5e36994#.hs6u6npnl
 
 
 ## Utilisation
