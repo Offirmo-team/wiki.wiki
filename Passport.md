@@ -13,12 +13,19 @@ http://passportjs.org/
 ## Stratégies
 
 ### classique login / mot de passe
-https://github.com/jaredhanson/passport-local
+http://passportjs.org/docs/username-password
+* https://github.com/jaredhanson/passport-local
 
 ### grands réseaux sociaux
-* https://github.com/jaredhanson/passport-facebook
-* https://github.com/jaredhanson/passport-google-oauth
-* https://github.com/jaredhanson/passport-twitter
+* facebook
+  * http://passportjs.org/docs/facebook
+  * https://github.com/jaredhanson/passport-facebook
+* Google
+  * http://passportjs.org/docs/google
+  * https://github.com/jaredhanson/passport-google-oauth
+* Twitter
+  * http://passportjs.org/docs/twitter
+  * https://github.com/jaredhanson/passport-twitter
 * https://github.com/liamcurry/passport-steam
 * https://github.com/mjpearson/passport-slack
 * https://github.com/cfsghost/passport-github
@@ -27,10 +34,14 @@ https://github.com/jaredhanson/passport-local
 ### À trier
 * https://github.com/jaredhanson/passport-http-bearer
 * https://github.com/jaredhanson/passport-remember-me
-* https://github.com/jaredhanson/passport-oauth
-* https://github.com/jaredhanson/passport-oauth2
+* oauth
+  * http://passportjs.org/docs/oauth
+  * https://github.com/jaredhanson/passport-oauth
+  * https://github.com/jaredhanson/passport-oauth2
 * https://github.com/cholalabs/passport-localapikey
-* https://github.com/jaredhanson/passport-openid
+* openId
+  * http://passportjs.org/docs/openid
+  * https://github.com/jaredhanson/passport-openid
 * https://github.com/themikenicholson/passport-jwt
 * https://github.com/Lughino/passport-unique-token
 * https://github.com/appcom-interactive/passport-accesstoken
