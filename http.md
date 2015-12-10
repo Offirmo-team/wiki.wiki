@@ -10,6 +10,10 @@ Voir aussi [[serveur]], [[navigateur]]...
 * https://www.howsmyssl.com/
 * security headers http://cyh.herokuapp.com/cyh
 
+Obtenir un certificat :
+* https://letsencrypt.org/
+* https://sslmate.com/  (cf. https://konklone.com/post/switch-to-https-now-for-free)
+
 
 ## Concepts / références
 
