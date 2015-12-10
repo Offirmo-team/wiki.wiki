@@ -1,12 +1,13 @@
 Voir aussi [[concurrence]]
 
 ## Software patterns
+Separation of concerns http://aspiringcraftsman.com/2008/01/03/art-of-separation-of-concerns/
+
 http://www.martinfowler.com/articles/writingPatterns.html
 * Injection de dépendances
 * décorateur
 * proxy
 * …
-
 
 ### concurrence
 * réacteur
