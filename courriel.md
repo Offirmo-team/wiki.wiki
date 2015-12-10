@@ -9,13 +9,6 @@ Voir aussi [[serveur]].
   * en node.js http://dev-blog.cloud-spinners.com/2014/03/sending-and-receiving-email-using.html
 
 
-## éviter le classement en spam
-![capture2014-10-23_1546_36001](https://cloud.githubusercontent.com/assets/603503/11169484/e7695316-8bb9-11e5-9446-17e4cb5de6a6.png)
-
-* Instructions pour les expéditeurs de messages en masse https://support.google.com/mail/answer/81126
-* http://wpformation.com/newsletters-ne-finissent-en-spam
-* outil de validation http://www.mail-tester.com/
-
 ## Réception de courriels
 ??
 
@@ -47,8 +40,18 @@ Techniques
 * http://mailin.io/
 * [[mandrill]]
 
+IMAP servers
+* http://www.dovecot.org/
+
+
 ## SPAM
 http://www.dmarc.org/
 
+éviter le classement en spam
+![capture2014-10-23_1546_36001](https://cloud.githubusercontent.com/assets/603503/11169484/e7695316-8bb9-11e5-9446-17e4cb5de6a6.png)
+
+* Instructions pour les expéditeurs de messages en masse https://support.google.com/mail/answer/81126
+* http://wpformation.com/newsletters-ne-finissent-en-spam
+* outil de validation http://www.mail-tester.com/
 
 ## à trier
