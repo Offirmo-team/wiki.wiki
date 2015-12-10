@@ -18,8 +18,9 @@ Obtenir un certificat :
 ## Concepts / références
 
 ### codes d'erreur / status codes
-  * http://www.w3.org/Protocols/rfc2616/rfc2616-sec10.html
-  * carte graphique : http://viswaug.wordpress.com/2008/11/26/http-header-status/
+* +++ http://racksburg.com/choosing-an-http-status-code/
+* http://www.w3.org/Protocols/rfc2616/rfc2616-sec10.html
+* carte graphique : http://viswaug.wordpress.com/2008/11/26/http-header-status/
 
 ### construction d'une URL
 * avec ou sans www ?
