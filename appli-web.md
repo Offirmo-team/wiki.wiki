@@ -27,6 +27,7 @@ https://docs.google.com/document/d/1DMacL7iwjSMPP0ytZfugpU4v0PWUK0BT6lhyaVEmlBQ/
 ## Sécurité
 Voir aussi [[sécurité]] et [[javascript#sécurité]].
 
+### introduction
 * https://www.owasp.org
   * TOP 10 dangers https://www.owasp.org/index.php/Top_10_2013-Top_10
   * reset mots de passe http://security.stackexchange.com/questions/105124/why-should-you-redirect-user-to-login-page-after-password-reset
@@ -67,6 +68,11 @@ plus quelques uns plus rarement mentionnés :
   * ex. un utilisateur qui tape son mot de passe puis s'absente avant d'avoir validé
   * m'est arrivé, Fortunéo le fait
 
+### authentification
+* https://passwordless.net/
+* https://medium.com/@ninjudd/passwords-are-obsolete-9ed56d483eb
+* faire son propre serveur OAuth2 https://github.com/jaredhanson/oauth2orize
+
 ### Techniques
 http://security.stackexchange.com/questions/58215/are-random-urls-a-safe-way-to-protect-profile-photos
 
@@ -86,6 +92,7 @@ http://security.stackexchange.com/questions/58215/are-random-urls-a-safe-way-to-
 ### Outils
 * http://www.peter-eigenschink.at/projects/steganographyjs/showcase/
 * https://cloud.google.com/tools/security-scanner/
+
 
 ## Conception
 Conseils google :
