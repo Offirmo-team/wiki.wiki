@@ -6,3 +6,7 @@ Voir ausi [[base de données]]
 
 * http://portablecontacts.net/
   * http://portablecontacts.net/draft-spec.html#schema
+
+Autres langages :
+* http://definitelytyped.org/
+* http://definitelytyped.org/tsd/
