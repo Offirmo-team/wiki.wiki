@@ -15,6 +15,10 @@ http://passportjs.org/
 ### classique login / mot de passe
 http://passportjs.org/docs/username-password
 * https://github.com/jaredhanson/passport-local
+utiliser
+  * bcrypt https://github.com/ncb000gt/node.bcrypt.js
+  * https://crackstation.net/hashing-security.htm
+  * http://codahale.com/how-to-safely-store-a-password/
 
 ### grands réseaux sociaux
 * facebook
