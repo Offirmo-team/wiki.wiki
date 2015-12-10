@@ -34,12 +34,12 @@ Tests
 
 Advocacy
 * http://arc.applause.com/2015/11/06/javascript-is-eating-the-world/
-* http://programming.oreilly.com/2013/04/will-javascript-take-over-the-programming-world.html
 * http://readwrite.com/2013/08/09/why-javascript-will-become-the-dominant-programming-language-of-the-enterprise
 * http://blog.codinghorror.com/javascript-the-lingua-franca-of-the-web/
 * The JavaScript World Domination https://medium.com/@slsoftworks/javascript-world-domination-af9ca2ee5070
 * language trends https://github.com/blog/2047-language-trends-on-github
 * The JavaScript Monster- eating the world  http://slides.com/flaki/js-eating-the-world#/
+* http://programming.oreilly.com/2013/04/will-javascript-take-over-the-programming-world.html
 
 ### Références
 * http://lodash.com/docs
