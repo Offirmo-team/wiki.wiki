@@ -38,6 +38,11 @@ Voir aussi [[http]]
 
 ### authentification
 * [[Passport]]
+* https://github.com/bnoguchi/everyauth
+* Stormpath
+  * https://stormpath.com/blog/making-expressjs-authentication-fun-again/
+  * https://stormpath.com/blog/choosing-nodejs-authentication-strategy/
+
 * http://guardianjs.com/
 * http://dailyjs.com/2014/11/14/grant/
 * https://hacks.mozilla.org/2014/10/passwordless-authentication-secure-simple-and-fast-to-deploy/
