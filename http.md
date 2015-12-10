@@ -1,13 +1,23 @@
 Voir aussi [[serveur]], [[navigateur]]...
 
 ## Introduction
+...
 
-### Références
-* codes d'erreur :
+## Sécurité
+
+### SSL/TLS
+* bonne intro https://confs.imirhil.fr/20141116_ubuntu_chiffrofete/tls.html
+* https://www.howsmyssl.com/
+* security headers http://cyh.herokuapp.com/cyh
+
+
+## Concepts / références
+
+### codes d'erreur / status codes
   * http://www.w3.org/Protocols/rfc2616/rfc2616-sec10.html
   * carte graphique : http://viswaug.wordpress.com/2008/11/26/http-header-status/
 
-## construction d'une URL
+### construction d'une URL
 * avec ou sans www ?
   * http://www.tricksbag.com/domain-name-with-without-www-seo/
   * https://github.com/vincentwoo/connect-no-www
@@ -15,7 +25,7 @@ Voir aussi [[serveur]], [[navigateur]]...
   * du point de vue SEO http://googlewebmastercentral.blogspot.fr/2010/04/to-slash-or-not-to-slash.html
   * http://magicseoball.com/non-trailing-slash-urls-redirect/
 
-## Résumé des paramètres
+### Résumé des paramètres
 
 ```
 champ               requête                   réponse           change la requête ? (cache)
@@ -30,11 +40,10 @@ H Proxy-Connection  Keep-Alive
 H Host              microsoft.com
 ```
 
-
-## Content type
+### Content type
 http://apple.stackexchange.com/questions/136884/safari-appending-exe-to-the-end-of-pdf
 
-## cache
+### cache
 * http://www.mobify.com/blog/beginners-guide-to-http-cache-headers/
 * https://www.mnot.net/cache_docs/
 
@@ -68,6 +77,8 @@ Last-Modified
 * http://blog.cloudfour.com/should-i-remove-etags-from-my-headers/ ?
 * http://www.yuiblog.com/blog/2007/01/04/performance-research-part-2/
 
+
+
 ## code
 
 ### javascript
@@ -78,3 +89,6 @@ Last-Modified
 Voir aussi [[pion]]
 * http://prog-xp.blogspot.co.uk/2011/01/creating-simple-web-server-with-pion.html
 * http://prog-xp.blogspot.co.uk/2011/01/performing-http-post-request-on-distant.html
+
+## à trier
+...
