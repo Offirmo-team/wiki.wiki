@@ -214,10 +214,11 @@ On peut activer de la couleur dans le résultat des commandes git : http://scie.
 * http://git-scm.com/book/en/Git-Tools-Submodules
 
 Ajouter un nouveau sous-module :
-# lancer la commande d'ajout de sous-module, ex. : <code>git submodule add git@github.com:Offirmo/generic_store.js.git incubator/generic_store.js</code>
-# faire <code>git status</code> -> le dossier racine du sous-module apparait comme "new"
-# commiter
-# c'est bon, ne ***jamais rien mettre dans le dossier*** (pas besoin de .gitkeep), laisser submodule s'en charger.
+
+1. lancer la commande d'ajout de sous-module, ex. : <code>git submodule add git@github.com:Offirmo/generic_store.js.git incubator/generic_store.js</code>
+2. faire <code>git status</code> -> le dossier racine du sous-module apparait comme "new"
+3. commiter
+4. c'est bon, ne ***jamais rien mettre dans le dossier*** (pas besoin de .gitkeep), laisser submodule s'en charger.
 
 Récupérer les sous-modules :
 * se fait auto si on utilise
@@ -231,10 +232,12 @@ git submodules update
 ```
 
 Supprimer un sous module ? Ce n'a pas l'air d'être prévu dans git submodule. Il faut donc le faire à la main (gore) : http://www.hackido.com/2009/01/quick-tip-remove-git-submodule.html et https://git.wiki.kernel.org/index.php/GitSubmoduleTutorial
-# effacer la référence au sous-module dans .gitmodules
-# effacer la référence au sous-module dans .git/config
-# effacer les infos git du sous-module dans .git/modules
-# effacer le dossier du sous-module avec git rm --cached
+
+1. effacer la référence au sous-module dans .gitmodules
+1. effacer la référence au sous-module dans .git/config
+1. effacer les infos git du sous-module dans .git/modules
+1. effacer le dossier du sous-module avec git rm --cached
+
 
 ### Gestion des branches
 * http://www.git-attitude.fr/2014/05/04/bien-utiliser-git-merge-et-rebase/
