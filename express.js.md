@@ -37,6 +37,9 @@ Voir aussi [[http]]
 * https://community.letsencrypt.org/t/node-js-configuration/5175
 
 ### authentification
+* si stockage local : utiliser bcrypt https://github.com/ncb000gt/node.bcrypt.js
+  * https://crackstation.net/hashing-security.htm
+  * http://codahale.com/how-to-safely-store-a-password/
 * [[Passport]]
 * https://github.com/bnoguchi/everyauth
 * Stormpath
