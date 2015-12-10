@@ -14,6 +14,8 @@ Migration depuis express 3 : intéressant car montre derniers changements
 
 
 ## Sécurité
+
+### général
 Voir aussi la page générale [[sécurité]]
 * https://github.com/evilpacket/helmet
 * http://scottksmith.com/blog/2014/09/04/simple-steps-to-secure-your-express-node-application/
@@ -28,6 +30,11 @@ Signed cookies
 * req.signedCookies
 obfuscation
 * x-powered by ?
+
+### authentification
+voir [[Passport]]
+* http://matthewtyler.io/handling-oauth2-with-node-js-and-angular-js-passport-to-the-rescue/
+* https://github.com/rbudiharso/smsauth-example
 
 ## Utilisation
 
