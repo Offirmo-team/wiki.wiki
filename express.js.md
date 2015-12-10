@@ -42,6 +42,8 @@ Voir aussi [[http]]
 * Stormpath
   * https://stormpath.com/blog/making-expressjs-authentication-fun-again/
   * https://stormpath.com/blog/choosing-nodejs-authentication-strategy/
+* middlewares :
+  * https://github.com/jaredhanson/connect-ensure-login
 
 * http://guardianjs.com/
 * http://dailyjs.com/2014/11/14/grant/
