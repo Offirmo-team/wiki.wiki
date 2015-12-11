@@ -2,6 +2,8 @@ Voir aussi [[développement logiciel]]
 
 ## Introduction
 * http://en.wikipedia.org/wiki/Computer_security
+* vulgarisation https://www.mozilla.org/fr/teach/smarton/security/
+
 
 ## Concepts
 ![pyramide-auth](https://cloud.githubusercontent.com/assets/603503/11169495/fdef1210-8bb9-11e5-9c22-7e75036ad939.png)
