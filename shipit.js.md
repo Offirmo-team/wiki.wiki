@@ -29,7 +29,7 @@ ssh-copy-id -i ~/.ssh/id_rsa.pub <remote host>
 - :ballot_box_with_check: task `deploy:fetch`
   - Create workspace.
   - Initialize repository.
-  - Add remote.
+  - Add git remote.
   - Fetch repository.
   - Checkout commit-ish.
   - Merge remote branch in local branch.
