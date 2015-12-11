@@ -34,6 +34,8 @@ Liens shopping
 ## Matériel
 * [[WRT1900AC]]
 * [[WRT54GL]]
+* https://www.indiegogo.com/projects/turris-omnia-hi-performance-open-source-router#/
+
 
 ## cadeaux
 * http://www.amazon.fr/registry/wishlist/KPBXK87ZFZNQ
