@@ -7,6 +7,9 @@ Voir aussi [[serveur]], [[navigateur]]...
 
 ### SSL/TLS
 * bonne intro https://confs.imirhil.fr/20141116_ubuntu_chiffrofete/tls.html
+* cas réel https://developer.washingtonpost.com/pb/blog/post/2015/12/10/moving-the-washington-post-to-https/
+
+Outils
 * https://www.howsmyssl.com/
 * security headers http://cyh.herokuapp.com/cyh
 
