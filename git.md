@@ -36,6 +36,13 @@ Advocacy
 * http://www.peterlundgren.com/blog/on-gits-shortcomings/
 * (sécurité) http://mikegerwitz.com/papers/git-horror-story.html
 
+## sécurité
+Attention critique !
+
+* failles (lien à retrouver)
+* https://github.com/awslabs/git-secrets
+
+
 ## Utilisation générale
 
 ### spécifier son user/email
