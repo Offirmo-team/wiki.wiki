@@ -232,8 +232,10 @@ npm install -g npm-pkgr npm_lazy
 ###  ERR! Additional logging details can be found in
 Voir solution générale.
 
+
 ## à trier
 * doit-on ajouter node_modules dans git ou pas ? http://www.futurealoof.com/posts/nodemodules-in-git.html
+* https://github.com/dylang/npm-check
 
 
 ```bash
