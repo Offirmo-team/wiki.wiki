@@ -4,16 +4,20 @@ Voir aussi [[flux]], [[reactive programming]], [[appli web]], [[javascript]], [[
 
 Site officiel  http://facebook.github.io/react/
 
+Introductions
+* …
+
+Tutoriels
+* http://blog.risingstack.com/the-react-way-getting-started-tutorial/
+
 
 ## test
 https://github.com/airbnb/enzyme
 
 ## À trier
 
-http://blog.risingstack.com/the-react-way-getting-started-tutorial/
-
 * modèle complet https://github.com/pheuter/essential-react
-* compilation d'articles 1723258
+* compilation d'articles
 * prez Omnilog https://github.com/eferte/pres-reactjs
 * https://github.com/burakcan/react-snowstorm
-
+* http://blog.nparashuram.com/2015/12/react-web-worker-renderer.html
