@@ -78,3 +78,9 @@ int main()
 ```
 
 Safety mem catch : http://gcc.gnu.org/onlinedocs/libstdc++/manual/dynamic_memory.html
+
+
+## À trier
+* https://sites.google.com/a/chromium.org/dev/developers/testing/control-flow-integrity
+* http://clang.llvm.org/docs/ControlFlowIntegrity.html
+* https://github.com/google/sanitizers
