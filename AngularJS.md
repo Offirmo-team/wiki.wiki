@@ -58,6 +58,8 @@ directives
 * http://eisenbergeffect.bluespire.com/all-about-angular-2-0/
 * http://victorsavkin.com/post/118372404541/the-core-concepts-of-angular-2
 * http://developer.telerik.com/featured/will-angular-2-be-a-success-you-bet/
+* http://orizens.com/wp/topics/5-steps-to-prepare-your-angular-1-code-to-angular-2/
+* 
 
 
 ## Sécurité
