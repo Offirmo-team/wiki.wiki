@@ -35,6 +35,9 @@ sudo /etc/init.d/jenkins start
 
 ### backup
 plugin thinBackup https://wiki.jenkins-ci.org/display/JENKINS/thinBackup
+* ce plugin a sa propre entrée dans "manage jenkins"
+* sauvegard périodiquement dans (au choix)
+
 
 ### Esclaves
 assez simple, il faut juste un java d'installé et un accès ssh
