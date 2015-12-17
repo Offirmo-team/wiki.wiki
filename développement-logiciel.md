@@ -61,7 +61,8 @@ Voir page dédiée [[licence]].
   * http://www.jamesshore.com/Blog/Dependency-Injection-Demystified.html
   * http://martinfowler.com/articles/injection.html
 * [[regexp]]
-
+* cache
+* date et heure https://curtisautery.appspot.com/5779342353235968
 
 ## Bonnes pratiques
 Nommage ! À éviter :
