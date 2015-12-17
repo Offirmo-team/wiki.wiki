@@ -21,6 +21,10 @@ redis-cli
 
 ### How to ?
 
+#### restart redis
+http://support.scalr.net/discussions/questions/2898-how-to-properly-restart-redis-server
+* Ubuntu `sudo service redis-server restart` 
+
 #### empty a redis database
 http://stackoverflow.com/questions/5756067/how-to-empty-a-redis-database
 ```bash
