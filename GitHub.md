@@ -20,8 +20,11 @@ Fonctions manquantes :
 * d' [[i18n]]
 
 
-## Pages
-https://pages.github.com/
+## Hébergement (Pages)
+* https://pages.github.com/
+* https://help.github.com/categories/github-pages-basics/
+* branche utilisée : gh-pages
+* voir aussi [[jekyll]]
 
 outils :
 * http://developmentseed.org/blog/2012/june/25/prose-a-content-editor-for-github/
