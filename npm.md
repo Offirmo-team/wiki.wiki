@@ -268,3 +268,9 @@ maintenance :
 npm update -g
 npm update
 npm prune
+```
+
+Automatisation
+* https://github.com/semantic-release/semantic-release
+* https://github.com/bahmutov/next-update
+* ...
