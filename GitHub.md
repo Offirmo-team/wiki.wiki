@@ -2,9 +2,7 @@ Voir aussi [[git]], [[module web]].
 
 ## Introduction
 * Très bonne doc https://github.com/tiimgreen/github-cheat-sheet
-
 * http://tom.preston-werner.com/2011/03/29/ten-lessons-from-githubs-first-year.html
-* https://github.com/creationix/js-git
 * http://stackoverflow.com/questions/11301244/web-api-like-github-rest-api-for-a-personal-git-server-repo-to-enable-git-log
   * http://wiki.eclipse.org/Orion/Server_API/Git_API
 
@@ -27,6 +25,7 @@ https://pages.github.com/
 
 outils :
 * http://developmentseed.org/blog/2012/june/25/prose-a-content-editor-for-github/
+
 
 ## Contribuer
 https://help.github.com/articles/be-social#pull-requests
