@@ -21,3 +21,7 @@ https://github.com/airbnb/enzyme
 * prez Omnilog https://github.com/eferte/pres-reactjs
 * https://github.com/burakcan/react-snowstorm
 * http://blog.nparashuram.com/2015/12/react-web-worker-renderer.html
+* https://github.com/pheuter/essential-react
+* https://github.com/eferte/pres-reactjs
+* https://blog.risingstack.com/the-react-way-getting-started-tutorial/
+
