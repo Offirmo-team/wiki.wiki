@@ -16,4 +16,5 @@ https://slack.com/
 * tout http://slack.datastack.co/
 
 ### à trier
-thèmes http://sweetthemesaremadeofthe.se/
+* thèmes http://sweetthemesaremadeofthe.se/
+* https://github.com/howdyai/botkit
