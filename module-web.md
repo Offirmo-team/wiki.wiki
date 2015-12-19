@@ -42,6 +42,11 @@ npm install --save lodash
 npm install --save-dev pre-commit bower eslint nsp
 npm install --save-dev mocha chai
 npm install --save-dev karma karma-requirejs karma-mocha karma-phantomjs-launcher karma-chrome-launcher karma-firefox-launcher
+
+bower install --save requirejs lodash
+bower install --save-dev mocha chai
+bower install --save require-css requirejs-text require-dust domReady
+bower install --save bootstrap underscore.string 
 ```
 
 Finir les inits
