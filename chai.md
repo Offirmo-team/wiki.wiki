@@ -186,15 +186,15 @@ http://sinonjs.org/docs/#mocks
 http://sinonjs.org/docs/#clock-api
 ```javascript
 var clock;
-beforeEach(function (done) {
+beforeEach(function () {
   clock = sinon.useFakeTimers(0, 'Date'); // needed to have a reproducible timestamp
-  …
+});
 
 clock.tick(ms);
 
 afterEach(function () {
   clock.restore();
-  …
+});
 ```
 
 ## Problèmes rencontrés

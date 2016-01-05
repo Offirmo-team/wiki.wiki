@@ -1,0 +1,65 @@
+Générateur de sites web statique.  Le plus souvent utilisé en combinaison avec [[GitHub#pages]]. Voir aussi 
+[[ruby]], [[bundler]]...
+
+Site officiel : https://jekyllrb.com/
+
+
+## Introduction
+
+Doc officielle :
+* http://jekyllrb.com/docs/quickstart/
+* http://www.jekyllrb.com/docs/usage/
+* https://jekyllrb.com/docs/structure/
+* https://jekyllrb.com/docs/templates/
+* https://jekyllrb.com/docs/configuration/
+* https://jekyllrb.com/docs/migrations/
+* https://jekyllrb.com/docs/permalinks/
+
+
+
++++ Intro par GitHub pour hébergement dans "pages" :
+* "Using Jekyll with Pages" https://help.github.com/articles/using-jekyll-with-pages/
+
+
+## Installation
+Utiliser directement la gemme de GitHub : https://github.com/github/pages-gem
+
+```bash
+rvm use 2....
+gem install bundler
+git clone xyz...
+git checkout gh-pages
+cat "source 'https://rubygems.org'" > Gemfile
+cat "gem 'github-pages'" >>Gemfile
+bundle install
+bundle exec jekyll serve
+```
+then http://localhost:4000 
+
+```
+bundle update
+```
+
+Doc officielle d'installation : https://jekyllrb.com/docs/installation/
+
+
+## Utilisation
+
+```
+bundle exec jekyll build
+bundle exec jekyll build --watch
+bundle exec jekyll serve
+bundle exec jekyll serve --detach
+bundle exec jekyll serve --no-watch
+ps aux | grep jekyll
+```
+
+
+## Avancé
+
+### liquid
+jekyll utilise un moteur de templating appelé "liquid" https://github.com/Shopify/liquid/wiki
+* http://www.rubydoc.info/gems/liquid
+* https://github.com/Shopify/liquid/wiki/Liquid-for-Programmers
+* https://github.com/Shopify/liquid/wiki/Liquid-for-Designers
+

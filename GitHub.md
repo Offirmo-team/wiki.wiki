@@ -23,6 +23,7 @@ Fonctions manquantes :
 ## Hébergement (Pages)
 * https://pages.github.com/
 * https://help.github.com/categories/github-pages-basics/
+* https://help.github.com/articles/further-reading-on-github-pages/
 * branche utilisée : gh-pages
 * voir aussi [[jekyll]]
 

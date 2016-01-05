@@ -60,6 +60,10 @@ Advocacy
 Libs
 * Stanford Javascript Crypto Library http://crypto.stanford.edu/sjcl/
 
+### Histoire
+* http://readwrite.com/2011/07/22/javascript-was-no-accident
+
+
 ## Installation
 [[node.js]] ou simple navigateur
 

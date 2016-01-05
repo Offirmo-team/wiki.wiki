@@ -65,6 +65,8 @@ http://blog.codinghorror.com/your-password-is-too-damn-short/
 Mots de passe sur post-its :
 * http://tempsreel.nouvelobs.com/tech/20150410.OBS6850/tv5-monde-laisse-trainer-ses-mots-de-passe-devant-les-cameras.html
 * https://twitter.com/mmu_man/status/586207516549328899/photo/1
+Hardware
+* http://macbidouille.com/news/2015/12/18/du-code-non-autorise-detecte-dans-le-firmware-de-firewall-juniper
 
 
 ## Crypto

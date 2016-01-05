@@ -1,8 +1,100 @@
 * JSON with padding http://en.wikipedia.org/wiki/JSONP
 
-## C++
+Successeur du [[XML]]
+
+
+## Introduction
+...
+
+
+
+
+## Utilisation / manipulation
+
+### javascript
+...
+
+### C++
 * Choix :
   * http://stackoverflow.com/questions/245973/whats-the-best-c-json-parser
   * http://www.lijoantony.com/?p=5
 * http://code.google.com/p/rapidjson/
 * http://sourceforge.net/projects/libjson/
+
+
+## Avancé
+
+### JSON-schema
+http://json-schema.org/
+* http://json-schema.org/documentation.html
+* http://json-schema.org/latest/json-schema-core.html#anchor8
+* http://swagger.io/specification/#schemaObject
+* https://tools.ietf.org/html/draft-zyp-json-schema-03
+
+Example :
+```json
+{
+	"title": "Example Schema",
+	"type": "object",
+	"properties": {
+		"firstName": {
+			"type": "string"
+		},
+		"lastName": {
+			"type": "string"
+		},
+        "username": {
+            "type": "string",
+            "minLength": 5,
+            "invalidMessage": "Invalid username",
+            "requiredMessage": "Username is required"
+        },
+		"age": {
+			"description": "Age in years",
+			"type": "integer",
+			"minimum": 0
+		},
+        "foo": { "default": "bar" },
+        "arr": {
+            "default": [],
+            "items": [
+                { "default": 1 },
+                { "default": 1 },
+                { "default": 2 }
+            ]
+        }
+	},
+	"required": ["firstName", "lastName"]
+}
+```
+
+### Extensions
++++ http://azimi.me/2015/07/16/split-swagger-into-smaller-files.html
+
+Exemple javascrip de résolution complète :
+```js
+var resolve = require('json-refs').resolveRefs;
+var YAML = require('js-yaml');
+var fs = require('fs');
+
+var root = YAML.load(fs.readFileSync('index.yaml').toString());
+var options = {
+  processContent: function (content) {
+    return YAML.load(content);
+  }
+};
+resolve(root, options).then(function (results) {
+  console.log(YAML.dump(results.resolved));
+});
+```
+
+#### JSON reference
+https://tools.ietf.org/html/draft-pbryan-zyp-json-ref-03
+
+`"$ref": "http://example.com/foo.json"`
+
+#### JSON pointer
+https://tools.ietf.org/html/rfc6901
+
+`"$ref": "#/info"`
+

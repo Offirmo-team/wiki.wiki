@@ -238,6 +238,11 @@ Voir aussi les conseils ici https://disqus.com/home/discussion/openshift-blog/12
 * aller sur la page de l'appli et finir l'installation de worpress
 http://www.hongkiat.com/blog/setup-wordpress-openshift/
 
+### [[OVH]]
+* https://www.ovh.com/fr/hosting/guides/g1977.cms_installer_manuellement_wordpress
+* https://www.ovh.com/fr/g1375.installer-manuellement-mon-cms
+
+
 ### [[spoon]]
 **ATTENTION** même pas fichue de réussir une maj de wordpress !
 ```bash
