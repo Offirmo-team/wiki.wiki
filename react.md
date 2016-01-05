@@ -10,9 +10,16 @@ Introductions
 Tutoriels
 * http://blog.risingstack.com/the-react-way-getting-started-tutorial/
 
+## stack
+react n'est qu'un composant, il faut bâtir sa stack
+* https://github.com/coryhouse/react-slingshot
 
-## test
+
+## Utilisation
+
+### test
 https://github.com/airbnb/enzyme
+
 
 ## À trier
 

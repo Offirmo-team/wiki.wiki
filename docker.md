@@ -82,11 +82,15 @@ sudo docker images
 ## Utilisation : images
 repo officiel https://registry.hub.docker.com/
 
+Une bonne base (mais sécu ?) https://github.com/gliderlabs/docker-alpine
+
 Images officielles https://registry.hub.docker.com/repos/stackbrew/?&s=alphabetical
 * https://registry.hub.docker.com/_/jenkins/
 * https://registry.hub.docker.com/_/mysql/
 Quelques images courantes :
 ```bash
+ubuntu-debootstrap:14.04
+gliderlabs/alpine:3.3
 ubuntu:14.04
 centos:6
 ```
