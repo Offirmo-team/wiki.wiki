@@ -122,6 +122,7 @@ registered backbone.raphael to git://github.com/tomasAlabes/backbone.raphael.git
 ## Vérifs
 
 ```bash
+bower list
 npm outdated
 npm run lint
 npm run nsp
@@ -131,13 +132,14 @@ npm test
 travis lint
 ```
 
-## Versionage
+## Versionnage
 
 https://github.com/mikaelbr/mversion
 ```bash
 git checkout master
 git fetch && git pull
   1. status must be clear !
+XXX minification (grunt ?)
 mversion build -m
 mversion patch -m
 mversion minor -m
