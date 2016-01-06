@@ -457,8 +457,7 @@ https://github.com/angular-ui/ui-router *"States are bound to named, nested and 
 * FAQ https://github.com/angular-ui/ui-router/wiki/Frequently-Asked-Questions
 * script loader https://github.com/angular-ui/ui-router/issues/479#issuecomment-26232775
 
-<pre>
-```javascript
+```html
 <body>
    <div ui-view></div>
    <!-- We'll also add some navigation: -->
@@ -473,7 +472,6 @@ $stateProvider.state('contacts', {
   template: '<h1>My Contacts</h1>'
 })
 ```
-</pre>
 
 ```javascript
 $state.go(state, params, options)
@@ -893,7 +891,6 @@ Voir aussi [[Webdriver]]
 
 Références
 * http://angular.github.io/protractor/#/api
-* https://github.com/angular/protractor/blob/master/docs/api.md
 * https://github.com/angular/protractor/blob/master/docs/referenceConf.js
 * +++
   * https://github.com/angular/protractor/blob/master/CHANGELOG.md
