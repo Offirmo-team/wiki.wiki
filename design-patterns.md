@@ -24,7 +24,8 @@ http://martinfowler.com/eaaCatalog/index.html
 http://martinfowler.com/bliki/CQRS.html
 
 ### microservices
-http://martinfowler.com/microservices/
+* ++ http://martinfowler.com/microservices/
+* +++ https://www.nginx.com/blog/introduction-to-microservices/
 
 
 ## à trier
