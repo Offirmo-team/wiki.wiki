@@ -19,20 +19,7 @@ http://highscalability.com/blog/2015/11/9/a-360-degree-view-of-the-entire-netfli
 * +++ https://medium.com/swlh/scaling-on-the-cheap-933e46944886
 
 ### micro-services
-* http://www.infoq.com/research/adopting-microservice-architecture
-* https://www.joyent.com/blog/how-to-dockerize-a-complete-application
-* Vois aussi [[docker]]
-
-API
-
-* http://www.boost.org/doc/libs/1_40_0/doc/html/boost_asio/overview/core/async.html
-* http://www.artima.com/articles/io_design_patterns2.html
-* http://12factor.net/
-* https://engineering.groupon.com/2013/misc/i-tier-dismantling-the-monoliths/
-
-SOA / business
-* http://www.tigerteam.dk/2014/soa-synchronous-communication-data-ownership-and-coupling/
-* http://www.tigerteam.dk/2014/micro-services-its-not-only-the-size-that-matters-its-also-how-you-use-them-part-1/
+Voir [[design patterns#microservices]], [[docker]]
 
 
 ## Déploiement (à chaud !)
