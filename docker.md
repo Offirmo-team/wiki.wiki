@@ -213,3 +213,4 @@ Bug docker sur droit des fichiers avec COPY.
 * http://blog.relateiq.com/a-docker-dev-environment-in-24-hours-part-2-of-2/
 * http://rancher.com/rancher-os/
 * http://phusion.github.io/baseimage-docker/
+* https://www.joyent.com/blog/how-to-dockerize-a-complete-application
