@@ -29,6 +29,18 @@ http://martinfowler.com/bliki/CQRS.html
 * http://highscalability.com/blog/2014/4/8/microservices-not-a-free-lunch.html
 * http://www.infoq.com/research/adopting-microservice-architecture
 
+API
+
+* http://www.boost.org/doc/libs/1_40_0/doc/html/boost_asio/overview/core/async.html
+* http://www.artima.com/articles/io_design_patterns2.html
+* http://12factor.net/
+* https://engineering.groupon.com/2013/misc/i-tier-dismantling-the-monoliths/
+
+SOA / business
+
+* http://www.tigerteam.dk/2014/soa-synchronous-communication-data-ownership-and-coupling/
+* http://www.tigerteam.dk/2014/micro-services-its-not-only-the-size-that-matters-its-also-how-you-use-them-part-1/
+
 
 ## à trier
 
