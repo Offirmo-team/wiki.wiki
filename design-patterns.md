@@ -26,6 +26,7 @@ http://martinfowler.com/bliki/CQRS.html
 ### microservices
 * ++ http://martinfowler.com/microservices/
 * +++ https://www.nginx.com/blog/introduction-to-microservices/
+* http://highscalability.com/blog/2014/4/8/microservices-not-a-free-lunch.html
 
 
 ## à trier
