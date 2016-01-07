@@ -15,7 +15,8 @@ http://www.martinfowler.com/articles/writingPatterns.html
 
 
 ## Patterns of Enterprise Application Architecture
-http://martinfowler.com/eaaCatalog/index.html
+* http://martinfowler.com/eaaCatalog/index.html
+* http://www.scriptcrafty.com/basic-infrastructure-patterns/
 
 
 ## systèmes distribués
