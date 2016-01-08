@@ -1,6 +1,10 @@
 Voir aussi [[concurrence]]
 
-## Software patterns
+## Introduction
+...
+
+
+## Code patterns
 Separation of concerns http://aspiringcraftsman.com/2008/01/03/art-of-separation-of-concerns/
 
 http://www.martinfowler.com/articles/writingPatterns.html
@@ -14,12 +18,9 @@ http://www.martinfowler.com/articles/writingPatterns.html
 * proacteur http://www.boost.org/doc/libs/1_40_0/doc/html/boost_asio/overview/core/async.html
 
 
-## Patterns of Enterprise Application Architecture
-* http://martinfowler.com/eaaCatalog/index.html
+## Architecture patterns
+* Patterns of Enterprise Application Architecture http://martinfowler.com/eaaCatalog/index.html
 * http://www.scriptcrafty.com/basic-infrastructure-patterns/
-
-
-## systèmes distribués
 
 ### Command Query Responsibility Segregation (CQRS)
 http://martinfowler.com/bliki/CQRS.html
@@ -43,6 +44,10 @@ SOA / business
 
 * http://www.tigerteam.dk/2014/soa-synchronous-communication-data-ownership-and-coupling/
 * http://www.tigerteam.dk/2014/micro-services-its-not-only-the-size-that-matters-its-also-how-you-use-them-part-1/
+
+
+## UX patterns
+* http://ui-patterns.com/patterns
 
 
 ## à trier
