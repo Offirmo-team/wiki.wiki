@@ -23,6 +23,7 @@ Doc officielle :
 
 ## Installation
 Utiliser directement la gemme de GitHub : https://github.com/github/pages-gem
+* http://jekyllrb.com/docs/github-pages/
 
 ```bash
 rvm use ruby-2.2.2
@@ -30,9 +31,9 @@ gem install bundler
 git clone xyz...
 git checkout gh-pages
 cat "source 'https://rubygems.org'" > Gemfile
-cat "gem 'github-pages'" >>Gemfile
+cat "gem 'github-pages'" >> Gemfile
 bundle install
-bundle exec jekyll serve --host 0.0.0.0
+bundle exec jekyll serve --host 0.0.0.0 --baseurl ''
 ```
 then http://localhost:4000 
 
