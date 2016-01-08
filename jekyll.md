@@ -17,8 +17,10 @@ Doc officielle :
 
 
 
-+++ Intro par GitHub pour hébergement dans "pages" :
+Intro (pas super claire) par GitHub pour hébergement dans "pages" :
 * "Using Jekyll with Pages" https://help.github.com/articles/using-jekyll-with-pages/
+Tuto complémentaire ++
+* https://www.smashingmagazine.com/2014/08/build-blog-jekyll-github-pages/
 
 
 ## Installation
@@ -26,14 +28,21 @@ Utiliser directement la gemme de GitHub : https://github.com/github/pages-gem
 * http://jekyllrb.com/docs/github-pages/
 
 ```bash
+sudo apt-get install libgmp3-dev
 rvm install ruby-2.3.0
 /bin/bash --login
 rvm use ruby-2.3.0
 gem install bundler --no-rdoc --no-ri
 git clone xyz...
+```
+1ère install :
+```bash
 git checkout gh-pages
 cat "source 'https://rubygems.org'" > Gemfile
 cat "gem 'github-pages'" >> Gemfile
+```
+Puis dans tous les cas :
+```bash
 bundle install
 bundle exec jekyll serve --host 0.0.0.0 --baseurl ''
 ```
