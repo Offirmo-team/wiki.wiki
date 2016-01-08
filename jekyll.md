@@ -26,8 +26,10 @@ Utiliser directement la gemme de GitHub : https://github.com/github/pages-gem
 * http://jekyllrb.com/docs/github-pages/
 
 ```bash
-rvm use ruby-2.2.2
-gem install bundler
+rvm install ruby-2.3.0
+/bin/bash --login
+rvm use ruby-2.3.0
+gem install bundler --no-rdoc --no-ri
 git clone xyz...
 git checkout gh-pages
 cat "source 'https://rubygems.org'" > Gemfile
