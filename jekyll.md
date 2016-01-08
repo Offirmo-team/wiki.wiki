@@ -3,6 +3,7 @@ Générateur de sites web statique.  Le plus souvent utilisé en combinaison ave
 
 Site officiel : https://jekyllrb.com/
 
+[TOC]
 
 ## Introduction
 
