@@ -1,4 +1,4 @@
-Voir aussi [[node.js]], [[npm]]
+Voir aussi [[node.js]], [[jspm]], [[npm]]
 
 ## Introduction
 
