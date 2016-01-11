@@ -505,6 +505,11 @@ voir [[flux#Reactive extensions]]
 * http://tech.pro/tutorial/1669/21-javascript-parts-i-struggle-to-remember-
 * http://mathiasbynens.be/notes/javascript-unicode
 
+### foreign interface
+
+C++
+* http://blog.scottfrees.com/getting-your-c-to-the-web-with-node-js?utm_source=nodeweekly&utm_medium=email
+
 ### accesseurs
 http://www.2ality.com/2015/08/object-literals-es5.html
 ```javascript
