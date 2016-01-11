@@ -280,6 +280,10 @@ http://www.linkedin.com/groups/I-am-planning-deploy-Nodejs-2906459.S.58660314320
 * OVH http://pem-musing.blogspot.fr/2014/05/devops-on-ovhs-cloud-with-saltstack.html
 * manuel * http://blog.carbonfive.com/2014/06/02/node-js-in-production/
 
+### déploiement
+* shipit
+* Deploying Node.js apps without npm using pac http://www.codinginthecrease.com/news_article/show/307636
+
 ### Exécution
 En cluster pour perfs et résilience : https://discussion.heroku.com/t/recommended-use-of-nodes-cluster-module/96/2
 
