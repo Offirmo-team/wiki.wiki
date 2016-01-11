@@ -3,7 +3,7 @@ Voir aussi [[javascript]],  [[bower]], [[npm]], [[require.js]]...
 http://jspm.io/
 
 ## Introduction
-Gestionnaire de paquets client. Basé sur SystemJS. Remplace bower+require.js. Possède sa registry avec bibliothèque de shim !
+Gestionnaire de paquets pour browser. Basé sur SystemJS. Remplace bower+require.js. Possède sa registry avec bibliothèque de shim !
 
 Advocacy
 * ...
