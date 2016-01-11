@@ -135,6 +135,8 @@ http://sql.sh/cours/delete
 ## Utilisation : connecteurs
 
 ### [[node.js]]
+* http://www.craigkerstiens.com/2015/11/30/massive-node-postgres-an-overview-and-intro/
+  * http://www.craigkerstiens.com/2015/12/08/massive-json/
 * http://rob.conery.io/2015/03/13/bringing-the-power-of-postgres-to-nodejs/
   * et astuces http://rob.conery.io/category/postgres/
 * https://github.com/brianc/node-postgres
