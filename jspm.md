@@ -3,7 +3,15 @@ Voir aussi [[javascript]],  [[bower]], [[npm]], [[require.js]]...
 http://jspm.io/
 
 ## Introduction
-Gestionnaire de paquets client. Basé sur SystemJS. Remplace bower+require.js
+Gestionnaire de paquets client. Basé sur SystemJS. Remplace bower+require.js. Possède sa registry avec bibliothèque de shim !
+
+Advocacy
+* ...
+Conter advocacy
+* http://www.nathanblack.org/post/jspm-and-systemjs-high-friction-package-managment
+
+
+* https://github.com/jspm/jspm-cli/wiki/Third-Party-Resources
 
 SystemJS
 * https://github.com/systemjs/systemjs
@@ -16,12 +24,31 @@ SystemJS
 npm install -g jspm
 npm install --save-dev jspm
 jspm init
-jspm install css
+jspm install css json text    https://github.com/systemjs/systemjs#plugins
+```
+``` bash
+jspm install
+jspm install -y
 ```
 
-### bower repo
+```js
+System.import(...)
+import './some/style.css!';
+import config from './config-service!json';
+```
 
-### npw repo
+### registry
+https://github.com/jspm/registry
+
+### bower repo
+pas standard https://github.com/2fd/jspm-bower-endpoint
+```bash
+npm install --save jspm-bower-endpoint
+jspm registry create bower jspm-bower-endpoint -y
+```
+
+### npm repo
+`jspm install npm:lodash-node`
 
 ### GitHub
 
