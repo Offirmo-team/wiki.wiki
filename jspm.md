@@ -7,7 +7,8 @@ Gestionnaire de paquets pour browser. Basé sur SystemJS. Remplace bower+require
 
 Advocacy
 * ...
-Conter advocacy
+
+Counter advocacy
 * http://www.nathanblack.org/post/jspm-and-systemjs-high-friction-package-managment
 
 
