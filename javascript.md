@@ -615,10 +615,11 @@ Utiliser require.js : http://requirejs.org/docs/api.html#webworker
 Unicode
 * https://github.com/bestiejs/punycode.js
 
-### ECMA 6
+### ES6 / ES2015 / ECMA 6
 
 #### features
 général
+* ++ https://ponyfoo.com/articles/es6
 * https://speakerdeck.com/rauschma/ecmascript-6-whats-next-for-javascript-august-2014
 * http://colintoh.com/blog/lightweight-es6-features
 précis
