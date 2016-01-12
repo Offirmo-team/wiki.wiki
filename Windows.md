@@ -1,4 +1,4 @@
-Voir aussi [[Chrome]], [[Firefox]]...
+Voir aussi [[PC]], [[Chrome]], [[Firefox]]...
 
 ## Introduction
 
@@ -98,47 +98,6 @@ Bonne liste http://www.creativebloq.com/productivity/free-alternative-adobes-cre
 * Guild Wars 2
 * ...
 
-## Clés USB
-
-### clé rouge
-* http://portableapps.com/apps/security
-
-#### Anti virus
-* clamwin http://portableapps.com/apps/security/clamwin_portable
-* http://portableapps.com/apps/security/hijackthis-portable
-* http://portableapps.com/apps/security/kaspersky-tdsskiller-portable
-* http://portableapps.com/apps/security/mcafee-stinger-portable
-
-#### Anti MalWare
-* http://portableapps.com/apps/security/spybot_portable
-
-#### Anti CrapWare
-* http://pcdecrapifier.com/
-* http://www.piriform.com/ccleaner
-* http://portableapps.com/apps/utilities/iobit_uninstaller_portable
-
-#### diagnostics
-* http://portableapps.com/apps/utilities/siw_portable
-* http://portableapps.com/apps/utilities/process-explorer-portable
-
-#### Utils
-
-#### Divers
-* http://portableapps.com/apps/utilities/iobit-unlocker-portable
-
-### clé grise
-* https://craftedflash.com/content/admin-key-usb-flash-drive-partedmagic-systemrescuecd-deft-grml-and-finnix
-
-#### parted magic
-* parted magic http://sourceforge.net/projects/partedmagic/
-  * http://partedmagic.com/doku.php?id=creating_the_liveusb
-  * clearing the admin pwd http://partedmagic.com/doku.php?id=clearing_the_administrator_password_in_windows
-
-#### others
-* system rescueCD http://sourceforge.net/projects/systemrescuecd/?source=recommended
-
-
-
 
 ## Windows 7
 
@@ -188,29 +147,6 @@ http://www.microsoft.com/fr-fr/software-download/windows10
 
 ### Vie privée
 http://www.zdnet.fr/actualites/windows-10-un-os-indiscret-seulement-par-defaut-nos-conseils-39823390.htm
-
-## matériel
-
-### choix
-* taux de retour (11/2015) http://www.hardware.fr/articles/944-1/taux-retour-composants-13.html
-* http://www.cpubenchmark.net/
-* http://www.videocardbenchmark.net/
-* http://www.notebookcheck.biz/
-
-### vendeurs
-* http://www.clevo.fr (http://www.clevo.com.tw/)
-
-### périphériques
-* https://www.kickstarter.com/projects/slidenjoy/slidenjoy-double-or-triple-your-screens/description http://www.slidenjoy.com/
-
-### N73
-* http://forum.hardware.fr/hfr/OrdinateursPortables/portable/ajouter-barette-memoire-sujet_63461_1.htm
-
-### W230SD
-* drivers http://s472165864.onlinehome.fr/support/drivers/W230SD/
-  * http://www.killernetworking.com/support/driver-downloads
-* intérieur http://www.nhl.pl/index.php?act=attach&type=post&id=11148
-* How to fix issues with Killer Lan/WLan https://forum-en.msi.com/index.php?topic=178064.0
 
 ## à trier
 
