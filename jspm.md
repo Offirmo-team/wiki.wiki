@@ -3,21 +3,20 @@ Voir aussi [[javascript]],  [[bower]], [[npm]], [[require.js]]...
 http://jspm.io/
 
 ## Introduction
-Gestionnaire de paquets pour browser. Basé sur SystemJS. Remplace bower+require.js. Possède sa registry avec bibliothèque de shim !
+Gestionnaire de paquets pour browser. Basé sur SystemJS. Remplace bower+require.js. Possède sa registry avec bibliothèque de shim, et intègre Babel ! **attention, babel ne fonctionne qu'avec chrome**
+
+Références
+* http://jspm.io/docs/getting-started.html
+* https://github.com/jspm/jspm-cli/wiki/Third-Party-Resources
+* SystemJS https://github.com/systemjs/systemjs
+  * overview https://github.com/systemjs/systemjs/blob/master/docs/overview.md
+  * config API https://github.com/systemjs/systemjs/blob/master/docs/config-api.md
 
 Advocacy
 * ...
 
 Counter advocacy
 * http://www.nathanblack.org/post/jspm-and-systemjs-high-friction-package-managment
-
-
-* https://github.com/jspm/jspm-cli/wiki/Third-Party-Resources
-
-SystemJS
-* https://github.com/systemjs/systemjs
-* overview https://github.com/systemjs/systemjs/blob/master/docs/overview.md
-* config API https://github.com/systemjs/systemjs/blob/master/docs/config-api.md
 
 
 ## Utilisation
