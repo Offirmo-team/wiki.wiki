@@ -91,6 +91,7 @@ grep console  <-- + activer "ansi colors" http://stackoverflow.com/a/14584030/58
 Ionic Framework ?
 Apache config .htaccess
 Awesome Console
+Bootstrap 3 https://github.com/JasonMortonNZ/bootstrap3-phpstorm-plugin
 CMD support
 CommonJS AutoComplete
 Css alphabetical Rearranger
@@ -99,7 +100,6 @@ ESLint
 ini4Idea .ini
 Inspection-JS
 Override File Language
-
 ```
 
 #### W10
