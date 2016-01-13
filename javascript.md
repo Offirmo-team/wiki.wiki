@@ -1,11 +1,17 @@
 Voir aussi [[appli web]], [[node.js]], [[express.js]], [[AngularJS]], [[primus]], [[grunt]], [[mocha]], [[serveur]], [[backbone]], [[jQuery]], [[babel]]...
 
 ## Introduction
-Excellent point de départ :
+* https://developer.mozilla.org/en-US/docs/Web/JavaScript/A_re-introduction_to_JavaScript
 * http://jstherightway.org/
 * https://github.com/bebraw/jswiki/wiki/Beginner%27s-Resources
-* http://www.siteduzero.com/informatique/tutoriels/dynamisez-vos-sites-web-avec-javascript
 * http://www.sitepoint.com/learn-javascript-online/
+* https://davidwalsh.name/essential-javascript-functions
+* https://github.com/MostlyAdequate/mostly-adequate-guide to fonctional programming
+* http://es6katas.org/
+
+Références
+* https://github.com/ericelliott/essential-javascript-links
+* https://github.com/coodict/javascript-in-one-pic
 
 Base
 * http://bonsaiden.github.com/JavaScript-Garden/
