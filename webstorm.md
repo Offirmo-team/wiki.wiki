@@ -21,7 +21,7 @@ fs.inotify.max_user_watches=524288
 
 ### install
 1. download
-1. unpack
+1. unpack `tar xfz WebStorm-*.tar.gz`
 1. fix vmoptions
 ```bash
 -Xms128m
@@ -35,6 +35,72 @@ fs.inotify.max_user_watches=524288
 
 ### Réglages
 File -> Settings
+
+
+#### W11
+Appearance & behavior
+* Appearance
+  * (linux) Override default fonts by : InputSansCompressed 11
+  * Show memory indicator
+  * Small labels in editor tabs
+  * Widescreen tool window layout
+* System settings
+  * [ ] confirm application exit
+  * [ ] save files on frame deactivation
+  * [ ] use safe write
+Editor
+* General
+  * [x] change font size on ctrl+wheel
+  * [x] ensure line feed at end of line
+  * [ ] enable d&d fonctionality in editor
+  * Appearance
+    * [x] Show whitespaces
+  * Code Folding
+    * [ ] collapse by default -> rien
+  * Editor tabs
+    * placement : left
+    * [x] mark modified tabs
+    * [ ] show tab tooltips
+    * tab limit : 100
+* Colors and Fonts
+  * Font
+    * [change] Source Code Pro 13
+  * General
+    * Text > Whitespaces : 230/230/230 E6E6E6
+  * Debugger
+    * Execution point background : 97BEFF
+* Code style
+  * unix separators
+  * margin 120 [x] wrap on typing
+  * default indent : tabs 3/3/0
+* File encodings
+  * tout UTF8
+* Plugins
+```
+.ignore
+MultiMarkdown ou gfm ?
+BashSupport
+Key promoter
+Require.js plugin
+Dust
+Dilbert Daily Strip
+Lines sorter
+Vagrant
+Show as...
+grep console  <-- + activer "ansi colors" http://stackoverflow.com/a/14584030/587407
+Ionic Framework ?
+Apache config .htaccess
+Awesome Console
+CMD support
+CommonJS AutoComplete
+Css alphabetical Rearranger
+Docker Integration
+ESLint
+ini4Idea .ini
+Inspection-JS
+Override File Language
+
+```
 
 #### W10
 Appearance & behavior
@@ -90,8 +156,8 @@ Editor
     *
 
 ### plugins
-```bash
-.gitignore support
+```
+.ignore
 markdown
 BashSupport
 Database Navigator
