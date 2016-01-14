@@ -75,6 +75,7 @@ Ajouter des infos et des hooks :
 https://github.com/rafalchmiel/friction/wiki
 
 * Readme.md [[markdown]] http://tom.preston-werner.com/2010/08/23/readme-driven-development.html
+  * stability badges https://github.com/badges/stability-badges
 * http://doctoc.herokuapp.com/
 ```bash
 touch CONTRIBUTING.md
