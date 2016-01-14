@@ -10,6 +10,7 @@ Références
 * https://github.com/jspm/jspm-cli/wiki/Third-Party-Resources
 * SystemJS https://github.com/systemjs/systemjs
   * overview https://github.com/systemjs/systemjs/blob/master/docs/overview.md
+  * API https://github.com/systemjs/systemjs/blob/master/docs/system-api.md
   * config API https://github.com/systemjs/systemjs/blob/master/docs/config-api.md
 
 Advocacy
