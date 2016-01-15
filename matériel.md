@@ -1,33 +1,36 @@
 Voir aussi [[Windows]], [[Ubuntu]]...
 
-## matériel
+## PC
 
-### choix
-* taux de retour (11/2015) http://www.hardware.fr/articles/944-1/taux-retour-composants-13.html
-* http://www.cpubenchmark.net/
-* http://www.videocardbenchmark.net/
-* http://www.notebookcheck.biz/
-
-### vendeurs
+### machines
 * http://www.clevo.fr (http://www.clevo.com.tw/)
 * MSI http://www.afjv.com/news/5796_les-nouveautes-msi-presentees-au-ces-2016.htm
 * Aorus http://www.afjv.com/news/5808_aorus-annonce-sa-nouvelle-gamme-skylake.htm
 * Lenovo http://arstechnica.com/gadgets/2016/01/big-ram-laptops-are-abundant-as-lenovo-does-its-skylake-refresh/
 
-
-### périphériques
-* https://www.kickstarter.com/projects/slidenjoy/slidenjoy-double-or-triple-your-screens/description http://www.slidenjoy.com/
-
-### N73
+#### N73
 * http://forum.hardware.fr/hfr/OrdinateursPortables/portable/ajouter-barette-memoire-sujet_63461_1.htm
 
-### W230SD
+#### W230SD
 * drivers http://s472165864.onlinehome.fr/support/drivers/W230SD/
   * http://www.killernetworking.com/support/driver-downloads
 * intérieur http://www.nhl.pl/index.php?act=attach&type=post&id=11148
 * How to fix issues with Killer Lan/WLan https://forum-en.msi.com/index.php?topic=178064.0
 
 
+### périphériques
+* taux de retour (11/2015) http://www.hardware.fr/articles/944-1/taux-retour-composants-13.html
+* http://www.cpubenchmark.net/
+* http://www.videocardbenchmark.net/
+* http://www.notebookcheck.biz/
+
+
+### accessoires
+* https://www.kickstarter.com/projects/slidenjoy/slidenjoy-double-or-triple-your-screens/description http://www.slidenjoy.com/
+
+
+## divers
+* http://www.homido.com/fr
 
 ## Clés USB
 
