@@ -12,6 +12,10 @@ http://www.psychocats.net/ubuntu/security
 
 ## Installation
 
+### limites
+* http://askubuntu.com/questions/462112/nofile-ulimit-n-on-ubuntu-14-04-lts
+* http://askubuntu.com/questions/396429/changing-ulimit-on-ubuntu-12-04-never-works?rq=1
+
 ### desktop
 * Télécharger ici http://www.ubuntu.com/download/desktop
 * flasher une clé USB d'installation :
