@@ -212,6 +212,10 @@ git stash drop <...>
 
 ## Avancé
 
+### rebasage interactif
+* https://robots.thoughtbot.com/autosquashing-git-commits
+* https://robots.thoughtbot.com/git-interactive-rebase-squash-amend-rewriting-history
+
 ### Couleur
 On peut activer de la couleur dans le résultat des commandes git : http://scie.nti.st/2007/5/2/colors-in-git
 
