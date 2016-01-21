@@ -39,12 +39,12 @@ https://en.wikipedia.org/wiki/DREAD:_Risk_assessment_model
 
 ### STRIDE
 https://en.wikipedia.org/wiki/STRIDE_(security)
-* Spoofing of user identity
-* Tampering
-* Repudiation
-* Information disclosure (privacy breach or data leak)
-* Denial of service (D.o.S)
-* Elevation of privilege
+* **S**poofing of user identity
+* **T**ampering
+* **R**epudiation
+* **I**nformation disclosure (privacy breach or data leak)
+* **D**enial of service (D.o.S)
+* **E**levation of privilege
 
 
 ## Bonnes pratiques
@@ -89,9 +89,16 @@ Outils
 
 ## Outils
 
+### technos
+* "an open standard for authorization " [[OAuth]]
+* 
+
 ### matériel
 * https://www.crowdsupply.com/xipiter/usbcondom
 * https://www.crowdsupply.com/inverse-path/usb-armory
 
 ### logiciel
 * ...
+
+### saas
+* https://stormpath.com/
