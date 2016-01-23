@@ -48,7 +48,8 @@ export PATH=$PATH:$JAVA_HOME/bin
 ```
 
 ### Windows
-...
+http://www.oracle.com/technetwork/java/javase/downloads/index.html
+
 #### environnement
 Quelques variables d'environnement, qui ne sont évidemment jamais bien mises :
 ```bash
