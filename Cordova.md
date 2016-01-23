@@ -5,6 +5,11 @@ Voir aussi [[Phonegap]], [[développement mobile]], [[Android]], [[iOs]]...
 ## Introduction
 ...
 
+## Installation
+* [[Node.js]]
+* Pour appli Windows : Visual Studio https://www.visualstudio.com/downloads/download-visual-studio-vs
+* Pour appli Android : [[Android#Installation]]
+
 
 ## Utilisation
 ```bash
