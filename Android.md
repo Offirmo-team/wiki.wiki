@@ -1,8 +1,9 @@
 Voir aussi [[développement mobile]], [[Cordova]], [[iOs]]...
 
 ## Installation
-* prérequis : [[Java]] SDK : http://www.oracle.com/technetwork/java/javase/downloads/index.html
+* prérequis : JDK [[Java#Installation]]
 * http://developer.android.com/sdk/installing/index.html?pkg=studio
+
 
 ## Liens utiles
 ...
