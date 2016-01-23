@@ -1,6 +1,6 @@
 Voir aussi [[développement mobile]], [[javascript]], [[serveur]], [[API web]], [[css]], [[html]], [[yeoman]], [[webstorm]], [[bower]], [[bootstrap]], [[node.js]], [[AngularJS]], [[require.js]], [[express]], [[mocha]], [[chai]], [[backbone]], [[jquery]], [[module web]]...
 
-http://www.motherfuckingwebsite.com/
+http://www.motherfuckingwebsite.com/ & http://bettermotherfuckingwebsite.com/
 
 ## Introduction
 single page webapp.
