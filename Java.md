@@ -9,7 +9,9 @@ Advocacy
 
 ## Installation
 
-### fichiers
+### Ubuntu
+
+#### fichiers
 * https://www.digitalocean.com/community/tutorials/how-to-install-java-on-ubuntu-with-apt-get
 * http://askubuntu.com/questions/48468/how-do-i-install-java
 
@@ -38,12 +40,22 @@ sudo apt-get remove default-jre default-jre-headless openjdk-6-jre openjdk-6-jre
 
 Install non interactive (voir aussi [[apt]]): https://gist.github.com/r3b/e6f5bd553f97f38ffd8e
 
-### environnement
+#### environnement
 Quelques variables d'environnement, qui ne sont évidemment jamais bien mises :
 ```bash
 export JAVA_HOME=/usr/lib/jvm/java-8-oracle/jre
 export PATH=$PATH:$JAVA_HOME/bin
 ```
+
+### Windows
+...
+#### environnement
+Quelques variables d'environnement, qui ne sont évidemment jamais bien mises :
+```bash
+export JAVA_HOME=/usr/lib/jvm/java-8-oracle/jre
+export PATH=$PATH:$JAVA_HOME/bin
+```
+
 
 ## Invocation
 
@@ -64,3 +76,4 @@ Contraindre/autoriser la conso mémoire
 * http://java.sun.com/performance/reference/whitepapers/tuning.html
 
 ## à trier
+...
