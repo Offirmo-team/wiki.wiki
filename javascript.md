@@ -77,7 +77,7 @@ Libs
 ## Exécution
 
 ### [[node.js]]
-...
+Voir [[node.js]]
 
 ### page web
 * http://learn.jquery.com/javascript-101/running-code/
@@ -151,6 +151,9 @@ http://thenodeway.io/introduction/
 * http://www.codethinked.com/preparing-yourself-for-modern-javascript-development
 * keywords http://mathiasbynens.be/notes/reserved-keywords
 * conseils http://net.tutsplus.com/tutorials/javascript-ajax/the-essentials-of-writing-high-quality-javascript/
+* ES6
+  * http://es6-features.org/
+  * https://ponyfoo.com/articles/es6
 
 ### Subtilités
 
