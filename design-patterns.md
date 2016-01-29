@@ -27,6 +27,7 @@ http://martinfowler.com/bliki/CQRS.html
 
 ### microservices
 * ++ http://martinfowler.com/microservices/
+* ++ https://en.wikipedia.org/wiki/Fallacies_of_distributed_computing
 * +++ https://www.nginx.com/blog/introduction-to-microservices/
 * TOREAD (liens) http://open.blogs.nytimes.com/2015/12/17/introducing-gizmo/
 * TOREAD http://capgemini.github.io/architecture/is-rest-best-microservices/
