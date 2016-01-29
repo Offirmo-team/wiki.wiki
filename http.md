@@ -14,7 +14,8 @@ Outils
 * security headers http://cyh.herokuapp.com/cyh
 
 Obtenir un certificat :
-* https://letsencrypt.org/
+* gratuit https://letsencrypt.org/
+* gratuit https://aws.amazon.com/certificate-manager/
 * https://sslmate.com/  (cf. https://konklone.com/post/switch-to-https-now-for-free)
 
 
