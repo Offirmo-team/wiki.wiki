@@ -1,6 +1,6 @@
 Voir aussi [[appli web]], [[node.js]], [[serveur]]...
 
-Voir -> [[REST]]
+Voir -> [[REST]], [[GraphQL]]
 
 
 ## Introduction
@@ -8,8 +8,9 @@ Voir -> [[REST]]
 
 
 ## Sécurité
-...
-
+* tokens
+* DoS : rate limit ?
+* ...
 
 
 ## Interface
