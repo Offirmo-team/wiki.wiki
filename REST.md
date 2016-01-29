@@ -1,4 +1,4 @@
-Voir aussi [[API web]], [[http]], [[appli web]]
+Voir aussi [[GraphQL]], [[API web]], [[http]], [[appli web]]
 
 
 ## Introduction
