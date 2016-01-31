@@ -31,6 +31,15 @@ http://json-schema.org/
 * http://swagger.io/specification/#schemaObject
 * https://tools.ietf.org/html/draft-zyp-json-schema-03
 
+JSON Schema defines seven primitive types for JSON values:
+* array
+* boolean
+* integer
+* number Any JSON number. Number includes integer. 
+* null
+* object
+* string
+
 Example :
 ```json
 {
