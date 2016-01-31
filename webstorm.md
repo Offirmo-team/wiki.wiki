@@ -4,6 +4,8 @@ IDE pour [[appli web]], [[javascript]]
 * Blog http://blog.jetbrains.com/webstorm/
 
 ## Introduction
+https://www.jetbrains.com/webstorm/documentation/WebStorm_ReferenceCard.pdf
+
 
 ## Installation
 
