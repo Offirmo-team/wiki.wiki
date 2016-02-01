@@ -98,6 +98,9 @@ outil d'aide https://www.npmjs.org/package/npm-workspace
 ### accélération
 Cache local des node_modules avec symlink https://github.com/vvo/npm-pkgr
 
+### distribution tags
+https://medium.com/greenkeeper-blog/one-simple-trick-for-javascript-package-maintainers-to-avoid-breaking-their-user-s-software-and-to-6edf06dc5617
+
 ### changer le repository
 * par défaut :
 ```bash
