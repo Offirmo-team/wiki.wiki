@@ -31,6 +31,8 @@ http://rackt.org/redux/docs/introduction/index.html
 ### Baobab
 * https://github.com/Yomguithereal/baobab
 * http://christianalfoni.github.io/javascript/2015/02/06/plant-a-baobab-tree-in-your-flux-application.html
+* http://www.christianalfoni.com/articles/2015_04_26_Handling-complex-state-with-Baobab
+* http://www.christianalfoni.com/articles/2015_03_01_True-isomorphic-apps-with-React-and-Baobab
 
 
 ## à trier
