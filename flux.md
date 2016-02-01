@@ -5,7 +5,9 @@ Pattern de conception clarifié par facebook.
 ## introduction
 * https://facebook.github.io/flux/docs/overview.html#content
 
-* décantage http://christianalfoni.github.io/javascript/2015/02/06/plant-a-baobab-tree-in-your-flux-application.html
+décantage
+* http://christianalfoni.github.io/javascript/2015/02/06/plant-a-baobab-tree-in-your-flux-application.html
+* https://github.com/voronianski/flux-comparison
 
 
 ## flaveurs
