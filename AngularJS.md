@@ -765,6 +765,7 @@ beforeEach(inject(function($injector) {
 Utiliser https://github.com/chaijs/chai-jquery
 
 ##### Test de l'état
+https://docs.angularjs.org/api/ng/function/angular.element
 
 ```javascript
 beforeEach(function() {
@@ -774,7 +775,7 @@ beforeEach(function() {
 ```
 
 ```javascript
-expect($('#content')).to.contain('text');
+expect(element.find('#content')).to.contain('blah blah');
 ```
 
 Formulaires :
@@ -789,7 +790,9 @@ expect(submitButton).to.be.disabled;
 ```
 * select
 ```javascript
+selectInput = element.find('select');
 expect( selectInput.find('option:selected')).to.have.text('foo');
+expect( $(selectInput.find('option')[2]) ).to.have.text('bar');
 ```
 * checkbox
 ```javascript
@@ -825,7 +828,10 @@ Formulaires :
 ```
 * select
 ```javascript
-???
+select.val(
+   $(select.find('option')[1]).val()
+).change();
+scope.$digest();
 ```
 * checkbox
 ```javascript
