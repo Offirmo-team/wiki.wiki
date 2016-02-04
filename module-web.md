@@ -40,14 +40,14 @@ Ajouter des modules de base
 ```bash
 npm install --save lodash amdefine
 npm install --save jsen
-npm install --save-dev pre-commit eslint nsp mocha chai
+npm install --save-dev pre-commit eslint nsp mocha chai sinon-chai
 npm install --save-dev bower jspm
 npm install --save-dev karma karma-requirejs karma-mocha karma-phantomjs-launcher karma-chrome-launcher karma-firefox-launcher
 
 npm install --save superagent superagent-no-cache superagent-mock superagent-cache
 
 bower install --save lodash
-bower install --save-dev mocha chai
+bower install --save-dev mocha chai sinon-chai
 bower install --save requirejs require-css requirejs-text require-dust requirejs-plugins domReady
 bower install --save bootstrap underscore.string 
 bower install --save superagent superagent-mock superagent-no-cache
