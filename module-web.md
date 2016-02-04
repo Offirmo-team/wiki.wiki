@@ -6,7 +6,7 @@ Voir aussi [[npm]], [[bower]], [[git]]...
 http://h3manth.com/new/blog/2015/authoring-node-modules/
 
 ### node + browser
-xxx
+avec require.js ?
 
 ### exports
 http://darrenderidder.github.io/talks/ModulePatterns/#/
@@ -38,15 +38,17 @@ Rappels sur package.json et bower.json
 
 Ajouter des modules de base
 ```bash
-npm install --save lodash
-npm install --save superagent superagent-no-cache superagent-mock superagent-cache
-npm install --save-dev pre-commit bower eslint nsp
-npm install --save-dev mocha chai
+npm install --save lodash amdefine
+npm install --save jsen
+npm install --save-dev pre-commit eslint nsp mocha chai
+npm install --save-dev bower jspm
 npm install --save-dev karma karma-requirejs karma-mocha karma-phantomjs-launcher karma-chrome-launcher karma-firefox-launcher
 
-bower install --save requirejs lodash
+npm install --save superagent superagent-no-cache superagent-mock superagent-cache
+
+bower install --save lodash
 bower install --save-dev mocha chai
-bower install --save require-css requirejs-text require-dust domReady
+bower install --save requirejs require-css requirejs-text require-dust requirejs-plugins domReady
 bower install --save bootstrap underscore.string 
 bower install --save superagent superagent-mock superagent-no-cache
 ```
@@ -60,7 +62,6 @@ Ajouter des infos et des hooks :
 ```bash
 "scripts": {
   "bower": "bower update --config.interactive=false",
-  "postinstall": "npm run bower",
   "lint": "eslint .",
   "nsp": "nsp audit-package",
   "test": "mocha blah blah"
