@@ -40,7 +40,7 @@ Ajouter des modules de base
 ```bash
 npm install --save lodash amdefine
 npm install --save jsen
-npm install --save-dev pre-commit eslint nsp mocha chai sinon-chai
+npm install --save-dev pre-commit eslint nsp mocha chai sinon sinon-chai
 npm install --save-dev bower jspm
 npm install --save-dev karma karma-requirejs karma-mocha karma-phantomjs-launcher karma-chrome-launcher karma-firefox-launcher
 
