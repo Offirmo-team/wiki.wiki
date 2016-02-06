@@ -1,0 +1,3 @@
+Un projet d'[[open data]]. Voir aussi [[Wikipedia]], [[Mediawiki]]...
+
+* http://fr.slideshare.net/_Emw/an-ambitious-wikidata-tutorial
