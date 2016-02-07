@@ -1,10 +1,57 @@
 Un projet d' [[open data]]. Voir aussi [[Wikipédia]], [[Mediawiki]]...
 
-* https://www.wikidata.org/
+https://www.wikidata.org/
+
+## Introduction
+"Wikidata is a free linked database that can be read and edited by humans and machines."
 
 * +++ http://fr.slideshare.net/_Emw/an-ambitious-wikidata-tutorial
+* ++ http://fr.slideshare.net/_Emw/wikidata-for-libraries-and-archives
+
+Voir aussi :
+* https://en.wikipedia.org/wiki/Resource_Description_Framework
+
+
+## Concepts
+* https://www.wikidata.org/wiki/Wikidata:Glossary
+* référence https://www.mediawiki.org/wiki/Wikibase/DataModel
+
+![wikidata_statement svg](https://cloud.githubusercontent.com/assets/603503/12874159/7a25b2fc-cdce-11e5-8c5e-8baecd109ea0.png)
+
+### item
+...
+
+### property, value
+...
+
+### claim
+A claim is a triplet :
+* Item --> property --> value
+* Item  : property   =  value
+* ex. Douglas Adams : occupation = author
+
+### Statement
+= claim + Reference + Rank
+
+### Qualifiers
+Qualifiers are properties used on claims rather than items
+
+Ex. "en 1860", à propos du claim "Yonkers : population = 12,733”
+
+### ranks
+Ranks – Preferred, normal, deprecated – Useful to mark outdated claims
+
+### references
+References – Source of claim; provenance – “... stated in (P248) 1860 United States Census”
+
+### SPARQL
+
+
+## libs
+* https://github.com/maxlath/wikidata-sdk
 
 
 ## Outils
 * +++ Reasonator http://tools.wmflabs.org/reasonator/
 * Wikidata query http://wdq.wmflabs.org/
+* https://www.wikidata.org/wiki/User:Wikyvema
