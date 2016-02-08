@@ -200,3 +200,9 @@ grep console  <-- + activer "ansi colors" http://stackoverflow.com/a/14584030/58
 
 ### navigation
 http://hadihariri.com/2014/06/24/no-tabs-in-intellij-idea/
+
+
+## Problèmes rencontrés
+
+### pas de refresh des tests unitaires karma
+https://youtrack.jetbrains.com/issue/WEB-12496#comment=27-843303
