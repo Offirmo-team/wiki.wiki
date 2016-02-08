@@ -7,6 +7,8 @@ https://www.wikidata.org/
 
 * +++ http://fr.slideshare.net/_Emw/an-ambitious-wikidata-tutorial
 * ++ http://fr.slideshare.net/_Emw/wikidata-for-libraries-and-archives
+* https://www.wikidata.org/wiki/Help:Contents
+* https://www.wikidata.org/wiki/Help:FAQ
 
 Voir aussi :
 * https://en.wikipedia.org/wiki/Resource_Description_Framework
@@ -52,6 +54,10 @@ References – Source of claim; provenance – “... stated in (P248) 1860 Unit
 
 
 ## Outils
+Officiel
+* https://query.wikidata.org/
+* https://www.wikidata.org/wiki/User:Wikyvema
+Non-officiel
 * +++ Reasonator http://tools.wmflabs.org/reasonator/
 * Wikidata query http://wdq.wmflabs.org/
-* https://www.wikidata.org/wiki/User:Wikyvema
+
