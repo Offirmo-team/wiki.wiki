@@ -180,13 +180,9 @@ sudo dhclient
 ```
 
 #### host
-* linux :
- /etc/hosts
-* windows : (http://www.windowsreference.com/windows-7/edit-hosts-file-in-windows-7-windows-vista/)
- %systemroot%\system32\drivers\etc\
- C:\windows\system32\drivers\etc\
+* linux : `/etc/hosts`
+* windows : `%systemroot%\system32\drivers\etc\` `C:\windows\system32\drivers\etc\` http://www.commentcamarche.net/faq/5993-modifier-son-fichier-hosts 
 * ...
-
 
 ### Surveillance des ressources
 http://www.linux.com/news/enterprise/systems-management/785426-a-template-for-monitoring-linux-performance-tools-like-from-netflix-
