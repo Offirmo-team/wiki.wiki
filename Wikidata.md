@@ -7,11 +7,16 @@ https://www.wikidata.org/
 
 * +++ http://fr.slideshare.net/_Emw/an-ambitious-wikidata-tutorial
 * ++ http://fr.slideshare.net/_Emw/wikidata-for-libraries-and-archives
+* ++ http://fr.slideshare.net/_Emw/wikidata-for-libraries-and-archives slides 38, 45
 * https://www.wikidata.org/wiki/Help:Contents
 * https://www.wikidata.org/wiki/Help:FAQ
 
 Voir aussi :
 * https://en.wikipedia.org/wiki/Resource_Description_Framework
+* Concurrence de Google https://en.wikipedia.org/wiki/Knowledge_Graph
+  * Freebase https://plus.google.com/109936836907132434202/posts/bu3z2wVqcQc
+* OWL 2 Web Ontology Language https://www.w3.org/TR/owl-primer/
+
 
 
 ## Concepts
@@ -20,10 +25,13 @@ Voir aussi :
 
 ![wikidata_statement svg](https://cloud.githubusercontent.com/assets/603503/12874159/7a25b2fc-cdce-11e5-8c5e-8baecd109ea0.png)
 
-### item
+### item (Q)
 ...
 
-### property, value
+### property (P), value
+* https://www.wikidata.org/wiki/Wikidata:List_of_properties
+* https://www.wikidata.org/wiki/Special:ListProperties
+
 ...
 
 ### claim
@@ -54,10 +62,16 @@ References – Source of claim; provenance – “... stated in (P248) 1860 Unit
 
 
 ## Outils
+
 Officiel
 * https://query.wikidata.org/
 * https://www.wikidata.org/wiki/User:Wikyvema
+* Dumps : http://dumps.wikimedia.org/wikidatawiki/
+
 Non-officiel
+* +++ Wikidata Query editor http://wdq.wmflabs.org/wdq/
+* +++ Wikidata Query API http://wdq.wmflabs.org/api_documentation.html
 * +++ Reasonator http://tools.wmflabs.org/reasonator/
+* Autolist 2 http://tools.wmflabs.org/autolist/index.php
 * Wikidata query http://wdq.wmflabs.org/
 
