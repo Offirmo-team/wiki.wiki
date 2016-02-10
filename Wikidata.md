@@ -55,6 +55,26 @@ Ranks – Preferred, normal, deprecated – Useful to mark outdated claims
 References – Source of claim; provenance – “... stated in (P248) 1860 United States Census”
 
 ### SPARQL
+???
+
+
+## API
+https://www.wikidata.org/wiki/Wikidata:Data_access
+
+### Mediawiki
+https://www.wikidata.org/w/api.php
+
+### WDQ
+* https://wdq.wmflabs.org/
+* https://wdq.wmflabs.org/api_documentation.html
+
+### WDQS / SPARQL
+* outil https://query.wikidata.org/
+* https://www.mediawiki.org/wiki/Wikidata_query_service/User_Manual#SPARQL_endpoint
+* https://www.blazegraph.com/whitepapers/TUE_0830_Haase_Peter_Norton_Barry_Vrandecic_Denny_COLOR_8067.pdf
+
+### Dump
+* https://www.wikidata.org/wiki/Wikidata:Database_download
 
 
 ## libs
