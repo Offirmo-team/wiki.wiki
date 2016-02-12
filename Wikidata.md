@@ -54,8 +54,8 @@ Ranks – Preferred, normal, deprecated – Useful to mark outdated claims
 ### references
 References – Source of claim; provenance – “... stated in (P248) 1860 United States Census”
 
-### SPARQL
-???
+### [[SPARQL]]
+Voir page [[SPARQL]]
 
 
 ## API
