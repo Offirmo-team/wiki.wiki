@@ -240,6 +240,7 @@ python -m SimpleHTTPServer 8080
 ### design
 http://learndesignprinciples.com/index.html
 
+* ++ the laws of emotion in design http://blog.fluidui.com/the-laws-of-emotion-in-design/
 * https://econsultancy.com/blog/64096-18-pivotal-web-design-trends-for-2014
 * http://blog.teamtreehouse.com/web-design-trends-found-in-startup-homepages
 * First Time User Experiences http://firsttimeux.tumblr.com/about
