@@ -1,6 +1,7 @@
 Technos serveur. Voir aussi [[log]], [[API web]], [[REST]], [[http]], [[node.js]], [[express]], [[docker]], [[virtualisation]], [[base de données]]...
 
 ## Introduction
+...
 
 
 ## Sécurité
@@ -45,8 +46,10 @@ Voir page dédiée [[log]]
 * CORS https://github.com/jpillora/xdomain
 
 
-## BD
-Voir [[Base de donnée]]
+## Persistance
+* BD : Voir [[Base de donnée]]
+* FS :
+  * https://github.com/grantcarthew/node-scalable-blob-store
 
 
 ## Provisioning / Packaging / Virtualisation
