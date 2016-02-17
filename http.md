@@ -5,6 +5,9 @@ Voir aussi [[serveur]], [[navigateur]]...
 
 ## Sécurité
 
+### Attaques
+http://blog.safebreach.com/2016/02/09/http-response-splitting-in-node-js-root-cause-analysis/
+
 ### SSL/TLS
 * bonne intro https://confs.imirhil.fr/20141116_ubuntu_chiffrofete/tls.html
 * cas réel https://developer.washingtonpost.com/pb/blog/post/2015/12/10/moving-the-washington-post-to-https/
