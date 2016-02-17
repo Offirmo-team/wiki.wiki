@@ -11,8 +11,12 @@ http://webpack.github.io/docs/what-is-webpack.html
 * https://webpack.github.io/docs/
 * tutorial http://webpack.github.io/docs/tutorials/getting-started/
 
+
 ```bash
 npm install webpack --save-dev
-npm install css-loader style-loader --save-dev
+npm install css-loader style-loader json-loader --save-dev
 npm install webpack-dev-server -g
+npm install --save-dev webpack-load-plugins
 ```
+
+* http://webpack.github.io/docs/configuration.html
