@@ -34,7 +34,8 @@ Intéressants :
 * http://cpp.developpez.com/redaction/data/pages/rubrique/cpp/gotw/index/
 * wikipédia : http://en.wikipedia.org/wiki/C%2B%2B
 
-## C++ 2011
+## C++ 20xy
+http://snip.ly/lh0rj#http://meetingcpp.com/index.php/br/items/cpp-in-2016.html
 {{À migrer}}
 
 Voir aussi [[C++]], [[gcc]], [[clang]].
