@@ -268,8 +268,9 @@ conf.file(__dirname + '/config.json');
 
 ## production
 
-### architecture
-http://goldfirestudios.com/blog/136/Horizontally-Scaling-Node.js-and-WebSockets-with-Redis
+### architecture (workers, IPC)
+* http://goldfirestudios.com/blog/136/Horizontally-Scaling-Node.js-and-WebSockets-with-Redis
+* http://stackoverflow.com/questions/6463945/whats-the-most-efficient-node-js-inter-process-communication-library-method
 
 ### hébergement
 http://www.linkedin.com/groups/I-am-planning-deploy-Nodejs-2906459.S.5866031432060649474
