@@ -9,6 +9,7 @@ Introductions
 
 Tutoriels
 * http://blog.risingstack.com/the-react-way-getting-started-tutorial/
+* https://camjackson.net/post/9-things-every-reactjs-beginner-should-know
 
 ## stack
 react n'est qu'un composant, il faut bâtir sa stack
