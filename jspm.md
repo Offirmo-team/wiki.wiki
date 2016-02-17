@@ -38,6 +38,7 @@ System.import(...)
 import './some/style.css!';
 import config from './config-service!json';
 ```
+How to shim https://github.com/jspm/jspm-cli/issues/689
 
 ### registry
 https://github.com/jspm/registry
