@@ -1,6 +1,6 @@
-https://fr.wikipedia.org/wiki/Wikip%C3%A9dia:Accueil_principal
+Voir aussi [[Wikidata]], [[mediawiki]]
 
-Voir aussi [[mediawiki]]
+https://fr.wikipedia.org/wiki/Wikip%C3%A9dia:Accueil_principal
 
 
 ## Introduction
