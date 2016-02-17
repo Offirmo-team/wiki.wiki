@@ -184,6 +184,10 @@ http://stackoverflow.com/questions/17236796/how-to-remove-old-docker-containers
 * https://www.joyent.com/blog/container-native-discovery
 * https://github.com/ahmetalpbalkan/wagl/
 
+### micro-containers
+* http://www.iron.io/microcontainers-tiny-portable-containers/
+* https://blog.risingstack.com/minimal-docker-containers-for-node-js/
+
 ### divers
 Comment ne plus être root : il suffit, dans le dockerfile :
 ```bash
