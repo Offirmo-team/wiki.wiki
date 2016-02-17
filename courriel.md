@@ -1,6 +1,7 @@
 Voir aussi [[serveur]].
 
 ## Introduction
+...
 
 
 ## Envoi de courriels
@@ -44,7 +45,12 @@ IMAP servers
 * http://www.dovecot.org/
 
 
-## SPAM
+## Contenu
+
+### Formulation
+http://blog.boomerangapp.com/2016/02/7-tips-for-getting-more-responses-to-your-emails-with-data/
+
+### SPAM
 http://www.dmarc.org/
 
 éviter le classement en spam
