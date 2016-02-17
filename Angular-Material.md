@@ -5,5 +5,5 @@ Voir aussi [[AngularJS]], [[jspm]], [[Bootstrap]]...
 
 ## Installation
 ```
-jspm install angular-material
+jspm install angular angular-animate angular-aria angular-material
 ```
