@@ -1,0 +1,18 @@
+Voir aussi [[javascript]], [[bower]], [[jspm]], [[npm]], [[require.js]]...
+
+https://webpack.github.io/
+
+## Introduction
+http://webpack.github.io/docs/what-is-webpack.html
+...
+
+
+## Utilisation
+* https://webpack.github.io/docs/
+* tutorial http://webpack.github.io/docs/tutorials/getting-started/
+
+```bash
+npm install webpack --save-dev
+npm install css-loader style-loader --save-dev
+npm install webpack-dev-server -g
+```
