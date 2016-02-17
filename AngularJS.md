@@ -345,6 +345,7 @@ var user = User.get({userId:123}, function() {
 
 
 ### $watch
+https://www.accelebrate.com/blog/effective-strategies-avoiding-watches-angularjs/
 
 ```javascript
 var watchExpression = 'article.resources.medias | articleMediaUsed:article.resources:true';
