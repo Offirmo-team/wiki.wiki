@@ -62,7 +62,8 @@ Voir page [[SPARQL]]
 https://www.wikidata.org/wiki/Wikidata:Data_access
 
 ### Mediawiki
-https://www.wikidata.org/w/api.php
+* https://www.wikidata.org/w/api.php
+* REST https://rest.wikimedia.org/
 
 ### WDQ
 * https://wdq.wmflabs.org/
