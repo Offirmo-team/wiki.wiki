@@ -6,6 +6,55 @@ Voir aussi [[PC]], [[Chrome]], [[Firefox]]...
 * Déplacer les dossiers utilisateur
 * désactiver la défragmentation auto sur les SSD http://www.pcastuces.com/pratique/astuces/3661.htm
 
+
+## drivers
+* [[BÉPO]]
+
+
+## Apps
+
+### Indispensables
+* backup https://technet.microsoft.com/en-us/magazine/2009.04.utilityspotlight.aspx
+* [[firefox]], [[chrome]]
+* PicPick
+  * "save to..." -> Image file
+  * "File name" : Screen_%y%m%d-%hh%n_%s%c
+  * Enregistrement auto
+* Irfan View
+  * Extensions -> image only (-pdf)
+```cmd
+JPG|JPEG|JPE|GIF|BMP|DIB|TIF|TIFF|PNG|PCX|TGA|PCD|SUN|RAS|ICO|AVI|IFF|PPM|PGM|PBM|LBM|WMF|EMF|WAV|PSD|MPG|MPE|MPEG|MID|RMI|MOV|CUR|ANI|DCX|EPS|CLP|CAM|G3|AIF|AU|SND|PSP|PSPIMAGE|ICL|SFW|KDC|RA|MP3|DCM|ACR|FPX|XBM|XPM|DJVU|SWF|FLV|IMG|IW44|WBMP|SGI|RGB|RLE|MED|RLE|SFF|JP2|JPC|J2K|JPF|CRW|B3D|WMA|WMV|TTF|SID|MNG|JNG|RAW|ECW|ASF|TXT|WAD|ICS|IDS|CDR|CMX|NEF|NRW|ERF|ORF|RAF|MRW|DCR|X3F|SRF|ARW|PEF|RW2|RWL|SRW|MOS|3FR|OGG|DWG|DXF|DDS|JPM|PLT|CR2|DNG|PS|AI|CGM|SVG|DCM|HDR|FITS|HDP|WDP|JXR|EXR|WSQ|JLS|WBZ|WBC|MP4|MKV|MTS|M2TS|TS|M2T|M4V|3GP|VOB|MPO|PDN|XCF|WEBP|WEBM|
+```
+  * Viewing -> show full path
+  * Browsing/Editing -> end/begin...
+  * File handling -> jump to...
+* pdf creator
+* VirtuaWin http://virtuawin.sourceforge.net/
+  * 4x1
+  * raccourcis
+* workrave http://portableapps.com/apps/utilities/workrave_portable
+* [[webstorm]], [[LogMeTT]]
+
+### à trier
+* http://superuser.com/questions/63436/spotlight-equivalent-for-windows-7
+
+### Dev
+* TeraTerm Pro avec LogMeTT + collector : http://logmett.com/index.php?/products/teraterm.html
+
+### Image / son / vidéo
+Bonne liste http://www.creativebloq.com/productivity/free-alternative-adobes-creative-cloud-21514120
+
+### Jeux
+* Dofus
+* Steam
+* Lego
+* AION
+* Aura Kingdoms
+* WoW
+* Guild Wars 2
+* ...
+
+
 ## chocolatey !
 http://chocolatey.org/
 
@@ -50,53 +99,6 @@ argouml
 ```cmd
 choco update all -y
 ```
-
-## drivers
-* [[BÉPO]]
-
-
-## Apps
-
-
-### Indispensables
-* [[firefox]], [[chrome]]
-* PicPick
-  * "save to..." -> Image file
-  * "File name" : Screen_%y%m%d-%hh%n_%s%c
-  * Enregistrement auto
-* Irfan View
-  * Extensions -> image only (-pdf)
-```cmd
-JPG|JPEG|JPE|GIF|BMP|DIB|TIF|TIFF|PNG|PCX|TGA|PCD|SUN|RAS|ICO|AVI|IFF|PPM|PGM|PBM|LBM|WMF|EMF|WAV|PSD|MPG|MPE|MPEG|MID|RMI|MOV|CUR|ANI|DCX|EPS|CLP|CAM|G3|AIF|AU|SND|PSP|PSPIMAGE|ICL|SFW|KDC|RA|MP3|DCM|ACR|FPX|XBM|XPM|DJVU|SWF|FLV|IMG|IW44|WBMP|SGI|RGB|RLE|MED|RLE|SFF|JP2|JPC|J2K|JPF|CRW|B3D|WMA|WMV|TTF|SID|MNG|JNG|RAW|ECW|ASF|TXT|WAD|ICS|IDS|CDR|CMX|NEF|NRW|ERF|ORF|RAF|MRW|DCR|X3F|SRF|ARW|PEF|RW2|RWL|SRW|MOS|3FR|OGG|DWG|DXF|DDS|JPM|PLT|CR2|DNG|PS|AI|CGM|SVG|DCM|HDR|FITS|HDP|WDP|JXR|EXR|WSQ|JLS|WBZ|WBC|MP4|MKV|MTS|M2TS|TS|M2T|M4V|3GP|VOB|MPO|PDN|XCF|WEBP|WEBM|
-```
-  * Viewing -> show full path
-  * Browsing/Editing -> end/begin...
-  * File handling -> jump to...
-* pdf creator
-* VirtuaWin http://virtuawin.sourceforge.net/
-  * 4x1
-  * raccourcis
-* workrave http://portableapps.com/apps/utilities/workrave_portable
-* [[webstorm]], [[LogMeTT]]
-
-### à trier
-* http://superuser.com/questions/63436/spotlight-equivalent-for-windows-7
-
-### Dev
-* TeraTerm Pro avec LogMeTT + collector : http://logmett.com/index.php?/products/teraterm.html
-
-### Image / son / vidéo
-Bonne liste http://www.creativebloq.com/productivity/free-alternative-adobes-creative-cloud-21514120
-
-### Jeux
-* Dofus
-* Steam
-* Lego
-* AION
-* Aura Kingdoms
-* WoW
-* Guild Wars 2
-* ...
 
 
 ## Windows 7
