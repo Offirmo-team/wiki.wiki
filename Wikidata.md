@@ -79,8 +79,15 @@ https://www.wikidata.org/wiki/Wikidata:Data_access
 
 
 ## libs
-* https://github.com/maxlath/wikidata-sdk
 
+### node.js
+* https://github.com/maxlath/wikidata-sdk
+* liens ici https://github.com/inventaire/inventaire#powered-by
+
+```
+npm install wikidata-sdk
+jspm install npm:wikidata-sdk
+```
 
 ## Outils
 
@@ -96,3 +103,8 @@ Non-officiel
 * Autolist 2 http://tools.wmflabs.org/autolist/index.php
 * Wikidata query http://wdq.wmflabs.org/
 
+
+## à trier
+* https://github.com/mcollina/levelgraph
+* https://github.com/Level/levelup
+* http://leveldb.org/
