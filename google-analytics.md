@@ -5,7 +5,8 @@ https://developers.google.com/analytics/
 
 
 ## Utilisation
-https://developers.google.com/analytics/devguides/collection/analyticsjs/
+* https://developers.google.com/analytics/devguides/collection/analyticsjs/
+* http://googledevelopers.blogspot.fr/2016/02/introducing-autotrack-for-analyticsjs.html
 
 ### Initialisation (create)
 * https://developers.google.com/analytics/devguides/collection/analyticsjs/field-reference
