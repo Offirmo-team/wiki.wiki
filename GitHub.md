@@ -8,7 +8,7 @@ Voir aussi [[git]], [[module web]].
 
 
 ## Repo Git
-https://help.github.com/articles/github-flavored-markdown
+* https://help.github.com/articles/github-flavored-markdown
 
 
 ## Wiki
@@ -32,7 +32,8 @@ outils :
 
 
 ## Contribuer
-https://help.github.com/articles/be-social#pull-requests
+* https://help.github.com/articles/be-social#pull-requests
+* https://github.com/blog/2111-issue-and-pull-request-templates
 
 
 ## Avancé
