@@ -34,34 +34,32 @@ Pour autotrack : https://github.com/googleanalytics/autotrack
 * https://developers.google.com/analytics/devguides/collection/analyticsjs/command-queue-reference#send
 * https://developers.google.com/analytics/devguides/collection/analyticsjs/field-reference
 ```js
-ga && ga('send', {
-  hitType: 'event',
-  eventCategory: 'UX',
-  eventAction: 'pageview',
-  eventValue: '/app/' + panel_id,
+ga('send', {
+  'hitType': 'pageview',
+  'page': '/app/' + panel_id,
 });
 
-ga && ga('set', 'language', i18n_messages.locale);
+ga('set', 'language', i18n_messages.locale);
 
-ga && ga('send', {
+ga('send', {
   hitType: 'event',
   eventCategory: 'Gameplay',
   eventAction: 'play',
   eventLabel: 'play',
 });
 
-ga && ga('send', 'social', {
+ga('send', 'social', {
   socialNetwork: 'facebook',
   socialAction: 'visit',
   socialTarget: 'http://foo.com'
 });
 
-ga && ga('send', 'exception', {
+ga('send', 'exception', {
   exDescription: 'DatabaseError',
   exFatal: true
 });
 
-ga && ga('set', 'nonInteraction', true); ??
+ga('set', 'nonInteraction', true); ??
 
 ```
 
