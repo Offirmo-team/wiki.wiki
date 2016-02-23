@@ -31,6 +31,7 @@ Obtenir un certificat :
 
 ### construction d'une URL
 * avec ou sans www ?
+  * +++ http://www.yes-www.org/
   * http://www.tricksbag.com/domain-name-with-without-www-seo/
   * https://github.com/vincentwoo/connect-no-www
 * / ou pas slash ?
