@@ -14,7 +14,9 @@ Références
   * config API https://github.com/systemjs/systemjs/blob/master/docs/config-api.md
 
 Advocacy
-* ...
+* http://blog.dripstat.com/why-we-switched-from-jspm-to-webpack/
+* http://ilikekillnerds.com/2015/07/jspm-vs-webpack/
+
 
 Counter advocacy
 * http://www.nathanblack.org/post/jspm-and-systemjs-high-friction-package-managment
