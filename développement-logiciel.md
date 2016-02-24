@@ -65,7 +65,9 @@ Voir page dédiée [[licence]].
 * date et heure https://curtisautery.appspot.com/5779342353235968
 
 ## Bonnes pratiques
-Nommage ! À éviter :
+
+### Nommage
+À éviter :
 * filterString -> filtre quoi ?
 * effets de bord
 * manager
@@ -75,6 +77,10 @@ Nommage ! À éviter :
 * commentaires /* */ à limiter, seulement jsdoc (aide à comenter rapidement une partie de code)
 * toujours traiter les cas rares en premier
 * indentation sur chaînage (.truc) et html
+
+### semver
+Exemple pragmatique : https://facebook.github.io/react/blog/2016/02/19/new-versioning-scheme.html
+
 
 ## Méthodologie
 * multi-tâches http://blog.valtech.fr/wp-content/uploads/Multitasking-Name-Game-FR.pdf
@@ -118,6 +124,7 @@ commitstrip
 * http://www.commitstrip.com/fr/2012/09/10/tu-vas-pas-faire-ca-manuellement/
 * http://www.commitstrip.com/fr/2012/09/07/looking-for-a-job-level-coder/
 * http://www.commitstrip.com/fr/2012/09/18/cest-toujours-une-histoire-de-contexte/
+
 
 ## Divers
 Règles de codage
