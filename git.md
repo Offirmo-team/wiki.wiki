@@ -79,7 +79,11 @@ Une Configuration Git Aux Petits Oignons http://www.git-attitude.fr/2013/04/03/c
 	user = Offirmo
 [push]
 	default = simple
+[pager]
+	diff = diff-so-fancy | less --tabs=2 -RFX
+	show = diff-so-fancy | less --tabs=2 -RFX
 ```
+et `npm install -g 
 
 ### Utiliser un dépôt existant
 Commencer par récupérer le dépôt, par exemple :
