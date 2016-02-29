@@ -265,10 +265,12 @@ https://css-tricks.com/snippets/css/css-diagnostics/
 * http://www.alsacreations.com/actu/lire/111-display-vous-connaissez.html
 * ...
 
-#### flex
+#### flex / flexbox
 * +++ http://jonibologna.com/flexbox-cheatsheet/
 * http://www.alsacreations.com/tuto/lire/1493-css3-flexbox-layout-module.html
 * http://css-tricks.com/snippets/css/a-guide-to-flexbox/
+* ? http://flexboxfroggy.com/
+* ? https://www.smashingmagazine.com/2016/02/the-flexbox-reading-list/
 
 ### Positionnement
 * +++ http://www.barelyfitz.com/screencast/html-training/css/positioning/
