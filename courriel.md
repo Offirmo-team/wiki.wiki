@@ -23,11 +23,12 @@ newsletter litmus : http://litmus.com/subscribe
 
 ## Mise en forme
 
-Templates
+### Templates / frameworks
 * Template fiable ? : http://tedgoas.github.io/Cerberus/
 * https://litmus.com/blog/go-responsive-with-these-7-free-email-templates-from-stamplia
 * http://team-email.co.uk/crowder/
 * http://blog.mailgun.com/transactional-html-email-templates/
+* https://github.com/bevacqua/campaign
 
 Techniques
 * http://www.alsacreations.com/tuto/lire/1533-un-e-mail-en-html-responsive-multi-clients.html
