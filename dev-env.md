@@ -26,3 +26,7 @@ npm install -g diff-so-fancy  https://github.com/so-fancy/diff-so-fancy
 git config --global pager.diff "diff-so-fancy | less --tabs=2 -RFX"
 git config --global pager.show "diff-so-fancy | less --tabs=2 -RFX"
 ```
+
+## apps cross-platform
+
+http://www.gitkraken.com/download
