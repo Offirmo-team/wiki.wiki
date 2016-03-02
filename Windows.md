@@ -107,6 +107,7 @@ choco update all -y
 
 
 ## Dev env
+Voir aussi [[dev env]]
 
 ### terminal
 * DejaVu sans Mono powerline https://github.com/powerline/fonts/tree/master/DejaVuSansMono
@@ -114,7 +115,7 @@ choco update all -y
   * `?:\Program Files\cmder\config\...`
 
 ### Windows
-
+...
 
 ### old
 * TeraTerm Pro avec LogMeTT + collector : http://logmett.com/index.php?/products/teraterm.html
