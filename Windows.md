@@ -1,17 +1,30 @@
 Voir aussi [[PC]], [[Chrome]], [[Firefox]]...
 
-## Introduction
-
 ## Installation
-* Déplacer les dossiers utilisateur
-* désactiver la défragmentation auto sur les SSD http://www.pcastuces.com/pratique/astuces/3661.htm
 
+### Windows 10
 
-## drivers
+#### Clé d'install
+http://www.microsoft.com/fr-fr/software-download/windows10
+
+### drivers
 * [[BÉPO]]
 
+### config initiale
+Barre des tâches
+* ne jamais combiner
+* + réglages 2è barre
+* Déplacer les dossiers utilisateur
+  * http://www.zdnet.com/article/dont-move-your-windows-user-profiles-folder-to-another-drive/
+  * http://www.zdnet.com/article/windows-7-and-ssds-cutting-your-system-drive-down-to-size/
+* désactiver la défragmentation auto sur les SSD http://www.pcastuces.com/pratique/astuces/3661.htm
+* Vie privée http://www.zdnet.fr/actualites/windows-10-un-os-indiscret-seulement-par-defaut-nos-conseils-39823390.htm
 
+### Sécurité
+Windows defender
 ## Apps
+
+
 
 ### Indispensables
 * backup https://technet.microsoft.com/en-us/magazine/2009.04.utilityspotlight.aspx
@@ -29,20 +42,12 @@ JPG|JPEG|JPE|GIF|BMP|DIB|TIF|TIFF|PNG|PCX|TGA|PCD|SUN|RAS|ICO|AVI|IFF|PPM|PGM|PB
   * Browsing/Editing -> end/begin...
   * File handling -> jump to...
 * pdf creator
-* VirtuaWin http://virtuawin.sourceforge.net/
-  * 4x1
-  * raccourcis
 * workrave http://portableapps.com/apps/utilities/workrave_portable
 * [[webstorm]], [[LogMeTT]]
 
-### à trier
-* http://superuser.com/questions/63436/spotlight-equivalent-for-windows-7
-
-### Dev
-* TeraTerm Pro avec LogMeTT + collector : http://logmett.com/index.php?/products/teraterm.html
-
 ### Image / son / vidéo
 Bonne liste http://www.creativebloq.com/productivity/free-alternative-adobes-creative-cloud-21514120
+* http://www.adobe.com/fr/downloads/cs2_downloads/index.html
 
 ### Jeux
 * Dofus
@@ -101,35 +106,29 @@ choco update all -y
 ```
 
 
-## Windows 7
+## Dev env
 
-### Sécurité
-avira ? Zone alarm ?
+### terminal
+* DejaVu sans Mono powerline https://github.com/powerline/fonts/tree/master/DejaVuSansMono
+* cmder http://cmder.net/
+  * `?:\Program Files\cmder\config\...`
 
-### Nettoyage
-http://www.howtogeek.com/174705/how-to-reduce-the-size-of-your-winsxs-folder-on-windows-7-or-8/
+### Windows
+
+
+### old
+* TeraTerm Pro avec LogMeTT + collector : http://logmett.com/index.php?/products/teraterm.html
+
 
 ## Windows 8
 
-### Sécurité
-Windows defender
-
-Pb réseau public :
-* http://www.online-tech-tips.com/windows-8/change-from-public-to-private-network-in-windows-8/
-* http://www.brokenwire.net/bw/Various/120/fix-virtualbox-causes-unidentified-network-on-vista-and-windows-7
-* http://superuser.com/questions/395606/how-do-i-set-my-wireless-network-to-be-private-instead-of-public
-
-### config initiale
-Barre des tâches
-* ne jamais combiner
-* + réglages 2è barre
-récup place
-* http://www.zdnet.com/article/dont-move-your-windows-user-profiles-folder-to-another-drive/
-* http://www.zdnet.com/article/windows-7-and-ssds-cutting-your-system-drive-down-to-size/
+### apps
+* VirtuaWin http://virtuawin.sourceforge.net/
+  * 4x1
+  * raccourcis
 
 ### apps
 * http://www.reviversoft.com/start-menu-reviver/
-* http://www.adobe.com/fr/downloads/cs2_downloads/index.html
 * http://pcsupport.about.com/od/windows-8/a/open-advanced-startup-options-windows-8.htm
 
 ### à trier
@@ -142,43 +141,14 @@ récup place
 ### nettoyage
 http://www.howtogeek.com/174705/how-to-reduce-the-size-of-your-winsxs-folder-on-windows-7-or-8/
 
-## Windows 10
-
-### Clé d'install
-http://www.microsoft.com/fr-fr/software-download/windows10
-
-### Vie privée
-http://www.zdnet.fr/actualites/windows-10-un-os-indiscret-seulement-par-defaut-nos-conseils-39823390.htm
 
 ## à trier
+...
 
 
-### spoon
-https://spoon.net/
+## problèmes rencontrés
 
-#### installation
-se logger sur le site puis télécharger et installer.
-
-console (admin ?)
-```cmd
-spoon login
-spoon
-```
-
-#### utilisation
-```cmd
-spoon run wordpress/wordpress
-```
-dans le shell du container, pour quitter, taper
-```cmd
-exit
-```
-le conteneur est sauvegardé automatiquement.
-```cmd
-spoon containers
-```
-pour voir la liste, puis
-```cmd
-spoon start <id>
-```
-pour relancer
+### Pb réseau public
+* http://www.online-tech-tips.com/windows-8/change-from-public-to-private-network-in-windows-8/
+* http://www.brokenwire.net/bw/Various/120/fix-virtualbox-causes-unidentified-network-on-vista-and-windows-7
+* http://superuser.com/questions/395606/how-do-i-set-my-wireless-network-to-be-private-instead-of-public
