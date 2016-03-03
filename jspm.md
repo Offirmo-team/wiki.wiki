@@ -31,8 +31,9 @@ jspm install css json text    https://github.com/systemjs/systemjs#plugins
 jspm install npm:clean-css --dev         pour build CSS
 ```
 ``` bash
-jspm install
-jspm install -y
+jspm install ...
+jspm install -y ...
+jspm install --dev ...
 ```
 
 ```js
