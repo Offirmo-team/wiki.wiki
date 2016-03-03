@@ -293,6 +293,8 @@ git merge branche_xyz --ff-only
 
 ### Nettoyage
 ```bash
+git remote prune origin   https://coderwall.com/p/eis0ba/remove-a-thousand-stale-remote-branches-on-git
+git branch --merged | grep -v "\*" | xargs -n 1 git branch -d   http://stevenharman.net/git-clean-delete-already-merged-branches
 git gc
 ```
 nettoie et optimise quelques trucs. Par contre attention à
