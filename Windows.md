@@ -115,6 +115,7 @@ Voir aussi [[dev env]]
   * `?:\Program Files\cmder\config\...`
 
 ### Windows
+* Visual Studio Code https://code.visualstudio.com/Download
 ...
 
 ### old
