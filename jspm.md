@@ -61,3 +61,5 @@ jspm registry create bower jspm-bower-endpoint -y
 
 ## Problèmes rencontrés
 
+### Github limit
+https://gist.github.com/topheman/25241e48a1b4f91ec6d4
