@@ -117,9 +117,9 @@ git pull
 Archi-classique : git add/rm/mv
 
 ### Divers
-Accepter de nombreux delete : http://stackoverflow.com/questions/1402776/how-do-i-commit-all-deleted-files-in-git
+Accepter de nombreux delete : http://stackoverflow.com/questions/492558/removing-multiple-files-from-a-git-repo-that-have-already-been-deleted-from-disk
 ```bash
-git add -u
+git ls-files --deleted -z | xargs -0 git rm 
 ```
 
 ### Annuler des modifications
