@@ -17,7 +17,7 @@ dpkg --audit
 Be sure to get head often as rvm development happens fast, you can do this by running 'rvm get head' followed by 'rvm reload' or opening a new shell
 
 ```bash
-sudo rvm get head
+rvm get head
 ```
 ou rvm update ? Besoin sudo ? pas clair http://rvm.beginrescueend.com/rvm/upgrading/
 ```bash
