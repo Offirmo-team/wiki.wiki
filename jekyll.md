@@ -58,6 +58,7 @@ Doc officielle d'installation : https://jekyllrb.com/docs/installation/
 
 ## Utilisation
 
+### dev
 ```
 bundle exec jekyll build
 bundle exec jekyll build --watch
@@ -66,6 +67,16 @@ bundle exec jekyll serve --detach
 bundle exec jekyll serve --no-watch
 ps aux | grep jekyll
 ```
+
+### thèmes
+http://jekyllthemes.org/
+
+Bons thèmes :
+* https://github.com/poole/lanyon
+* https://github.com/mattvh/solar-theme-jekyll
+
+
+### i18n
 
 
 ## Avancé
