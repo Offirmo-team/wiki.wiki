@@ -84,6 +84,8 @@ Installer un thème :
 
 
 ### i18n
+* https://github.com/untra/polyglot
+* https://github.com/screeninteraction/jekyll-multiple-languages-plugin
 
 
 ## Avancé
