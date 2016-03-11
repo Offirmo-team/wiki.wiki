@@ -45,7 +45,7 @@ cat "gem 'github-pages'" >> Gemfile
 Puis dans tous les cas :
 ```bash
 bundle install
-bundle exec jekyll serve --host 0.0.0.0 --baseurl ''
+bundle exec jekyll serve --host 0.0.0.0 --baseurl '' --incremental
 ```
 then http://localhost:4000 
 
@@ -72,8 +72,15 @@ ps aux | grep jekyll
 http://jekyllthemes.org/
 
 Bons thèmes :
+* https://github.com/poole/hyde
 * https://github.com/poole/lanyon
 * https://github.com/mattvh/solar-theme-jekyll
+
+Installer un thème :
+* faire un diff...
+```
+ _includes
+ _layouts
 
 
 ### i18n
