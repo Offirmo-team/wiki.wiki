@@ -9,22 +9,32 @@ Voir aussi outils liés :
 ## Introduction
 *"Vagrant is an helper installation program that will create for you a complete configured virtualized server. It uses a simple Ruby file as its configuration in order to produce reproducible images of your server. When you want to send a server to your coworkers, you only send this file. When you want to create a new server with some preinstalled tools, you just edit the configuration file."*
 
-* http://docs.vagrantup.com/v2/
+* https://www.vagrantup.com/docs/getting-started/
+* https://www.vagrantup.com/docs/
 
 * Intro toute simple : http://pem-musing.blogspot.fr/2014/04/virtualize-your-servers.html
   * la suite http://pem-musing.blogspot.fr/2014/04/fill-up-your-servers-automatically-with.html
 
 ## Utilisation
 
-### Commandes
+### création
+```bash
+mkdir ...
+cd ...
+vagrant init
+```
+Éditer le vagrantfile, puis :
 
 ```bash
 vagrant up
-vagrant ssh
-vagrant halt
+reprovisionner :
+vagrant reload --provision
 ```
 
+
 ```bash
+vagrant ssh
+vagrant halt
 vagrant reload
 ```
 
