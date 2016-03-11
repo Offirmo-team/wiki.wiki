@@ -12,7 +12,9 @@ Surtout pour construire la machine
 * http://askubuntu.com/questions/42964/installing-ubuntu-desktop-without-all-the-bloat
 
 ### nettoyage post install
-https://doc.ubuntu-fr.org/nettoyer_ubuntu
+* https://doc.ubuntu-fr.org/nettoyer_ubuntu
+* http://superuser.com/questions/529149/how-to-compact-virtualboxs-vdi-file-size
+
 
 ## dev env
 
