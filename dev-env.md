@@ -35,6 +35,15 @@ git config --global pager.diff "diff-so-fancy | less --tabs=2 -RFX"
 git config --global pager.show "diff-so-fancy | less --tabs=2 -RFX"
 ```
 
+### ubuntu-make
+* https://github.com/ubuntu/ubuntu-make
+* ++ https://wiki.ubuntu.com/ubuntu-make
+```bash
+sudo apt install -y  ubuntu-make
+umake ide webstorm
+```
+
+
 ## apps cross-platform
 
 http://www.gitkraken.com/download
