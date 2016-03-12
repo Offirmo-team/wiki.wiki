@@ -17,10 +17,7 @@ Surtout pour construire la machine
 
 
 ## dev env
-
-### ubuntu-make
-* https://github.com/ubuntu/ubuntu-make
-* ++ https://wiki.ubuntu.com/ubuntu-make
+Voir [[dev env]]
 
 ## questions
 - vagrant besoin virtualbox ?
