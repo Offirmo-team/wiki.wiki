@@ -6,7 +6,7 @@ Voir aussi [[linux]], [[windows#dev env]]
 http://jeromedalbert.com/migrate-from-oh-my-zsh-to-prezto/
 ```bash
 sudo apt-get install zsh
-zsh
+zsh  <-- répondre "quit and do nothing" si 1er lancement !!!
 git clone --recursive https://github.com/sorin-ionescu/prezto.git "${ZDOTDIR:-$HOME}/.zprezto"
 setopt EXTENDED_GLOB
 for rcfile in "${ZDOTDIR:-$HOME}"/.zprezto/runcoms/^README.md(.N); do
