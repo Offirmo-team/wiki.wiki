@@ -12,12 +12,15 @@ Surtout pour construire la machine
 * http://askubuntu.com/questions/42964/installing-ubuntu-desktop-without-all-the-bloat
 
 ### nettoyage post install
+Voir [[Finalisations virtualbox pour Ubuntu]]
+
 * https://doc.ubuntu-fr.org/nettoyer_ubuntu
 * http://superuser.com/questions/529149/how-to-compact-virtualboxs-vdi-file-size
 
 
 ## dev env
 Voir [[dev env]]
+
 
 ## questions
 - vagrant besoin virtualbox ?
