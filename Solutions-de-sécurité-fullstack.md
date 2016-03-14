@@ -5,15 +5,25 @@ Recueil d'articles de qualité sur le sujet. Voir aussi
 * [[node.js#sécurité]]
 
 Attaques
+* The Problem With Securing Single Page Applications https://stormpath.com/blog/secure-single-page-app-problem/
 * CSRF / XSRF Cross Site Request Forgery
   * Angular's XSRF: How It Works https://stormpath.com/blog/angular-xsrf/
 * XSS
 * click jacking
 
+## Auth
+
+OAuth
+* What the Heck Is OAuth? https://stormpath.com/blog/what-the-heck-is-oauth/
+* OAuth Is Not Single Sign-On https://stormpath.com/blog/oauth-is-not-sso/
 
 JSON Web Token
 * Use JWT the Right Way! https://stormpath.com/blog/jwt-the-right-way/
 * Where to Store Your JWTs - Cookies vs HTML5 Web Storage https://stormpath.com/blog/where-to-store-your-jwts-cookies-vs-html5-web-storage/
+
+SAML
+* New! SAML Support for Your Customer Apps https://stormpath.com/blog/SAML-SP/
+
 
 Gestion de mots de passe
 * Easy Single Sign-On https://stormpath.com/blog/easy-single-sign-on-idsite/
