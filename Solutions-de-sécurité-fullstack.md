@@ -17,9 +17,10 @@ OAuth
 * What the Heck Is OAuth? https://stormpath.com/blog/what-the-heck-is-oauth/
 * OAuth Is Not Single Sign-On https://stormpath.com/blog/oauth-is-not-sso/
 
-JSON Web Token
+JWT / JSON Web Token
 * Use JWT the Right Way! https://stormpath.com/blog/jwt-the-right-way/
 * Where to Store Your JWTs - Cookies vs HTML5 Web Storage https://stormpath.com/blog/where-to-store-your-jwts-cookies-vs-html5-web-storage/
+* https://stormpath.com/blog/jwt-authentication-angularjs/
 
 SAML
 * New! SAML Support for Your Customer Apps https://stormpath.com/blog/SAML-SP/
