@@ -1,4 +1,8 @@
-Recueil d'articles de qualité sur le sujet. Voir aussi [[sécurité]], [[appli web]], [[javascript]], [[node.js]]
+Recueil d'articles de qualité sur le sujet. Voir aussi
+* [[sécurité]]
+* [[appli web#sécurité]]
+* [[javascript#sécurité]]
+* [[node.js#sécurité]]
 
 Attaques
 * CSRF / XSRF Cross Site Request Forgery
