@@ -32,6 +32,10 @@ react n'est qu'un composant, il faut bâtir sa stack
 https://github.com/airbnb/enzyme
 
 
+## react native
+http://daily-javascript.com/articles/deco/
+
+
 ## À trier
 
 * modèle complet https://github.com/pheuter/essential-react
