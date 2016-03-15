@@ -21,6 +21,9 @@ sudo vim /etc/sysctl.conf
 fs.inotify.max_user_watches=524288
 ```
 
+bug ibus ? http://stackoverflow.com/questions/33651898/resolving-ibus-issue-ibus-prior-to-1-5-11-may-cause-input-problems
+
+
 ### install
 1. download
 1. unpack `tar xfz WebStorm-*.tar.gz`
