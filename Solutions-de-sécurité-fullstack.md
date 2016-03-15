@@ -9,6 +9,7 @@ Attaques
 * CSRF / XSRF Cross Site Request Forgery
   * Angular's XSRF: How It Works https://stormpath.com/blog/angular-xsrf/
 * XSS
+  * http://randywestergren.com/widespread-xss-vulnerabilities-ad-network-code-affecting-top-tier-publishers-retailers/
 * click jacking
 
 ## Auth
