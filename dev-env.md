@@ -1,4 +1,4 @@
-Voir aussi [[linux]], [[windows#dev env]]
+Voir aussi [[linux]], [[windows#dev env]], [[Environnement de dev open source virtualisé (VOSDE)]]
 
 ## polices
 * Powerline https://github.com/powerline/fonts/
