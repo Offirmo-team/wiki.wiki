@@ -1,4 +1,4 @@
-Voir aussi [[développement logiciel]]
+Voir aussi [[développement logiciel]] et résumé [[Solutions de sécurité fullstack]]
 
 ## Introduction
 * http://en.wikipedia.org/wiki/Computer_security
