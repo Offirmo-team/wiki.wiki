@@ -1,5 +1,9 @@
 Voir aussi [[linux]], [[windows#dev env]]
 
+## polices
+* Powerline https://github.com/powerline/fonts/
+* Input (configurer : "source code pro style") http://input.fontbureau.com/download/
+
 ## shell
 
 ### prezto
