@@ -16,6 +16,12 @@ Voir [[Finalisations virtualbox pour Ubuntu]]
 
 * https://doc.ubuntu-fr.org/nettoyer_ubuntu
 * http://superuser.com/questions/529149/how-to-compact-virtualboxs-vdi-file-size
+```bash
+sudo apt install zerofree
+telinit 1
+sudo mount -o remount,ro /dev/sda1
+sudo reboot
+```
 
 
 ## dev env
