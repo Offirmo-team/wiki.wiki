@@ -437,7 +437,11 @@ async.waterfall([
 * jquery deferred object / promise : http://api.jquery.com/category/deferred-object/
 
 #### standard
-TODO
+```js
+Promise.resolve(value)
+Promise.reject(new Error('Whatever'));
+
+```
 
 #### minimal / no deps
 http://dailyjs.com/2014/06/16/thenable/
