@@ -1,0 +1,5 @@
+
+## Standup
+http://martinfowler.com/articles/itsNotJustStandingUp.html
+
+
