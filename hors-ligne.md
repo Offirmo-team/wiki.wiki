@@ -15,8 +15,11 @@ http://stackoverflow.com/questions/16263195/how-to-run-angularjs-documentation-l
 ```bash
 git clone --recursive git@github.com:angular/angular.js.git && cd angular.js
 npm i
+npm i -g gulp bower
 bower install
-puer --port 7979
+cd docs
+gulp
+gulp watch
 ```
 http://192.168.88.88:9292/
 
