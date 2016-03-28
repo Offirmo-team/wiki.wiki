@@ -6,7 +6,7 @@ git clone https://github.com/Thibaut/devdocs.git && cd devdocs
 gem install bundler
 bundle install
 bundle exec thor docs:download --all
-bundle exec rackup
+bundle exec rackup -d -w -o 0.0.0.0
 ```
 http://192.168.88.88:9292/
 
@@ -31,11 +31,9 @@ git clone https://github.com/angular-ui/ui-router.wiki.git
 ## Angular Material
 https://github.com/Thibaut/devdocs#quick-start
 ```bash
-git clone https://github.com/Thibaut/devdocs.git && cd devdocs
-gem install bundler
-bundle install
-bundle exec thor docs:download --all
-bundle exec rackup
+git clone ... && cd ...
+npm i
+npm run watch
 ```
 
 ## [[jekyll]]
