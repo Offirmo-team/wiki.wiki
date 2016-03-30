@@ -1,4 +1,9 @@
 
+## partage d'infos
+* google apps
+* agenda partagé google
+
+
 ## Standup
 http://martinfowler.com/articles/itsNotJustStandingUp.html
 
