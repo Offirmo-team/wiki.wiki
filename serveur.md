@@ -93,6 +93,12 @@ Azure
 * http://blogs.msdn.com/b/windowsazure/archive/2012/03/09/summary-of-windows-azure-service-disruption-on-feb-29th-2012.aspx
 Autres
 * http://www.browserstack.com/attack-and-downtime-on-9-November
+Le Monde attentats de Belgique
+```
+Salut «chef»,
+
+Concernant l'incident du 22/03, nous n'aurions pas dû faire l'intervention ce jour-là. C'est une erreur de notre part et j'en assume la responsabilité. Nous avions justement refusé d'effectuer une modification DNS demandée par sysres plus tôt le matin en raison de la forte actu. Pourquoi alors faire cette intervention ? Peut-être parce qu'elle nous semblait vraiment sans risque : débrancher et rebrancher un équipement déjà éteint (pas de bouton on/off) et qui ne joue aucun rôle dans le fonctionnement normal de la plateforme. Malheureusement, le technicien qui a effectué cette inter s'est trompé de câble électrique ! Cette erreur humaine aurait pu se produire la veille comme le lendemain. Ca nous servira de leçon : prendre en compte le facteur humain dans nos métiers informatiques.
+```
 
 
 ## à trier
