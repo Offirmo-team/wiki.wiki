@@ -5,8 +5,12 @@ http://martinfowler.com/articles/itsNotJustStandingUp.html
 
 
 ## remote
-https://about.gitlab.com/2015/04/08/the-remote-manifesto/
+* https://about.gitlab.com/2015/04/08/the-remote-manifesto/
+* holoportation https://www.youtube.com/watch?v=7d59O6cfaM0
 
 
 ## ramp-up
 https://github.com/blog/2128-creating-a-new-contributor-on-ramp
+
+### "employee manual"
+http://blog.trello.com/optimize-employee-manual/
