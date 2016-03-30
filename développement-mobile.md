@@ -3,8 +3,13 @@ Voir aussi [[appli web]], [[javascript]], [[serveur]], [[API web]], [[css]], [[h
 ## Introduction
 ...
 
+
 ## Sécurité
 * http://macbidouille.com/news/2015/11/11/apple-retire-de-lapp-store-le-logiciel-instaagent
+
+
+## Test / ciblage
+https://www.browserstack.com/test-on-the-right-mobile-devices
 
 
 ## Environnements
