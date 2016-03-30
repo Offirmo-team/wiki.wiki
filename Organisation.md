@@ -13,6 +13,9 @@ http://martinfowler.com/articles/itsNotJustStandingUp.html
 * holoportation https://www.youtube.com/watch?v=7d59O6cfaM0
 * http://blog.trello.com/how-to-stay-productive-while-working-and-traveling/
 
+### S'Ups
+https://github.com/ilyakava/sup
+
 
 ## ramp-up
 https://github.com/blog/2128-creating-a-new-contributor-on-ramp
