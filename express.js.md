@@ -58,6 +58,9 @@ Voir aussi [[http]]
 
 ## Utilisation
 
+### Middlewares
+* https://www.safaribooksonline.com/blog/2014/03/10/express-js-middleware-demystified/
+
 ### configuration
 The following settings are provided to alter how Express will behave:
 ```javascript
@@ -84,7 +87,9 @@ app.disabled(name)
 ```
 
 ### Déclaration des routes
+***ATTENTION use() vs get()***
 * doc officielle http://expressjs.com/guide/routing.html
+* https://www.safaribooksonline.com/blog/2014/03/13/parameterized-routes-express-js/
 * tutoriel : http://kapoor.io/2015/04/express-4-routing-guide/
 
 sub
@@ -150,7 +155,8 @@ res.send(200);
 ```
 
 ### Gestion des erreurs
-http://stackoverflow.com/questions/7151487/error-handling-principles-for-nodejs-express-apps
+* https://www.safaribooksonline.com/blog/2014/03/12/error-handling-express-js-applications/
+* http://stackoverflow.com/questions/7151487/error-handling-principles-for-nodejs-express-apps
 
 #### signaler une erreur
 http://stackoverflow.com/questions/7716691/how-to-properly-handle-errors-in-express
