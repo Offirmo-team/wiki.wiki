@@ -323,9 +323,8 @@ groups utilisateur
 ```bash
 sudo usermod -g www-data tony          <-- remplace **tous** les groupes avec celui donné, **primaire**
 sudo usermod -G www-data tony          <-- remplace **tous** les groupes **secondaires** avec celui donné
-sudo usermod -a -G www-data tony       <-- ajoute un groupe, secondaire
+sudo usermod -a -G www-data tony       <-- **ajoute un groupe**, secondaire
 ```
-
 ou bien UI gnome :
 ```bash
 system-config-users
