@@ -12,6 +12,7 @@ Voir aussi [[Windows]]
 * empêcher le blocage du copier-coller about:config dom.event.clipboardevents.enabled false http://digiwonk.wonderhowto.com/how-to/re-enable-copy-paste-annoying-sites-block-0155910/
 * `about:config`
   * `browser.newtab.url` --> `about:superstart`
+  * `dom.event.clipboardevents.enabled` --> `false` http://digiwonk.wonderhowto.com/how-to/re-enable-copy-paste-annoying-sites-block-0155910/
 
 ### Extensions
 
@@ -41,7 +42,7 @@ Voir aussi [[Windows]]
   * Position du panneau des onglets : à gauche
   * Menu : en enlever
   * Arborescence > -> Décocher "Lorsqu'une nouvelle arborescence apparaît..." et "Lorsqu'un onglet devient actif..."
-* https://addons.mozilla.org/fr/firefox/addon/righttoclick/
+* RightToClick https://addons.mozilla.org/fr/firefox/addon/righttoclick/
 
 
 #### Seulement sur PC perso
