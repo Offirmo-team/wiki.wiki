@@ -1,6 +1,8 @@
 Voir aussi [[appli web]], [[node.js]], [[express.js]], [[AngularJS]], [[primus]], [[grunt]], [[mocha]], [[serveur]], [[backbone]], [[jQuery]], [[babel]]...
 
 ## Introduction
+* complet http://superherojs.com/
+
 * https://developer.mozilla.org/en-US/docs/Web/JavaScript/A_re-introduction_to_JavaScript
 * http://jstherightway.org/
 * https://github.com/bebraw/jswiki/wiki/Beginner%27s-Resources
