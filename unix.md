@@ -1,5 +1,6 @@
 Voir aussi [[Administration unix]], [[linux]], [[serveur]]
 
+* Livre "Advanced Linux Programming" http://advancedlinuxprogramming.com/downloads.html
 
 ## Techniques
 * http://superuser.com/questions/704197/automatically-restart-a-program-or-keep-it-running
