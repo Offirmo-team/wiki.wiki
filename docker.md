@@ -130,17 +130,22 @@ sudo docker rmi $(sudo docker images -q --filter "dangling=true")
 ## Utilisation : conteneurs
 https://docs.docker.com/reference/run/
 
-Lancer une image (attention à la persistence !)
+Lancer une **image** = créer un conteneur (attention à la persistence !)
 ```bash
 sudo docker run -t -i ubuntu       bash
 sudo docker run -t -i ubuntu:14    bash
+```
+
+Lancer une **conteneur**
+```bash
+sudo docker start <conteneur id>
 ```
 
 ```bash
 sudo docker run wordpress --name site01
 sudo docker run centos:6 uname --kernel-name && uname --kernel-release && uname --processor
 ```
-Note : l'image s'arrête aussitôt après exécution de la commande, sauf config spéciale.
+
 
 Lancer une image en mode démon (Attention, elle doit avoir une commande à exécuter. Soit déjà décrite dans le dockerfile, soit à la main, ex. *sleep 3600*
 ```bash
