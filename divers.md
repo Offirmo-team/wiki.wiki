@@ -22,12 +22,16 @@ Liens shopping
 * http://inverloch.seraph-inn.com/volume1.html
 * http://sarahcandersen.com/page/108
 * xkcd
+* http://dragonsburn.tumblr.com/
+
 
 ## Mangas
-* Nausicaa (finished)
-* Doraemon (finished)
+* Nausicaa (fini)
+* Doraemon (fini)
+* History's strongest disciple (fini)
 * Reborn
 * space brothers
+* The Gamer
 * Jin
 * ...
 
