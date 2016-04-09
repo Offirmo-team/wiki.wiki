@@ -31,6 +31,7 @@ Voir aussi [[Windows]], [[Ubuntu]]...
 
 ## divers
 * http://www.homido.com/fr
+* http://vocore.io/store/index
 
 ## Clés USB
 
