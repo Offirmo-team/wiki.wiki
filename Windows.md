@@ -44,6 +44,7 @@ JPG|JPEG|JPE|GIF|BMP|DIB|TIF|TIFF|PNG|PCX|TGA|PCD|SUN|RAS|ICO|AVI|IFF|PPM|PGM|PB
 * pdf creator
 * workrave http://portableapps.com/apps/utilities/workrave_portable
 * [[webstorm]], [[LogMeTT]]
+* https://github.com/appetizermonster/hain
 
 ### Image / son / vidéo
 Bonne liste http://www.creativebloq.com/productivity/free-alternative-adobes-creative-cloud-21514120
