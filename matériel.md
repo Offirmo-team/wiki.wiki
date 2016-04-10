@@ -17,13 +17,14 @@ Voir aussi [[Windows]], [[Ubuntu]]...
 * intérieur http://www.nhl.pl/index.php?act=attach&type=post&id=11148
 * How to fix issues with Killer Lan/WLan https://forum-en.msi.com/index.php?topic=178064.0
 
-
-### périphériques
+### pièces
 * taux de retour (11/2015) http://www.hardware.fr/articles/944-1/taux-retour-composants-13.html
 * http://www.cpubenchmark.net/
 * http://www.videocardbenchmark.net/
 * http://www.notebookcheck.biz/
 
+### périphériques
+* http://www.ldlc.com/fiche/PB00092068.html
 
 ### accessoires
 * https://www.kickstarter.com/projects/slidenjoy/slidenjoy-double-or-triple-your-screens/description http://www.slidenjoy.com/
