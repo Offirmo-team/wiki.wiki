@@ -6,6 +6,8 @@ Voir aussi [[administration unix]], [[unix]], [[maintenance linux]], [[debian]],
 ### signaux
 http://man7.org/linux/man-pages/man7/signal.7.html
 
+### Appels système
+http://blog.packagecloud.io/eng/2016/04/05/the-definitive-guide-to-linux-system-calls/
 
 
 ## Commandes
