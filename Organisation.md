@@ -2,7 +2,8 @@
 ## Contributing
 
 ### code review
-https://github.com/integrations/lgtm
+* https://github.com/integrations/lgtm
+* https://remergr.io/
 
 
 ## partage d'infos
