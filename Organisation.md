@@ -1,11 +1,18 @@
 
+## Contributing
+
+### code review
+https://github.com/integrations/lgtm
+
+
 ## partage d'infos
 * google apps
 * agenda partagé google
 
 
 ## Standup
-http://martinfowler.com/articles/itsNotJustStandingUp.html
+* http://martinfowler.com/articles/itsNotJustStandingUp.html
+* https://github.com/kamranahmedse/git-standup
 
 
 ## remote
