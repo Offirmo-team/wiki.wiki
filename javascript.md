@@ -10,12 +10,14 @@ Voir aussi [[appli web]], [[node.js]], [[express.js]], [[AngularJS]], [[primus]]
 * https://davidwalsh.name/essential-javascript-functions
 * https://github.com/MostlyAdequate/mostly-adequate-guide to fonctional programming
 * http://es6katas.org/
+* http://perfectionkills.com/javascript-quiz-es6/
 
 Références
 * https://github.com/ericelliott/essential-javascript-links
 * https://github.com/coodict/javascript-in-one-pic
 
 Base
+* https://github.com/bmkmanoj/js-by-examples
 * http://bonsaiden.github.com/JavaScript-Garden/
 * https://developer.mozilla.org/en/JavaScript/Guide
 * http://en.wikipedia.org/wiki/JavaScript   http://fr.wikipedia.org/wiki/JavaScript
@@ -634,9 +636,10 @@ Unicode
 ### ES6 / ES2015 / ECMA 6
 
 #### features
+
 général
 * ++ https://ponyfoo.com/articles/es6
-* https://speakerdeck.com/rauschma/ecmascript-6-whats-next-for-javascript-august-2014
+* https://leanpub.com/setting-up-es6/read
 * http://colintoh.com/blog/lightweight-es6-features
 précis
 * http://www.2ality.com/2014/06/es6-multiple-return-values.html
