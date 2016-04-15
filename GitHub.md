@@ -38,6 +38,9 @@ outils :
 
 ## Avancé
 
+### contributing
+https://github.com/tylucaskelley/github-templates
+
 ### récupérer des commits d'autres forks
 Git cherry-pick from another repository  https://coderwall.com/p/sgpksw
 
