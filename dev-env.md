@@ -5,6 +5,7 @@ Voir aussi [[linux]], [[windows#dev env]], [[Environnement de dev open source vi
 * Input (configurer : "source code pro style") http://input.fontbureau.com/download/
 
 ## shell
+https://developer.atlassian.com/blog/2016/02/best-way-to-store-dotfiles-git-bare-repo/
 
 ### prezto
 http://jeromedalbert.com/migrate-from-oh-my-zsh-to-prezto/
