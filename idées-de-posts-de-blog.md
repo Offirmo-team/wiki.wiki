@@ -1,12 +1,6 @@
 Pour http://offirmo.net/
 
 ## à faire
-* [[raspberry Pi]]
-* hot deploiement http://stackoverflow.com/questions/22050483/continuous-hot-deployment-of-an-angular-web-app
-* domaines node
-* cycle de vie d'une app node http://offirmo.net/wiki/index.php?title=Node.js&action=edit#cycle_de_vie_d.27une_application_node
-* bon serveur express
-* ...
 * reset d'env pour test cron
 * couleurs en shell
 * cmake + gcov
@@ -31,8 +25,6 @@ Pour http://offirmo.net/
  * Boost MPI
 * devops
 * serveur X
-* serveur REST
-* prez node angular
 * mes contribs
 * ~~utf8-binary-cutter~~
 
