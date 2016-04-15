@@ -41,6 +41,7 @@ Tests
 * http://toys.usvsth3m.com/javascript-under-pressure/
 
 Advocacy
+* https://arc.applause.com/2016/03/22/javascript-is-the-worlds-dominant-programming-language/
 * http://arc.applause.com/2015/11/06/javascript-is-eating-the-world/
 * http://readwrite.com/2013/08/09/why-javascript-will-become-the-dominant-programming-language-of-the-enterprise
 * http://blog.codinghorror.com/javascript-the-lingua-franca-of-the-web/
