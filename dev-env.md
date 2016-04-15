@@ -4,6 +4,9 @@ Voir aussi [[linux]], [[windows#dev env]], [[Environnement de dev open source vi
 * Powerline https://github.com/powerline/fonts/
 * Input (configurer : "source code pro style") http://input.fontbureau.com/download/
 
+## TOTEST
+* https://github.com/typicode/hotel
+
 ## shell
 https://developer.atlassian.com/blog/2016/02/best-way-to-store-dotfiles-git-bare-repo/
 
