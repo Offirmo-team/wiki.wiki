@@ -43,6 +43,7 @@ File -> Settings
 
 
 #### W11
+
 Appearance & behavior
 * Appearance
   * (linux) Override default fonts by : InputSansCompressed 11
@@ -53,6 +54,7 @@ Appearance & behavior
   * [ ] confirm application exit
   * [ ] save files on frame deactivation
   * [ ] use safe write
+
 Editor
 * General
   * [x] change font size on ctrl+wheel
