@@ -215,3 +215,9 @@ http://hadihariri.com/2014/06/24/no-tabs-in-intellij-idea/
 
 ### pas de refresh des tests unitaires karma
 https://youtrack.jetbrains.com/issue/WEB-12496#comment=27-843303
+
+### inotify
+https://confluence.jetbrains.com/display/IDEADEV/Inotify+Watches+Limit
+
+### ibus
+https://youtrack.jetbrains.com/issue/IDEA-78860
