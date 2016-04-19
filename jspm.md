@@ -63,6 +63,7 @@ jspm registry create bower jspm-bower-endpoint -y
 
 ### Github limit
 * Chez soi : `jspm registry config github`
+  * droits : repo/public_repo
 * Travis : https://gist.github.com/topheman/25241e48a1b4f91ec6d4
 * n'importe quel autre CI : https://github.com/jspm/jspm-cli/blob/master/docs/registries.md#auto-configuring-registries
 
