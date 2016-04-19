@@ -51,7 +51,11 @@ sudo apt install -y  ubuntu-make
 umake ide webstorm
 ```
 
+### accessoires
+* https://justgetflux.com/linux.html
+
 
 ## apps cross-platform
 
 http://www.gitkraken.com/download
+*
