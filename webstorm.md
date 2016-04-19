@@ -109,6 +109,10 @@ Inspection-JS
 Override File Language
 ```
 
+Languages & Frameworks
+* Javascript
+  * ECMA 6
+
 #### W10
 Appearance & behavior
 * Appearance
