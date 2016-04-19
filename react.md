@@ -38,7 +38,21 @@ ReactDOM.render(myElement, document.getElementById('example'));
 
 // React's JSX uses the upper vs. lower case convention to distinguish between local component classes and HTML tags.
 ```
-
+Attribute Expressions, Boolean Attributes, Child Expressions, Comments :
+```jsx
+<Person name={window.isLoggedIn ? window.name : ''} />
+<input type="button" disabled={true} />
+<Container>{window.isLoggedIn ? <Nav /> : <Login />}</Container>
+  <Nav>
+    {/* child comment, put {} around */}
+    <Person
+      /* multi
+         line
+         comment */
+      name={window.isLoggedIn ? window.name : ''} // end of line comment
+    />
+  </Nav>
+```
 
 ## stack
 react n'est qu'un composant, il faut bâtir sa stack
