@@ -20,6 +20,25 @@ Tutoriels
 * dev-tool
   * chrome https://chrome.google.com/webstore/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi/
 
+## concepts
+
+### JSX
+http://facebook.github.io/react/docs/jsx-in-depth.html
+```jsx
+// To render an HTML tag, just use lower-case tag names in JSX:
+
+var myDivElement = <div className="foo" />;
+ReactDOM.render(myDivElement, document.getElementById('example'));
+
+// To render a React Component, just create a local variable that starts with an upper-case letter:
+
+var MyComponent = React.createClass({/*...*/});
+var myElement = <MyComponent someProperty={true} />;
+ReactDOM.render(myElement, document.getElementById('example'));
+
+// React's JSX uses the upper vs. lower case convention to distinguish between local component classes and HTML tags.
+```
+
 
 ## stack
 react n'est qu'un composant, il faut bâtir sa stack
