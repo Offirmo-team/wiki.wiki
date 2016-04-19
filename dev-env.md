@@ -53,7 +53,9 @@ umake ide webstorm
 
 ### accessoires
 * https://justgetflux.com/linux.html
-
+```bash
+sudo apt-get install workrave     <-- 
+```
 
 ## apps cross-platform
 
