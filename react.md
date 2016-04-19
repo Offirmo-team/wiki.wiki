@@ -22,8 +22,28 @@ Tutoriels
 
 ## concepts
 
+* jsx
+* flux
+* reconciliation
+* Autobinding
+* backing instances
+* components https://facebook.github.io/react/docs/component-specs.html
+  * props
+  * state
+  * lifecycle
+* stateless functions https://facebook.github.io/react/docs/reusable-components.html#stateless-functions
+
+
+### API de base
+```jsx
+var foo = React.createElement('li', null, 'First Text Content');
+ReactDOM.render(foo, document.getElementById('example'));
+```
+
 ### JSX
-http://facebook.github.io/react/docs/jsx-in-depth.html
+* http://facebook.github.io/react/docs/jsx-in-depth.html
+* http://facebook.github.io/react/docs/jsx-gotchas.html
+
 ```jsx
 // To render an HTML tag, just use lower-case tag names in JSX:
 
@@ -53,6 +73,12 @@ Attribute Expressions, Boolean Attributes, Child Expressions, Comments :
     />
   </Nav>
 ```
+HTML Entities, Custom HTML Attributes
+```jsx
+<div dangerouslySetInnerHTML={{__html: 'First &middot; Second'}} />
+<div data-custom-attribute="foo" />
+```
+
 
 ## stack
 react n'est qu'un composant, il faut bâtir sa stack
