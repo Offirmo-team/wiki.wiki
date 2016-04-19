@@ -28,7 +28,8 @@ Tutoriels
 * Autobinding
 * backing instances
 * components https://facebook.github.io/react/docs/component-specs.html
-  * props
+  * props .propTypes .defaultProps .children
+    * React.PropTypes .string .number 
   * state
   * lifecycle
 * stateless functions https://facebook.github.io/react/docs/reusable-components.html#stateless-functions
