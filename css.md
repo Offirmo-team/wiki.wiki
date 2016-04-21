@@ -63,6 +63,14 @@ Les sélecteurs [[http://yoyodesign.org/doc/w3c/css2/selector.html doc complète
 * Le sélecteur CSS3 général d'adjacence : ~
 * Le sélecteur CSS3 : +
 * les sélecteurs d'attributs https://developer.mozilla.org/en-US/docs/Web/CSS/Attribute_selectors
+  * `[attr]`  Represents an element with an attribute name of attr.
+  * `[attr=value]` Represents an element with an attribute name of attr and whose value is exactly "value".
+  * `[attr~=value]` Represents an element with an attribute name of attr whose value is a whitespace-separated list of words, one of which is exactly "value".
+  * `[attr|=value]` Represents an element with an attribute name of attr. Its value can be exactly “value” or can begin with “value” immediately followed by “-” (U+002D). It can be used for language subcode matches.
+  * `[attr^=value]` Represents an element with an attribute name of attr and whose value is prefixed by "value".
+  * `[attr$=value]` Represents an element with an attribute name of attr and whose value is suffixed by "value".
+  * `[attr*=value]` Represents an element with an attribute name of attr and whose value contains at least one occurrence of string "value" as substring.
+  * `[attr operator value i]` Adding an i (or I) before the closing bracket causes the value to be compared case-insensitively (for characters within the ASCII range). 
 * le sélecteur quantième http://www.marevueweb.com/css-html/liste-nth-child-propriete/
   * `li:nth-child(<1..n>)`
   * seulement le 5e élément `li:nth-child(5)`
