@@ -53,7 +53,7 @@ On peut aussi donner plusieurs classes :
 
 ## Sélecteurs
 * http://www.sitepoint.com/getting-to-know-css3-selectors-other-pseudo-classes/
-Les sélecteurs [[http://yoyodesign.org/doc/w3c/css2/selector.html doc complète]] [[http://yoyodesign.org/doc/w3c/css2/selector.html#q1 tableau récapitulatif]]
+* Les sélecteurs [doc complète](http://yoyodesign.org/doc/w3c/css2/selector.html) ou [tableau récapitulatif](http://yoyodesign.org/doc/w3c/css2/selector.html#q1)
 * Le sélecteur universel : *
 * Le sélecteur id : P#id
 * Le sélecteur de type : P
