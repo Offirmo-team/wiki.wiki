@@ -40,10 +40,6 @@ Il y a 3 moyens, cf. http://www.w3schools.com/css/css_howto.asp :
 px, %, em, **rem**
 * http://www.sitepoint.com/new-css3-relative-font-size/
 
-
-## Sélecteurs
-* http://www.sitepoint.com/getting-to-know-css3-selectors-other-pseudo-classes/
-
 ### Identifier les éléments
 Classes et IDs :
 ```css
@@ -54,7 +50,9 @@ On peut aussi donner plusieurs classes :
 <span class="meta-prep meta-prep-author">Publié le</span>
 ```
 
-### Retrouver les éléments
+
+## Sélecteurs
+* http://www.sitepoint.com/getting-to-know-css3-selectors-other-pseudo-classes/
 Les sélecteurs [[http://yoyodesign.org/doc/w3c/css2/selector.html doc complète]] [[http://yoyodesign.org/doc/w3c/css2/selector.html#q1 tableau récapitulatif]]
 * Le sélecteur universel : *
 * Le sélecteur id : P#id
@@ -64,6 +62,7 @@ Les sélecteurs [[http://yoyodesign.org/doc/w3c/css2/selector.html doc complète
 * Le sélecteur d'enfants quelconques : espace " "
 * Le sélecteur CSS3 général d'adjacence : ~
 * Le sélecteur CSS3 : +
+* les sélecteurs d'attributs https://developer.mozilla.org/en-US/docs/Web/CSS/Attribute_selectors
 * le sélecteur quantième http://www.marevueweb.com/css-html/liste-nth-child-propriete/
   * `li:nth-child(<1..n>)`
   * seulement le 5e élément `li:nth-child(5)`
