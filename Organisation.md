@@ -20,6 +20,7 @@
 * https://about.gitlab.com/2015/04/08/the-remote-manifesto/
 * holoportation https://www.youtube.com/watch?v=7d59O6cfaM0
 * http://blog.trello.com/how-to-stay-productive-while-working-and-traveling/
+* http://everytimezone.com/
 
 ### S'Ups
 https://github.com/ilyakava/sup
