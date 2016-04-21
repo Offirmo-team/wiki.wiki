@@ -8,7 +8,7 @@ Voir aussi [[PC]], [[Chrome]], [[Firefox]]...
 http://www.microsoft.com/fr-fr/software-download/windows10
 
 ### drivers
-* [[BÉPO]]
+* [[BÉPO]] http://bepo.fr/wiki/Windows
 
 ### config initiale
 Barre des tâches
