@@ -96,6 +96,11 @@ https://github.com/airbnb/enzyme
 http://daily-javascript.com/articles/deco/
 
 
+## Problèmes rencontrés
+
+### Uncaught Error: Invariant Violation
+http://stackoverflow.com/questions/25026399/uncaught-error-invariant-violation-findcomponentroot-110-unable-to
+
 ## À trier
 
 * modèle complet https://github.com/pheuter/essential-react
