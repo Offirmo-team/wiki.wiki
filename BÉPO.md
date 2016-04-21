@@ -5,6 +5,7 @@
 ## Installation
 
 ### [[Windows]]
+http://bepo.fr/wiki/Windows
 
 ### [[Ubuntu]]
 
