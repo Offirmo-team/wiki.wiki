@@ -4,14 +4,22 @@ Voir aussi [[flux]], [[reactive programming]], [[appli web]], [[javascript]], [[
 
 Site officiel  http://facebook.github.io/react/
 
-Introductions
-* …
-
 Tutoriels
+
+React
+* ++ https://egghead.io/series/react-fundamentals
+* ++ https://camjackson.net/post/9-things-every-reactjs-beginner-should-know
 * http://facebook.github.io/react/docs/getting-started.html
   * http://facebook.github.io/react/docs/tutorial.html
 * http://blog.risingstack.com/the-react-way-getting-started-tutorial/
-* https://camjackson.net/post/9-things-every-reactjs-beginner-should-know
+
+Flux / redux
+* https://code-cartoons.com/latest
+  1. https://code-cartoons.com/a-cartoon-guide-to-flux-6157355ab207
+  1. https://code-cartoons.com/hot-reloading-and-time-travel-debugging-what-are-they-3c8ed2812f35
+  1. https://code-cartoons.com/a-cartoon-intro-to-redux-3afb775501a6
+* https://egghead.io/series/getting-started-with-redux
+
 
 
 ## Installation
