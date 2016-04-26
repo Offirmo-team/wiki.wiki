@@ -1,8 +1,16 @@
 Une surcouche de typage pour [[javascript]]
 
+https://www.typescriptlang.org/
+
 ## Introduction
 
 interfaces, types, 
+
+
+## installation
+```bash
+npm install --save-dev typescript
+```
 
 
 ## Utilisation
