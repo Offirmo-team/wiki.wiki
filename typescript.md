@@ -11,3 +11,9 @@ type DummyMember = {
   admin?: boolean
 }
 ```
+
+```
+function status(params: { auth: Auth, teamId: string }): Promise<StatusResult> {
+...
+}
+```
