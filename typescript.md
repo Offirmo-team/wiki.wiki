@@ -16,6 +16,7 @@ https://www.typescriptlang.org/
 * multiple
   * array `string[]` ou `Array<string>` matrix `number[][]`
   * tuple `[string, number]`
+  * union `padding: string | number`
 * optional values `{a: string, b?: number}`
 
 
@@ -51,8 +52,19 @@ function printLabel(labelledObj: { label: string }) {
 
 let myObj = {size: 10, label: "Size 10 Object"};
 printLabel(myObj);
-````
+```
+```typescript
+interface LabelledValue {
+    label: string;
+}
 
+function printLabel(labelledObj: LabelledValue) {
+    console.log(labelledObj.label);
+}
+
+let myObj = {size: 10, label: "Size 10 Object"};
+printLabel(myObj);
+```
 ```typescript
 type DummyMember = {
   email?: string
