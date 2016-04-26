@@ -22,7 +22,8 @@ https://www.typescriptlang.org/
 
 ## installation
 ```bash
-npm install --save-dev typescript
+npm install --save-dev typescript typings
+npm i --save tsmonad
 ```
 
 
@@ -77,4 +78,19 @@ type DummyMember = {
 function status(params: { auth: Auth, teamId: string }): Promise<StatusResult> {
 ...
 }
+```
+
+
+## écosystème
+
+### typings
+* https://github.com/typings/typings
+
+### Monad
+* https://github.com/cbowdon/TsMonad
+
+```typescript
+import { Maybe } from 'tsmonad'
+
+Maybe.nothing<LogEntry[]>()
 ```
