@@ -4,7 +4,19 @@ https://www.typescriptlang.org/
 
 ## Introduction
 
-interfaces, types, 
+* interfaces, types
+* basic types :
+  * `boolean`
+  * `number`
+  * `string`
+  * `void` (for function returns) can only be null or undefined `let unusable: void = undefined;`
+* complex
+  * enum `enum Color {Red, Green, Blue}; let c: Color = Color.Green;`
+  * any `let notSure: any = 4;` `let list: any[] = [1, true, "free"];`
+* multiple
+  * array `string[]` ou `Array<string>` matrix `number[][]`
+  * tuple `[string, number]`
+* optional values `{a: string, b?: number}`
 
 
 ## installation
@@ -16,7 +28,32 @@ npm install --save-dev typescript
 ## Utilisation
 fichiers **.ts** ou **.tsx**
 
+Var definition
+```typescript
+let x: string;
+let y: [string, number];
 ```
+
+type assertion (cast)
+```typescript
+let strLength: number = (someValue as string).length;
+```
+cast forcé
+```typescript
+return (call to api...) as any as Promise<Foo>
+```
+
+interface
+```typescript
+function printLabel(labelledObj: { label: string }) {
+    console.log(labelledObj.label);
+}
+
+let myObj = {size: 10, label: "Size 10 Object"};
+printLabel(myObj);
+````
+
+```typescript
 type DummyMember = {
   email?: string
   name: string
@@ -24,7 +61,7 @@ type DummyMember = {
 }
 ```
 
-```
+```typescript
 function status(params: { auth: Auth, teamId: string }): Promise<StatusResult> {
 ...
 }
