@@ -2,7 +2,11 @@ Une surcouche de typage pour [[javascript]]
 
 ## Introduction
 
+interfaces, types, 
+
+
 ## Utilisation
+fichiers **.ts** ou **.tsx**
 
 ```
 type DummyMember = {
