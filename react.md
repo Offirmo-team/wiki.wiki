@@ -106,6 +106,9 @@ http://daily-javascript.com/articles/deco/
 
 ## Problèmes rencontrés
 
+### Unknown DOM property class. Did you mean className
+Utiliser className http://stackoverflow.com/questions/30968113/warning-unknown-dom-property-class-did-you-mean-classname
+
 ### Uncaught Error: Invariant Violation
 http://stackoverflow.com/questions/25026399/uncaught-error-invariant-violation-findcomponentroot-110-unable-to
 
