@@ -36,6 +36,7 @@ Advocacy
 * http://www.peterlundgren.com/blog/on-gits-shortcomings/
 * (sécurité) http://mikegerwitz.com/papers/git-horror-story.html
 
+
 ## sécurité
 Attention critique !
 
@@ -150,6 +151,7 @@ git push origin toto
 ```
 
 ## Utilisation usuelle
+
 ### Récupérer le minimum nécessaire
 Pour développer, vous n'avez besoin que de la branche de dev courante. Il faut la récupérer depuis le repo maître.
 ```bash
@@ -213,6 +215,15 @@ git stash apply
 git stash list
 git stash drop <...>
 ```
+
+## Bonnes pratiques
+
+### nommage branches / commit
+* http://stackoverflow.com/questions/273695/git-branch-naming-best-practices
+* une opinion http://www.guyroutledge.co.uk/blog/git-branch-naming-conventions/
+* http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html
+* +++ https://github.com/angular/angular.js/blob/master/CONTRIBUTING.md#-git-commit-guidelines
+
 
 ## Avancé
 
