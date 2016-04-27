@@ -91,14 +91,16 @@ HTML Entities, Custom HTML Attributes
 ### props
 
 #### passer les props
+1. une par une `return <tileSimple image={x.jpg} legend='foo' />`
+2. toutes d'un coup `return <tileSimple {...tile} />` http://stackoverflow.com/a/26860030/587407
+3. plus complexe : héritage de props : https://facebook.github.io/react/docs/transferring-props.html
 
-
-#### 
-
+#### accéder aux props
+`this.props`
 
 #### propTypes
 https://facebook.github.io/react/docs/reusable-components.html#prop-validation
-```
+```js
 React.PropTypes.array,
 React.PropTypes.bool,
 React.PropTypes.func,
