@@ -89,7 +89,61 @@ HTML Entities, Custom HTML Attributes
 ```
 
 ### props
+
+#### passer les props
+
+
+#### 
+
+
+#### propTypes
 https://facebook.github.io/react/docs/reusable-components.html#prop-validation
+```
+React.PropTypes.array,
+React.PropTypes.bool,
+React.PropTypes.func,
+React.PropTypes.number,
+React.PropTypes.object,
+React.PropTypes.string,
+
+// Anything that can be rendered: numbers, strings, elements or an array (or fragment) containing these types.
+React.PropTypes.node,
+
+// A React element.
+React.PropTypes.element,
+
+// You can also declare that a prop is an instance of a class. This uses JS's instanceof operator.
+React.PropTypes.instanceOf(Message),
+
+// You can ensure that your prop is limited to specific values by treating it as an enum.
+React.PropTypes.oneOf(['News', 'Photos']),
+
+// An object that could be one of many types
+React.PropTypes.oneOfType([
+      React.PropTypes.string,
+      React.PropTypes.number,
+      React.PropTypes.instanceOf(Message)
+]),
+
+// An array of a certain type
+React.PropTypes.arrayOf(React.PropTypes.number),
+
+// An object with property values of a certain type
+React.PropTypes.objectOf(React.PropTypes.number),
+
+// An object taking on a particular shape
+React.PropTypes.shape({
+      color: React.PropTypes.string,
+      fontSize: React.PropTypes.number
+}),
+
+// You can chain any of the above with `isRequired` to make sure a warning is shown if the prop isn't provided.
+React.PropTypes.func.isRequired,
+
+// A value of any data type
+requiredAny: React.PropTypes.any.isRequired,
+```
+custom possible.
 
 
 ## stack
