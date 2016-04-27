@@ -169,7 +169,7 @@ https://github.com/airbnb/enzyme
 
 https://github.com/tayiorbeii/egghead.io_redux_course_notes/blob/master/02-Reducer_and_Store.md#06-store-methods-getstate-dispatch-and-subscribe
 ```js
-const counter = (state = 0, action) => {
+const reducer = (state = 0, action) => {
   switch (action.type) {
     case 'INCREMENT':
       return state + 1;
@@ -182,10 +182,11 @@ const counter = (state = 0, action) => {
 
 import { createStore } from 'redux'
 
-const store = createStore(counter)
+const store = createStore(reducer)
 
 store.getState()
 store.dispatch({ type : 'INCREMENT' })
+store.subscribe(<callback>)
 ```
 
 
