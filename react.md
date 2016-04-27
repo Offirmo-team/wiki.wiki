@@ -164,6 +164,29 @@ https://github.com/airbnb/enzyme
 * rationale http://stackoverflow.com/questions/32461229/why-use-redux-over-facebook-flux/32920459#32920459
 * downsides http://stackoverflow.com/questions/32021763/what-could-be-the-downsides-of-using-redux-instead-of-flux/32916602#32916602
 * ++ simplest react-redux example https://github.com/jackielii/simplest-redux-example/blob/master/index.js
+* +++ tuto par l'auteur https://egghead.io/lessons/
+?series=getting-started-with-redux https://github.com/tayiorbeii/egghead.io_redux_course_notes
+
+https://github.com/tayiorbeii/egghead.io_redux_course_notes/blob/master/02-Reducer_and_Store.md#06-store-methods-getstate-dispatch-and-subscribe
+```js
+const counter = (state = 0, action) => {
+  switch (action.type) {
+    case 'INCREMENT':
+      return state + 1;
+    case 'DECREMENT':
+      return state - 1;
+    default:
+      return state;
+  }
+}
+
+import { createStore } from 'redux'
+
+const store = createStore(counter)
+
+store.getState()
+store.dispatch({ type : 'INCREMENT' })
+```
 
 
 ## react native
