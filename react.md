@@ -88,6 +88,9 @@ HTML Entities, Custom HTML Attributes
 <div data-custom-attribute="foo" />
 ```
 
+### props
+https://facebook.github.io/react/docs/reusable-components.html#prop-validation
+
 
 ## stack
 react n'est qu'un composant, il faut bâtir sa stack
@@ -98,6 +101,13 @@ react n'est qu'un composant, il faut bâtir sa stack
 
 ### test
 https://github.com/airbnb/enzyme
+
+
+## Redux
+* http://redux.js.org/
+* rationale http://stackoverflow.com/questions/32461229/why-use-redux-over-facebook-flux/32920459#32920459
+* downsides http://stackoverflow.com/questions/32021763/what-could-be-the-downsides-of-using-redux-instead-of-flux/32916602#32916602
+* ++ simplest react-redux example https://github.com/jackielii/simplest-redux-example/blob/master/index.js
 
 
 ## react native
