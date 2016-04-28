@@ -36,9 +36,10 @@ Flux / redux
 * Autobinding
 * backing instances
 * components https://facebook.github.io/react/docs/component-specs.html
-  * props .propTypes .defaultProps .children
-    * React.PropTypes .string .number 
+  * *container* components = behaviour vs *presentational* components = display (or hybrid)
+  * props `this.props.xyz` `.propTypes` `.defaultProps`
   * state
+  * context `this.context` `.contextTypes`
   * lifecycle
 * stateless functions https://facebook.github.io/react/docs/reusable-components.html#stateless-functions
 
@@ -147,6 +148,9 @@ requiredAny: React.PropTypes.any.isRequired,
 ```
 custom possible.
 
+### refs
+https://facebook.github.io/react/docs/more-about-refs.html
+
 
 ## stack
 react n'est qu'un composant, il faut bâtir sa stack
@@ -190,7 +194,13 @@ store.subscribe(<callback>)
 ```
 
 
-## react native
+## Avancé
+
+### PureRenderMixin
+Utile si utilisation d'immutable.js
+https://facebook.github.io/react/docs/pure-render-mixin.html
+
+### react native
 http://daily-javascript.com/articles/deco/
 
 
