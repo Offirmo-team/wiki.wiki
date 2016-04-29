@@ -12,6 +12,7 @@ React
 * http://facebook.github.io/react/docs/getting-started.html
   * http://facebook.github.io/react/docs/tutorial.html
 * http://blog.risingstack.com/the-react-way-getting-started-tutorial/
+* + https://facebook.github.io/react/docs/thinking-in-react.html
 
 
 ## Installation
