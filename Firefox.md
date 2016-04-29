@@ -12,6 +12,7 @@ Voir aussi [[Windows]]
 * empêcher le blocage du copier-coller about:config dom.event.clipboardevents.enabled false http://digiwonk.wonderhowto.com/how-to/re-enable-copy-paste-annoying-sites-block-0155910/
 * `about:config`
   * `browser.newtab.url` --> `about:superstart`
+  * `browser.newtabpage.enabled` --> false
   * `dom.event.clipboardevents.enabled` --> `false` http://digiwonk.wonderhowto.com/how-to/re-enable-copy-paste-annoying-sites-block-0155910/
 * Home page `about:superstart`
 
