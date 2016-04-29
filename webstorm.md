@@ -221,3 +221,6 @@ https://confluence.jetbrains.com/display/IDEADEV/Inotify+Watches+Limit
 
 ### ibus
 https://youtrack.jetbrains.com/issue/IDEA-78860
+
+### perfs
+http://hamletdarcy.blogspot.fr/2008/02/10-tips-to-increase-intellij-idea.html
