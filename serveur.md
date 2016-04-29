@@ -22,6 +22,15 @@ http://highscalability.com/blog/2015/11/9/a-360-degree-view-of-the-entire-netfli
 ### micro-services
 Voir [[design patterns#microservices]], [[docker]]
 
+### API
+
+#### REST
+voir [[REST]]
+
+#### relay / graphQL
+* https://facebook.github.io/react/blog/2015/02/20/introducing-relay-and-graphql.html
+* https://code-cartoons.com/a-cartoon-intro-to-facebook-s-relay-part-1-3ec1a127bca5#.cizeiwkp7
+
 
 ## Déploiement (à chaud !)
 TODO
