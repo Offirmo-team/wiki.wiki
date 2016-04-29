@@ -14,14 +14,15 @@ http://redux.js.org/
 ?series=getting-started-with-redux https://github.com/tayiorbeii/egghead.io_redux_course_notes
 
 ### concepts
+Voir aussi [[flux]]
 * store
-* reducer
+* reducer, reduces combination
 * dispatch
-* action creator (?)
+* action creator
 
 
 ## Utilisation
-`npm i --save redux react-redux`
+`npm i --save redux react-redux flux-standard-action redux-actions`
 
 exemples officiels : https://github.com/reactjs/redux/tree/master/examples
 
