@@ -1,9 +1,11 @@
-Voir aussi [[react]], [[appli web]], [[AngularJS]], [[javascript]], [[node.js]]...
+Voir aussi [[redux]], [[appli web]], [[AngularJS]], [[react]], [[javascript]], [[node.js]]...
 
 Pattern de conception clarifié par facebook.
 
 ## introduction
+* https://code-cartoons.com/a-cartoon-guide-to-flux-6157355ab207
 * https://facebook.github.io/flux/docs/overview.html#content
+
 
 décantage
 * http://christianalfoni.github.io/javascript/2015/02/06/plant-a-baobab-tree-in-your-flux-application.html
