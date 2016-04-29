@@ -36,6 +36,9 @@ React
 * stateless functions https://facebook.github.io/react/docs/reusable-components.html#stateless-functions
 
 
+## Utilisation
++++ petits exemples http://ricostacruz.com/cheatsheets/react.html
+
 ### API de base
 ```jsx
 var foo = React.createElement('li', null, 'First Text Content');
@@ -143,23 +146,26 @@ custom possible.
 ### refs
 https://facebook.github.io/react/docs/more-about-refs.html
 
-
-## stack
-react n'est qu'un composant, il faut bâtir sa stack
-* https://github.com/coryhouse/react-slingshot
-
-
-## Utilisation
+### recettes
+* boucles http://stackoverflow.com/questions/22876978/loop-inside-react-jsx
 
 ### test
 https://github.com/airbnb/enzyme
 
-
-### [[Redux]]
+### [[redux]]
 voir [[redux]]
 
 
 ## Avancé
+
+### stack
+react n'est qu'un composant, il faut bâtir sa stack. Recommendations ?
+* [[redux]]
+* react addons `react-addons-pure-render-mixin`
+* react-router
+* react-tap-event-plugin
+?
+* https://github.com/coryhouse/react-slingshot
 
 ### PureRenderMixin
 Utile si utilisation d'immutable.js
