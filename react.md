@@ -41,6 +41,9 @@ React
 ## Utilisation
 +++ petits exemples http://ricostacruz.com/cheatsheets/react.html
 
+### Bonnes pratiques
++++ https://github.com/planningcenter/react-patterns#container-components
+
 ### API de base
 
 Composant basique :
@@ -185,9 +188,12 @@ react n'est qu'un composant, il faut bâtir sa stack. Recommendations ?
 * https://github.com/coryhouse/react-slingshot
 * https://github.com/JedWatson/classnames
 
-### PureRenderMixin
-Utile si utilisation d'immutable.js
-https://facebook.github.io/react/docs/pure-render-mixin.html
+### perf
+https://facebook.github.io/react/docs/advanced-performance.html
+
+PureRenderMixin
+* Utile si utilisation d'immutable.js
+* https://facebook.github.io/react/docs/pure-render-mixin.html
 
 ### react native
 http://daily-javascript.com/articles/deco/
