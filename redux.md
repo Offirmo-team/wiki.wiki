@@ -13,12 +13,17 @@ http://redux.js.org/
 * ++ tuto par l'auteur https://egghead.io/series/getting-started-with-redux
 ?series=getting-started-with-redux https://github.com/tayiorbeii/egghead.io_redux_course_notes
 
+### concepts
+* store
+* reducer
+* dispatch
+* action creator (?)
+
 
 ## Utilisation
 `npm i --save redux react-redux`
 
-exemples officiels : https://github.com/reactjs/redux/tree/master/examples
-
+https://github.com/tayiorbeii/egghead.io_redux_course_notes/blob/master/02-Reducer_and_Store.md#06-store-methods-getstate-dispatch-and-subscribe
 ```js
 const reducer = (state = 0, action) => {
   switch (action.type) {
@@ -53,6 +58,6 @@ store.subscribe(<callback>)
 ## Intégrations
 
 ### react
-
+http://redux.js.org/docs/basics/UsageWithReact.html
 
 ### Angular
