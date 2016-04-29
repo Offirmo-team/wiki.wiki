@@ -30,11 +30,11 @@ React
 * Autobinding
 * backing instances
 * components https://facebook.github.io/react/docs/component-specs.html
-  * *container* components = behaviour vs *presentational* components = display (or hybrid) https://medium.com/@dan_abramov/smart-and-dumb-components-7ca2f9a7c7d0#.mi52g7hal
   * props `this.props.xyz` `.propTypes` `.defaultProps`
   * state
   * context `this.context` `.contextTypes`
   * lifecycle
+  * patterns *container* components = behaviour vs *presentational* components = display (or hybrid) http://redux.js.org/docs/basics/UsageWithReact.html
 * stateless functions https://facebook.github.io/react/docs/reusable-components.html#stateless-functions
 
 
