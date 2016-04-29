@@ -13,6 +13,7 @@ Voir aussi [[Windows]]
 * `about:config`
   * `browser.newtab.url` --> `about:superstart`
   * `dom.event.clipboardevents.enabled` --> `false` http://digiwonk.wonderhowto.com/how-to/re-enable-copy-paste-annoying-sites-block-0155910/
+* Home page `about:superstart`
 
 ### Extensions
 
