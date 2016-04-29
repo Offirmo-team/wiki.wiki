@@ -1,4 +1,4 @@
-Voir aussi [[redux]], [[appli web]], [[AngularJS]], [[react]], [[javascript]], [[node.js]]...
+Voir aussi [[Redux]], [[appli web]], [[AngularJS]], [[react]], [[javascript]], [[node.js]]...
 
 Pattern de conception clarifié par facebook.
 
@@ -6,16 +6,20 @@ Pattern de conception clarifié par facebook.
 * https://code-cartoons.com/a-cartoon-guide-to-flux-6157355ab207
 * https://facebook.github.io/flux/docs/overview.html#content
 
+### concepts
+* ++ https://github.com/acdlite/flux-standard-action
 
-décantage
-* http://christianalfoni.github.io/javascript/2015/02/06/plant-a-baobab-tree-in-your-flux-application.html
+### flaveurs
 * https://github.com/voronianski/flux-comparison
+* décantage http://christianalfoni.github.io/javascript/2015/02/06/plant-a-baobab-tree-in-your-flux-application.html
+* https://blog.risingstack.com/flux-inspired-libraries-with-react/
 
+Gagnants = Redux
 
-## flaveurs
-https://blog.risingstack.com/flux-inspired-libraries-with-react/
+#### [[Redux]]
+Voir page.
 
-### Reactive extensions
+#### Reactive extensions
 * https://github.com/Reactive-Extensions/RxJS
 * http://xgrommx.github.io/rx-book/content/observable/index.html
 * http://rxmarbles.com/
@@ -29,10 +33,7 @@ Tutos
 * https://medium.com/@andrestaltz/2-minute-introduction-to-rx-24c8ca793877
 * https://github.com/Reactive-Extensions/RxJS/tree/master/doc#getting-started-with-rxjs
 
-### Redux
-http://rackt.org/redux/docs/introduction/index.html
-
-### Baobab
+#### Baobab
 * https://github.com/Yomguithereal/baobab
 * http://christianalfoni.github.io/javascript/2015/02/06/plant-a-baobab-tree-in-your-flux-application.html
 * http://www.christianalfoni.com/articles/2015_04_26_Handling-complex-state-with-Baobab
