@@ -42,6 +42,20 @@ React
 +++ petits exemples http://ricostacruz.com/cheatsheets/react.html
 
 ### API de base
+
+Composant basique :
+```jsx
+const FAB = ({
+	onClick
+}) => (
+	<div id="fab">
+		<FloatingActionButton onClick={onClick}>
+			<ContentAdd />
+		</FloatingActionButton>
+	</div>
+)
+```
+
 ```jsx
 var foo = React.createElement('li', null, 'First Text Content');
 ReactDOM.render(foo, document.getElementById('example'));
