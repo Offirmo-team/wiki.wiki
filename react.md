@@ -161,11 +161,13 @@ voir [[redux]]
 ### stack
 react n'est qu'un composant, il faut bâtir sa stack. Recommendations ?
 * [[redux]]
-* react addons `react-addons-pure-render-mixin`
+* react addons https://facebook.github.io/react/docs/addons.html
+  * `react-addons-pure-render-mixin`
 * react-router
 * react-tap-event-plugin
 ?
 * https://github.com/coryhouse/react-slingshot
+* https://github.com/JedWatson/classnames
 
 ### PureRenderMixin
 Utile si utilisation d'immutable.js
