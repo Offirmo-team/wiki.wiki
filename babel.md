@@ -12,4 +12,4 @@ https://babeljs.io/
 ### ne pas l'utiliser ?
 neded ?
 * http://node.green/
-* ...
+* http://kangax.github.io/compat-table/es6/#ff-shorthand-methods-note
