@@ -9,6 +9,7 @@ http://redux.js.org/
 1. https://code-cartoons.com/hot-reloading-and-time-travel-debugging-what-are-they-3c8ed2812f35
 1. https://code-cartoons.com/a-cartoon-intro-to-redux-3afb775501a6
 1. practice !
+1. redux dev tools !
 1. redux middlewares https://medium.com/@meagle/understanding-87566abcfb7a#.i9kbx5j3c
   * redux-logger
   * redux-thunk
