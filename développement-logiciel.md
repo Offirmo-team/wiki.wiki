@@ -60,6 +60,7 @@ Voir page dédiée [[licence]].
 * https://www.quora.com/What-was-the-one-line-JavaScript-that-president-Obama-wrote-as-part-of-the-Hour-of-Code-2014
 * http://dailyjs.com/2015/02/16/tryjs-mightyeditor/
 
+
 ## Techniques
 * Dependency injection
   * http://www.jamesshore.com/Blog/Dependency-Injection-Demystified.html
@@ -67,6 +68,7 @@ Voir page dédiée [[licence]].
 * [[regexp]]
 * cache
 * date et heure https://curtisautery.appspot.com/5779342353235968
+
 
 ## Bonnes pratiques
 
@@ -84,6 +86,11 @@ Voir page dédiée [[licence]].
 
 ### semver
 Exemple pragmatique : https://facebook.github.io/react/blog/2016/02/19/new-versioning-scheme.html
+
+
+## anti-pratiques
+* http://us3.campaign-archive2.com/?u=1090565ccff48ac602d0a84b4&id=92902a19e4&e=6dbbf45b40
+* http://udidahan.com/2009/06/07/the-fallacy-of-reuse/
 
 
 ## Méthodologie
