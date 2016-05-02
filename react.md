@@ -42,7 +42,7 @@ React
 +++ petits exemples http://ricostacruz.com/cheatsheets/react.html
 
 ### Bonnes pratiques
-+++ https://github.com/planningcenter/react-patterns#container-components
++++ https://github.com/planningcenter/react-patterns
 
 ### API de base
 
@@ -187,6 +187,9 @@ react n'est qu'un composant, il faut bâtir sa stack. Recommendations ?
 ?
 * https://github.com/coryhouse/react-slingshot
 * https://github.com/JedWatson/classnames
+
+### react-router
+...
 
 ### perf
 https://facebook.github.io/react/docs/advanced-performance.html
