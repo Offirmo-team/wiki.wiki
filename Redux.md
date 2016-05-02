@@ -10,7 +10,8 @@ http://redux.js.org/
 1. https://code-cartoons.com/a-cartoon-intro-to-redux-3afb775501a6
 1. practice !
 1. redux middlewares https://medium.com/@meagle/understanding-87566abcfb7a#.i9kbx5j3c
-  * redux-logger 
+  * redux-logger
+  * redux-thunk
 1. react-router-redux https://github.com/reactjs/react-router-redux (need to know react-router)
 1. redux cursors
 
