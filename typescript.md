@@ -17,7 +17,9 @@ https://www.typescriptlang.org/
   * array `string[]` ou `Array<string>` matrix `number[][]`
   * tuple `[string, number]`
   * union `padding: string | number`
-* optional values `{a: string, b?: number}`
+* object
+  * optional values `{a: string, b?: number}`
+  * enforcing key type `{ [k: string]: string }`
 
 
 ## installation
