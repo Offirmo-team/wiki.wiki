@@ -3,7 +3,7 @@ Voir aussi [[flux]], [[react]], [[appli web]], [[javascript]]...
 http://redux.js.org/
 
 ## Introduction
-À lire dans l'ordre :
+À apprendre dans l'ordre :
 
 1. https://code-cartoons.com/a-cartoon-guide-to-flux-6157355ab207
 1. https://code-cartoons.com/hot-reloading-and-time-travel-debugging-what-are-they-3c8ed2812f35
@@ -11,6 +11,7 @@ http://redux.js.org/
 1. practice !
 1. redux middlewares https://medium.com/@meagle/understanding-87566abcfb7a#.i9kbx5j3c
   * redux-logger 
+1. react-router-redux https://github.com/reactjs/react-router-redux (need to know react-router)
 1. redux cursors
 
 
