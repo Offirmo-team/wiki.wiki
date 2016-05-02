@@ -3,15 +3,24 @@ Voir aussi [[flux]], [[react]], [[appli web]], [[javascript]]...
 http://redux.js.org/
 
 ## Introduction
+À lire dans l'ordre :
+
 1. https://code-cartoons.com/a-cartoon-guide-to-flux-6157355ab207
 1. https://code-cartoons.com/hot-reloading-and-time-travel-debugging-what-are-they-3c8ed2812f35
 1. https://code-cartoons.com/a-cartoon-intro-to-redux-3afb775501a6
+1. practice !
+1. redux middlewares https://medium.com/@meagle/understanding-87566abcfb7a#.i9kbx5j3c
+  * redux-logger 
+1. redux cursors
 
+
+Intéressants :
 * rationale http://stackoverflow.com/questions/32461229/why-use-redux-over-facebook-flux/32920459#32920459
 * downsides http://stackoverflow.com/questions/32021763/what-could-be-the-downsides-of-using-redux-instead-of-flux/32916602#32916602
 * ++ simplest react-redux example https://github.com/jackielii/simplest-redux-example/blob/master/index.js
 * ++ tuto par l'auteur https://egghead.io/series/getting-started-with-redux
 ?series=getting-started-with-redux https://github.com/tayiorbeii/egghead.io_redux_course_notes
+
 
 ### concepts
 Voir aussi [[flux]]
