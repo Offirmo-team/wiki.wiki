@@ -89,6 +89,7 @@ function status(params: { auth: Auth, teamId: string }): Promise<StatusResult> {
 * https://github.com/typings/typings
 
 ### Monad
+**NOT related to typescript !** use `?` to mean an optional argument in typescript.
 * https://github.com/cbowdon/TsMonad
 
 ```typescript
