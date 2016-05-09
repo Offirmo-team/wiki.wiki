@@ -32,13 +32,13 @@ npm i --save tsmonad
 ## Utilisation
 fichiers **.ts** ou **.tsx**
 
-Var definition
+### Var definition
 ```typescript
 let x: string;
 let y: [string, number];
 ```
 
-type assertion (cast)
+### type assertion (cast)
 ```typescript
 let strLength: number = (someValue as string).length;
 ```
@@ -47,7 +47,7 @@ cast forcé
 return (call to api...) as any as Promise<Foo>
 ```
 
-interface
+### interface
 ```typescript
 function printLabel(labelledObj: { label: string }) {
     console.log(labelledObj.label);
