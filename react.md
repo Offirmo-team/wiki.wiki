@@ -46,14 +46,12 @@ React
 
 ### API de base
 
-Composant basique :
+Composant "stateles" : https://medium.com/@joshblack/stateless-components-in-react-0-14-f9798f8b992d#.g1n3ka57q
 ```jsx
-const FAB = ({
-	onClick
-}) => (
+const FAB = ({children, onClick}) => (
 	<div id="fab">
 		<FloatingActionButton onClick={onClick}>
-			<ContentAdd />
+			{children}
 		</FloatingActionButton>
 	</div>
 )
