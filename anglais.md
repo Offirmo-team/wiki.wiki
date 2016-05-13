@@ -16,7 +16,7 @@
   * ~~`startServer() endServer()`~~ :hurtrealbad: --> `startServer() stopServer()` :+1: 
   * ~~`begin_transaction() stop_transaction()`~~ :hurtrealbad: --> `begin_transaction() end_transaction()` :+1: 
 
-* not.to ou to.not ? Les 2 sont corrects mais not.to est + fréquent http://english.stackexchange.com/questions/23152/order-of-not-with-infinitive
+* _not to do_ ou _to not do_ ? Les 2 sont corrects mais not.to est + fréquent http://english.stackexchange.com/questions/23152/order-of-not-with-infinitive
    * `expect(func).not.to.have.been.called` :+1: 
 
 Jours de la semaine :
