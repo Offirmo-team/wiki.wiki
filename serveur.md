@@ -86,6 +86,7 @@ Joyent
 [[AWS]]
 * https://aws.amazon.com/fr/message/680587/
 [[github]]
+* +++ http://nowiknow.com/null-is-void/
 * https://github.com/blog/1364-downtime-last-saturday
 * https://github.com/blog/744-today-s-outage
 * http://techcrunch.com/2012/09/14/github-explains-this-weeks-outage-and-poor-performance/
