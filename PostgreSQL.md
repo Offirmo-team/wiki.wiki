@@ -143,6 +143,7 @@ http://sql.sh/cours/delete
 * bookshelf / knex
 * rdb Object Relational Mapper for postgres https://www.npmjs.org/package/rdb
 * postgres terminal ui https://github.com/bulkan/pggy
+* This is not an ORM, it's a bit more than a query tool https://github.com/robconery/massive-js
 
 ## Avancé
 
