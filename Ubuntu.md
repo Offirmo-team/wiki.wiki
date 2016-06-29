@@ -19,12 +19,11 @@ sudo add-apt-repository -y ppa:ubuntu-desktop/ubuntu-make
 sudo add-apt-repository -y ppa:webupd8team/java
 sudo apt update
 sudo apt upgrade --yes
-sudo apt install -y  ntp dstat htop zip bash jq curl vim nano
 sudo apt install -y  linux-headers-$(uname -r)
-sudo apt install -y  p7zip-full p7zip-rar terminator
+sudo apt install -y  ntp dstat htop zip bash jq curl vim nano p7zip-full p7zip-rar terminator
 sudo apt-get install -y  oracle-java8-installer
 sudo apt-get install -y  oracle-java8-set-default
-sudo apt install -y  man-db git ubuntu-make build-essential libssl-dev
+sudo apt install -y  man-db git git-cola ubuntu-make build-essential libssl-dev
 sudo apt install -y  libappindicator1 libindicator7 libxss1 fonts-liberation libcurl3 xdg-utils
 
 sudo apt-get -y autoclean
@@ -38,17 +37,24 @@ cd fonts
 ./install.sh
 cd ..
 rm -rf fonts
-
-
-gsettings set org.gtk.Settings.FileChooser show-hidden true
-gsettings set com.canonical.Unity always-show-menus true
 ```
 
 ### réglages
 
-#### Terminal
-* clear -> F1
+#### Finder
+```bash
+gsettings set org.gtk.Settings.FileChooser show-hidden true
+gsettings set com.canonical.Unity always-show-menus true
+```
 
+#### Terminal
+General
+* Open new terminal in: Tab
+Shortcuts
+* File > New Terminal in new tab = Ctrl + T
+* Terminal > Reset and Clear = F1
+
+#### Terminator
 
 ### limites
 * http://askubuntu.com/questions/462112/nofile-ulimit-n-on-ubuntu-14-04-lts
