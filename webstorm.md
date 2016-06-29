@@ -79,6 +79,10 @@ Editor
   * unix separators
   * margin 120 [x] wrap on typing
   * default indent : tabs 3/3/0
+* Inspections
+  * Javascript
+    * Code style issues
+      * [ ] Unterminated statement
 * File encodings
   * tout UTF8
 * Plugins
