@@ -41,6 +41,77 @@ bug ibus ? http://stackoverflow.com/questions/33651898/resolving-ibus-issue-ibus
 ### Réglages
 File -> Settings
 
+#### W2016
+
+Appearance & behavior
+* Appearance
+  * (linux) Override default fonts by : InputSansCompressed 11
+  * Show memory indicator
+  * Small labels in editor tabs
+  * Widescreen tool window layout
+* System settings
+  * [ ] confirm application exit
+  * [ ] save files on frame deactivation
+  * [ ] use safe write
+
+Editor
+* General
+  * [x] change font size on ctrl+wheel
+  * [x] ensure line feed at end of line
+  * [ ] enable d&d functionality in editor
+  * Appearance
+    * [x] Show whitespaces
+  * Code Folding
+    * [ ] collapse by default -> rien
+  * Editor tabs
+    * placement : left
+    * [x] mark modified tabs
+    * [ ] show tab tooltips
+    * tab limit : 100
+* Colors and Fonts
+  * Font
+    * [change] Source Code Pro 13
+  * General
+    * Text > Whitespaces : 230/230/230 E6E6E6
+  * Debugger
+    * Execution point background : 97BEFF
+* Code style
+  * unix separators
+  * margin 120 [x] wrap on typing
+  * default indent : tabs 3/3/0
+* File encodings
+  * tout UTF8
+* Plugins
+```
+.ignore
+MultiMarkdown ou gfm ?
+BashSupport
+Key promoter
+Require.js plugin
+Dust
+Dilbert Daily Strip
+Lines sorter
+Vagrant
+Show as...
+grep console  <-- + activer "ansi colors" http://stackoverflow.com/a/14584030/587407
+Ionic Framework ?
+Apache config .htaccess
+Awesome Console
+Bootstrap 3 https://github.com/JasonMortonNZ/bootstrap3-phpstorm-plugin
+CMD support
+CommonJS AutoComplete
+Css alphabetical Rearranger
+Docker Integration
+ESLint
+ini4Idea .ini
+Inspection-JS
+Override File Language
+```
+
+Languages & Frameworks
+* Javascript
+  * ECMA 6
+
 
 #### W11
 
