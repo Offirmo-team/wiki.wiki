@@ -20,7 +20,7 @@ sudo add-apt-repository -y ppa:webupd8team/java
 sudo apt update
 sudo apt upgrade --yes
 sudo apt install -y  linux-headers-$(uname -r)
-sudo apt install -y  ntp dstat htop zip bash jq curl vim nano p7zip-full p7zip-rar terminator
+sudo apt install -y  ntp dstat htop zip bash jq curl vim nano p7zip-full p7zip-rar terminator workrave
 sudo apt-get install -y  oracle-java8-installer
 sudo apt-get install -y  oracle-java8-set-default
 sudo apt install -y  man-db git git-cola ubuntu-make build-essential libssl-dev
