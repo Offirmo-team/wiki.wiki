@@ -1,4 +1,4 @@
-Voir aussi [[serveur]], [[Administration unix]], [[linux]]
+Voir aussi [[serveur]], [[Administration unix]], [[linux]], [[Windows]]
 
 http://itsfoss.com/things-to-do-after-installing-ubuntu-14-04/
 
