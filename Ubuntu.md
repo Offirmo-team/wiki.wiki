@@ -57,6 +57,7 @@ Shortcuts
 #### Terminator
 
 ### limites
+* https://confluence.jetbrains.com/display/IDEADEV/Inotify+Watches+Limit
 * http://askubuntu.com/questions/462112/nofile-ulimit-n-on-ubuntu-14-04-lts
 * http://askubuntu.com/questions/396429/changing-ulimit-on-ubuntu-12-04-never-works?rq=1
 
