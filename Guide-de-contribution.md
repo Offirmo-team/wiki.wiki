@@ -12,6 +12,7 @@ Voir aussi [[développement logiciel]]
 
 ### JS
 * strings indented with ' ?
+* promise chaining ?
 
 ## conception
 * classes ? FP ?
