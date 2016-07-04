@@ -10,6 +10,9 @@ Voir aussi [[développement logiciel]]
   * snake case ?
   * hints ?
 
+### JS
+* strings indented with ' ?
+
 ## conception
 * classes ? FP ?
 * gestion d'erreur : throw ?
