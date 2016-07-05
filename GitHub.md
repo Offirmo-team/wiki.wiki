@@ -24,7 +24,8 @@ Fonctions manquantes :
 * https://pages.github.com/
 * https://help.github.com/categories/github-pages-basics/
 * https://help.github.com/articles/further-reading-on-github-pages/
-* branche utilisée : gh-pages
+* branche utilisée : `gh-pages`
+* https://github.com/blog/2186-https-for-github-pages
 * voir aussi [[jekyll]]
 
 outils :
