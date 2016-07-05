@@ -1,9 +1,30 @@
 Voir aussi [[développement logiciel]]
 
+## Architecture
+
+### tests
+* BDD ?
+* test structure
+* test helpers
+* coverage ?
+
+### Dépendences
+* système de versionnage ?
+
+### logging
+* dev
+* analytics
+
+### gestion d'erreur
+* throw ?
+* reports ?
+
+
 ## Technique
 * UTF-8
 * Unix LF
-* indentation
+* indentation ?
+
 
 ## style
 * naming
@@ -14,10 +35,4 @@ Voir aussi [[développement logiciel]]
 * strings indented with ' ?
 * promise chaining ?
 
-## conception
-* classes ? FP ?
-* gestion d'erreur : throw ?
-* tests : BDD ?
-* test structure
-* test helpers
 
