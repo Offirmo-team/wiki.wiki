@@ -4,6 +4,10 @@ https://www.typescriptlang.org/
 
 ## Introduction
 
+* https://github.com/Microsoft/TypeScript/wiki/Roadmap
+* release notes https://www.typescriptlang.org/docs/tutorial.html#toc-whats-new
+
+## Utilisation
 * interfaces, types
 * basic types :
   * `boolean`
