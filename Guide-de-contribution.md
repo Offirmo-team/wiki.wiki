@@ -1,5 +1,16 @@
 Voir aussi [[développement logiciel]]
 
+## Organisation
+
+### tasks
+* bug reports ?
+* bug flow ? (QA)
+
+### contribution
+* process
+* approval process
+* "NO COMMIT" policy ? (time)
+
 ## Architecture
 
 ### tests
