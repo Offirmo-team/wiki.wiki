@@ -6,8 +6,20 @@ https://www.typescriptlang.org/
 
 * https://github.com/Microsoft/TypeScript/wiki/Roadmap
 * release notes https://www.typescriptlang.org/docs/tutorial.html#toc-whats-new
+* https://www.typescriptlang.org/docs/tutorial.html
+
+
+## installation
+```bash
+npm i --save-dev typescript typings ts-node
+```
 
 ## Utilisation
+
+### tool
+*https://www.typescriptlang.org/docs/handbook/tsconfig-json.html
+
+### langage
 * interfaces, types
 * basic types :
   * `boolean`
