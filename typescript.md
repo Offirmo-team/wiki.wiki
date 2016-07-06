@@ -17,7 +17,8 @@ npm i --save-dev typescript typings ts-node
 ## Utilisation
 
 ### tool
-*https://www.typescriptlang.org/docs/handbook/tsconfig-json.html
+* https://www.typescriptlang.org/docs/handbook/tsconfig-json.html
+* https://www.typescriptlang.org/docs/handbook/compiler-options.html
 
 ### langage
 * interfaces, types
