@@ -86,6 +86,7 @@ Voir [[node.js]]
 
 ### page web
 * http://learn.jquery.com/javascript-101/running-code/
+* https://eager.io/blog/everything-I-know-about-the-script-tag/
 ```javascript
 <!DOCTYPE html>
 ```
