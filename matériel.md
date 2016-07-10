@@ -30,6 +30,15 @@ Voir aussi [[Windows]], [[Ubuntu]]...
 * https://www.kickstarter.com/projects/slidenjoy/slidenjoy-double-or-triple-your-screens/description http://www.slidenjoy.com/
 
 
+## nomade
+
+### scanner
+* http://www.canon.fr/scanners/document-scanners/imageformula_dr-c225w/
+* http://www.pcmag.com/article2/0,2817,2484596,00.asp
+
+### routeur mobile
+* 
+
 ## divers
 * http://www.homido.com/fr
 * http://vocore.io/store/index
