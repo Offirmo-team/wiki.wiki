@@ -27,6 +27,7 @@ npm i --save-dev typescript typings ts-node
   * `number`
   * `string`
   * `void` (for function returns) can only be null or undefined `let unusable: void = undefined;`
+  * `Function`
 * complex
   * enum `enum Color {Red, Green, Blue}; let c: Color = Color.Green;`
   * any `let notSure: any = 4;` `let list: any[] = [1, true, "free"];`
