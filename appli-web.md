@@ -302,6 +302,7 @@ Autres
 
 #### couleurs
 * +++ http://www.colorhunt.co/
+* ++ https://github.com/rekire/MaterialColorGenerator
 * http://colourco.de/
 * http://www.colourlovers.com/
 * http://colorbrewer2.org/
