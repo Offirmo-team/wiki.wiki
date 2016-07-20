@@ -93,6 +93,9 @@ http://playground.html5rocks.com/#semantic_markup
 * span
 * ...
 
+#### balise auto-fermantes: non !
+http://stackoverflow.com/questions/3558119/are-self-closing-tags-valid-in-html5
+
 
 ## Intégration avec d'autres technos
 
