@@ -36,6 +36,9 @@ Il y a 3 moyens, cf. http://www.w3schools.com/css/css_howto.asp :
 <p style="color:sienna;margin-left:20px">This is a paragraph.</p>
 ```
 
+### Organisation
+http://maintainablecss.com/
+
 ### Unités
 px, %, em, **rem**
 * http://www.sitepoint.com/new-css3-relative-font-size/
