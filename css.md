@@ -263,6 +263,7 @@ https://css-tricks.com/snippets/css/css-diagnostics/
 
 ## À trier
 
+* techniques avancées sans JS https://github.com/NamPNQ/You-Dont-Need-Javascript
 * http://alistapart.com/blog/post/ten-css-one-liners-to-replace-native-apps
 * http://alistapart.com/blog/post/css-regions-considered-harmful
 * http://dev.opera.com/articles/responsive-images/
@@ -278,6 +279,7 @@ https://css-tricks.com/snippets/css/css-diagnostics/
 #### flex / flexbox
 * +++ http://jonibologna.com/flexbox-cheatsheet/
 * http://www.flexboxpatterns.com/home
+* Quick Tip: How z-index and Auto Margins Work in Flexbox https://www.sitepoint.com/quick-tip-how-z-index-and-auto-margins-work-in-flexbox/
 * http://www.alsacreations.com/tuto/lire/1493-css3-flexbox-layout-module.html
 * http://css-tricks.com/snippets/css/a-guide-to-flexbox/
 * ? http://flexboxfroggy.com/
