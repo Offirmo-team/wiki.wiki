@@ -274,6 +274,7 @@ https://css-tricks.com/snippets/css/css-diagnostics/
 
 #### flex / flexbox
 * +++ http://jonibologna.com/flexbox-cheatsheet/
+* http://www.flexboxpatterns.com/home
 * http://www.alsacreations.com/tuto/lire/1493-css3-flexbox-layout-module.html
 * http://css-tricks.com/snippets/css/a-guide-to-flexbox/
 * ? http://flexboxfroggy.com/
