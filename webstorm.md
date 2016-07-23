@@ -25,6 +25,7 @@ bug ibus ? http://stackoverflow.com/questions/33651898/resolving-ibus-issue-ibus
 
 
 ### install
+1. download runtime ? https://confluence.jetbrains.com/display/IDEADEV/JetBrains+Runtime+Environment
 1. download
 1. unpack `tar xfz WebStorm-*.tar.gz`
 1. fix vmoptions
