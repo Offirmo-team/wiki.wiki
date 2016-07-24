@@ -1,9 +1,10 @@
 Voir aussi [[développement mobile]], [[Cordova]], [[iOs]]...
 
 ## Installation
-* prérequis : JDK [[Java#Installation]]
-* http://developer.android.com/sdk/installing/index.html?pkg=studio
 
+### Android Studio
+http://tools.android.com/download/studio/stable
+* Note : inclus Intel® Hardware Accelerated Execution Manager (Intel® HAXM)
 
 ## Liens utiles
 ...
