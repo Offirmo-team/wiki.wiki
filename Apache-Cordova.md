@@ -1,9 +1,14 @@
-https://cordova.apache.org/
-
 Voir aussi [[Adobe PhoneGap]], [[développement mobile]], [[Android]], [[iOs]]...
 
+* Which to Use: Cordova or PhoneGap? http://www.informit.com/articles/article.aspx?p=2478076
+
 ## Introduction
-...
+https://cordova.apache.org/
+* Introduction to Apache Cordova http://www.informit.com/articles/article.aspx?p=2235541
+* Anatomy of a Cordova Application http://www.informit.com/articles/article.aspx?p=2338355
+
+* ++ http://www.agingcoder.com/programming/2015/02/21/lessons-learned-from-5-years-of-phonegapcordova-development/
+
 
 ## Installation
 * [[Node.js]]
@@ -20,6 +25,10 @@ sudo apt-get install click cmake libicu-dev pkg-config devscripts qtbase5-dev qt
 cordova platform add ubuntu
 ```
 `cordova run browser`
+
+## plugins
+* +++ curated list of verified plugins http://plugins.telerik.com/cordova
+
 
 ## Avancé
 
