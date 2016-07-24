@@ -44,4 +44,5 @@ https://build.phonegap.com/apps
 
 ```bash
 phonegap remote login
+phonegap remote build android
 ```
