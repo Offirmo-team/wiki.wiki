@@ -7,7 +7,7 @@ Adobe PhoneGap étant basé sur Cordova, sur cette page se trouvent seulement le
 ## Introduction
 * http://phonegap.com/
 * PhoneGap Build https://build.phonegap.com/
-** http://docs.phonegap.com/phonegap-build/overview/
+  * http://docs.phonegap.com/phonegap-build/overview/
 
 
 ## Installation
@@ -33,11 +33,18 @@ phonegap create [options] <path> [id [name [config]]]
 --template <name>         create app using an existing app template
 --copy-from, -src <path>  create project using a copy of the www folder from an existing project
 --link-to <path>          symlink/shortcut to the www folder of another project without copying
+```
 
-phonegap create BonjourMonde --id "com.offirmo.bonjour_monde" --name "Bonjour Monde"
+```bash
+phonegap create phonegap-hello-world --id "net.offirmo.hello_world"
+phonegap cordova platform add --save browser
 phonegap cordova platform add --save android
 phonegap cordova platform add --save ios
+phonegap platform save
+phonegap plugin remove cordova-plugin-camera cordova-plugin-contacts cordova-plugin-geolocation cordova-plugin-network-information cordova-plugin-media-capture cordova-plugin-vibration cordova-plugin-file-transfer cordova-plugin-file cordova-plugin-dialogs cordova-plugin-media
+phonegap plugin save
 ```
+
 
 ### PhoneGap build
 https://build.phonegap.com/apps
