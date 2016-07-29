@@ -209,7 +209,6 @@ En cours :
 
 ## frameworks
 * http://ocdevel.com/blog/nodejs-frameworks-comparison
-* http://flatironjs.org + http://blog.nodejitsu.com/writing-cli-apps-with-flatiron
 * [[express.js]]
 
 
@@ -221,19 +220,7 @@ En cours :
 * https://www.airpair.com/node.js/posts/nodejs-framework-comparison-express-koa-hapi
 
 ### outil ligne de commande
-http://cruft.io/posts/node-command-line-utilities/
-* https://github.com/visionmedia/commander.js/
-* https://github.com/Marak/colors.js
-* https://github.com/chevex/yargs
-* https://github.com/f/omelette
-* optimist
-```javascript
-var argv = require('optimist')
-  .usage('Usage: $0 <config-file.js> [--browserName <string>] [--browserVersion <string>]')
-  .default('browserName', 'chrome')
-  .default('browserVersion', 'ANY')
-  .argv;
-```
+Voir page dédiée [[outil en ligne de commande avec node]]
 
 ### système de fichiers
 * https://github.com/substack/node-mkdirp
