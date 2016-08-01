@@ -10,6 +10,8 @@
 * https://github.com/sindresorhus/os-locale
 * https://github.com/sindresorhus/os-name
 * https://github.com/sindresorhus/osenv
+* https://github.com/sindresorhus/user-home
+* https://github.com/sindresorhus/user-info
 
 ## cross
 * https://github.com/sindresorhus/is-online
