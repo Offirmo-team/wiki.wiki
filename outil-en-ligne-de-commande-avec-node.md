@@ -49,15 +49,15 @@ https://github.com/sindresorhus/get-emails
 #### interaction
 https://github.com/sindresorhus/opn
 
+### persistance
+conf, cache
+* https://github.com/sindresorhus/conf
+* https://github.com/sindresorhus/env-paths
+
 ### cycle de vie
 * https://github.com/sindresorhus/first-run
 * https://github.com/sindresorhus/esc-exit
 * https://github.com/sindresorhus/exit-hook
-
-conf, cache
-* https://github.com/sindresorhus/env-paths
-
-
 
 ### lists
 * sindresorhus curated https://github.com/sindresorhus/awesome-nodejs#command-line-apps
