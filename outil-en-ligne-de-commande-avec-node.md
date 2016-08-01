@@ -31,6 +31,7 @@ fancy
 * https://github.com/sindresorhus/beeper
 * https://github.com/sindresorhus/log-symbols
 * https://github.com/sindresorhus/log-update pour animations
+* https://github.com/sindresorhus/sparkly
 
 Langage naturel
 * (en) Get superb like words https://github.com/sindresorhus/superb
