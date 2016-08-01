@@ -3,7 +3,7 @@
 Voir aussi :
 * http://code.google.com/p/google-styleguide/
 * http://google-styleguide.googlecode.com/svn/trunk/cppguide.xml
-*
+* mode psychologie inversée ;-) https://github.com/Droogans/unmaintainable-code#how-to-write-unmaintainable-code
 
 ## Conventions générales
 
