@@ -1,6 +1,7 @@
 Voir aussi [[node.js]]
 
 ## sécurité
+* https://github.com/sindresorhus/is-root
 * https://github.com/sindresorhus/downgrade-root
 
 ## node intégré
@@ -8,21 +9,28 @@ Voir aussi [[node.js]]
 
 ## frameworks
 * http://flatironjs.org + http://blog.nodejitsu.com/writing-cli-apps-with-flatiron
+* https://github.com/sindresorhus/meow
 
 ## modules
 
 * invoking https://github.com/sindresorhus/execa
 
-### output
+### Communication
+
+#### output
 * https://github.com/sindresorhus/boxen
 * https://github.com/sindresorhus/indent-string
 * https://github.com/sindresorhus/cli-truncate
+* https://github.com/sindresorhus/humanize-string
+* https://github.com/sindresorhus/lpad
 
 fancy
 * Elegant terminal spinner https://github.com/sindresorhus/ora
   * https://github.com/sindresorhus/cli-spinners
 * https://github.com/sindresorhus/clear-cli
 * https://github.com/sindresorhus/beeper
+* https://github.com/sindresorhus/log-symbols
+* https://github.com/sindresorhus/log-update pour animations
 
 Langage naturel
 * (en) Get superb like words https://github.com/sindresorhus/superb
@@ -30,12 +38,25 @@ Langage naturel
 * (en) parse truthy/falsy https://github.com/sindresorhus/yn
 * https://github.com/sindresorhus/cat-names
 * https://github.com/sindresorhus/dog-names
+* https://github.com/sindresorhus/plur
+* https://github.com/sindresorhus/pretty-bytes
+* https://github.com/sindresorhus/pretty-ms
+
+#### input
+https://github.com/sindresorhus/get-emails
+
+#### interaction
+https://github.com/sindresorhus/opn
 
 ### cycle de vie
 * https://github.com/sindresorhus/first-run
+* https://github.com/sindresorhus/esc-exit
+* https://github.com/sindresorhus/exit-hook
 
 conf, cache
 * https://github.com/sindresorhus/env-paths
+
+
 
 ### lists
 * sindresorhus curated https://github.com/sindresorhus/awesome-nodejs#command-line-apps
