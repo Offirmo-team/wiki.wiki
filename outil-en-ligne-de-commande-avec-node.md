@@ -4,6 +4,7 @@ Voir aussi [[node.js]]
 * https://github.com/sindresorhus/is-root
 * https://github.com/sindresorhus/downgrade-root
 * https://github.com/sindresorhus/sudo-block
+* :-) https://github.com/sindresorhus/wallpaper
 
 ## node intégré
 * `process.stdout.columns`
@@ -24,8 +25,9 @@ Voir aussi [[node.js]]
 * https://github.com/sindresorhus/cli-truncate
 * https://github.com/sindresorhus/humanize-string
 * https://github.com/sindresorhus/lpad
-* https://github.com/sindresorhus/string-width
-* https://github.com/sindresorhus/tildify --> when displaying files !
+* column width https://github.com/sindresorhus/string-width
+* when displaying files !
+ https://github.com/sindresorhus/tildify https://github.com/sindresorhus/untildify
 
 fancy
 * Elegant terminal spinner https://github.com/sindresorhus/ora
