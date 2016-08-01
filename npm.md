@@ -21,11 +21,18 @@ Fondamentaux
 
 
 ## Utilisation
+Création d'un module : voir aussi [[module web]].
 
 ### package.json
 écrire un package.json pour déclarer ses dépendances :
-* https://npmjs.org/doc/files/package.json.html
+* ref https://npmjs.org/doc/files/package.json.html
 * http://fredkschott.com/post/2014/02/npm-no-longer-defaults-to-tildes/
+
+```bash
+npm init
+```
+
+https://github.com/substack/pkginit
 
 ```bash
 ~1.2.3 will match all 1.2.x versions but will miss 1.3.0
@@ -72,8 +79,6 @@ Les scripts suivants sont appelables sans "run" :
 npm run i
 ```
 
-## avancé
-
 ### verrouiller les dépendances
 
 #### shrinkwrap
@@ -82,6 +87,27 @@ npm shrinkwrap   https://www.npmjs.org/doc/cli/npm-shrinkwrap.html
 
 #### autres
 https://github.com/JamieMason/shrinkpack
+
+### peerDependencies
+Utilisé pour les dépendences inversées. Non pas "j'utilise X" mais "je suis un plugin de X"
+
+https://github.com/npm/npm/issues/5080
+
+### npm dedupe
+https://www.npmjs.org/doc/cli/npm-dedupe.html
+
+### npm link
+outil d'aide https://www.npmjs.org/package/npm-workspace
+
+### distribution tags
+https://medium.com/greenkeeper-blog/one-simple-trick-for-javascript-package-maintainers-to-avoid-breaking-their-user-s-software-and-to-6edf06dc5617
+
+### npm outdated
+TODO
+
+
+
+## avancé
 
 ### écosystème
 
@@ -124,19 +150,6 @@ npm config set registry https://registry.npmjs.org/
 * npm-serve https://blog.plaid.com/npmserve/
 * outil alternatif http://gugel.io/ied/
 
-### peerDependencies
-Utilisé pour les dépendences inversées. Non pas "j'utilise X" mais "je suis un plugin de X"
-
-https://github.com/npm/npm/issues/5080
-
-### npm dedupe
-https://www.npmjs.org/doc/cli/npm-dedupe.html
-
-### npm link
-outil d'aide https://www.npmjs.org/package/npm-workspace
-
-### distribution tags
-https://medium.com/greenkeeper-blog/one-simple-trick-for-javascript-package-maintainers-to-avoid-breaking-their-user-s-software-and-to-6edf06dc5617
 
 ### changer le repository
 * par défaut :
@@ -156,11 +169,7 @@ https://www.npmjs.org/package/nlf
 Attention aux singletons déguisés. npm n'est pas pour l'injection de dépendances ! http://bites.goodeggs.com/posts/commonjs-modules-make-brittle-singletons/
 
 
-## Analyse
-
-### npm outdated
-TODO
-
+## 
 ### npm unused
 https://github.com/mirek/node-unused-deps
 ```bash
@@ -171,29 +180,6 @@ unused-deps
 ### graphe
 https://github.com/pahen/madge/
 
-
-## Création d'un module
-Voir aussi [[module web]].
-
-### package.json
-* ref https://npmjs.org/doc/files/package.json.html
-```bash
-npm init
-```
-
-https://github.com/substack/pkginit
-
-### publier
-```bash
-npm publish .
-```
-Et aussi :
-* *npm-check-updates* https://github.com/tjunnone/npm-check-updates
-* vérif des matching de version semver :
-```bash
- npm install semver
- ./node_modules/.bin/semver 0.2.0 -r ~0.2
-```
 
 
 ## problèmes rencontrés
@@ -275,3 +261,11 @@ Automatisation
 * https://github.com/semantic-release/semantic-release
 * https://github.com/bahmutov/next-update
 * ...
+
+
+* *npm-check-updates* https://github.com/tjunnone/npm-check-updates
+* vérif des matching de version semver :
+```bash
+ npm install semver
+ ./node_modules/.bin/semver 0.2.0 -r ~0.2
+```
