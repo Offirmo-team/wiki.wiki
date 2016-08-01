@@ -5,6 +5,7 @@
 * https://github.com/sindresorhus/default-browser
 * https://github.com/sindresorhus/fullname
 * https://github.com/sindresorhus/internal-ip
+* https://github.com/sindresorhus/public-ip
 * https://github.com/sindresorhus/ipify
 * https://github.com/sindresorhus/os-locale
 * https://github.com/sindresorhus/os-name
