@@ -74,6 +74,56 @@ npm run i
 
 ## avancé
 
+### verrouiller les dépendances
+
+#### shrinkwrap
+npm shrinkwrap   https://www.npmjs.org/doc/cli/npm-shrinkwrap.html
+* https://npmjs.org/doc/shrinkwrap.html
+
+#### autres
+https://github.com/JamieMason/shrinkpack
+
+### écosystème
+
+#### miroirs
+* http://stackoverflow.com/questions/7575627/can-you-host-a-private-repository-for-your-organization-to-use-with-npm
+* http://mixu.net/npm_lazy/
+* https://github.com/nolanlawson/local-npm
+* https://www.npmjs.com/package/npm-lazy-mirror
+* https://github.com/rlidwka/sinopia http://thejackalofjavascript.com/maintaining-a-private-npm-registry/
+
+Archi conseillée :
+```bash
+npm-pkgr
+   |
+  npm
+   |
+local registry = lazy_npm
+   |
+lazy_npm
+   |
+real registry https://registry.npmjs.org/
+```
+http://mixu.net/npm_lazy/
+```bash
+npm install -g npm_lazy
+npm_lazy --init > ~/npm_lazy.config.js
+npm_lazy --config ~/npm_lazy.config.js  (interactive)
+npm config set registry http://localhost:8080/
+npm cache clean
+```
+Rappel en cas de besoin :
+```bash
+npm config set registry https://registry.npmjs.org/
+```
+
+* voir aussi, quand bug corrigés, https://github.com/dominictarr/npmd
+
+#### accélération
+* Cache local des node_modules avec symlink https://github.com/vvo/npm-pkgr
+* npm-serve https://blog.plaid.com/npmserve/
+* outil alternatif http://gugel.io/ied/
+
 ### peerDependencies
 Utilisé pour les dépendences inversées. Non pas "j'utilise X" mais "je suis un plugin de X"
 
@@ -121,6 +171,7 @@ unused-deps
 ### graphe
 https://github.com/pahen/madge/
 
+
 ## Création d'un module
 Voir aussi [[module web]].
 
@@ -144,60 +195,6 @@ Et aussi :
  ./node_modules/.bin/semver 0.2.0 -r ~0.2
 ```
 
-
-## Avancé
-
-### verrouiller les dépendances
-
-#### shrinkwrap
-npm shrinkwrap   https://www.npmjs.org/doc/cli/npm-shrinkwrap.html
-* https://npmjs.org/doc/shrinkwrap.html
-
-#### autres
-https://github.com/JamieMason/shrinkpack
-
-### écosystème
-
-#### miroirs
-* http://stackoverflow.com/questions/7575627/can-you-host-a-private-repository-for-your-organization-to-use-with-npm
-* http://mixu.net/npm_lazy/
-* https://github.com/nolanlawson/local-npm
-* https://www.npmjs.com/package/npm-lazy-mirror
-* https://github.com/rlidwka/sinopia http://thejackalofjavascript.com/maintaining-a-private-npm-registry/
-
-
-Archi conseillée :
-```bash
-npm-pkgr
-   |
-  npm
-   |
-local registry = lazy_npm
-   |
-lazy_npm
-   |
-real registry https://registry.npmjs.org/
-```
-http://mixu.net/npm_lazy/
-```bash
-npm install -g npm_lazy
-npm_lazy --init > ~/npm_lazy.config.js
-npm_lazy --config ~/npm_lazy.config.js  (interactive)
-npm config set registry http://localhost:8080/
-npm cache clean
-```
-Rappel en cas de besoin :
-```bash
-npm config set registry https://registry.npmjs.org/
-```
-
-* voir aussi, quand bug corrigés, https://github.com/dominictarr/npmd
-
-
-#### accélération
-* Cache local des node_modules avec symlink https://github.com/vvo/npm-pkgr
-* npm-serve https://blog.plaid.com/npmserve/
-* outil alternatif http://gugel.io/ied/
 
 ## problèmes rencontrés
 
