@@ -15,12 +15,13 @@ Voir aussi [[node.js]]
 
 ## modules
 
-* invoking https://github.com/sindresorhus/execa
+### lists
+* sindresorhus curated https://github.com/sindresorhus/awesome-nodejs#command-line-apps
 
 ### Communication
 
 #### output
-* https://github.com/sindresorhus/boxen
+* prettyjson
 * https://github.com/sindresorhus/indent-string
 * https://github.com/sindresorhus/cli-truncate
 * https://github.com/sindresorhus/humanize-string
@@ -30,6 +31,7 @@ Voir aussi [[node.js]]
  https://github.com/sindresorhus/tildify https://github.com/sindresorhus/untildify
 
 fancy
+* https://github.com/sindresorhus/boxen
 * Elegant terminal spinner https://github.com/sindresorhus/ora
   * https://github.com/sindresorhus/cli-spinners
 * https://github.com/sindresorhus/clear-cli
@@ -37,6 +39,10 @@ fancy
 * https://github.com/sindresorhus/log-symbols
 * https://github.com/sindresorhus/log-update pour animations
 * https://github.com/sindresorhus/sparkly
+* https://github.com/timoxley/columnify
+* tty-table
+* https://github.com/dominikwilkowski/cfonts
+* https://github.com/samverschueren/listr
 
 Langage naturel
 * (en) Get superb like words https://github.com/sindresorhus/superb
@@ -52,7 +58,8 @@ Langage naturel
 https://github.com/sindresorhus/get-emails
 
 #### interaction
-https://github.com/sindresorhus/opn
+* invoking https://github.com/sindresorhus/execa
+* https://github.com/sindresorhus/opn
 
 ### persistance
 conf, cache
@@ -64,8 +71,7 @@ conf, cache
 * https://github.com/sindresorhus/esc-exit
 * https://github.com/sindresorhus/exit-hook
 
-### lists
-* sindresorhus curated https://github.com/sindresorhus/awesome-nodejs#command-line-apps
+
 
 
 ## Exemples
