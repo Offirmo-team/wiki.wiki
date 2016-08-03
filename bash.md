@@ -18,7 +18,8 @@ Voir les examples de bash-coding-style ci-après
 
 
 ## Conventions
-https://github.com/icy/bash-coding-style
+* https://github.com/icy/bash-coding-style
+* https://github.com/ralish/bash-script-template
 
 ### perso
 Notamment :
