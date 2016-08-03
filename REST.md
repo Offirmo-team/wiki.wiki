@@ -15,6 +15,7 @@ http://blog.mashape.com/post/67677513542/30-ways-to-make-rest-calls-in-node-js-p
 ## Conception
 * pragmatic REST http://www.slideshare.net/apigee/rest-design-webinar
 * expérience heroku https://github.com/interagent/http-api-design
+* http://restalk-patterns.org/
 
 
 ## Normes
