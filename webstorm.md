@@ -29,12 +29,10 @@ bug ibus ? http://stackoverflow.com/questions/33651898/resolving-ibus-issue-ibus
 1. download
 1. unpack `tar xfz WebStorm-*.tar.gz`
 1. fix vmoptions
-```bash
--Xms128m
--Xmx750m
--XX:MaxPermSize=350m
--XX:ReservedCodeCacheSize=96m
--Dawt.useSystemAAFontSettings=lcd
+```
+-server
+-Xms256m
+-Xmx1024m
 -Dswing.aatext=true
 -Dsun.java2d.xrender=true
 ```
