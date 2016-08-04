@@ -12,7 +12,9 @@ Successeur du [[XML]]
 ## Utilisation / manipulation
 
 ### javascript
-...
+* `require(...)`
+* load-json-file
+* write-json-file
 
 ### C++
 * Choix :
@@ -25,9 +27,16 @@ Successeur du [[XML]]
 ## Avancé
 
 ### JSON-schema
-http://json-schema.org/
+
+#### Intro
+https://github.com/bugventure/jsen/blob/master/schema.md
+
+Spec
+* http://json-schema.org/
 * http://json-schema.org/documentation.html
 * http://json-schema.org/latest/json-schema-core.html#anchor8
+
+misc
 * http://swagger.io/specification/#schemaObject
 * https://tools.ietf.org/html/draft-zyp-json-schema-03
 
@@ -76,6 +85,10 @@ Example :
 	"required": ["firstName", "lastName"]
 }
 ```
+
+#### libs
+* js https://github.com/bugventure/jsen
+
 
 ### Extensions
 +++ http://azimi.me/2015/07/16/split-swagger-into-smaller-files.html
