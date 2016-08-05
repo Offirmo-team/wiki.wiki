@@ -1,6 +1,7 @@
 **C**ascading **S**tyle **S**heets : feuilles de style en cascade. Voir aussi [[html]], [[javascript]], [[bootstrap]], [[famo.us]], [[blueprint-css]], [[sass]], [[less]]...
 
 
+
 ## Introduction
 * http://fr.wikipedia.org/wiki/Feuilles_de_style_en_cascade
 * +++ http://iamvdo.me/blog/ce-que-vous-avez-toujours-voulu-savoir-sur-css
@@ -16,6 +17,8 @@ Références :
 
 * ;-) http://saijogeorge.com/css-puns/
 * https://css-tricks.com/snippets/css/
+
+
 
 ## Bases
 
@@ -38,6 +41,7 @@ Il y a 3 moyens, cf. http://www.w3schools.com/css/css_howto.asp :
 
 ### Organisation
 * http://maintainablecss.com/
+* conformité http://jigsaw.w3.org/css-validator/
 
 ### Unités
 px, %, em, **rem**
@@ -92,8 +96,25 @@ http://davidwalsh.name/css-animation-callback
 
 ## Grands classiques
 
-### border
+### border, margin, padding
+
+#### marge, padding et spacing
+* http://www.cssdebutant.com/les-marges-margins-css.html
+![marges](https://cloud.githubusercontent.com/assets/603503/11169497/02b97ec0-8bba-11e5-93e1-0f345ac73a8d.gif)
+
+Def
 ```css
+padding: tous;
+padding: haut/bas gauche/droite;
+padding: haut     gauche/droite   bas;
+padding: haut     droite          bas   gauche;  (sens des aiguilles d'une montre)
+```
+
+#### border
+* http://css.mammouthland.net/border-css.php
+
+```css
+border: width style colo
 border: solid 1px gray;
 ```
 ou
@@ -103,17 +124,31 @@ border-color: gray;
 border-width: 1px 0px 0px 1px;
 ```
 
-### centrage
+#### Coins arrondis
+* http://www.css3.info/preview/rounded-border/
+
+#### Avancé
+* http://chrisbewick.com/blog/css/generating-double-borders-with-css/
+
+
+### positionnement
+* +++ http://www.barelyfitz.com/screencast/html-training/css/positioning/
+* z-index http://philipwalton.com/articles/what-no-one-told-you-about-z-index/
+
+
+#### centrage
+* centrer un objet http://www.w3.org/Style/Examples/007/center
 * http://www.alsacreations.com/article/lire/539-Centrer-les-elements-ou-un-site-web-en-CSS.html
 * http://stackoverflow.com/questions/1062783/css-left-and-right-alignment-on-the-same-line
 * http://zerosixthree.se/vertical-align-anything-with-just-3-lines-of-css/
 
-#### horizontal
+##### horizontal
 text-align: center ok avec display: block
 
 
-#### vertical
+##### vertical
 ...
+
 
 ### alignements droite et gauche
 http://stackoverflow.com/questions/1062783/css-left-and-right-alignment-on-the-same-line/5329340
@@ -146,6 +181,8 @@ li {
 #### police
 * https://developer.mozilla.org/fr/docs/Web/CSS/font-family
 * `serif, sans-serif, cursive, fantasy, monospace`
+* https://developer.mozilla.org/fr/docs/Web/CSS/font
+* http://craigmod.com/journal/font-face/
 
 Bonnes combos :
 . monospaced
@@ -154,19 +191,15 @@ font-family: "Consolas", "Lucida console", monospace;
 ```
 * Sans serif :
 ```css
-"Lucida Sans Unicode", "Lucida Grande", sans-serif
+font-family: "Lucida Sans Unicode", "Lucida Grande", sans-serif
 ```
 * Microsoft :
 ```css
 font-family: "Segoe UI", "Segoe UI Web Regular", "Segoe UI Symbol", "Helvetica Neue", "BBAlpha Sans", "S60 Sans", "Arial", sans-serif;
 ```
 
-#### police, taille
-* https://developer.mozilla.org/fr/docs/Web/CSS/font
-* http://craigmod.com/journal/font-face/
-
+#### taille
 ```css
-font-family: "Arial", sans-serif;
 font-size: medium;
 color: red;
 ```
@@ -174,8 +207,8 @@ color: red;
 #### bold & italic
 **gras** et *italique*, malgré leur apparente proximité, sont gérés par des balises CSS totalement différentes : http://archivist.incutio.com/viewlist/css-discuss/6136
 ```css
-font-style:italic;
-font-weight:bold;
+font-style: italic;
+font-weight: bold;
 ```
 
 #### caps
@@ -202,24 +235,30 @@ text-transform:uppercase
 * convertisseur de fontes http://www.fontsquirrel.com/tools/webfont-generator
 * custom http://www.fontsquirrel.com/fontface/generator
 
+#### Avancé
+* retina-pixel underlining http://codepen.io/ghepting/pen/tLnHK/
+* http://typecast.com/blog/readable-fluid-type-with-basic-css-smarts
+* https://medium.com/@fat/mediums-css-is-actually-pretty-fucking-good-b8e2a6c78b06
+* http://www.smashingmagazine.com/blog/2014/09/29/balancing-line-length-font-size-responsive-web-design/
+* mode qualité : http://www.webdesignerdepot.com/2013/05/how-to-optimize-for-legibility-using-text-rendering/
+```css
+text-rendering: optimizeLegibility;
+```
 
 #### à trier
 ```css
 font-stretch: normal
 line-height: normal
 ```
-
-* mode qualité : http://www.webdesignerdepot.com/2013/05/how-to-optimize-for-legibility-using-text-rendering/
-```css
-text-rendering: optimizeLegibility;
-```
 * http://font-to-width.com/
 * http://fittextjs.com/
+
 
 ### scroll interne
 http://css-tricks.com/almanac/properties/o/overflow/
 
 bien utilisé en conjonction avec display flex
+
 
 ### curseurs
 http://www.commentcamarche.net/faq/9119-changer-l-aspect-du-curseur-en-css
@@ -240,17 +279,21 @@ http://www.commentcamarche.net/faq/9119-changer-l-aspect-du-curseur-en-css
 * move : Curseur de déplacement.
 * crosshair : Curseur en forme de croix.
 
+
 ### Tables
 ...
 
+### images
+* http://dev.opera.com/articles/responsive-images/
+* http://www.alsacreations.com/astuce/lire/1662-conserver-ratio-16-9-images-videos.html
+
+#### background
+* http://www.pompage.net/traduction/les-bases-du-background
+* http://css-tricks.com/perfect-full-page-background-image/
+
+
 
 ## Avancé
-
-### Belle typographie
-* retina-pixel underlining http://codepen.io/ghepting/pen/tLnHK/
-* http://typecast.com/blog/readable-fluid-type-with-basic-css-smarts
-* https://medium.com/@fat/mediums-css-is-actually-pretty-fucking-good-b8e2a6c78b06
-* http://www.smashingmagazine.com/blog/2014/09/29/balancing-line-length-font-size-responsive-web-design/
 
 ### détection d'erreur en CSS
 https://css-tricks.com/snippets/css/css-diagnostics/
@@ -262,14 +305,11 @@ https://css-tricks.com/snippets/css/css-diagnostics/
 
 
 ## À trier
-
 * techniques avancées sans JS https://github.com/NamPNQ/You-Dont-Need-Javascript
 * http://alistapart.com/blog/post/ten-css-one-liners-to-replace-native-apps
 * http://alistapart.com/blog/post/css-regions-considered-harmful
-* http://dev.opera.com/articles/responsive-images/
 
 ### mode d'affichage (display)
-
 * http://www.quirksmode.org/css/display.html
 * http://www.brunildo.org/test/inline-block.html
 * http://www.w3schools.com/css/pr_class_display.asp
@@ -285,22 +325,12 @@ https://css-tricks.com/snippets/css/css-diagnostics/
 * ? http://flexboxfroggy.com/
 * ? https://www.smashingmagazine.com/2016/02/the-flexbox-reading-list/
 
-### Positionnement
-* +++ http://www.barelyfitz.com/screencast/html-training/css/positioning/
-* http://www.alsacreations.com/article/lire/539-Centrer-les-elements-ou-un-site-web-en-CSS.html
-* centrer un objet http://www.w3.org/Style/Examples/007/center
-* z-index http://philipwalton.com/articles/what-no-one-told-you-about-z-index/
-* [[richui.js]]
-* ...
-
 ### Dimensions
 
 #### Pleine page
 Difficile d'occuper toute la page par défaut. Pose particulièrement problème avec chrome.
 Solution : http://www.geekicon.net/thinktank/index.shtml/article/643
 
-##### images
-http://www.alsacreations.com/astuce/lire/1662-conserver-ratio-16-9-images-videos.html
 
 ### Couleurs
 * noms des couleurs : http://www.w3schools.com/cssref/css_colornames.asp
@@ -308,45 +338,13 @@ http://www.alsacreations.com/astuce/lire/1662-conserver-ratio-16-9-images-videos
 * et pareil pour les gradients : http://www.colorzilla.com/gradient-editor/ ou http://gradients.glrzad.com/
 * bonnes pratiques pour les gradients : http://babylon-design.com/bonnes-pratiques-degrades-css3/
 
-### background
-* http://www.pompage.net/traduction/les-bases-du-background
-* http://css-tricks.com/perfect-full-page-background-image/
 
-### espacements
-marge, padding et spacing
-* http://www.cssdebutant.com/les-marges-margins-css.html
-* ...
-![marges](https://cloud.githubusercontent.com/assets/603503/11169497/02b97ec0-8bba-11e5-93e1-0f345ac73a8d.gif)
-
-Def
-```css
-padding: tous;
-padding: haut/bas gauche/droite;
-padding: haut     gauche/droite   bas;
-padding: haut     droite          bas   gauche;  (sens des aiguilles d'une montre)
-```
-
-### bords
-```css
-border: width style colo
-```
-* http://css.mammouthland.net/border-css.php
-* http://chrisbewick.com/blog/css/generating-double-borders-with-css/
-
-#### Coins arrondis
-* http://www.css3.info/preview/rounded-border/
-* ...
-
-### À trier
+### divers
 Bulles en javascript : http://blogs.sitepoint.com/pure-css3-speech-bubbles/
-
-Générateur automatique de CSS pour boutons : http://www.essexseo.co.uk/call_to_action.php
-
-conformité http://jigsaw.w3.org/css-validator/
-
 
 ### !important
 http://babylon-design.com/le-hack-css-important/
 
 
 ## Problèmes rencontrés
+...
