@@ -37,7 +37,7 @@ Il y a 3 moyens, cf. http://www.w3schools.com/css/css_howto.asp :
 ```
 
 ### Organisation
-http://maintainablecss.com/
+* http://maintainablecss.com/
 
 ### Unités
 px, %, em, **rem**
