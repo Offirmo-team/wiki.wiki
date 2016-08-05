@@ -21,12 +21,16 @@ Fondamentaux
 
 
 ## Utilisation
-Création d'un module : voir aussi [[module web]].
+* Création d'un module : voir aussi [[module web]].
+* doit-on ajouter node_modules dans git ou pas ? http://www.futurealoof.com/posts/nodemodules-in-git.html
+
 
 ### package.json
 écrire un package.json pour déclarer ses dépendances :
 * ref https://npmjs.org/doc/files/package.json.html
 * http://fredkschott.com/post/2014/02/npm-no-longer-defaults-to-tildes/
+* erreurs de conception
+  * Attention aux singletons déguisés. npm n'est pas pour l'injection de dépendances ! http://bites.goodeggs.com/posts/commonjs-modules-make-brittle-singletons/
 
 ```bash
 npm init
@@ -109,7 +113,10 @@ TODO
 
 ## avancé
 
-### écosystème
+### scripts avancés
+* https://github.com/mysticatea/npm-run-all
+
+### écosystème (?)
 
 #### miroirs
 * http://stackoverflow.com/questions/7575627/can-you-host-a-private-repository-for-your-organization-to-use-with-npm
@@ -165,11 +172,11 @@ http://registry.npmjs.eu/
 ### licences
 https://www.npmjs.org/package/nlf
 
-### erreurs de conception
-Attention aux singletons déguisés. npm n'est pas pour l'injection de dépendances ! http://bites.goodeggs.com/posts/commonjs-modules-make-brittle-singletons/
 
 
-## 
+
+## modules
+
 ### npm unused
 https://github.com/mirek/node-unused-deps
 ```bash
@@ -221,7 +228,7 @@ Voir solution générale.
 
 
 ## à trier
-* doit-on ajouter node_modules dans git ou pas ? http://www.futurealoof.com/posts/nodemodules-in-git.html
+
 * https://github.com/dylang/npm-check
 
 
