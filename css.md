@@ -298,6 +298,13 @@ http://www.commentcamarche.net/faq/9119-changer-l-aspect-du-curseur-en-css
 ### détection d'erreur en CSS
 https://css-tricks.com/snippets/css/css-diagnostics/
 
+### Transformer n'importe quoi en bouton
+```css
+.button-like {
+  cursor: pointer;
+  user-select: none;
+}
+```
 
 ## Outils
 * http://www.sitepoint.com/csscomb-css-property-sorting/
