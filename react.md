@@ -281,9 +281,7 @@ requiredAny: React.PropTypes.any.isRequired,
 custom possible.
 
 ### State
-```
-TODO !
-```
+* +++ https://medium.com/react-ecosystem/how-to-handle-state-in-react-6f2d3cd73a0c
 
 ### refs
 https://facebook.github.io/react/docs/more-about-refs.html
