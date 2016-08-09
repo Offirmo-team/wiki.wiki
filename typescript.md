@@ -106,6 +106,20 @@ function status(params: { auth: Auth, teamId: string }): Promise<StatusResult> {
 ### typings
 * https://github.com/typings/typings
 
+### tslint
+https://palantir.github.io/tslint/
+* all rules http://palantir.github.io/tslint/rules/
+* base rules https://github.com/palantir/tslint/tree/master/src/configs
+```json
+{
+	"extends": "tslint:latest",
+	"rules": {
+		"comment-format": false,
+		...
+	}
+}
+```
+
 ### Monad
 **NOT related to typescript !** use `?` to mean an optional argument in typescript.
 * https://github.com/cbowdon/TsMonad
