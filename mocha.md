@@ -2,7 +2,7 @@
 
 ## Introduction
 
-Site officiel : http://visionmedia.github.io/mocha/
+Site officiel : https://mochajs.org/
 
 ## Écriture de tests
 
