@@ -1,5 +1,8 @@
 Écrire son code en anglais, c'est bien. Mais encore faut-il éviter des fautes fréquentes et énervantes :
 
+* faux amis
+  * ~~`authentification`~~ :hurtrealbad: --> `authentication` :+1:
+
 * **object list** s'écrit avec *object* au singulier, règle habituelle (mais pas systématique) http://www.niouzes.org/lettres-langue-anglaise/398420-book-list-ou-books-list.html
   * ~~`members_list`~~ :hurtrealbad: --> `member_list` :+1: 
 
