@@ -1,4 +1,7 @@
 
+## wiki
+Télécharger ce wiki lui-même ! https://github.com/Offirmo-team/wiki.wiki.git
+
 ## devdocs
 https://github.com/Thibaut/devdocs#quick-start
 ```bash
@@ -9,6 +12,21 @@ bundle exec thor docs:download --all
 bundle exec rackup -d -w -o 0.0.0.0
 ```
 http://192.168.88.88:9292/
+
+## format.js
+```bash
+git clone ...
+npm i
+npm start
+```
+http://192.168.88.88:5000/
+
+## [[jekyll]]
+https://jekyllrb.com/docs/usage/
+```bash
+gem install jekyll-docs
+jekyll docs
+```
 
 ## [[AngularJS]]
 http://stackoverflow.com/questions/16263195/how-to-run-angularjs-documentation-localy
@@ -36,10 +54,4 @@ npm i
 npm run watch
 ```
 
-## [[jekyll]]
-https://jekyllrb.com/docs/usage/
-```bash
-gem install jekyll-docs
-jekyll docs
-```
 
