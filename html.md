@@ -15,7 +15,10 @@ HTML5
 * http://fr.wikipedia.org/wiki/HTML5
 
 
-## Style
+## Structure
+
+### Head
+https://github.com/JonKaric/head
 
 ### Base template
 * http://fr.html5boilerplate.com/
