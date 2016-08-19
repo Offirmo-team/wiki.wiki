@@ -77,6 +77,7 @@ Voir [[docker]], [[Vagrant]], [[VirtualBox]]...
 ### Modèles de sites à fort traffic
 * Stack Overflow http://highscalability.com/blog/2014/7/21/stackoverflow-update-560m-pageviews-a-month-25-servers-and-i.html
 * Linkedin http://venturebeat.com/2011/08/16/linkedin-node/
+* http://gotocon.com/dl/goto-aar-2014/slides/MartyWeiner_ScalingPinterest.pdf
 
 ### Fails
 
