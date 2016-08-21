@@ -13,18 +13,16 @@ http://tachyons.io/
 
 ```
 f = font
-
-
-
-
-font-weight http://tachyons.io/docs/typography/scale/
+-- font-weight http://tachyons.io/docs/typography/font-weight/
 .normal .b (bold) .fw1 ... .fw9
-
-font-style http://tachyons.io/docs/typography/font-style/
+-- font-style http://tachyons.io/docs/typography/font-style/
 .i (italic) .fs-normal
-
-font-family http://tachyons.io/docs/typography/font-family/
+-- font-family http://tachyons.io/docs/typography/font-family/
 .sans-serif .serif .system-sans-serif .system-serif .code
+-- font scale http://tachyons.io/docs/typography/scale/
+f1...6  ~= tailles pour h1...6
+-- letter spacing http://tachyons.io/docs/typography/tracking/
+tracked tracked-tight tracked-mega
 
 fl ??
 
@@ -36,7 +34,59 @@ padding v, h pv1...7 ph1...7
 padding left, right, top, bottom
 idem for margin
 
-w
-* w-100
-* w-50-ns
+t = text
+-- text-align http://tachyons.io/docs/typography/text-align/
+tl tc tr
+-- text-decoration http://tachyons.io/docs/typography/text-decoration/
+strike underline no-underline
+-- text-transform http://tachyons.io/docs/typography/text-transform/
+Uppercase / lowercase / capitalize multiple words / none / Uppercase with tracking (= letter spacing)
+ttu ttl ttc ttn ttu.tracked
+
+v = vertical-align
+http://tachyons.io/docs/typography/vertical-align/
+v-base v-mid v-top v-btm
+
+w = width + mw = max-width
+http://tachyons.io/docs/layout/widths/
+w1...5 = steps
+w-10...100 = percentage
+w-auto
+
+colors
+bg-
+-black: #000;
+-near-black: #111;
+-dark-gray:#333;
+-mid-gray:#555;
+-gray: #777;
+-silver: #999;
+-light-silver: #aaa;
+-moon-gray: #ccc;
+-light-gray: #eee;
+-near-white: #f4f4f4;
+-white: #fff;
+--dark-red: #f00008;
+-red: #ff3223;
+-orange: #f3a801;
+-gold: #f2c800;
+-yellow: #ffde37;
+-purple: #7d5da9;
+-light-purple: #8d4f92;
+-hot-pink: #d62288;
+-dark-pink: #c64774;
+-pink: #f49cc8;
+-dark-green: #006C71;
+-green: #41D69F;
+-navy: #001b44;
+-dark-blue: #00449e;
+-blue: #357edd;
+-light-blue: #96ccff;
+-lightest-blue: #cdecff;
+-washed-blue: #f6fffe;
+-washed-green: #e8fdf5;
+-washed-yellow: #fff8d5;
+-light-pink: #efa4b8;
+-light-yellow: #f3dd70;
+-light-red: #ffd3c0;
 ```
