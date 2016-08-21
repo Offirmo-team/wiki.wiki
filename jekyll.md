@@ -1,9 +1,7 @@
-Générateur de sites web statique.  Le plus souvent utilisé en combinaison avec [[GitHub#pages]]. Voir aussi 
+Générateur de sites web statique.  Le plus souvent utilisé en combinaison avec [[GitHub#hébergement-pages]]. Voir aussi 
 [[ruby]], [[bundler]]...
 
 Site officiel : https://jekyllrb.com/
-
-[TOC]
 
 ## Introduction
 
@@ -26,6 +24,10 @@ Tuto complémentaire ++
 
 ## Installation
 Utiliser directement la gemme de GitHub : https://github.com/github/pages-gem
+* https://help.github.com/articles/using-jekyll-as-a-static-site-generator-with-github-pages/
+* https://help.github.com/articles/setting-up-your-github-pages-site-locally-with-jekyll/
+* https://help.github.com/articles/configuring-jekyll/
+  * https://help.github.com/articles/repository-metadata-on-github-pages/
 * http://jekyllrb.com/docs/github-pages/
 
 ```bash
@@ -39,16 +41,20 @@ git clone xyz...
 1ère install :
 ```bash
 git checkout gh-pages
-cat "source 'https://rubygems.org'" > Gemfile
-cat "gem 'github-pages'" >> Gemfile
+echo "source 'https://rubygems.org'" > Gemfile
+echo "gem 'github-pages', group: :jekyll_plugins" >> Gemfile
 ```
 Puis dans tous les cas :
 ```bash
 bundle install
+// not mandatory on GitHub, will do it itself
+// but needed to preview site locally
+bundle exec jekyll new . --force
 bundle exec jekyll serve --host 0.0.0.0 --baseurl '' --incremental
 ```
 then http://localhost:4000 
 
+Keeping up to date:
 ```
 bundle update
 ```
