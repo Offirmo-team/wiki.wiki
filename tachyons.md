@@ -12,6 +12,9 @@ http://tachyons.io/
 -ns -m -l
 
 ```
+f = float
+fl fr
+
 f = font
 -- font-weight http://tachyons.io/docs/typography/font-weight/
 .normal .b (bold) .fw1 ... .fw9
@@ -26,13 +29,15 @@ tracked tracked-tight tracked-mega
 
 fl ??
 
-m = margin
-p = padding
+m* = margin
+p* = padding
 http://tachyons.io/docs/layout/spacing/
 padding all pa1...7
 padding v, h pv1...7 ph1...7
 padding left, right, top, bottom
 idem for margin
+
+pa = ??
 
 t = text
 -- text-align http://tachyons.io/docs/typography/text-align/
@@ -54,7 +59,7 @@ w-10...100 = percentage
 w-auto
 
 colors
-bg-
+near-black bg-near-black
 -black: #000;
 -near-black: #111;
 -dark-gray:#333;
