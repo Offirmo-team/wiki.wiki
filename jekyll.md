@@ -7,14 +7,12 @@ Site officiel : https://jekyllrb.com/
 
 Doc officielle :
 * http://jekyllrb.com/docs/quickstart/
-* http://www.jekyllrb.com/docs/usage/
+* https://jekyllrb.com/docs/usage/
 * https://jekyllrb.com/docs/structure/
 * https://jekyllrb.com/docs/templates/
 * https://jekyllrb.com/docs/configuration/
 * https://jekyllrb.com/docs/migrations/
 * https://jekyllrb.com/docs/permalinks/
-
-
 
 Intro (pas super claire) par GitHub pour hébergement dans "pages" :
 * "Using Jekyll with Pages" https://help.github.com/articles/using-jekyll-with-pages/
@@ -54,6 +52,21 @@ bundle exec jekyll serve --host 0.0.0.0 --baseurl '' --incremental
 ```
 then http://localhost:4000 
 
+### plugins
+* https://help.github.com/articles/configuring-jekyll-plugins/
+* pligins available on GitHub pages https://pages.github.com/versions/
+
+Dans config.xml:
+```
+gems:
+   - jekyll-mentions
+   - jemoji
+   - jekyll-redirect-from
+   - jekyll-sitemap # Create a sitemap using the official Jekyll sitemap gem
+   - jekyll-feed # Create an Atom feed using the official Jekyll feed gem
+   - jekyll-seo-tag # Search engine optimization
+```
+
 Keeping up to date:
 ```
 bundle update
@@ -74,6 +87,9 @@ bundle exec jekyll serve --no-watch
 ps aux | grep jekyll
 ```
 
+### 404
+https://help.github.com/categories/customizing-github-pages/
+
 ### thèmes
 http://jekyllthemes.org/
 
@@ -87,7 +103,7 @@ Installer un thème :
 ```
  _includes
  _layouts
-
+```
 
 ### i18n
 * https://github.com/untra/polyglot
@@ -102,3 +118,6 @@ jekyll utilise un moteur de templating appelé "liquid" https://github.com/Shopi
 * https://github.com/Shopify/liquid/wiki/Liquid-for-Programmers
 * https://github.com/Shopify/liquid/wiki/Liquid-for-Designers
 
+## Problèmes rencontrés
+* GitHub pages https://help.github.com/articles/troubleshooting-github-pages-builds/
+* tout +++ https://help.github.com/categories/customizing-github-pages/
