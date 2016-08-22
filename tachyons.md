@@ -9,7 +9,8 @@ http://tachyons.io/
 
 ## Utilisation
 
--ns -m -l
+responsive: -ns (not small) -m -l
+* always none or by pair (ns+m ou ns+l)
 
 ```
 d = display http://tachyons.io/docs/layout/display/
