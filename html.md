@@ -15,6 +15,21 @@ HTML5
 * http://fr.wikipedia.org/wiki/HTML5
 
 
+## Sécurité
+
+### sub-windows
+https://mathiasbynens.github.io/rel-noopener/
+
+NON ! `window.open(url)`
+
+OUI :
+```
+// Needed for Security (removing access to window.opener on destination page)
+const newWindow = window.open()
+newWindow.opener = null
+newWindow.location.replace(url)
+```
+
 ## Structure
 
 ### Head
