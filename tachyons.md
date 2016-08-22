@@ -12,6 +12,10 @@ http://tachyons.io/
 -ns -m -l
 
 ```
+d = display http://tachyons.io/docs/layout/display/
+dn db dib dt dit dtc dtr dtcol
+none block inline-block table inline-table table-cell table-row table-column
+
 f = float
 fl fr
 
