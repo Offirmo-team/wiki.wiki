@@ -21,12 +21,20 @@ Fonctions manquantes :
 
 
 ## Hébergement (Pages)
+* voir aussi [[jekyll]]
+
 * https://pages.github.com/
 * https://help.github.com/categories/github-pages-basics/
 * https://help.github.com/articles/further-reading-on-github-pages/
-* branche utilisée : `gh-pages`
+* !!! attention site racine et sites de projets
+
+Custom domain
+* https://help.github.com/articles/using-a-custom-domain-with-github-pages/
+* aide http://stackoverflow.com/questions/9082499/custom-domain-for-github-project-pages
+
+HTTPS
 * https://github.com/blog/2186-https-for-github-pages
-* voir aussi [[jekyll]]
+
 
 outils :
 * http://developmentseed.org/blog/2012/june/25/prose-a-content-editor-for-github/
