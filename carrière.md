@@ -2,6 +2,7 @@
 * https://www.linkedin.com/pulse/8-ways-always-stay-employable-changing-times-job-market-f-s-link
 * https://www.sitepoint.com/work-effectively-in-a-web-development-team/
 * https://stackoverflow.com/company/salary/skills/web-developer
+* https://docs.google.com/spreadsheets/d/1T7_syHUrNXXvgT8Eh8oJqxeWRXObTzQyPu7mRrDp5Og/edit#gid=186875827
 
 Salaire:
 * $120,400 https://stackoverflow.com/company/salary/calculator?p=1&e=10&s=2
