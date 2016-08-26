@@ -153,7 +153,7 @@ mversion major -m
 ```bash
 git push
 git push --tags
-npm publish
+npm publish --access public
 ```
 
 ## divers
