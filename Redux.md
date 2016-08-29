@@ -1,5 +1,7 @@
 Voir aussi [[flux]], [[react]], [[appli web]], [[javascript]]...
 
+An implementation of the [CQRS](http://martinfowler.com/bliki/CQRS.html) pattern
+
 http://redux.js.org/
 
 ## Introduction
