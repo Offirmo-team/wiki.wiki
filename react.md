@@ -288,15 +288,34 @@ https://facebook.github.io/react/docs/more-about-refs.html
 
 ### recettes
 * boucles http://stackoverflow.com/questions/22876978/loop-inside-react-jsx
+* if `{ foo && <Foo ...> }`
 
-### test
-https://github.com/airbnb/enzyme
 
-### [[redux]]
-voir [[redux]]
+
+## test
+* 
+* https://github.com/airbnb/enzyme
+
+### shallow rendering
+```jsx
+let renderer = ReactTestUtils.createRenderer()
+renderer.render(<ActionsMenu {...props} />)
+const root = renderer.getRenderOutput()
+
+popover = root.props.children,
+menu = root.props.children.props.children
+
+expect(
+  ReactTestUtils.isElementOfType(popover, MaterialUIPopover)
+).to.be.true
+````
+
 
 
 ## Avancé
+
+### [[redux]]
+voir [[redux]]
 
 ### stack
 react n'est qu'un composant, il faut bâtir sa stack. Recommendations ?
@@ -341,4 +360,3 @@ http://stackoverflow.com/questions/25026399/uncaught-error-invariant-violation-f
 * https://github.com/pheuter/essential-react
 * https://github.com/eferte/pres-reactjs
 * https://blog.risingstack.com/the-react-way-getting-started-tutorial/
-
