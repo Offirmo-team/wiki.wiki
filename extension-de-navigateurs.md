@@ -1,5 +1,24 @@
-Voir aussi [[navigateurs]], [[Chrome]], [[Firefox]]...
+Voir aussi [[navigateur]], [[Chrome]], [[Firefox]]...
 
+## Introduction
+...
+
+
+## standards
+
+### Chrome API
+* http://stackoverflow.com/tags/google-chrome-extension/info
+* https://developer.chrome.com/extensions
+
+### Firefox API
+* WebExtensions : a cross-browser system for developing browser add-ons https://developer.mozilla.org/en-US/Add-ons/WebExtensions
+
+### Edge API
+* https://developer.microsoft.com/en-us/microsoft-edge/platform/documentation/extensions/
+* https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Porting_a_Google_Chrome_extension
+
+
+## à trier
 https://blog.mozilla.org/addons/2016/08/02/multi-process-firefox-and-add-ons-a-call-to-action/
 
 many links in http://stackoverflow.com/questions/16056498/silent-install-of-chrome-extension-using-registry
