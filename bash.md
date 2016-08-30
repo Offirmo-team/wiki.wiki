@@ -514,6 +514,11 @@ mkdir -p toto/{2012..2018}/{10..12}/{10..31}
 ?
 
 
+## sous Windows
+* http://www.howtogeek.com/249966/how-to-install-and-use-the-linux-bash-shell-on-windows-10/
+* http://www.howtogeek.com/265900/everything-you-can-do-with-windows-10s-new-bash-shell/
+* http://www.nextinpact.com/news/99572-bash-ubuntu-sous-windows-10-comment-installer.htm
+
 ## problèmes rencontrés
 
 ### bad array subscript
