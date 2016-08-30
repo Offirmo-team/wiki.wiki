@@ -9,11 +9,13 @@ Voir aussi [[navigateur]], [[Chrome]], [[Firefox]]...
 ### Chrome API
 * http://stackoverflow.com/tags/google-chrome-extension/info
 * https://developer.chrome.com/extensions
+* http://www.codeproject.com/Articles/1116834/How-to-Create-and-Test-Chrome-Extension-with-Exter
 
 ### Firefox API
 * WebExtensions : a cross-browser system for developing browser add-ons https://developer.mozilla.org/en-US/Add-ons/WebExtensions
 
 ### Edge API
+* https://developer.microsoft.com/en-us/microsoft-edge/extensions/
 * https://developer.microsoft.com/en-us/microsoft-edge/platform/documentation/extensions/
 * https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Porting_a_Google_Chrome_extension
 
