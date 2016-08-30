@@ -19,6 +19,9 @@ Bon récapitulatif http://askubuntu.com/questions/376199/sudo-su-vs-sudo-i-vs-su
 ## Fonctions avancées
 
 ### remote display
+
+http://www.techotopia.com/index.php/Displaying_Ubuntu_Linux_Applications_Remotely_(X11_Forwarding)
+
 D'abord ***débloquer nolisten tcp*** sur le serveur
 
 Puis soit
