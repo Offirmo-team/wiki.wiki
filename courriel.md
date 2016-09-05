@@ -18,7 +18,12 @@ Voir aussi [[serveur]].
 newsletter litmus : http://litmus.com/subscribe
 * https://litmus.com/blog/how-to-write-the-perfect-subject-line-infographic/subject-line-infographic
 * https://litmus.com/blog/a-guide-to-animated-gifs-in-email
-* https://litmus.com/blog/25-days-of-inspirational-emails?utm_source=newsletter&utm_medium=email&utm_content=inspiration&utm_campaign=dec2012news
+* https://litmus.com/blog/25-days-of-inspirational-emails
+* http://blog.boomerangapp.com/2016/02/7-tips-for-getting-more-responses-to-your-emails-with-data/
+
+Outil
+* +++ http://www.boomeranggmail.com/respondable/
+* http://www.emaillistverify.com/
 
 
 ## Mise en forme
