@@ -329,7 +329,39 @@ react n'est qu'un composant, il faut bâtir sa stack. Recommendations ?
 * https://github.com/JedWatson/classnames
 
 ### react-router
-...
+https://github.com/reactjs/react-router
+* tutorial (p. 3) https://github.com/reactjs/react-router/tree/master/docs
+
+Cascading routes:
+* Top
+```jsx
+import { Router, hashHistory } from 'react-router'
+import { routes } from './routes'
+
+<Router history={hashHistory}>
+  { routes() }
+</Router>
+```
+* routes
+```jsx
+import SubAppRoutes from '../subapp/routes'
+
+export function routes() {
+  return (
+    <Route>
+      <Route path='dependencies'
+        component={Dependencies} />
+      <Route path='download'
+        component={Download} reducer={downloadReducer} />
+
+      {WebAppRoutes() }
+
+    </Route>
+  )
+}
+```
+
+
 
 ### perf
 https://facebook.github.io/react/docs/advanced-performance.html
