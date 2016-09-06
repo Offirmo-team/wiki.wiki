@@ -332,6 +332,27 @@ https://css-tricks.com/snippets/css/css-diagnostics/
 * ? http://flexboxfroggy.com/
 * ? https://www.smashingmagazine.com/2016/02/the-flexbox-reading-list/
 
+Header / content / footer
+```css
+.container {
+  position: absolute;
+  top: 0;
+  right: 0;
+
+  height: 100vh;
+
+  display: flex;
+  flex-direction: column;
+}
+
+.header { height: 132px; }
+.content {
+  flex-grow: 1;
+  overflow-x: hidden;
+  overflow-y: scroll;
+}
+.footer { height: 64px; }
+```
 ### Dimensions
 
 #### Pleine page
