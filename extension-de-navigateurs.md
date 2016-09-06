@@ -21,6 +21,11 @@ Voir aussi [[navigateur]], [[Chrome]], [[Firefox]]...
 * https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Porting_a_Google_Chrome_extension
 
 
+## Idées
+* https://github.com/jim-thisplace/pewpew
+* http://www.ismycomputeron.com/
+
+
 ## à trier
 https://blog.mozilla.org/addons/2016/08/02/multi-process-firefox-and-add-ons-a-call-to-action/
 
@@ -33,3 +38,4 @@ many links in http://stackoverflow.com/questions/16056498/silent-install-of-chro
   * https://wiki.mozilla.org/Addons/Extension_Signing
   * https://developer.mozilla.org/en-US/Add-ons/AMO/Policy/Reviews
   * https://blog.mozilla.org/addons/2015/04/15/the-case-for-extension-signing/
+
