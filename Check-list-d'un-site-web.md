@@ -8,6 +8,7 @@ Vérifier la conformité au standards
 * [[Conformité HTML]]
 * [[Conformité CSS]]
 * +++ https://auditor.raventools.com/
+* +++ résumé https://explaintome.herokuapp.com/#summary = SEO
 * ...
 
 ## contenu
