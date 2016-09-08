@@ -468,6 +468,7 @@ Threads
 * http://www.thepetedesign.com/demos/purejs_onepage_scroll_demo.html
 
 ### animation
+* http://sparkbox.github.io/bouncy-ball/
 * http://easings.net/fr
 * http://dan-silver.github.io/ElementTransitions.js/
 
