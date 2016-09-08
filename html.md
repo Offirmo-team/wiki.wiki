@@ -18,7 +18,8 @@ HTML5
 ## Sécurité
 
 ### sub-windows
-https://mathiasbynens.github.io/rel-noopener/
+* https://dev.to/ben/the-targetblank-vulnerability-by-example
+* https://mathiasbynens.github.io/rel-noopener/
 
 NON ! `window.open(url)`
 
