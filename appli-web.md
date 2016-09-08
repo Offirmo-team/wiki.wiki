@@ -782,9 +782,8 @@ http://ponyfoo.com/articles/cross-tab-communication
 * https://github.com/KapIT/observe-shim/
 * http://www.sitepoint.com/a-drag-and-drop-planning-board-with-html5/
 
-services
-* Générateur de QR Codes http://www.unitag.fr/qrcode
-* http://www.mangopay.com/
+AMP
+* https://github.com/ampproject/amphtml/blob/master/DESIGN_PRINCIPLES.md
 
 libs
 * https://github.com/danielstjules/pattern-emitter/
