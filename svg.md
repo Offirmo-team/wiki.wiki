@@ -19,3 +19,5 @@ http://www.der-schepp.de/css-masking/mouse.html
 * http://svground.fr/main.php
 * http://stackoverflow.com/questions/11879836/firefox-not-anti-aliasing-scaled-background-svg
 * http://stackoverflow.com/questions/10973339/modifying-svg-attributes-with-javascript-has-no-effect
+* http://codepen.io/eltonmesquita/post/svg-a-little-about-my-experience
+* http://alistapart.com/article/practical-svg
