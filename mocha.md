@@ -41,6 +41,7 @@ function(chai, CUT) {
 ### Asynchronicité
 ```javascript
 it('should work', function(signalAsyncTestFinished) {
+it('should work', function() { return <promise> }
 ```
 
 ### Forcer erreur
@@ -77,13 +78,22 @@ Page spécialement préparée : mocha.html
 
 ```javascript
 describe('a suite of tests', function(){
- this.timeout(500);
+ this.timeout(500000);
 ```
 
 * http://dailyjs.com/2013/08/22/mocha-debugger/
 
 ### after/beforeEach globaux
 http://stackoverflow.com/questions/10561598/global-before-and-beforeeach-for-mocha
+
+### interface interne
+```
+this.currentTest.title
+this.currentTest.parent: {title: '...', parent: ...}
+
+```
+
+
 
 ## Problèmes rencontrés
 
