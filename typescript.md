@@ -100,11 +100,15 @@ function status(params: { auth: Auth, teamId: string }): Promise<StatusResult> {
 }
 ```
 
+### module externe
+typings nécessaires + importation `/// <reference path="node_modules/@types/node/index.d.ts" />`
+
+
 
 ## écosystème
 
 ### typings
-* https://github.com/typings/typings
+* (deprecated in typescript 2) https://github.com/typings/typings
 
 ### tslint
 https://palantir.github.io/tslint/
