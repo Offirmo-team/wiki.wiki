@@ -12,7 +12,7 @@ Voir aussi [[virtualbox]], [[vagrant]], [[dev env]], [[linux]]...
 ### dev env
 Voir [[dev env]]
 
-##^# questions
+### questions
 - vagrant besoin virtualbox ? Oui.
 - LLVM augmente taille VM ? à vérifier...
 
