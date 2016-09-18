@@ -79,6 +79,8 @@ Retirer paquets inutiles:
 ```
 sudo apt-get purge aisleriot gnome-mahjongg gnome-mines gnome-sudoku thunderbird
 sudo apt-get purge libreoffice* firefox* 
+```
+
 
 ## v2.5
 
