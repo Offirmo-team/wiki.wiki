@@ -36,21 +36,21 @@ Prendre la dernière Ubuntu Desktop
 
 Général
 * Avancé
-** Presse-papier: tout bidirectionnel
+ * Presse-papier: tout bidirectionnel
 * Chiffrement: non
 Système
 * Carte mère
-** Mémoire vive:
-** Ordre d'amorçage
-** Chipset ICH9
-** Système de pointage Tablette USB
-** Fonctions avancées
-*** IO-APIC OUI
-*** Horloge interne en UTC
+ * Mémoire vive:
+ * Ordre d'amorçage
+ * Chipset ICH9
+ * Système de pointage Tablette USB
+ * Fonctions avancées
+  * IO-APIC OUI
+  * Horloge interne en UTC
 * Processeur
-** nombre: 4
-** ressources allouées: 100%
-** activer PAE/NX OUI
+ * nombre: 4
+ * ressources allouées: 100%
+ * activer PAE/NX OUI
 * Accélération
 Affichage
 * Écran 128Mo, pas d'accélération 3D
@@ -73,8 +73,12 @@ Dossiers partagés
 Interface utilisateur
 * ...
 
+### Ubuntu
+Retirer paquets inutiles:
 
-
+```
+sudo apt-get purge aisleriot gnome-mahjongg gnome-mines gnome-sudoku thunderbird
+sudo apt-get purge libreoffice* firefox* 
 
 ## v2.5
 
