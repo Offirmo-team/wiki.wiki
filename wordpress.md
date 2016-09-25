@@ -189,3 +189,4 @@ https://twitter.com/wpbeginner
 * http://premium.wpmudev.org/blog/customize-login-page/
 * http://premium.wpmudev.org/blog/pro-sites-3-5/
 * http://premium.wpmudev.org/blog/using-free-wp-themes/
+* https://premium.wpmudev.org/blog/theme-modification-plugin/
