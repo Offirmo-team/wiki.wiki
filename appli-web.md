@@ -24,7 +24,7 @@ https://docs.google.com/document/d/1DMacL7iwjSMPP0ytZfugpU4v0PWUK0BT6lhyaVEmlBQ/
 * Multiplayer RPG
 
 
-## Sécurité
+## [[Sécurité]]
 Voir aussi [[sécurité]] et [[javascript#sécurité]].
 
 ### introduction
@@ -72,6 +72,7 @@ plus quelques uns plus rarement mentionnés :
 * https://passwordless.net/
 * https://medium.com/@ninjudd/passwords-are-obsolete-9ed56d483eb
 * faire son propre serveur OAuth2 https://github.com/jaredhanson/oauth2orize
+* +++ hashage https://blogs.dropbox.com/tech/2016/09/how-dropbox-securely-stores-your-passwords/
 
 ### Techniques
 http://security.stackexchange.com/questions/58215/are-random-urls-a-safe-way-to-protect-profile-photos
