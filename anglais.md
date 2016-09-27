@@ -15,9 +15,9 @@
   * ~~`no_object`~~ :hurtrealbad: --> `object_count` :+1: 
   * ~~`nbCharMax`~~ :hurtrealbad: --> *`maxCharCount`* :+1: 
 
-* attention symétrie : **start/stop**, **begin/end** mais pas "start/end", "begin/stop" ou autres combinaisons farfelues !
+* attention symétrie : **start/stop**, **begin/end** mais pas "start/end,finish", "begin/stop" ou autres combinaisons farfelues !
   * ~~`startServer() endServer()`~~ :hurtrealbad: --> `startServer() stopServer()` :+1: 
-  * ~~`begin_transaction() stop_transaction()`~~ :hurtrealbad: --> `begin_transaction() end_transaction()` :+1: 
+  * ~~`begin_transaction() stop_transaction()`~~ :hurtrealbad: --> `begin_transaction() end_transaction()` :+1: `start_transaction() finish_transaction()` :+1: 
 
 * _not to do_ ou _to not do_ ? Les 2 sont corrects mais not.to est + fréquent http://english.stackexchange.com/questions/23152/order-of-not-with-infinitive
    * `expect(func).not.to.have.been.called` :+1: 
