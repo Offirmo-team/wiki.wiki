@@ -22,6 +22,14 @@
 * _not to do_ ou _to not do_ ? Les 2 sont corrects mais not.to est + fréquent http://english.stackexchange.com/questions/23152/order-of-not-with-infinitive
    * `expect(func).not.to.have.been.called` :+1: 
 
+erreurs courantes:
+* _most_ and _l**e**ast_ used
+
+raccourcis trompeurs
+* `dir` = directory ? direction ?
+  * `userDir` -> `userDirectory`
+  * `sortDir` -> `sortDirection`
+
 Jours de la semaine :
 * *Sunday* **Dimanche**
 * *Monday* **Lundi**
