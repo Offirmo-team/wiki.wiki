@@ -67,7 +67,9 @@ Voir page dédiée [[licence]].
   * http://martinfowler.com/articles/injection.html
 * [[regexp]]
 * cache
-* date et heure https://curtisautery.appspot.com/5779342353235968
+* date et heure
+  * https://curtisautery.appspot.com/5779342353235968
+  * http://stackoverflow.com/questions/6841333/why-is-subtracting-these-two-times-in-1927-giving-a-strange-result
 
 
 ## Bonnes pratiques
