@@ -36,6 +36,21 @@ Voir aussi [[http]]
 * https://www.npmjs.com/package/node-letsencrypt
 * https://community.letsencrypt.org/t/node-js-configuration/5175
 
+```
+
+Cyril Leclerc [14:18]  
+Please note that secure: true is a recommended option. However, it requires an https-enabled website, i.e., HTTPS is necessary for secure cookies. If secure is set, and you access your site over HTTP, the cookie will not be set. If you have your node.js behind a proxy and are using secure: true, you need to set "trust proxy" in express:
+
+var app = express()
+app.set('trust proxy', 1) // trust first proxy
+app.use(session({
+ secret: 'keyboard cat',
+ resave: false,
+ saveUninitialized: true,
+ cookie: { secure: true }
+}))
+```
+
 ### authentification
 * si stockage local : utiliser bcrypt https://github.com/ncb000gt/node.bcrypt.js
   * https://crackstation.net/hashing-security.htm
