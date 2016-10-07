@@ -5,6 +5,9 @@
 * https://docs.google.com/spreadsheets/d/1T7_syHUrNXXvgT8Eh8oJqxeWRXObTzQyPu7mRrDp5Og/edit#gid=186875827
 * JS project checklist https://github.com/bitovi/checklist
 
+Tendances:
+* http://www.zdnet.com/article/which-programming-languages-are-most-popular-and-what-does-that-even-mean/
+
 Salaire:
 * $120,400 https://stackoverflow.com/company/salary/calculator?p=1&e=10&s=2
 * $97,768 https://buffer.com/salary?r=1&l=9&e=2&q=1
