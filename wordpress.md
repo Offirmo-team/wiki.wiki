@@ -21,6 +21,9 @@ http://premium.wpmudev.org/blog/no-stopping-wordpress/
 ## Hébergement
 Voir [[Installation wordpress manuelle pas à pas]]
 
+Checklist https://ithemes.com/2016/10/05/how-to-find-best-wordpress-host/
+
+
 ## Installation
 
 ### Réglages de base
