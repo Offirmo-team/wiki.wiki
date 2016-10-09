@@ -7,6 +7,7 @@
 
 Tendances:
 * http://www.zdnet.com/article/which-programming-languages-are-most-popular-and-what-does-that-even-mean/
+* http://www.lemonde.fr/campus/article/2016/09/19/les-developpeurs-rois-du-marche-de-l-emploi-en-france_4999772_4401467.html
 
 Salaire:
 * $120,400 https://stackoverflow.com/company/salary/calculator?p=1&e=10&s=2
