@@ -1,6 +1,6 @@
-* JSON with padding http://en.wikipedia.org/wiki/JSONP
+JSON with padding http://en.wikipedia.org/wiki/JSONP
 
-Successeur du [[XML]]
+Successeur du [[XML]]. Voir aussi [[YAML]]
 
 
 ## Introduction
