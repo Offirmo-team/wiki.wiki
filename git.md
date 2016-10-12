@@ -227,6 +227,9 @@ git stash drop <...>
 
 ## Avancé
 
+### signer ses commits
+https://enkipro.com//insight/56c47fef0b57870600f41d6a
+
 ### rebasage interactif
 * https://robots.thoughtbot.com/autosquashing-git-commits
 * https://robots.thoughtbot.com/git-interactive-rebase-squash-amend-rewriting-history
