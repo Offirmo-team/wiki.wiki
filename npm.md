@@ -106,8 +106,9 @@ outil d'aide https://www.npmjs.org/package/npm-workspace
 ### distribution tags
 https://medium.com/greenkeeper-blog/one-simple-trick-for-javascript-package-maintainers-to-avoid-breaking-their-user-s-software-and-to-6edf06dc5617
 
-### npm outdated
-TODO
+### maintenir à jour
+* npm outdated
+* http://blog.js-republic.com/keep-npm-dependencies-up-to-date/
 
 
 
