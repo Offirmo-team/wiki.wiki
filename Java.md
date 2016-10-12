@@ -17,8 +17,8 @@ Advocacy
 
 openjdk est ***supposé*** être juste un build open-source de la même machine virtuelle que la distrib de Sun
 ```shell
-sudo apt-get install openjdk-7-jre
-sudo apt-get install openjdk-7-jdk
+sudo apt-get install openjdk-8-jre
+sudo apt-get install openjdk-8-jdk
 ```
 
 Mais il semble qu'il y ait des bugs et certains softs exigent le jre de sun (cf. http://superuser.com/questions/614960/how-to-fix-font-anti-aliasing-in-intellij-idea-when-using-high-dpi)
