@@ -27,7 +27,8 @@ http://blog.fastmonkeys.com/?utm_content=bufferc2d6e&utm_medium=social&utm_sourc
 ## Expérience
 * https://www.quora.com/Startups/What-are-the-early-symptoms-that-a-startup-is-going-to-fail
 * http://37signals.com/
-
+* 1. http://www.frenchweb.fr/comment-jai-plante-ma-start-up-1/259535
+* 2. http://www.frenchweb.fr/entrepreneurs-sachez-arreter/259701
 
 ## Outils
 
