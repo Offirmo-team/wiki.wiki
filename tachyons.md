@@ -9,10 +9,18 @@ http://tachyons.io/
 
 ## Utilisation
 
-responsive: -ns (not small) -m -l
-* always none or by pair (ns+m ou ns+l)
+### responsive
+1. (default) small x < 30 em
+2. (ns) not small  30em <= x
+  1. (m) not small + medium 30 <= x < 60
+  1. (m) not small + large 60 <= x
+
 
 ```
+
+cf = display table + zoom 1 + clears
+   = for collapsible 2 columns
+
 d = display http://tachyons.io/docs/layout/display/
 dn db dib dt dit dtc dtr dtcol
 none block inline-block table inline-table table-cell table-row table-column
