@@ -24,7 +24,6 @@ Fondamentaux
 * Création d'un module : voir aussi [[module web]].
 * doit-on ajouter node_modules dans git ou pas ? http://www.futurealoof.com/posts/nodemodules-in-git.html
 
-
 ### package.json
 écrire un package.json pour déclarer ses dépendances :
 * ref https://npmjs.org/doc/files/package.json.html
@@ -112,6 +111,15 @@ https://medium.com/greenkeeper-blog/one-simple-trick-for-javascript-package-main
 
 
 
+## Alternatives
+
+### yarn
+```bash
+yarn
+yarn install
+```
+
+
 ## avancé
 
 ### scripts avancés
@@ -172,7 +180,6 @@ http://registry.npmjs.eu/
 
 ### licences
 https://www.npmjs.org/package/nlf
-
 
 
 
