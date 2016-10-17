@@ -122,8 +122,8 @@ https://github.com/yarnpkg/yarn
 
 ```bash
 yarn
-yarn install
-
+yarn add lodash
+yarn add jquery --flat --modules-folder yarn_modules
 ```
 
 
