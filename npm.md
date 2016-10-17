@@ -114,9 +114,16 @@ https://medium.com/greenkeeper-blog/one-simple-trick-for-javascript-package-main
 ## Alternatives
 
 ### yarn
+https://github.com/yarnpkg/yarn
+* doc officielle https://yarnpkg.com/en/docs/cli/
+* intro http://blog.npmjs.org/post/151660845210/hello-yarn
+* réponse (très honorable !) https://code.facebook.com/posts/1840075619545360/yarn-a-new-package-manager-for-javascript/
+
+
 ```bash
 yarn
 yarn install
+
 ```
 
 
