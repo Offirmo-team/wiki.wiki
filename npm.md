@@ -123,7 +123,10 @@ https://github.com/yarnpkg/yarn
 ```bash
 yarn
 yarn add lodash
+yarn upgrade
 yarn add jquery --flat --modules-folder yarn_modules
+yarn global add create-react-app
+yarn self-update 
 ```
 
 
