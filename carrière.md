@@ -16,3 +16,6 @@ Salaire:
 
 Reconnaissance
 * https://en.wikipedia.org/wiki/European_Engineer
+
+Misc
+* http://pics-about-space.com/nasa-apollo-blueprint?p=3#
