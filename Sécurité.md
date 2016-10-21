@@ -1,5 +1,6 @@
 Voir aussi [[développement logiciel]] et résumé [[Solutions de sécurité fullstack]]
 
+
 ## Introduction
 * http://en.wikipedia.org/wiki/Computer_security
 * vulgarisation https://www.mozilla.org/fr/teach/smarton/security/
@@ -67,7 +68,7 @@ Mots de passe sur post-its :
 * https://twitter.com/mmu_man/status/586207516549328899/photo/1
 Hardware
 * http://macbidouille.com/news/2015/12/18/du-code-non-autorise-detecte-dans-le-firmware-de-firewall-juniper
-
+* http://plaintextoffenders.com/post/51548148763/lemondefr-news-i-received-my-own-creds-in-plain
 
 ## Crypto
 * mélange  http://en.wikipedia.org/wiki/Fisher-Yates_shuffle
