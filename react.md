@@ -371,7 +371,8 @@ PureRenderMixin
 * https://facebook.github.io/react/docs/pure-render-mixin.html
 
 ### react native
-http://daily-javascript.com/articles/deco/
+* https://arielelkin.github.io/articles/why-im-not-a-react-native-developer
+* http://daily-javascript.com/articles/deco/
 
 
 ## Problèmes rencontrés
