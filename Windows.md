@@ -22,9 +22,13 @@ Barre des tâches
 
 ### Sécurité
 Windows defender
+
+### Options
+* Ubuntu sub-system https://msdn.microsoft.com/en-us/commandline/wsl/install_guide
+
+
+
 ## Apps
-
-
 
 ### Indispensables
 * backup https://technet.microsoft.com/en-us/magazine/2009.04.utilityspotlight.aspx
