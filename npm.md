@@ -233,6 +233,8 @@ npm install -g npm@x.y.z
 
 3. effacer la cache npm-pkgr et autres
 ```bash
+yarn cache clean
+rm -rf ~/.yarn-cache
 rm -rf ~/.npm-pkgr/
 rm -rf ~/.npm_lazy
 ```
