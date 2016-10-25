@@ -81,6 +81,7 @@ Voir page dédiée [[licence]].
 * `manager` `handler`
 * double négations
 * switch -> "falltrough"
+* vocabulaire dédié: `factory`
 
 Divers
 * espaces
