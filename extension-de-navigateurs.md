@@ -4,6 +4,10 @@ Voir aussi [[navigateur]], [[Chrome]], [[Firefox]]...
 ...
 
 
+## Security
+https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Content_Security_Policy#Default_Content_Security_Policy
+
+
 ## standards
 
 ### Chrome API
@@ -16,7 +20,7 @@ Voir aussi [[navigateur]], [[Chrome]], [[Firefox]]...
   * https://github.com/mdn/webextensions-examples
   * about:addons
   * about:debugging#addons
-  * available APIs https://developer.mozilla.org/en-US/Add-ons/WebExtensions/API
+  * available APIs https://developer.mozilla.org/en-US/Add-ons/WebExtensions/API + compatibility table https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Browser_support_for_JavaScript_APIs
 * (deprecated) _~~XUL/XPCOM overlays, bootstrapped extensions and the Add-on SDK~~ will be deprecated_
 
 ### Edge API
