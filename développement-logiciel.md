@@ -78,9 +78,11 @@ Voir page dédiée [[licence]].
 À éviter :
 * filterString -> filtre quoi ?
 * effets de bord
-* manager
-
+* `manager` `handler`
+* double négations
 * switch -> "falltrough"
+
+Divers
 * espaces
 * commentaires /* */ à limiter, seulement jsdoc (aide à comenter rapidement une partie de code)
 * toujours traiter les cas rares en premier
