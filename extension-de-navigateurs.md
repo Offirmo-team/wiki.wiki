@@ -13,7 +13,8 @@ Voir aussi [[navigateur]], [[Chrome]], [[Firefox]]...
 
 ### Firefox API
 * WebExtensions : a cross-browser system for developing browser add-ons https://developer.mozilla.org/en-US/Add-ons/WebExtensions
-* XUL/XPCOM overlays, bootstrapped extensions and the Add-on SDK will be deprecated
+  * https://github.com/mdn/webextensions-examples
+* (deprecated) _~~XUL/XPCOM overlays, bootstrapped extensions and the Add-on SDK~~ will be deprecated_
 
 ### Edge API
 * https://developer.microsoft.com/en-us/microsoft-edge/extensions/
