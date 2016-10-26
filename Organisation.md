@@ -25,6 +25,10 @@
 ### S'Ups
 https://github.com/ilyakava/sup
 
+### OKR
+* https://www.quora.com/We-are-starting-to-implement-OKRs-in-our-company-for-the-first-time-Do-any-of-you-have-experience-in-terms-of-problems-or-issues-encountered
+* https://www.quora.com/Whats-a-use-case-where-a-company-uses-both-OKR-and-KPI
+
 
 ## ramp-up
 https://github.com/blog/2128-creating-a-new-contributor-on-ramp
