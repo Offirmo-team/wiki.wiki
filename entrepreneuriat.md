@@ -29,6 +29,7 @@ http://blog.fastmonkeys.com/?utm_content=bufferc2d6e&utm_medium=social&utm_sourc
 * http://37signals.com/
 * 1. http://www.frenchweb.fr/comment-jai-plante-ma-start-up-1/259535
 * 2. http://www.frenchweb.fr/entrepreneurs-sachez-arreter/259701
+* https://medium.com/startup-grind/fuck-you-startup-world-ab6cc72fad0e
 
 ## Outils
 
