@@ -380,7 +380,8 @@ Voir page dédiée : [[XPath]]
 * ...
 
 ### debounce / throttling
-+++ http://drupalmotion.com/article/debounce-and-throttle-visual-explanation
+* +++ https://css-tricks.com/debouncing-throttling-explained-examples/
+* +++ http://drupalmotion.com/article/debounce-and-throttle-visual-explanation
 
 ### async
 https://github.com/caolan/async
