@@ -1,5 +1,6 @@
 Voir aussi [[navigateur]], [[Chrome]], [[Firefox]]...
 
+
 ## Introduction
 ...
 
@@ -10,23 +11,34 @@ https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Content_Security_Polic
 
 ## standards
 
-### Chrome API
-* http://stackoverflow.com/tags/google-chrome-extension/info
-* https://developer.chrome.com/extensions
-* http://www.codeproject.com/Articles/1116834/How-to-Create-and-Test-Chrome-Extension-with-Exter
+### "WebExtensions" (Chrome, FF, Edge...)
+WebExtensions : a cross-browser system for developing browser add-ons 
 
-### Firefox API
-* WebExtensions : a cross-browser system for developing browser add-ons https://developer.mozilla.org/en-US/Add-ons/WebExtensions
-  * https://github.com/mdn/webextensions-examples
-  * about:addons
-  * about:debugging#addons
-  * available APIs https://developer.mozilla.org/en-US/Add-ons/WebExtensions/API + compatibility table https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Browser_support_for_JavaScript_APIs
+general doc
+* Chrome http://stackoverflow.com/tags/google-chrome-extension/info
+* Chrome https://developer.chrome.com/extensions
+* FF https://developer.mozilla.org/en-US/Add-ons/WebExtensions
+* FF https://github.com/mdn/webextensions-examples
+
+APIs
+* Chrome https://developer.chrome.com/extensions/api_index
+* FF available APIs https://developer.mozilla.org/en-US/Add-ons/WebExtensions/API
+* FF compatibility table https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Browser_support_for_JavaScript_APIs
+
+#### spécificités Chrome
+https://developer.chrome.com/extensions/packaging
+
+#### spécificités FF
+```
+about:addons
+about:debugging#addons
+```
 * (deprecated) _~~XUL/XPCOM overlays, bootstrapped extensions and the Add-on SDK~~ will be deprecated_
 
-### Edge API
-* https://developer.microsoft.com/en-us/microsoft-edge/extensions/
+#### spécificités Edge
 * https://developer.microsoft.com/en-us/microsoft-edge/platform/documentation/extensions/
 * https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Porting_a_Google_Chrome_extension
+* available extensions https://developer.microsoft.com/en-us/microsoft-edge/extensions/
 
 
 ## Idées
