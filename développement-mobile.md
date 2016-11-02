@@ -61,6 +61,6 @@ browserconfig.xml
 
 
 ## autres outils
-
+* https://hockeyapp.net/
 * https://developers.google.com/web/tools/setup/remote-debugging/remote-debugging
 * http://www.browsersync.io/
