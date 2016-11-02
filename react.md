@@ -127,7 +127,7 @@ class CoolComponent extends React.Component {
 	}
 
 	// https://facebook.github.io/react/docs/component-specs.html#updating-componentwillreceiveprops
-	// REM : props way NOT have changed
+	// REM : props may NOT have changed
 	// cf. https://facebook.github.io/react/blog/2016/01/08/A-implies-B-does-not-imply-B-implies-A.html
 	componentWillReceiveProps (nextProps) {
 		console.info('~~ componentWillReceiveProps', arguments)
