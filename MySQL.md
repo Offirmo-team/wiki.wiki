@@ -8,6 +8,11 @@ doc : http://dev.mysql.com/doc/refman/5.6/en/
 http://dev.mysql.com/doc/refman/5.5/en/batch-mode.html
 
 ## Installation
+
+### docker (bien !)
+...
+
+### locale (mal !)
 * vérif si déjà installé (à priori, non)
 ```bash
 rpm -qa | grep -i mysql
@@ -63,6 +68,13 @@ bin/mysqladmin -u root -p shutdown
 ```bash
 ./bin/mysqladmin -u root -h cmxd7093 password 'new-password'
 ```
+
+## avancé
+
+### scalabilité
+https://github.com/tencent-wechat/phxsql
+
+
 
 ## Problèmes rencontrés
 * http://www.cyberciti.biz/faq/mysql-change-root-password/
