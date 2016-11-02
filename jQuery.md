@@ -9,3 +9,4 @@ Site officiel : http://jquery.com
 
 no jquery :
 * http://youmightnotneedjquery.com
+* http://developer.telerik.com/featured/is-jquery-still-relevant/
