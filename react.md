@@ -181,6 +181,34 @@ ReactDOM.render(
 )
 ```
 
+### exemple complet en classe typescript
+```typescript
+import React from 'react';
+
+export interface State {
+}
+
+export interface Props {
+  // TODO elements
+}
+
+export class CoolComponent extends React.Component<Props, State> {
+
+	public constructor(props: Props) {
+		super(props)
+		this.state = { ... }
+	}
+
+	componentWillMount () {}
+	render () {}
+	componentDidMount () {}
+	componentWillReceiveProps (nextProps) {}
+	shouldComponentUpdate (nextProps, nextState) {}
+	componentWillUpdate (nextProps, nextState) {}
+	componentDidUpdate (prevProps, prevState) {}
+	componentWillUnmount () {}
+}
+```
 
 ### JSX
 * http://facebook.github.io/react/docs/jsx-in-depth.html
