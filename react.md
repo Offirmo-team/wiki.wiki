@@ -189,7 +189,7 @@ export interface State {
 }
 
 export interface Props {
-  // TODO elements
+  children?: React.ReactNode[]
 }
 
 export class CoolComponent extends React.Component<Props, State> {
