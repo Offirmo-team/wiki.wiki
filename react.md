@@ -199,14 +199,14 @@ export class CoolComponent extends React.Component<Props, State> {
 		this.state = { ... }
 	}
 
-	componentWillMount () {}
-	render () {}
-	componentDidMount () {}
-	componentWillReceiveProps (nextProps) {}
-	shouldComponentUpdate (nextProps, nextState) {}
-	componentWillUpdate (nextProps, nextState) {}
-	componentDidUpdate (prevProps, prevState) {}
-	componentWillUnmount () {}
+	public componentWillMount () {}
+	public render () {}
+	public componentDidMount () {}
+	public componentWillReceiveProps (nextProps: Props) {}
+	public shouldComponentUpdate (nextProps: Props, nextState: State) {}
+	public componentWillUpdate (nextProps: Props, nextState) {}
+	public componentDidUpdate (prevProps: Props, prevState) {}
+	public componentWillUnmount () {}
 }
 ```
 
