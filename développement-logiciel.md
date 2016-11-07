@@ -89,6 +89,9 @@ Divers
 * toujours traiter les cas rares en premier
 * indentation sur chaînage (.truc) et html
 
+### "good taste"
+https://medium.com/@bartobri/applying-the-linus-tarvolds-good-taste-coding-requirement-99749f37684a
+
 ### semver
 Exemple pragmatique : https://facebook.github.io/react/blog/2016/02/19/new-versioning-scheme.html
 
