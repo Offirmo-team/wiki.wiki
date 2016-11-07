@@ -41,3 +41,6 @@ TODO
 
 ### tmux - terminal multiplexing
 TODO https://github.com/tmuxinator/tmuxinator
+
+### DTrace
+http://www.brendangregg.com/blog/2016-10-27/dtrace-for-linux-2016.html
