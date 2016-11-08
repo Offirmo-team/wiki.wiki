@@ -39,7 +39,10 @@ Voir page dédiée [[licence]].
 
 ## Concepts
 * O notation https://rob-bell.net/2009/06/a-beginners-guide-to-big-o-notation/
-* Immutabilité https://auth0.com/blog/2016/03/23/intro-to-immutable-js/
+* programmation fonctionelle
+  * http://jrsinclair.com/articles/2016/gentle-introduction-to-functional-javascript-intro/
+  * Immutabilité https://auth0.com/blog/2016/03/23/intro-to-immutable-js/
+  * Monades http://jrsinclair.com/articles/2016/marvellously-mysterious-javascript-maybe-monad/
 
 ## Paradigmes
 * Six programming paradigms that will change how you think about coding http://brikis98.blogspot.co.uk/2014/04/six-programming-paradigms-that-will.html
