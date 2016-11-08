@@ -184,6 +184,18 @@ li {
 }
 ```
 
+### overflow
+Texte monoligne avec ellipse si dépassement
+```css
+.title {
+  display: inline-block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  width: 100%;
+}
+```
+
 ### Typographie
 
 #### police
