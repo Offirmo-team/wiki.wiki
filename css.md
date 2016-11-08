@@ -1,7 +1,6 @@
 **C**ascading **S**tyle **S**heets : feuilles de style en cascade. Voir aussi [[html]], [[javascript]], [[bootstrap]], [[tachyons]], [[famo.us]], [[blueprint-css]], [[compile to css]]...
 
 
-
 ## Introduction
 * http://fr.wikipedia.org/wiki/Feuilles_de_style_en_cascade
 * +++ http://iamvdo.me/blog/ce-que-vous-avez-toujours-voulu-savoir-sur-css
@@ -15,6 +14,7 @@ Références :
 * http://cdn.dzone.com/sites/all/files/refcardz/rc025-corecss2_online.pdf
 * http://cdn.dzone.com/sites/all/files/refcardz/rc034-010d-css3.pdf
 
+Misc
 * ;-) http://saijogeorge.com/css-puns/
 * https://css-tricks.com/snippets/css/
 
@@ -66,8 +66,7 @@ On peut aussi donner plusieurs classes :
 <span class="meta-prep meta-prep-author">Publié le</span>
 ```
 
-
-## Sélecteurs
+### Sélecteurs
 * http://www.sitepoint.com/getting-to-know-css3-selectors-other-pseudo-classes/
 * Les sélecteurs [doc complète](http://yoyodesign.org/doc/w3c/css2/selector.html) ou [tableau récapitulatif](http://yoyodesign.org/doc/w3c/css2/selector.html#q1)
 * Le sélecteur universel : *
@@ -99,11 +98,11 @@ On peut aussi donner plusieurs classes :
   * l’avant-dernier élément de la liste `li:nth-last-child(2)`
 
 
-## javascript
+## intégration javascript
 http://davidwalsh.name/css-animation-callback
 
 
-## Grands classiques
+## Recettes (grands classiques)
 
 ### border, margin, padding
 
@@ -156,7 +155,7 @@ text-align: center ok avec display: block
 
 
 ##### vertical
-...
+flex !
 
 
 ### alignements droite et gauche
@@ -290,7 +289,17 @@ http://www.commentcamarche.net/faq/9119-changer-l-aspect-du-curseur-en-css
 
 
 ### Tables
-...
+```html
+	<table>
+		<thead>
+			<tr><th></th><th>XX</th><th>YY</th></tr>
+		</thead>
+		<tbody>
+			<tr><th>AA</th><td><div>Foo</div></td><td><div>bar</div></td></tr>
+			<tr><th>BB</th><td><div>baz</div></td><td><div>42</div></td></tr>
+		</tbody>
+	</table>
+```
 
 ### images
 * http://dev.opera.com/articles/responsive-images/
@@ -307,11 +316,25 @@ http://www.commentcamarche.net/faq/9119-changer-l-aspect-du-curseur-en-css
 ### détection d'erreur en CSS
 https://css-tricks.com/snippets/css/css-diagnostics/
 
-### Transformer n'importe quoi en bouton
+### Transformer n'importe quoi en bouton et un bouton en n'importe quoi
 ```css
 .button-like {
   cursor: pointer;
   user-select: none;
+}
+
+.foo button {
+  /* button used for semantic reasons, remove its styling */
+  width: 100%;
+  border: none;
+  color: inherit;
+  background: inherit;
+  font-size: inherit;
+  line-height: inherit;
+  text-align: left;
+  padding: 0;
+  margin: 0;
+  text-decoration: none;
 }
 ```
 
