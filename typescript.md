@@ -127,3 +127,4 @@ https://palantir.github.io/tslint/
 ### Libs
 * https://github.com/cbowdon/TsMonad
 * TJSON https://tonyarcieri.com/introducing-tjson-a-stricter-typed-form-of-json
+* https://github.com/typestyle/typestyle
