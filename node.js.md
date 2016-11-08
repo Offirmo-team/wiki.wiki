@@ -182,6 +182,8 @@ var isTrue = function(value, callback) {
   * http://www.jetbrains.com/webstorm/webhelp/run-debug-configuration-node-js-remote-debug.html
   * http://delog.wordpress.com/2011/04/08/a-simple-tcp-proxy-in-node-js/
 
+Avec Chrome https://blog.hospodarets.com/nodejs-debugging-in-chrome-devtools
+
 Débug croisé avec Webstorm :
 * côté unix (REM : 5858 est le port de débug par défaut de node)
 ```javascript
@@ -259,7 +261,16 @@ conf.file(__dirname + '/config.json');
 * http://goldfirestudios.com/blog/136/Horizontally-Scaling-Node.js-and-WebSockets-with-Redis
 * http://stackoverflow.com/questions/6463945/whats-the-most-efficient-node-js-inter-process-communication-library-method
 
-### hébergement
+
+### ops
+
+
+#### docker
+* https://nodesource.com/blog/8-protips-to-start-killing-it-when-dockerizing-node-js/
+
+
+
+#### hébergement
 http://www.linkedin.com/groups/I-am-planning-deploy-Nodejs-2906459.S.5866031432060649474
 * [[Heroku]]
 * [[Openshift]]
@@ -268,12 +279,14 @@ http://www.linkedin.com/groups/I-am-planning-deploy-Nodejs-2906459.S.58660314320
 * OVH http://pem-musing.blogspot.fr/2014/05/devops-on-ovhs-cloud-with-saltstack.html
 * manuel * http://blog.carbonfive.com/2014/06/02/node-js-in-production/
 
-### déploiement
+#### déploiement
 * shipit
 * Deploying Node.js apps without npm using pac http://www.codinginthecrease.com/news_article/show/307636
 
 ### Exécution
-En cluster pour perfs et résilience : https://discussion.heroku.com/t/recommended-use-of-nodes-cluster-module/96/2
+* En cluster pour perfs et résilience : https://discussion.heroku.com/t/recommended-use-of-nodes-cluster-module/96/2
+* http://thenewstack.io/top-four-items-operations-performance-team-know-implementing-node-js/
+* https://thomashunter.name/blog/running-a-node-js-process-on-debian-as-a-systemd-service/
 
 #### process management
 http://sandinmyjoints.github.io/towards-100-pct-uptime/#/18
@@ -404,6 +417,7 @@ Sur erreur asynchrone
 
 ## outils
 Voir aussi [[Javascript#outils]]
+
 
 ### analyse dynamique et traque fuites mémoire
 webkit-devtools-agent , voir [[Javascript#analyse_dynamique_et_traque_fuites_mémoire]]
