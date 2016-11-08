@@ -22,6 +22,9 @@ http://highscalability.com/blog/2015/11/9/a-360-degree-view-of-the-entire-netfli
 ### micro-services
 Voir [[design patterns#microservices]], [[docker]]
 
+Service discovery: https://stripe.com/blog/service-discovery-at-stripe
+
+
 ### API
 
 #### REST
