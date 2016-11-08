@@ -195,3 +195,7 @@ https://www.bountysource.com/
 
 Techniques :
 * "la rache" http://byatoo.com/la-rache/index.php?p=page&name=presentation
+
+
+~~~
+* no commented code or "useless now but maybe useful in the future" code. If it's WIP, then OK but it MUST have a reference to an issue
