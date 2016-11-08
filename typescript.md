@@ -124,12 +124,6 @@ https://palantir.github.io/tslint/
 }
 ```
 
-### Monad
-**NOT related to typescript !** use `?` to mean an optional argument in typescript.
+### Libs
 * https://github.com/cbowdon/TsMonad
-
-```typescript
-import { Maybe } from 'tsmonad'
-
-Maybe.nothing<LogEntry[]>()
-```
+* TJSON https://tonyarcieri.com/introducing-tjson-a-stricter-typed-form-of-json
