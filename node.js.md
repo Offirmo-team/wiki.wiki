@@ -255,6 +255,7 @@ conf.file(__dirname + '/config.json');
 * utile pour emails ? http://nodetoolbox.com/packages/inliner
 
 
+
 ## production
 
 ### architecture (workers, IPC)
@@ -264,11 +265,8 @@ conf.file(__dirname + '/config.json');
 
 ### ops
 
-
 #### docker
 * https://nodesource.com/blog/8-protips-to-start-killing-it-when-dockerizing-node-js/
-
-
 
 #### hébergement
 http://www.linkedin.com/groups/I-am-planning-deploy-Nodejs-2906459.S.5866031432060649474
@@ -348,6 +346,8 @@ Outil externes
 * https://www.digitalocean.com/community/articles/how-to-deploy-node-js-applications-using-systemd-and-nginx
 * https://github.com/mafintosh/respawn
 
+
+
 ## Techniques avancées
 * http://calv.info/an-introduction-to-nodes-new-streams/
 * http://www.apcoder.com/2013/10/03/twitter-bot-20-minutes-node-js/
@@ -355,12 +355,17 @@ Outil externes
 
 ### Alternatifs
 * http://flippinawesome.org/2014/03/03/jxcore-a-node-js-distribution-with-multi-threading/
-* https://iojs.org/
 
 ### optimisations
 * http://dailyjs.com/2014/06/26/optimization-killers/
 * Node.js connection pooling http://markdawson.tumblr.com/post/17525116003/node
 * http://nodetime.com/ Performance Analytics for Node.js
+
+### interfaçage natif
+Voir aussi [[C++]]
+
+https://community.risingstack.com/using-buffers-node-js-c-plus-plus/
+
 
 ### cycle de vie d'une application node
 
@@ -413,6 +418,7 @@ Sur erreur asynchrone
 1. close all servers
 1. sortie normale si plus rien à exécuter
 1. ***-- FIN --***
+
 
 
 ## outils
