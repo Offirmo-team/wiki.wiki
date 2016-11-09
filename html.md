@@ -130,6 +130,9 @@ voir [[svg]]
 * http://mdo.github.io/wtf-html-css/
 * http://www.sitepoint.com/html5-full-screen-api
 
+### navigation au clavier
+http://jehiah.cz/a/tabindex
+
 ### favicones
 https://epicfavicongenerator.com/
 
