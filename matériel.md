@@ -26,7 +26,9 @@ Voir aussi [[Windows]], [[Ubuntu]]...
 #### processeur
 * P50 i7-6820HQ @ 2.70GHz 1891 / 8706  http://www.cpubenchmark.net/cpu.php?cpu=Intel+Core+i7-6820HQ+%40+2.70GHz&id=2659
 * W230 i7-4910MQ @ 2.90GHz 2155 / 9419 http://www.cpubenchmark.net/cpu.php?cpu=Intel+Core+i7-4910MQ+%40+2.90GHz&id=2220
-
+* mbpro mid 2015
+  * i7-4980HQ @ 2.80GHz 2226 / 10037 http://www.cpubenchmark.net/cpu.php?cpu=Intel+Core+i7-4980HQ+%40+2.80GHz&id=2327
+  * i7-4770HQ @ 2.20GHz 1902 / 8918 http://www.cpubenchmark.net/cpu.php?cpu=Intel+Core+i7-4770HQ+%40+2.20GHz&id=2399
 
 ### périphériques
 * http://www.ldlc.com/fiche/PB00092068.html
