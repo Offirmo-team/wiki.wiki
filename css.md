@@ -19,7 +19,6 @@ Misc
 * https://css-tricks.com/snippets/css/
 
 
-
 ## Architecture
 * BEM methodology http://bem.info/
 * ITCSS http://www.creativebloq.com/web-design/manage-large-scale-web-projects-new-css-architecture-itcss-41514731
