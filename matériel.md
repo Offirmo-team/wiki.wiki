@@ -23,6 +23,11 @@ Voir aussi [[Windows]], [[Ubuntu]]...
 * http://www.videocardbenchmark.net/
 * http://www.notebookcheck.biz/
 
+#### processeur
+* P50 i7-6820HQ @ 2.70GHz 1891 / 8706  http://www.cpubenchmark.net/cpu.php?cpu=Intel+Core+i7-6820HQ+%40+2.70GHz&id=2659
+* W230 i7-4910MQ @ 2.90GHz 2155 / 9419 http://www.cpubenchmark.net/cpu.php?cpu=Intel+Core+i7-4910MQ+%40+2.90GHz&id=2220
+
+
 ### périphériques
 * http://www.ldlc.com/fiche/PB00092068.html
 
