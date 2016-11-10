@@ -16,6 +16,10 @@ Autres
 * http://progrium.com/blog/2013/06/19/dokku-the-smallest-paas-implementation-youve-ever-seen/
 * http://boot2docker.io/
 
+Advocacy / backslash
+* https://thehftguy.wordpress.com/2016/11/01/docker-in-production-an-history-of-failure/
+  * https://patrobinson.github.io/2016/11/05/docker-in-production/
+
 Concurrent ?
 * https://coreos.com/blog/app-container-and-docker/
 
