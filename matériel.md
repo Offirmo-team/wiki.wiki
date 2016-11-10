@@ -28,6 +28,7 @@ Voir aussi [[Windows]], [[Ubuntu]]...
 * W230 i7-4910MQ @ 2.90GHz 2155 / 9419 http://www.cpubenchmark.net/cpu.php?cpu=Intel+Core+i7-4910MQ+%40+2.90GHz&id=2220
 * mbpro http://www.everymac.com/systems/by_processor/intel-core-i7-macs.html
   * i7-4980HQ @ 2.80GHz 2226 / 10037 http://www.cpubenchmark.net/cpu.php?cpu=Intel+Core+i7-4980HQ+%40+2.80GHz&id=2327
+  * i7-4870HQ @ 2.50GHz 2054 / 9357 http://www.cpubenchmark.net/cpu.php?cpu=Intel+Core+i7-4870HQ+%40+2.50GHz&id=2314
   * i7-4770HQ @ 2.20GHz 1902 / 8918 http://www.cpubenchmark.net/cpu.php?cpu=Intel+Core+i7-4770HQ+%40+2.20GHz&id=2399
 
 ### périphériques
