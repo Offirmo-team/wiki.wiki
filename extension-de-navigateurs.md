@@ -54,6 +54,14 @@ about:debugging#addons
 * http://www.ismycomputeron.com/
 
 
+## problèmes rencontrés
+
+### ordre d'exécution des scripts injectés
+* http://stackoverflow.com/questions/15730869/my-injected-script-runs-after-the-target-pages-javascript-despite-using-run
+* http://stackoverflow.com/questions/13917047/how-to-get-a-content-script-to-load-after-a-pages-javascript-has-executed
+
+
+
 ## à trier
 https://blog.mozilla.org/addons/2016/08/02/multi-process-firefox-and-add-ons-a-call-to-action/
 
