@@ -2,7 +2,7 @@ Voir aussi [[navigateur]], [[Chrome]], [[Firefox]]...
 
 
 ## Introduction
-...
+Ajout de capacités. Non trivial. Se poser la question d'un [[bookmarklet]].
 
 
 ## Security
