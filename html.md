@@ -31,6 +31,8 @@ newWindow.opener = null
 newWindow.location.replace(url)
 ```
 
+
+
 ## Structure
 
 ### Head
@@ -63,6 +65,7 @@ https://github.com/JonKaric/head
 http://www.w3schools.com/html/html5_syntax.asp
 
 
+
 ## Chargement d'une page
 
 * "Script-injected Async Scripts Considered Harmful" http://dailyjs.com/2014/05/21/async-scripts/
@@ -71,6 +74,7 @@ http://www.w3schools.com/html/html5_syntax.asp
 1. Parsing du head...
   1. Chargement des scripts et CSS, + ou - en parallèle
 1. ...
+
 
 
 ## syntaxe
@@ -116,14 +120,16 @@ http://playground.html5rocks.com/#semantic_markup
 http://stackoverflow.com/questions/3558119/are-self-closing-tags-valid-in-html5
 
 
+
 ## Intégration avec d'autres technos
 
-### javascript
-
+### [[javascript]]
+Voir page dédiée
 
 
 ### [[SVG]]
 voir [[svg]]
+
 
 
 ## Recettes
@@ -176,37 +182,30 @@ all HTML5 types :
 * color
 
 ```html
-
-```
 <input type="file">
 
 <label>
-```html
   <input type="checkbox" value="" disabled>
   Option two is disabled
-```
 </label>
 
 <label>
-```html
   <input type="radio" name="optionsRadios" id="optionsRadios3" value="option3" disabled>
   Option three is disabled
-```
 </label>
 
 <textarea rows="3"></textarea>
 
 <select multiple class="form-control">
-```html
  <option>1</option>
  <option>2</option>
  <option>3</option>
  <option>4</option>
  <option>5</option>
-```
 </select>
 
 <button type="submit">Submit</button>
+```
 
 http://www.sitepoint.com/html5-forms-javascript-constraint-validation-api/
 
@@ -220,7 +219,14 @@ Voir [[CSS]] ;)
 http://www.quirksmode.org/blog/archives/2009/09/the_html5_drag.html
 
 
-## Compatibilité
+
+## Avancé
+
+### Extension
+* micro-formats http://microformats.org/wiki/microformats2
+* meta-tags ???
+
+### Compatibilité
 What’s the Best Source for Browser Usage Stats? http://www.impressivewebs.com/browser-usage-stats/
 * http://gs.statcounter.com/
 * http://gs.statcounter.com/#mobile+tablet-browser-eu-monthly-201304-201404
@@ -229,6 +235,7 @@ What’s the Best Source for Browser Usage Stats? http://www.impressivewebs.com/
   * safari ?
 * Android X
   * android navigator ?
+
 
 
 ## problèmes rencontrés
