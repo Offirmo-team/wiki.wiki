@@ -41,6 +41,14 @@ about:debugging#addons
 * available extensions https://developer.microsoft.com/en-us/microsoft-edge/extensions/
 
 
+
+## Concepts
+* background scripts
+* content scripts https://developer.chrome.com/extensions/content_scripts
+* ...
+
+
+
 ## Idées
 * https://github.com/jim-thisplace/pewpew
 * http://www.ismycomputeron.com/
