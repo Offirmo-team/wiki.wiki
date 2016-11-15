@@ -218,6 +218,13 @@ Voir [[CSS]] ;)
 ### drag and drop
 http://www.quirksmode.org/blog/archives/2009/09/the_html5_drag.html
 
+### Ouvrir un lien dans un nouvel onglet
+Attention faille de sécurité !
+* http://stackoverflow.com/a/15551842/587407
+* https://medium.com/@jitbit/target-blank-the-most-underestimated-vulnerability-ever-96e328301f4c
+```html
+<a href="github.com" title="fork" target="_blank" rel="noopener noreferrer">Fork on Github</a>
+```
 
 
 ## Avancé
