@@ -31,7 +31,7 @@ Misc
 ## Bases
 
 ### Déclarer les styles
-Il y a 3 moyens, cf. http://www.w3schools.com/css/css_howto.asp :
+Plusieurs moyens, cf. http://www.w3schools.com/css/css_howto.asp :
 * utiliser une feuille de style '*.css' et la référencer dans le document HTML par :
 ```css
 <link rel="stylesheet" type="text/css" href="style.css" />
@@ -45,6 +45,11 @@ Il y a 3 moyens, cf. http://www.w3schools.com/css/css_howto.asp :
 * Déclarer le style à l'intérieur de l'élément à styler :
 ```css
 <p style="color:sienna;margin-left:20px">This is a paragraph.</p>
+```
+
+* déclarer le style en JS
+```js
+element.style.opacity = 1
 ```
 
 ### Organisation
