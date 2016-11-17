@@ -45,6 +45,9 @@ about:debugging#addons
 ## Concepts
 * background scripts
 * content scripts https://developer.chrome.com/extensions/content_scripts
+  * ++ injection https://www.formget.com/chrome-extension-inject-javascript/
+* message passing
+  * http://stackoverflow.com/questions/19197652/chrome-extension-to-send-message-from-popup-to-content-script
 * ...
 
 
