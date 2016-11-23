@@ -103,3 +103,7 @@ Outils
 
 ### saas
 * https://stormpath.com/
+
+
+## Réflexion
+* Hedgehog-Based Authentication https://gizmodo.com/hedgehog-based-authentication-is-the-only-way-to-be-tru-1789245671
