@@ -11,6 +11,7 @@ Voir page dédiée [[licence]].
 
 ## Principes
 Basics of the Unix Philosophy http://www.faqs.org/docs/artu/ch01s06.html
+
 1. Rule of Modularity: Write simple parts connected by clean interfaces.
 1. Rule of Clarity: Clarity is better than cleverness.
 1. Rule of Composition: Design programs to be connected to other programs.
@@ -54,6 +55,7 @@ SOLID (object-oriented design) http://en.wikipedia.org/wiki/SOLID_(object-orient
 * http://stackoverflow.com/questions/1995113/strangest-language-feature
 
 Évaluer un langage: http://www.pgbovine.net/what-is-a-programming-language.htm
+
 1. Specification
 1. Implementation
 1. Run-time environment
