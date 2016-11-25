@@ -52,6 +52,13 @@ Voir page dédiée [[licence]].
 ## Langages
 * https://wiki.theory.org/YourLanguageSucks
 * http://stackoverflow.com/questions/1995113/strangest-language-feature
+* Évaluer un langage: http://www.pgbovine.net/what-is-a-programming-language.htm
+  1. Specification
+  1. Implementation
+  1. Run-time environment
+  1. Standard library
+  1. Third-party libraries
+  1. Community
 
 
 ## Apprentissage
