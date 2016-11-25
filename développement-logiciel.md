@@ -10,31 +10,31 @@ Voir page dédiée [[licence]].
 
 
 ## Principes
-* Basics of the Unix Philosophy http://www.faqs.org/docs/artu/ch01s06.html
-  1. Rule of Modularity: Write simple parts connected by clean interfaces.
-  1. Rule of Clarity: Clarity is better than cleverness.
-  1. Rule of Composition: Design programs to be connected to other programs.
-  1. Rule of Separation: Separate policy from mechanism; separate interfaces from engines.
-  1. Rule of Simplicity: Design for simplicity; add complexity only where you must.
-  1. Rule of Parsimony: Write a big program only when it is clear by demonstration that nothing else will do.
-  1. Rule of Transparency: Design for visibility to make inspection and debugging easier.
-  1. Rule of Robustness: Robustness is the child of transparency and simplicity.
-  1. Rule of Representation: Fold knowledge into data so program logic can be stupid and robust.
-  1. Rule of Least Surprise: In interface design, always do the least surprising thing.
-  1. Rule of Silence: When a program has nothing surprising to say, it should say nothing.
-  1. Rule of Repair: When you must fail, fail noisily and as soon as possible.
-  1. Rule of Economy: Programmer time is expensive; conserve it in preference to machine time.
-  1. Rule of Generation: Avoid hand-hacking; write programs to write programs when you can.
-  1. Rule of Optimization: Prototype before polishing. Get it working before you optimize it.
-  1. Rule of Diversity: Distrust all claims for “one true way”.
-  1. Rule of Extensibility: Design for the future, because it will be here sooner than you think.
-* SOLID (object-oriented design) http://en.wikipedia.org/wiki/SOLID_(object-oriented_design)
-  * S - SRP - Single responsibility principle
-  * O - OCP - Open/closed principle
-  * L - LSP - Liskov substitution principle
-  * I - ISP - Interface segregation principle
-  * D - DIP - Dependency inversion principle
-* ...
+Basics of the Unix Philosophy http://www.faqs.org/docs/artu/ch01s06.html
+1. Rule of Modularity: Write simple parts connected by clean interfaces.
+1. Rule of Clarity: Clarity is better than cleverness.
+1. Rule of Composition: Design programs to be connected to other programs.
+1. Rule of Separation: Separate policy from mechanism; separate interfaces from engines.
+1. Rule of Simplicity: Design for simplicity; add complexity only where you must.
+1. Rule of Parsimony: Write a big program only when it is clear by demonstration that nothing else will do.
+1. Rule of Transparency: Design for visibility to make inspection and debugging easier.
+1. Rule of Robustness: Robustness is the child of transparency and simplicity.
+1. Rule of Representation: Fold knowledge into data so program logic can be stupid and robust.
+1. Rule of Least Surprise: In interface design, always do the least surprising thing.
+1. Rule of Silence: When a program has nothing surprising to say, it should say nothing.
+1. Rule of Repair: When you must fail, fail noisily and as soon as possible.
+1. Rule of Economy: Programmer time is expensive; conserve it in preference to machine time.
+1. Rule of Generation: Avoid hand-hacking; write programs to write programs when you can.
+1. Rule of Optimization: Prototype before polishing. Get it working before you optimize it.
+1. Rule of Diversity: Distrust all claims for “one true way”.
+1. Rule of Extensibility: Design for the future, because it will be here sooner than you think.
+
+SOLID (object-oriented design) http://en.wikipedia.org/wiki/SOLID_(object-oriented_design)
+* S - SRP - Single responsibility principle
+* O - OCP - Open/closed principle
+* L - LSP - Liskov substitution principle
+* I - ISP - Interface segregation principle
+* D - DIP - Dependency inversion principle
 
 
 ## Concepts
@@ -52,13 +52,14 @@ Voir page dédiée [[licence]].
 ## Langages
 * https://wiki.theory.org/YourLanguageSucks
 * http://stackoverflow.com/questions/1995113/strangest-language-feature
-* Évaluer un langage: http://www.pgbovine.net/what-is-a-programming-language.htm
-  1. Specification
-  1. Implementation
-  1. Run-time environment
-  1. Standard library
-  1. Third-party libraries
-  1. Community
+
+Évaluer un langage: http://www.pgbovine.net/what-is-a-programming-language.htm
+1. Specification
+1. Implementation
+1. Run-time environment
+1. Standard library
+1. Third-party libraries
+1. Community
 
 
 ## Apprentissage
@@ -69,6 +70,7 @@ Voir page dédiée [[licence]].
 * http://codegolf.stackexchange.com/questions/45285/cod%C3%A9mon-i-choose-you
 * https://www.quora.com/What-was-the-one-line-JavaScript-that-president-Obama-wrote-as-part-of-the-Hour-of-Code-2014
 * http://dailyjs.com/2015/02/16/tryjs-mightyeditor/
+* visualiseur http://pythontutor.com/visualize.html#mode=display
 
 
 ## Techniques
