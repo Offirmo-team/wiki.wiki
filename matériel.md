@@ -38,6 +38,14 @@ Voir aussi [[Windows]], [[Ubuntu]]...
 * https://www.kickstarter.com/projects/slidenjoy/slidenjoy-double-or-triple-your-screens/description http://www.slidenjoy.com/
 
 
+## Mac
+
+Vérifs si occasion
+* http://mac-gratuit.fr/telecharger/CoconutBattery.html
+* https://checkcoverage.apple.com/fr/fr/
+
+
+
 ## nomade
 
 ### scanner
