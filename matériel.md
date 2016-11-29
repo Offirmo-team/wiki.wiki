@@ -39,6 +39,7 @@ Voir aussi [[Windows]], [[Ubuntu]]...
 
 
 ## Mac
+Voir aussi [[macOS]]
 
 Vérifs si occasion
 * http://mac-gratuit.fr/telecharger/CoconutBattery.html
