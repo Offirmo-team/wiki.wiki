@@ -6,10 +6,13 @@ https://github.com/drduh/macOS-Security-and-Privacy-Guide (couvre aussi l'instal
 
 
 ## Installation
-https://github.com/drduh/macOS-Security-and-Privacy-Guide
+* install normale
+* bootcamp
+* filevault
 
 
 ## Outils
+* http://brew.sh/
 * http://origami.design/
 * http://blog.fosketts.net/2015/10/06/the-best-mac-os-x-terminal-font-glass-tty-vt220/
 
@@ -20,4 +23,8 @@ Comment installer Windows à l’aide de Boot Camp
 
 
 ## Problèmes rencontrés
+
+### inbootable: single user mode
+https://support.apple.com/en-us/HT201573
+
 ...
