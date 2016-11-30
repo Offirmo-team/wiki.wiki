@@ -325,6 +325,9 @@ http://www.commentcamarche.net/faq/9119-changer-l-aspect-du-curseur-en-css
 * http://www.pompage.net/traduction/les-bases-du-background
 * http://css-tricks.com/perfect-full-page-background-image/
 
+### animations
+https://blog.gyrosco.pe/smooth-css-animations-7d8ffc2c1d29#.zv08hu9yv
+
 
 
 ## Avancé
