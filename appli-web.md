@@ -9,6 +9,7 @@ Docs générales
 * technos http://www.webplatform.org/
 * front end best practices http://isobar-idev.github.io/code-standards/
 * e-book "Programming JavaScript Applications" http://chimera.labs.oreilly.com/books/1234000000262/index.html
+* APIs https://developer.microsoft.com/en-us/microsoft-edge/platform/status/
 
 ### Techniques
 https://docs.google.com/document/d/1DMacL7iwjSMPP0ytZfugpU4v0PWUK0BT6lhyaVEmlBQ/edit#
