@@ -14,6 +14,9 @@ https://github.com/drduh/macOS-Security-and-Privacy-Guide (couvre aussi l'instal
 * filevault
 * App store:
   * xcode
+  * Dashlane
+  * Slack
+
 
 
 ## Outils
