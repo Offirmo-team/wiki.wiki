@@ -41,6 +41,9 @@ Voir aussi [[Windows]], [[Ubuntu]]...
 ## Mac
 Voir aussi [[macOS]]
 
+Advocacy
+* https://medium.com/@housecor/why-do-developers-run-macs-9ad81d58d177
+
 Vérifs si occasion
 * http://mac-gratuit.fr/telecharger/CoconutBattery.html
 * https://checkcoverage.apple.com/fr/fr/
