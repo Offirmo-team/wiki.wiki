@@ -17,6 +17,10 @@ https://github.com/drduh/macOS-Security-and-Privacy-Guide (couvre aussi l'instal
 * http://blog.fosketts.net/2015/10/06/the-best-mac-os-x-terminal-font-glass-tty-vt220/
 
 
+## dev env
+* ...
+
+
 ## Windows
 Comment installer Windows à l’aide de Boot Camp
 * https://support.apple.com/fr-fr/HT201468
