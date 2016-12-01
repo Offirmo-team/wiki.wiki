@@ -10,23 +10,6 @@ Voir aussi [[linux]], [[windows#dev env]], [[Environnement de dev open source vi
 ## shell
 https://developer.atlassian.com/blog/2016/02/best-way-to-store-dotfiles-git-bare-repo/
 
-### prezto
-http://jeromedalbert.com/migrate-from-oh-my-zsh-to-prezto/
-```bash
-sudo apt-get install zsh
-zsh  <-- répondre "quit and do nothing" si 1er lancement !!!
-git clone --recursive https://github.com/sorin-ionescu/prezto.git "${ZDOTDIR:-$HOME}/.zprezto"
-setopt EXTENDED_GLOB
-for rcfile in "${ZDOTDIR:-$HOME}"/.zprezto/runcoms/^README.md(.N); do
-  ln -s "$rcfile" "${ZDOTDIR:-$HOME}/.${rcfile:t}"
-done
-
-# éventuellement :
-chsh -s /bin/zsh
-zsh
-vim ~/.zpreztorc
-```
-
 ### rvm
 https://rvm.io/
 ```bash
