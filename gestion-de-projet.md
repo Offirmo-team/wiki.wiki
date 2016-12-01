@@ -12,3 +12,4 @@
 ## À trier
 * https://blog.ycombinator.com/the-second-job-of-a-startup-ceo/
 * https://hackernoon.com/12-signs-youre-working-in-a-feature-factory-44a5b938d6a2
+  * https://medium.com/@johnpcutler/success-theater-b60a1666fe67
