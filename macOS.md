@@ -6,11 +6,14 @@ https://github.com/drduh/macOS-Security-and-Privacy-Guide (couvre aussi l'instal
 
 
 ## Installation
+* Désactiver Boot Chime http://osxdaily.com/2012/11/04/disable-mac-boot-chime/
 * install normale
 * Bépo http://bepo.fr/wiki/Installation
 * bootcamp
   * besoin d'un ISO windows https://www.microsoft.com/fr-fr/software-download/windows10ISO
 * filevault
+* App store:
+  * xcode
 
 
 ## Outils
