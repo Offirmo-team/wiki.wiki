@@ -21,13 +21,16 @@ https://github.com/drduh/macOS-Security-and-Privacy-Guide (couvre aussi l'instal
 
 
 ## Outils
-* http://brew.sh/
+
 * http://origami.design/
-* http://blog.fosketts.net/2015/10/06/the-best-mac-os-x-terminal-font-glass-tty-vt220/
+
 
 
 ## dev env
-* ...
+* http://brew.sh/
+* https://www.iterm2.com/
+* http://blog.fosketts.net/2015/10/06/the-best-mac-os-x-terminal-font-glass-tty-vt220/
+* https://hyper.is/
 
 
 ## Windows
