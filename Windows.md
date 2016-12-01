@@ -123,6 +123,9 @@ Voir aussi [[dev env]]
 * Visual Studio Code https://code.visualstudio.com/Download
 ...
 
+### Ubuntu
+* https://hackernoon.com/running-nodejs-on-linux-on-windows-88bd12993bae
+
 ### old
 * TeraTerm Pro avec LogMeTT + collector : http://logmett.com/index.php?/products/teraterm.html
 
