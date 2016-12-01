@@ -7,7 +7,8 @@ https://github.com/drduh/macOS-Security-and-Privacy-Guide (couvre aussi l'instal
 
 ## Installation
 * install normale
-* bootcamp
+* Bépo http://bepo.fr/wiki/Installation
+* bootcamp -> besoin d'un ISO windows
 * filevault
 
 
