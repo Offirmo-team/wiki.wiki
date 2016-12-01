@@ -7,3 +7,7 @@
 * What Makes a Good Product Manager: 5 Essential Capabilities https://roadmunk.com/blog/what-makes-a-good-product-manager/
 * The role of the “shit umbrella” in product management https://roadmunk.com/blog/shit-umbrella/
 * https://roadmunk.com/blog/product-management-mistakes/
+
+
+## À trier
+* https://blog.ycombinator.com/the-second-job-of-a-startup-ceo/
