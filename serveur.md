@@ -76,6 +76,12 @@ Voir [[docker]], [[Vagrant]], [[VirtualBox]]...
 * http://blog.scalyr.com/2014/08/99-99-uptime-9-5-schedule/
 
 
+
+## Optimisation
+https://capnproto.org/
+
+
+
 ## Expérience
 
 ### Modèles de sites à fort traffic
