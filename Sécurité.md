@@ -107,3 +107,8 @@ Outils
 
 ## Réflexion
 * Hedgehog-Based Authentication https://gizmodo.com/hedgehog-based-authentication-is-the-only-way-to-be-tru-1789245671
+
+
+
+# À trier
+* https://medium.freecodecamp.com/tor-signal-and-beyond-a-law-abiding-citizens-guide-to-privacy-1a593f2104c3#.izl1f7l07
