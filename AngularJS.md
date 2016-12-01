@@ -8,6 +8,7 @@ Documentation :
 * API ref  http://docs.angularjs.org/api/
 * wiki github  https://github.com/angular/angular.js/wiki/_pages
 * cheatsheet http://www.cheatography.com/proloser/cheat-sheets/angularjs/
+* review https://toddmotto.com/modern-angular-interview-questions
 
 Tutos :
 * http://www.thinkful.com/learn/angularjs-tutorial-build-a-gmail-clone/
