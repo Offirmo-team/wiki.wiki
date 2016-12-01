@@ -14,6 +14,7 @@ https://slack.com/
 ### intégrations utiles
 * http://notify.ly/ (depuis réseaux sociaux)
 * tout http://slack.datastack.co/
+* gifs https://medium.com/@giphy/the-secret-giphy-slack-commands-9cb4693ca6bf
 
 ### à trier
 * thèmes http://sweetthemesaremadeofthe.se/
