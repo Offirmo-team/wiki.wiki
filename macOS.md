@@ -21,9 +21,9 @@ https://github.com/drduh/macOS-Security-and-Privacy-Guide (couvre aussi l'instal
 
 
 ## Outils
-
+* https://www.alfredapp.com/
+* https://bjango.com/mac/istatmenus/
 * http://origami.design/
-
 
 
 ## dev env
@@ -31,7 +31,7 @@ https://github.com/drduh/macOS-Security-and-Privacy-Guide (couvre aussi l'instal
 * https://www.iterm2.com/
 * http://blog.fosketts.net/2015/10/06/the-best-mac-os-x-terminal-font-glass-tty-vt220/
 * https://hyper.is/
-
+* see also https://dev.to/mrkaran/my-development-setup-on-a-macbook
 
 ## Windows
 Comment installer Windows à l’aide de Boot Camp
