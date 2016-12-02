@@ -23,10 +23,14 @@ https://github.com/drduh/macOS-Security-and-Privacy-Guide (couvre aussi l'instal
 ## Outils
 * https://www.alfredapp.com/
 * https://bjango.com/mac/istatmenus/
+* https://justgetflux.com/
+* http://mac-gratuit.fr/telecharger/CoconutBattery.html
 * http://origami.design/
 
 
 ## dev env
+https://github.com/Offirmo/open-source-dev-env
+
 * http://brew.sh/
 * https://www.iterm2.com/
 * http://blog.fosketts.net/2015/10/06/the-best-mac-os-x-terminal-font-glass-tty-vt220/
