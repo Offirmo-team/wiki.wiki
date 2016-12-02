@@ -26,6 +26,9 @@ https://github.com/drduh/macOS-Security-and-Privacy-Guide (couvre aussi l'instal
 * https://justgetflux.com/
 * http://mac-gratuit.fr/telecharger/CoconutBattery.html
 * http://origami.design/
+* http://store.steampowered.com/about/
+* https://www.playonmac.com/fr
+* https://www.keepassx.org/downloads
 
 
 ## dev env
