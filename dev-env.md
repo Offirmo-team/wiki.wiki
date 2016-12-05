@@ -8,7 +8,8 @@ Voir aussi [[linux]], [[windows#dev env]], [[Environnement de dev open source vi
 * https://github.com/typicode/hotel
 
 ## shell
-https://developer.atlassian.com/blog/2016/02/best-way-to-store-dotfiles-git-bare-repo/
+* http://ethanschoonover.com/solarized
+* https://developer.atlassian.com/blog/2016/02/best-way-to-store-dotfiles-git-bare-repo/
 
 ### rvm
 https://rvm.io/
