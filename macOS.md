@@ -23,6 +23,8 @@ https://github.com/drduh/macOS-Security-and-Privacy-Guide (couvre aussi l'instal
 ## Outils
 * [[Chrome]]
 * [[Firefox]]
+* https://www.virtualbox.org/wiki/Downloads
+* iterm2
 * https://www.alfredapp.com/
 * https://bjango.com/mac/istatmenus/
 * https://justgetflux.com/
