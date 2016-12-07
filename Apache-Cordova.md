@@ -31,6 +31,8 @@ cordova platform add ubuntu
 
 
 ## Avancé
+* Modifying manifests http://docs.phonegap.com/phonegap-build/configuring/config-file-element/
+* Android permissions
 
 ### [[AngularJS]]
 ```
