@@ -37,3 +37,8 @@ cordova platform add ubuntu
 bower install ngCordova
 jspm install bower:ngCordova
 ```
+
+
+## tosort
+* http://docs.phonegap.com/en/2.7.0/index.html
+  * http://tech.pro/tutorial/1336/phonegap-and-angularjs-the-start

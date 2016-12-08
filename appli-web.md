@@ -116,26 +116,17 @@ Principes de conception
 * offline first  http://offlinefirst.org/
 * +++ bonnes pratiques http://goodui.org/ (http://improve.goodui.org/)
 
+
 ## Reuse : frameworks, modules
 
 ### frameworks
 "one new framework every day"
 http://codeofrob.com/entries/a-comparison-of-various-js-frameworks-using-cold-hard-data.html
 
-côté serveur : voir [[node.js]]
-
 * [[angular.js]]
 * [[react]]
+* côté serveur : voir [[node.js]]
 
-* http://cordova.apache.org/
-* http://docs.phonegap.com/en/2.7.0/index.html
-  * http://tech.pro/tutorial/1336/phonegap-and-angularjs-the-start
-
-* http://montagejs.org/
-  * http://montagejs.org/docs/kitchen-sink/#dynamicText
-  * http://montagejs.github.io/mfiddle/#
-  * http://renaun.com/blog/2013/05/my-first-montagejs-application/
-  * http://keyholesoftware.com/2012/08/06/montage/
 
 ### Modules
 
@@ -149,13 +140,13 @@ côté serveur : voir [[node.js]]
 * "the module pattern" http://alistapart.com/article/the-design-of-code-organizing-javascript
 
 #### Dépôts de modules
-* **bower http://sindresorhus.com/bower-components/**
+* (outdated) bower http://sindresorhus.com/bower-components/
 * microlibs http://microjs.com/
 * https://github.com/component/component/wiki/Components
 
 #### Gestionnaire de modules
-Intro : http://tech.pro/tutorial/1190/package-managers-an-introductory-guide-for-the-uninitiated-front-end-developer
-* [[bower]] repo http://sindresorhus.com/bower-components/
+* *npm*
+* (outdated) [[bower]] repo http://sindresorhus.com/bower-components/
 * http://jamjs.org/
 * http://browserify.org/
 * http://www.jsdb.io/?sort=trending
@@ -193,7 +184,7 @@ Choix
 ### En ligne
 Combo :
 * banque d'icônes SVG http://thenounproject.com/
-* générateur de fonte d'icônes http://icomoon.io/app/#
+* générateur de fonte d'icônes http://icomoon.io/app/
 
 ### test / debug
 * [[webdriver]]
@@ -283,7 +274,7 @@ non-standard mais bien lisibles et vastes en support UTF-8 :
 * Ubuntu http://font.ubuntu.com/
 * Fira Sans (Firefox) https://www.mozilla.org/en-US/styleguide/products/firefox-os/typeface/
 Autres
-* comic sans http://www.comicsanscriminal.com/ comic neue http://comicneue.com/
+* comic sans ;) http://www.comicsanscriminal.com/ comic neue http://comicneue.com/
 
 * http://www.w3schools.com/cssref/css_websafe_fonts.asp
 * http://practicaltypography.com
@@ -506,7 +497,7 @@ Vidéo
 ### Stockage
 * https://github.com/tantaman/LargeLocalStorage
 
-### emojy
+### emoji
 http://www.emoji-cheat-sheet.com/
 * http://www.producthunt.com/danlev/collections/emoji-products
 * http://hassankhan.github.io/emojify.js/
@@ -584,7 +575,7 @@ http://www.emoji-cheat-sheet.com/
 * http://usablica.github.io/intro.js/
 * hopscotch
 #### Diagrammes
-* graphiques et diagrammes http://www.highcharts.com/
+* http://www.highcharts.com/
 #### Upload
 * http://fineuploader.com/index.html
 * https://github.com/Wildhoney/ngDroplet
@@ -717,7 +708,6 @@ Inventaire
 
 Graphisme
 * CutJS http://dailyjs.com/2014/04/10/cutjs/ http://cutjs.org/
-* https://famo.us/
 
 Son
 * http://keithwhor.com/music/

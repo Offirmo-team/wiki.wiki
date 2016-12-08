@@ -20,7 +20,8 @@ Voir aussi [[Windows]]
 ### Extensions
 
 #### Indispensables
-* *Adblock Plus* ou *µBlock origin* https://addons.mozilla.org/fr/firefox/addon/ublock-origin/
+* uMatrix
+* Dashlane / LastPass
 * download manager tweak
   * "Télécharger les fichiers vers..." -> "toujours demander"
   * "gestionnaire de téléchargements" -> "Ouvrir dans un onglet"
@@ -49,13 +50,8 @@ Voir aussi [[Windows]]
 
 
 #### Seulement sur PC perso
-* LastPass
-  * clic-droit > désactiver barre d'outil LastPass
-* Xmarks
 
 #### à trier
-* BugMeNot
-* IdentFavIcon
 * …
 
 plugins utiles :
