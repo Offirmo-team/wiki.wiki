@@ -110,5 +110,12 @@ Hi Offirmo! You've successfully authenticated, but GitHub does not provide shell
 ```
 Tant que ça ne marche pas, pas la peine d'aller plus loin.
 
+### github remote invalid username or password
+git a transformé l'url en http au clonage :-(
+
+http://stackoverflow.com/questions/29297154/git-invalid-username-or-password
+
+
+
 ### error: The requested URL returned error: 403 while accessing https://github.com/Offirmo/offirmo-shell-lib.git/info/refs
 solution : http://stackoverflow.com/questions/7438313/pushing-to-git-returning-error-code-403-fatal-http-request-failed
