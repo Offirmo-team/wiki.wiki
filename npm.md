@@ -88,6 +88,9 @@ npm run i
 npm shrinkwrap   https://www.npmjs.org/doc/cli/npm-shrinkwrap.html
 * https://npmjs.org/doc/shrinkwrap.html
 
+#### yarn !
+yarn.lock
+
 #### autres
 https://github.com/JamieMason/shrinkpack
 
@@ -135,6 +138,11 @@ yarn self-update
 
 ### scripts avancés
 * https://github.com/mysticatea/npm-run-all
+
+### version avancées
+beta, next (be careful of "latest")
+* https://medium.com/@mbostock/prereleases-and-npm-e778fc5e2420
+* https://coderwall.com/p/l_7acq/publish-beta-versions-of-npm-modules
 
 ### écosystème (?)
 
