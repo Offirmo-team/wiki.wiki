@@ -9,14 +9,14 @@ Ajout de capacités. Non trivial. Se poser la question d'un [[bookmarklet]].
 https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Content_Security_Policy#Default_Content_Security_Policy
 
 
-## standards
+## API s
 
 ### "WebExtensions" (Chrome, FF, Edge...)
 WebExtensions : a cross-browser system for developing browser add-ons 
 
 general doc
-* Chrome http://stackoverflow.com/tags/google-chrome-extension/info
 * Chrome https://developer.chrome.com/extensions
+* Chrome http://stackoverflow.com/tags/google-chrome-extension/info
 * FF https://developer.mozilla.org/en-US/Add-ons/WebExtensions
 * FF https://github.com/mdn/webextensions-examples
 
@@ -39,6 +39,9 @@ about:debugging#addons
 * https://developer.microsoft.com/en-us/microsoft-edge/platform/documentation/extensions/
 * https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Porting_a_Google_Chrome_extension
 * available extensions https://developer.microsoft.com/en-us/microsoft-edge/extensions/
+
+### Safari
+https://developer.apple.com/library/content/documentation/Tools/Conceptual/SafariExtensionGuide/Introduction/Introduction.html
 
 
 

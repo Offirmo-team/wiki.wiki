@@ -69,9 +69,9 @@ Editor
     * tab limit : 100
 * Colors and Fonts
   * Font
-    * [change] Source Code Pro 13
+    * [change] Fira Code (retina) 12 / Source Code Pro 13
   * General
-    * Text > Whitespaces : 230/230/230 E6E6E6
+    * Text > Whitespaces : 230/230/230 E6E6E6 OR D6D6D6 (solarized)
   * Debugger
     * Execution point background : 97BEFF
 * Code style
@@ -87,28 +87,32 @@ Editor
 * Plugins
 ```
 .ignore
-MultiMarkdown ou gfm ?
-BashSupport
-Key promoter
-Require.js plugin
-Dust
-Dilbert Daily Strip
-Lines sorter
-Vagrant
-Show as...
-grep console  <-- + activer "ansi colors" http://stackoverflow.com/a/14584030/587407
-Ionic Framework ?
+AngularJS
 Apache config .htaccess
 Awesome Console
-Bootstrap 3 https://github.com/JasonMortonNZ/bootstrap3-phpstorm-plugin
+BashSupport
+Bootstrap 3   https://github.com/JasonMortonNZ/bootstrap3-phpstorm-plugin
 CMD support
+Color Ide  <- for interface to follow editor color
 CommonJS AutoComplete
 Css alphabetical Rearranger
+Dilbert Daily Strip
 Docker Integration
+Dust
 ESLint
+Grep Console  <-- + activer "ansi colors" http://stackoverflow.com/a/14584030/587407
 ini4Idea .ini
 Inspection-JS
+Ionic Framework ?
+Key promoter
+Lines sorter
+Markdown support
 Override File Language
+Require.js plugin
+Show as...
+Unicode Browser (bof)
+Vagrant
+YAML
 ```
 
 Languages & Frameworks
