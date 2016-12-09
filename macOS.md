@@ -29,6 +29,7 @@ https://github.com/drduh/macOS-Security-and-Privacy-Guide (couvre aussi l'instal
 * https://bjango.com/mac/istatmenus/
 * https://justgetflux.com/
 * http://www.coconut-flavour.com/coconutbattery/
+* http://www.xnview.com/en/xnviewmp/#downloads
 * http://origami.design/
 * http://store.steampowered.com/about/
 * https://www.playonmac.com/fr
