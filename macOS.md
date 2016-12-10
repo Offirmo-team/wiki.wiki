@@ -23,8 +23,12 @@ https://github.com/drduh/macOS-Security-and-Privacy-Guide (couvre aussi l'instal
 ## Outils
 * [[Chrome]]
 * [[Firefox]]
+* https://bahoom.com/hyperswitch
+* https://bahoom.com/hyperdock
 * https://www.virtualbox.org/wiki/Downloads
 * iterm2
+* https://www.macbartender.com/
+* https://bjango.com/mac/istatmenus/
 * https://www.alfredapp.com/
 * https://bjango.com/mac/istatmenus/
 * https://justgetflux.com/
@@ -34,6 +38,7 @@ https://github.com/drduh/macOS-Security-and-Privacy-Guide (couvre aussi l'instal
 * http://store.steampowered.com/about/
 * https://www.playonmac.com/fr
 * https://www.keepassx.org/downloads
+* https://www.jitouch.com/
 
 
 ## dev env
