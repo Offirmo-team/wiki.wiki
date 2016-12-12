@@ -1,3 +1,4 @@
+Voir aussi [[management]]
 
 * https://www.linkedin.com/pulse/8-ways-always-stay-employable-changing-times-job-market-f-s-link
 * https://www.sitepoint.com/work-effectively-in-a-web-development-team/
@@ -16,6 +17,9 @@ Salaire:
 
 Reconnaissance
 * https://en.wikipedia.org/wiki/European_Engineer
+
+Réflexion
+- http://vvgomes.com/we-dont-need-tech-leads/
 
 Misc
 * http://pics-about-space.com/nasa-apollo-blueprint?p=3#
