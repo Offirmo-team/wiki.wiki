@@ -20,6 +20,8 @@ Reconnaissance
 
 Réflexion
 - http://vvgomes.com/we-dont-need-tech-leads/
+- http://seldo.com/weblog/2014/08/26/you_suck_at_technical_interviews
+- http://seldo.com/weblog/2013/09/04/why_i_am_a_web_developer
 
 Misc
 * http://pics-about-space.com/nasa-apollo-blueprint?p=3#
