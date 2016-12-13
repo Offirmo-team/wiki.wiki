@@ -24,6 +24,10 @@ Fondamentaux
 * Création d'un module : voir aussi [[module web]].
 * doit-on ajouter node_modules dans git ou pas ? http://www.futurealoof.com/posts/nodemodules-in-git.html
 
+### choix d'un module
+* http://gittrends.io/
+* 
+
 ### package.json
 écrire un package.json pour déclarer ses dépendances :
 * ref https://npmjs.org/doc/files/package.json.html
