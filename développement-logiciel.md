@@ -97,7 +97,10 @@ SOLID (object-oriented design) http://en.wikipedia.org/wiki/SOLID_(object-orient
 * switch -> "falltrough"
 * vocabulaire dédié: `factory`
 
-Divers
+### code propre
+* bon exemple https://philipwalton.com/articles/untangling-deeply-nested-promise-chains/
+
+### Divers
 * espaces
 * commentaires /* */ à limiter, seulement jsdoc (aide à comenter rapidement une partie de code)
 * toujours traiter les cas rares en premier
