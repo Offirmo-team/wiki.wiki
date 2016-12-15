@@ -18,6 +18,9 @@ Salaire:
 Reconnaissance
 * https://en.wikipedia.org/wiki/European_Engineer
 
+Web
+* https://philipwalton.com/articles/how-to-become-a-great-front-end-engineer/
+
 Réflexion
 - http://vvgomes.com/we-dont-need-tech-leads/
 - http://seldo.com/weblog/2014/08/26/you_suck_at_technical_interviews
