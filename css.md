@@ -188,6 +188,8 @@ li {
   text-align: center;
 }
 ```
+### liste custom
+http://stackoverflow.com/questions/5306640/how-to-set-bullet-colors-in-ul-li-html-lists-via-css-without-using-any-images-or
 
 ### overflow
 Texte monoligne avec ellipse si dépassement
