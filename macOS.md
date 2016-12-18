@@ -6,7 +6,8 @@ https://github.com/drduh/macOS-Security-and-Privacy-Guide (couvre aussi l'instal
 
 
 ## Installation
-* Désactiver Boot Chime http://osxdaily.com/2012/11/04/disable-mac-boot-chime/
+* démarrer avec pomme-R
+
 * install normale
 * Bépo http://bepo.fr/wiki/Installation
 * bootcamp
@@ -17,7 +18,7 @@ https://github.com/drduh/macOS-Security-and-Privacy-Guide (couvre aussi l'instal
   * xcode
   * Dashlane
   * Slack
-
+* Désactiver Boot Chime http://osxdaily.com/2012/11/04/disable-mac-boot-chime/
 
 
 ## Outils
