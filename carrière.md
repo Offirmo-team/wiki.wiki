@@ -28,3 +28,6 @@ Réflexion
 
 Misc
 * http://pics-about-space.com/nasa-apollo-blueprint?p=3#
+
+Réseau
+* https://www.fastcompany.com/3066116/how-to-be-a-success-at-everything/the-only-three-networking-emails-you-need-to-know-how-to-w
