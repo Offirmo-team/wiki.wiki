@@ -1,4 +1,4 @@
-
+Voir aussi [[management]]
 
 * Managing executives in the roadmapping process https://roadmunk.com/blog/managing-executives-roadmapping-process/
 
