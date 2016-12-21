@@ -7,13 +7,13 @@ https://github.com/drduh/macOS-Security-and-Privacy-Guide (couvre aussi l'instal
 
 ## Installation
 * démarrer avec pomme-R
-
-* install normale
-* Bépo http://bepo.fr/wiki/Installation
+* install normale, journalisé sensible à la casse (filevault plus tard)
 * bootcamp
   * besoin d'un ISO windows https://www.microsoft.com/fr-fr/software-download/windows10ISO
   * puis install standard https://github.com/Offirmo-team/wiki/wiki/Windows
-* filevault
+  * instructions https://support.apple.com/fr-fr/HT201468
+* activer filevault, pour tous les utilisateurs devant pouvoir se logguer
+* Bépo http://bepo.fr/wiki/Installation
 * App store:
   * xcode
   * Dashlane
@@ -27,7 +27,6 @@ https://github.com/drduh/macOS-Security-and-Privacy-Guide (couvre aussi l'instal
 * https://bahoom.com/hyperswitch
 * https://bahoom.com/hyperdock
 * https://www.virtualbox.org/wiki/Downloads
-* iterm2
 * https://www.macbartender.com/
 * https://bjango.com/mac/istatmenus/
 * https://www.alfredapp.com/
@@ -35,12 +34,11 @@ https://github.com/drduh/macOS-Security-and-Privacy-Guide (couvre aussi l'instal
 * https://justgetflux.com/
 * http://www.coconut-flavour.com/coconutbattery/
 * http://www.xnview.com/en/xnviewmp/#downloads
-* http://origami.design/
 * http://store.steampowered.com/about/
 * https://www.playonmac.com/fr
 * https://www.keepassx.org/downloads
 * https://www.jitouch.com/
-
+* https://bjango.com/mac/istatmenus/
 
 ## dev env
 https://github.com/Offirmo/open-source-dev-env
@@ -50,6 +48,8 @@ https://github.com/Offirmo/open-source-dev-env
 * http://blog.fosketts.net/2015/10/06/the-best-mac-os-x-terminal-font-glass-tty-vt220/
 * https://hyper.is/
 * see also https://dev.to/mrkaran/my-development-setup-on-a-macbook
+* http://origami.design/
+* https://github.com/almonk/shrink2
 
 ## Windows
 Comment installer Windows à l’aide de Boot Camp
