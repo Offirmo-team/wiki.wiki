@@ -31,3 +31,6 @@ Misc
 
 Réseau
 * https://www.fastcompany.com/3066116/how-to-be-a-success-at-everything/the-only-three-networking-emails-you-need-to-know-how-to-w
+
+Lead
+- https://node-checklist.risingstack.com/
