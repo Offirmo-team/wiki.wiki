@@ -1,4 +1,4 @@
-voir aussi [[react]]
+voir aussi [[react]], [[programmation fonctionelle]]
 
 ## Intro
 cf. talk "comme une feuille excel"
