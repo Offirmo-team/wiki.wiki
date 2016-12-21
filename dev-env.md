@@ -1,4 +1,4 @@
-Voir aussi [[linux]], [[windows#dev env]], [[Environnement de dev open source virtualisé (VOSDE)]], [[Webstorm]]
+Voir aussi [[linux]], [[windows#dev env]], [[macOs# dev env]], [[Environnement de dev open source virtualisé (VOSDE)]], [[Webstorm]]
 
 ## polices
 * Powerline https://github.com/powerline/fonts/
