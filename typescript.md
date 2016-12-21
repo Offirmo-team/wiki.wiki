@@ -3,10 +3,11 @@ Une surcouche de typage pour [[javascript]]
 https://www.typescriptlang.org/
 
 ## Introduction
-
+* https://toddmotto.com/typescript-the-missing-introduction
 * https://github.com/Microsoft/TypeScript/wiki/Roadmap
 * release notes https://www.typescriptlang.org/docs/tutorial.html#toc-whats-new
 * https://www.typescriptlang.org/docs/tutorial.html
+
 
 
 ## installation
