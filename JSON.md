@@ -120,3 +120,6 @@ https://tools.ietf.org/html/rfc6901
 
 `"$ref": "#/info"`
 
+### logic
+http://jsonlogic.com/
+
