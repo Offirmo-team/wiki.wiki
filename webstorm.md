@@ -106,7 +106,7 @@ Inspection-JS
 Ionic Framework ?
 Key promoter
 Lines sorter
-Markdown support
+gfm or Markdown support (do NOT use JetBrains Markdown support, very slow !)
 Override File Language
 Require.js plugin
 Show as...
