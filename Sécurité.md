@@ -54,7 +54,8 @@ https://en.wikipedia.org/wiki/STRIDE_(security)
 ## Bonnes pratiques
 
 ### sécurisation globale d'un ordi
-https://github.com/drduh/OS-X-Yosemite-Security-and-Privacy-Guide
+* https://blog.keepersecurity.com/2016/12/20/security-life-hacks-for-the-new-year/
+* https://github.com/drduh/OS-X-Yosemite-Security-and-Privacy-Guide
 
 ### Mots de passe
 http://blog.codinghorror.com/your-password-is-too-damn-short/
