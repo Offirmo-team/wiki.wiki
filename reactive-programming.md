@@ -19,3 +19,6 @@ Tutos
 * une intro avec schémas http://futurice.com/blog/top-7-tips-for-rxjava-on-android
 * https://medium.com/@andrestaltz/2-minute-introduction-to-rx-24c8ca793877
 * https://github.com/Reactive-Extensions/RxJS/tree/master/doc#getting-started-with-rxjs
+
+Concepts
+- http://blog.thoughtram.io/angular/2016/06/16/cold-vs-hot-observables.html#caveat-http-with-observables
