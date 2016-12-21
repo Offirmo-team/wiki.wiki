@@ -39,6 +39,7 @@ https://github.com/drduh/macOS-Security-and-Privacy-Guide (couvre aussi l'instal
 * https://www.keepassx.org/downloads
 * https://www.jitouch.com/
 * https://bjango.com/mac/istatmenus/
+* https://github.com/fikovnik/ShiftIt
 
 ## dev env
 https://github.com/Offirmo/open-source-dev-env
