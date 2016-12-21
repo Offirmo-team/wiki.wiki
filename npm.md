@@ -139,6 +139,9 @@ yarn self-update
 ### évaluation
 * http://node-modules.com/
 * https://npms.io/
+* http://libscore.com/#libs
+* https://stats.js.org/
+* 
 
 ### scripts avancés
 * https://github.com/mysticatea/npm-run-all
@@ -309,3 +312,6 @@ Automatisation
  npm install semver
  ./node_modules/.bin/semver 0.2.0 -r ~0.2
 ```
+
+
+* https://nodesource.com/blog/seven-more-npm-tricks-to-knock-your-wombat-socks-off
