@@ -1,11 +1,7 @@
 Voir aussi [[node.js]], [[module web]], [[grunt]], [[bower]]
 
 ## Introduction
-Repo
-* https://npmjs.org/
-* autre moteur de recherche http://node-modules.com/
-
-Site officiel
+Site officiel https://npmjs.org/
 * https://npmjs.org/doc
 * https://npmjs.org/doc/README.html
 
@@ -139,6 +135,10 @@ yarn self-update
 
 
 ## avancé
+
+### évaluation
+* http://node-modules.com/
+* https://npms.io/
 
 ### scripts avancés
 * https://github.com/mysticatea/npm-run-all
