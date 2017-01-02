@@ -44,6 +44,7 @@ https://github.com/drduh/macOS-Security-and-Privacy-Guide (couvre aussi l'instal
 ## dev env
 https://github.com/Offirmo/open-source-dev-env
 
+* [[webstorm]]
 * http://brew.sh/
 * https://www.iterm2.com/
 * http://kdiff3.sourceforge.net/
