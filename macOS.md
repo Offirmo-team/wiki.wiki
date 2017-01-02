@@ -46,6 +46,8 @@ https://github.com/Offirmo/open-source-dev-env
 
 * http://brew.sh/
 * https://www.iterm2.com/
+* http://kdiff3.sourceforge.net/
+* git-cola (voir mon build)
 * http://blog.fosketts.net/2015/10/06/the-best-mac-os-x-terminal-font-glass-tty-vt220/
 * https://hyper.is/
 * see also https://dev.to/mrkaran/my-development-setup-on-a-macbook
