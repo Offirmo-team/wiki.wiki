@@ -114,6 +114,9 @@ Unicode Browser (bof)
 Vagrant
 YAML
 ```
+* In the editor
+  * open new tabs at the end
+  * autoscroll from / to
 
 Languages & Frameworks
 * Javascript
