@@ -84,7 +84,8 @@ Editor
       * [ ] Unterminated statement
 * File encodings
   * tout UTF8
-* Plugins
+
+Plugins
 ```
 .ignore
 AngularJS
@@ -114,6 +115,11 @@ Unicode Browser (bof)
 Vagrant
 YAML
 ```
+
+Version Control
+* Show directories with changed descendants
+* 
+
 * In the editor
   * open new tabs at the end
   * autoscroll from / to
