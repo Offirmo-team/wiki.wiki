@@ -58,13 +58,13 @@ https://github.com/Offirmo/open-source-dev-env
 * http://origami.design/
 * https://github.com/almonk/shrink2
 
+brew :-(
+```bash
+brew install yarn
+```
+
 Ruby (brew ..... :-(
 * https://gorails.com/setup/osx/10.12-sierra
-
-## Windows
-Comment installer Windows à l’aide de Boot Camp
-* https://support.apple.com/fr-fr/HT201468
-
 
 ## Problèmes rencontrés
 
