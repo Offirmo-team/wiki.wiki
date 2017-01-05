@@ -19,6 +19,7 @@ https://github.com/drduh/macOS-Security-and-Privacy-Guide (couvre aussi l'instal
   * Dashlane
   * Slack
 * Désactiver Boot Chime http://osxdaily.com/2012/11/04/disable-mac-boot-chime/
+* Désactiver l'indexation de zones lourdes / lentes (git, disques usb)
 
 
 ## Outils
