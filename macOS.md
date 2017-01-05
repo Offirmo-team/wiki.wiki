@@ -25,13 +25,15 @@ https://github.com/drduh/macOS-Security-and-Privacy-Guide (couvre aussi l'instal
 ## Outils
 * [[Chrome]]
 * [[Firefox]]
-* https://bahoom.com/hyperswitch
-* https://bahoom.com/hyperdock
+Interface
+  * https://bahoom.com/hyperswitch
+  * https://bahoom.com/hyperdock
+  * https://brawersoftware.com/products/ubar
+  * http://www.irradiatedsoftware.com/sizeup/
 * https://www.virtualbox.org/wiki/Downloads
 * https://www.macbartender.com/
 * https://bjango.com/mac/istatmenus/
 * https://www.alfredapp.com/
-* https://bjango.com/mac/istatmenus/
 * https://justgetflux.com/
 * http://www.coconut-flavour.com/coconutbattery/
 * http://www.xnview.com/en/xnviewmp/#downloads
