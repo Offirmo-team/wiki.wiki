@@ -118,7 +118,7 @@ YAML
 
 Version Control
 * Show directories with changed descendants
-* 
+* add
 
 * In the editor
   * open new tabs at the end
