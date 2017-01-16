@@ -86,6 +86,8 @@ Editor
       * [ ] Unterminated statement
 * File encodings
   * tout UTF8
+* Spelling
+  * add custom dics
 
 Plugins
 ```
