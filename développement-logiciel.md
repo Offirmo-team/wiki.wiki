@@ -162,6 +162,10 @@ commitstrip
 * http://www.commitstrip.com/fr/2012/09/18/cest-toujours-une-histoire-de-contexte/
 
 
+## fun
+* https://hackernoon.com/dating-a-programmer-d302693d10f5
+
+
 ## Divers
 Règles de codage
 * http://jscode.org/ http://jscode.org/8d1f68
