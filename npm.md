@@ -20,9 +20,13 @@ Fondamentaux
 * Création d'un module : voir aussi [[module web]].
 * doit-on ajouter node_modules dans git ou pas ? http://www.futurealoof.com/posts/nodemodules-in-git.html
 
-### choix d'un module
+### choix d'un module / évaluation
 * http://gittrends.io/
-* 
+* http://www.packagequality.com/#?package=inversify
+* http://node-modules.com/
+* https://npms.io/
+* http://libscore.com/#libs
+* https://stats.js.org/
 
 ### package.json
 écrire un package.json pour déclarer ses dépendances :
@@ -135,13 +139,6 @@ yarn self-update
 
 
 ## avancé
-
-### évaluation
-* http://node-modules.com/
-* https://npms.io/
-* http://libscore.com/#libs
-* https://stats.js.org/
-* 
 
 ### scripts avancés
 * https://github.com/mysticatea/npm-run-all
