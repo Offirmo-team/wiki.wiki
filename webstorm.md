@@ -1,4 +1,4 @@
-IDE pour [[appli web]], [[javascript]]
+IDE pour [[appli web]], [[javascript]]. Voir aussi [[dev env]]
 
 * Site officiel : http://www.jetbrains.com/webstorm/
 * Blog http://blog.jetbrains.com/webstorm/
