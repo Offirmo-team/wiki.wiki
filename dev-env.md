@@ -1,8 +1,9 @@
 Voir aussi [[linux]], [[windows#dev env]], [[macOs# dev env]], [[Environnement de dev open source virtualisé (VOSDE)]], [[Webstorm]]
 
 ## polices
-* Powerline https://github.com/powerline/fonts/
 * Input (configurer : "source code pro style") http://input.fontbureau.com/download/
+* Fira Code https://github.com/tonsky/FiraCode
+* Powerline https://github.com/powerline/fonts/
 
 ## TOTEST
 * https://github.com/typicode/hotel
