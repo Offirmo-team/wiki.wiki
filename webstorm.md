@@ -10,6 +10,8 @@ https://www.jetbrains.com/webstorm/documentation/WebStorm_ReferenceCard.pdf
 ## Installation
 
 ### Préparation
+
+#### Ubuntu
 http://confluence.jetbrains.com/display/IDEADEV/Inotify+Watches+Limit
 
 ```bash
@@ -38,7 +40,6 @@ bug ibus ? http://stackoverflow.com/questions/33651898/resolving-ibus-issue-ibus
 ```
 
 ### Réglages
-File -> Settings
 
 #### W2016
 
@@ -76,7 +77,8 @@ Editor
     * Execution point background : 97BEFF
 * Code style
   * unix separators
-  * margin 120 [x] wrap on typing
+  * margin 120
+  * [ ] wrap on typing.  <<< à expérimenter
   * default indent : tabs 3/3/0
 * Inspections
   * Javascript
@@ -118,15 +120,15 @@ YAML
 
 Version Control
 * Show directories with changed descendants
-* add
-
-* In the editor
-  * open new tabs at the end
-  * autoscroll from / to
+* (add the repos)
 
 Languages & Frameworks
 * Javascript
   * ECMA 6
+
+Réglages directement dans l'éditeur
+* open new tabs at the end
+* autoscroll from / to
 
 
 #### W11
