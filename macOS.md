@@ -12,19 +12,27 @@ https://github.com/drduh/macOS-Security-and-Privacy-Guide (couvre aussi l'instal
   * besoin d'un ISO windows https://www.microsoft.com/fr-fr/software-download/windows10ISO
   * puis install standard https://github.com/Offirmo-team/wiki/wiki/Windows
   * instructions https://support.apple.com/fr-fr/HT201468
-* activer filevault, pour tous les utilisateurs devant pouvoir se logguer
+* activer filevault, pour tous les utilisateurs devant pouvoir se logguer (pas forcément pour admin ?)
 * Bépo http://bepo.fr/wiki/Installation
 * App store:
-  * xcode
+  * xcode !!!
   * Dashlane
   * Slack
+  * https://itunes.apple.com/fr/app/the-unarchiver/id425424353?mt=12
+
+## Réglages
 * Désactiver Boot Chime http://osxdaily.com/2012/11/04/disable-mac-boot-chime/
 * Désactiver l'indexation de zones lourdes / lentes (git, disques usb)
-
+* trackpad:
+  * right click
+* clavier
+  * Raccourcis
+    * Mission control
+      * libérer F11 et F12
+    * Spotlight
+      * libérer pomme espace
 
 ## Outils
-Mac App Store
-* https://itunes.apple.com/fr/app/the-unarchiver/id425424353?mt=12
 
 Manuels
 * [[Chrome]]
