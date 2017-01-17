@@ -78,6 +78,14 @@ brew install yarn
 Ruby (brew ..... :-(
 * https://gorails.com/setup/osx/10.12-sierra
 
+
+## Utilisation
+```sh
+su - admin
+sudo vim /private/etc/hosts
+```
+
+
 ## Problèmes rencontrés
 
 ### inbootable: single user mode
