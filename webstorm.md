@@ -54,6 +54,14 @@ Appearance & behavior
   * [ ] save files on frame deactivation
   * [ ] use safe write
 
+Keymap
+* (macOS) remove "editor actions > Delete line" with pomme + backspace
+* (macOS) change run commands à la "Chrome"
+  * "Run > Resume program" de "alt + pomme + R" à F8
+  * "Run > step over" de "alt + pomme + R" à F10
+  * "Run > step into" de "alt + pomme + R" à F11
+
+
 Editor
 * General
   * [x] change font size on ctrl+wheel
