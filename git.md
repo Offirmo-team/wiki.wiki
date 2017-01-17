@@ -333,7 +333,7 @@ https://medium.com/@porteneuve/30-git-cli-options-you-should-know-about-15423e87
 
 ### Résoudre tous les problèmes
 * Oh shit, git! http://ohshitgit.com/
-* http://justinhileman.info/article/git-pretty/
+* http://justinhileman.info/article/git-pretty/full/
 ![justinhileman-git-pretty](https://cloud.githubusercontent.com/assets/603503/11169480/d8a3014c-8bb9-11e5-9dd6-a1788c2d193c.png)
 
 ### clé SSH
