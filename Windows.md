@@ -1,5 +1,7 @@
 Voir aussi [[PC]], [[macOS]], [[Chrome]], [[Firefox]]...
 
+Free VMs https://developer.microsoft.com/en-us/microsoft-edge/tools/vms/
+
 ## Installation
 
 ### Windows 10
