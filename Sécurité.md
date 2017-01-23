@@ -60,6 +60,7 @@ https://en.wikipedia.org/wiki/STRIDE_(security)
 ### Mots de passe
 http://blog.codinghorror.com/your-password-is-too-damn-short/
 
+
 ## Attaques
 * http://en.wikipedia.org/wiki/Session_hijacking
 *
@@ -90,6 +91,11 @@ Hardware
 Outils
 * nessus http://www.tenable.com/products/nessus
 * Nikto2 https://www.cirt.net/Nikto2
+
+
+## anonymisation
+* tails
+* secure proxy https://shadowsocks.org/en/index.html
 
 
 ## Outils
