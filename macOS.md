@@ -38,10 +38,12 @@ Manuels
 * [[Chrome]]
 * [[Firefox]]
 Interface
-  * https://bahoom.com/hyperswitch
-  * https://bahoom.com/hyperdock
+  * (or not ?) https://bahoom.com/hyperswitch
+  * (or not ?) https://bahoom.com/hyperdock
   * https://brawersoftware.com/products/ubar
+  * http://www.irradiatedsoftware.com/cinch/
   * http://www.irradiatedsoftware.com/sizeup/
+* stretchly https://github.com/hovancik/stretchly/releases
 * https://www.virtualbox.org/wiki/Downloads
 * https://www.macbartender.com/
 * https://bjango.com/mac/istatmenus/
