@@ -53,7 +53,7 @@ Interface
 * http://www.xnview.com/en/xnviewmp/#downloads
 * http://store.steampowered.com/about/
 * https://www.playonmac.com/fr
-* https://www.keepassx.org/downloads
+* https://www.keepassx.org/downloads or https://keepassxreboot.github.io/download#mac
 * https://www.jitouch.com/
 * https://bjango.com/mac/istatmenus/
 * https://github.com/fikovnik/ShiftIt
