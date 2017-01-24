@@ -438,11 +438,14 @@ async.waterfall([
 
 #### Doc
 * intro "Asynchronous Control Flow with Promises" http://howtonode.org/promises
+* "An algebraic, Promises/A+ compliant implementation of Promises in node.js" https://github.com/mudge/pacta
+* http://cryto.net/~joepie91/blog/2016/05/11/what-is-promise-try-and-why-does-it-matter/
 * http://taoofcode.net/promise-anti-patterns/
+
+Avancé
 * perfs et choix : http://thanpol.as/javascript/promises-a-performance-hits-you-should-be-aware-of/
 * patterns : http://modernjavascript.blogspot.co.uk/2013/09/promise-patterns.html
 * http://blog.mediumequalsmessage.com/promise-deferred-objects-in-javascript-pt1-theory-and-semantics
-* "An algebraic, Promises/A+ compliant implementation of Promises in node.js" https://github.com/mudge/pacta
 * jquery deferred object / promise : http://api.jquery.com/category/deferred-object/
 
 #### standard
