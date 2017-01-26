@@ -46,13 +46,18 @@ SOLID (object-oriented design) http://en.wikipedia.org/wiki/SOLID_(object-orient
   * Monades http://jrsinclair.com/articles/2016/marvellously-mysterious-javascript-maybe-monad/
 
 ## Paradigmes
+
 * Six programming paradigms that will change how you think about coding http://brikis98.blogspot.co.uk/2014/04/six-programming-paradigms-that-will.html
 * http://know.cujojs.com/tutorials/aop/intro-to-aspect-oriented-programming
+
+### OOP
+* http://www.smashcompany.com/technology/object-oriented-programming-is-an-expensive-disaster-which-must-end
 
 
 ## Langages
 * https://wiki.theory.org/YourLanguageSucks
 * http://stackoverflow.com/questions/1995113/strangest-language-feature
+* choix d'un langage, arguments de complexité intéressants https://movio.co/blog/migrate-Scala-to-Go/
 
 Évaluer un langage: http://www.pgbovine.net/what-is-a-programming-language.htm
 
