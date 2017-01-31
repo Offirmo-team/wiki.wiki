@@ -58,8 +58,17 @@ Finir les inits
 karma init
 ```
 
-Ajouter des infos et des hooks :
+Ajouter des infos et des hooks : (exposition: voir https://github.com/defunctzombie/node-browser-resolve)
 ```bash
+"main": "dist/es6.umd/index.js",
+"jsnext:main": "dist/es7/index.js",
+"typings": "dist/es6.umd/index.d.ts",
+"browser": {
+  "./main.js": "browser.js"
+},
+"chromeapp": {
+  "./main.js": "custom-chromeapp.js"
+}
 "scripts": {
   "bower": "bower update --config.interactive=false",
   "lint": "eslint .",
