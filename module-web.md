@@ -1,6 +1,7 @@
 Voir aussi [[npm]], [[bower]], [[git]]...
 
 ## Conception / code
+https://nolanlawson.com/2017/01/09/how-to-write-a-javascript-package-for-both-node-and-the-browser/
 
 ### npm
 http://h3manth.com/new/blog/2015/authoring-node-modules/
