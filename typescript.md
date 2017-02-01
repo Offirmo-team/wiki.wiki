@@ -129,3 +129,12 @@ https://palantir.github.io/tslint/
 * https://github.com/cbowdon/TsMonad
 * TJSON https://tonyarcieri.com/introducing-tjson-a-stricter-typed-form-of-json
 * https://github.com/typestyle/typestyle
+* TypeScript String Enums
+```typescript
+npm install --save typescript-string-enums
+
+import { Enum } from "typescript-string-enums"
+
+export const Status = Enum("RUNNING", "STOPPED")
+export type Status = Enum<typeof Status>
+```
