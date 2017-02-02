@@ -8,6 +8,8 @@ https://www.typescriptlang.org/
 * release notes https://www.typescriptlang.org/docs/tutorial.html#toc-whats-new
 * https://www.typescriptlang.org/docs/tutorial.html
 
+Advocacy
+* https://medium.com/javascript-scene/the-shocking-secret-about-static-types-514d39bf30a3
 
 
 ## installation
