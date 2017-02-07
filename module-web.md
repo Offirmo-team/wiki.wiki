@@ -1,23 +1,31 @@
 Voir aussi [[npm]], [[bower]], [[git]]...
 
-## Conception / code
-https://nolanlawson.com/2017/01/09/how-to-write-a-javascript-package-for-both-node-and-the-browser/
 
-### npm
-http://h3manth.com/new/blog/2015/authoring-node-modules/
+## Conception
 
-### node + browser
-avec require.js ?
+### Architecture
+* https://medium.com/@Rich_Harris/small-modules-it-s-not-quite-that-simple-3ca532d65de4
 
-### exports
-http://darrenderidder.github.io/talks/ModulePatterns/#/
+### Technique
+* https://nolanlawson.com/2017/01/09/how-to-write-a-javascript-package-for-both-node-and-the-browser/
 
-### AMD
+npm
+* http://h3manth.com/new/blog/2015/authoring-node-modules/
+
+node + browser
+* UMD
+
+exports
+* http://darrenderidder.github.io/talks/ModulePatterns/#/
+
+AMD
 * http://requirejs.org/docs/whyamd.html
 * http://dojotoolkit.org/blog/learn-more-about-amd
 * discussion support multiple http://ifandelse.com/its-not-hard-making-your-library-support-amd-and-commonjs/
 * spec https://github.com/amdjs/amdjs-api/blob/master/AMD.md
 * controverse http://tomdale.net/2012/01/amd-is-not-the-answer/
+
+
 
 ## Contenu
 
