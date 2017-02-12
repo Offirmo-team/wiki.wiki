@@ -1,9 +1,9 @@
 Voir aussi [[C++ 2011]], [[Développement C/C++]] (à merger), [[environnement de développement C++ avancé]], [[gcc]], [[STL]], [[C]], [[C sharp]], [[programmation]], [[valgrind]], [[make]], [[doxygen]]...
 
 ## Introduction
-C++ 2011 : Voir page dédiée [[C++ 2011]].
-
-C++ Core Guidelines : https://isocpp.org/blog/2015/09/bjarne-stroustrup-announces-cpp-core-guidelines
+* C++ 2017 https://jfbastien.github.io/what-is-cpp17/#/
+* C++ 2011 : Voir page dédiée [[C++ 2011]].
+* C++ Core Guidelines : https://isocpp.org/blog/2015/09/bjarne-stroustrup-announces-cpp-core-guidelines
 
 ### Tutoriels
 * http://www.cplusplus.com/doc/tutorial/
