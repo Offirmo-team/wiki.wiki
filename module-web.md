@@ -13,7 +13,7 @@ npm
 * http://h3manth.com/new/blog/2015/authoring-node-modules/
 
 node + browser
-* UMD
+* UMD https://github.com/umdjs/umd
 
 exports
 * http://darrenderidder.github.io/talks/ModulePatterns/#/
