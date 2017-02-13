@@ -60,6 +60,9 @@ Autres
   * http://practicaltypography.com/system-fonts.html
   * http://practicaltypography.com/helvetica-and-arial-alternatives.html
 
+#### Diagrammes
+http://www.anychart.com/chartopedia/
+
 ### Architecture de page
 * Bon exemple http://engineering.flipboard.com/2014/03/web-layouts/
 * parallaxe https://medium.com/@dhg/82ced812e61c
