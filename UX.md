@@ -3,8 +3,9 @@ Conseils Google
 * https://developers.google.com/web/fundamentals/design-and-ui/
 * https://developers.google.com/web/fundamentals/design-and-ui/ux-basics/
 
+Autres
 * http://uxdesign.cc/
-
+* +++ bonnes pratiques http://goodui.org/ (http://improve.goodui.org/)
 
 
 ### design
