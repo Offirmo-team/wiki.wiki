@@ -49,5 +49,7 @@ start / stop
 ## Conventions particulières JavaScript
 
 ## Conventions particulières XML
-## Conventions particulières HTML
+## Conventions particulières web
+* http://isobar-idev.github.io/code-standards/
+
 ## Conventions particulières C
