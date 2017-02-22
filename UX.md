@@ -47,7 +47,7 @@ Classiques
 * Verdana (Microsoft, bien lisible, ex. pour mots de passes) http://www.microsoft.com/typography/fonts/family.aspx?FID=1
 * <strike>Helvetica</strike> serrée et peu lisible
 non-standard mais bien lisibles et vastes en support UTF-8 :
-* Roboto (Google) http://www.google.com/design/spec/style/typography.html
+* Roboto (Google) https://fonts.google.com/specimen/Roboto http://www.google.com/design/spec/style/typography.html
 * Noto, police Google avec bon support [[i18n]] http://www.google.com/get/noto/
 * Ubuntu http://font.ubuntu.com/
 * Fira Sans (Firefox) https://www.mozilla.org/en-US/styleguide/products/firefox-os/typeface/
