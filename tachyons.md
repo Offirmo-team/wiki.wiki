@@ -6,6 +6,7 @@ http://tachyons.io/
 
 * http://tachyons.io/docs/
 * http://tachyons.io/components/
+* couleurs http://tachyons.io/docs/themes/skins/
 
 ## Utilisation
 
