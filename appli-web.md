@@ -7,7 +7,6 @@ single page webapp.
 
 Docs générales
 * technos http://www.webplatform.org/
-* front end best practices http://isobar-idev.github.io/code-standards/
 * e-book "Programming JavaScript Applications" http://chimera.labs.oreilly.com/books/1234000000262/index.html
 * APIs https://developer.microsoft.com/en-us/microsoft-edge/platform/status/
 
@@ -111,7 +110,6 @@ Principes de conception
 * mobile first  http://www.pompage.net/traduction/mobile-d-abord
 * API first  http://blog.isotoma.com/2014/02/api-first/
 * offline first  http://offlinefirst.org/
-* +++ bonnes pratiques http://goodui.org/ (http://improve.goodui.org/)
 
 
 ## Reuse : frameworks, modules
