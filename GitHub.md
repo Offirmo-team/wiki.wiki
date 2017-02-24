@@ -48,6 +48,9 @@ outils :
 ## Avancé
 https://github.audio/
 
+### ribbons
++++ http://tholman.com/github-corners/
+
 ### contributing
 https://github.com/tylucaskelley/github-templates
 
