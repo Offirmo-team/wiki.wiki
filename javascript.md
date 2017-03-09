@@ -57,12 +57,8 @@ Feedback
 
 
 ### Références
-* http://lodash.com/docs
-* http://backbonejs.org/
-* http://api.jquery.com/  http://learn.jquery.com/using-jquery-core/
-  * http://keith-wood.name/svg.html
+* http://keith-wood.name/svg.html
 * bootstrap http://twitter.github.io/bootstrap/getting-started.html
-* jquery UI http://learn.jquery.com/jquery-ui/how-jquery-ui-works/
 * outils
   * http://jsonformatter.curiousconcept.com/
 
