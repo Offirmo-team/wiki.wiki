@@ -5,7 +5,9 @@ Voir aussi [[navigateur]], [[Chrome]], [[Firefox]], [[javascript]], [[html]]...
 Ajout de capacités. Non trivial. Se poser la question d'un [[bookmarklet]].
 
 
-## Security
+## Sécurité
+
+### Content Security Policy
 https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Content_Security_Policy#Default_Content_Security_Policy
 
 
