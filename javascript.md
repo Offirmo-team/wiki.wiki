@@ -52,6 +52,10 @@ Advocacy
 * The JavaScript Monster- eating the world  http://slides.com/flaki/js-eating-the-world#/
 * http://programming.oreilly.com/2013/04/will-javascript-take-over-the-programming-world.html
 
+Feedback
+* +++ https://deplinenoise.files.wordpress.com/2017/03/webtoolspostmortem.pdf
+
+
 ### Références
 * http://lodash.com/docs
 * http://backbonejs.org/
