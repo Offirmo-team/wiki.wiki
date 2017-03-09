@@ -9,6 +9,11 @@ Voir page dédiée [[Sécurité]].
 Voir page dédiée [[licence]].
 
 
+## Éthique
+* https://medium.freecodecamp.com/dark-genius-how-programmers-at-uber-volkswagen-and-zenefits-helped-their-employers-break-the-law-b7a7939c6591
+* https://www.acm.org/about-acm/acm-code-of-ethics-and-professional-conduct
+
+
 ## Principes
 Basics of the Unix Philosophy http://www.faqs.org/docs/artu/ch01s06.html
 
