@@ -104,5 +104,7 @@ Voir aussi [[administration unix]]
 
 ## Problèmes rencontrés
 
+### /boot full
+http://askubuntu.com/questions/585736/cant-clean-a-full-boot-because-of-unmet-dependencies
 
 ## À trier
