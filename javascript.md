@@ -69,6 +69,7 @@ Feedback
 * voir aussi [[Node.js#Sécurité]] et [[Appli web#Sécurité]]e
 * ECMAScript 6 from an Attacker's Perspectiv http://www.slideshare.net/x00mario/es6-en
 * http://davidwalsh.name/clickjacking
+* CSP [[navigateur#content-security-policy]]
 
 Libs
 * Stanford Javascript Crypto Library http://crypto.stanford.edu/sjcl/
