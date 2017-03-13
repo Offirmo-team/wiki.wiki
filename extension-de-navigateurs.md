@@ -23,6 +23,7 @@ general doc
 * FF https://github.com/mdn/webextensions-examples
 
 APIs
+* Manifest https://developer.chrome.com/extensions/manifest
 * Chrome https://developer.chrome.com/extensions/api_index
 * FF available APIs https://developer.mozilla.org/en-US/Add-ons/WebExtensions/API
 * FF compatibility table https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Browser_support_for_JavaScript_APIs
