@@ -8,7 +8,8 @@ cf. talk "comme une feuille excel"
 
 ### intro
 
-* +++ http://reactivex.io/rxjs/manual/overview.html
+* +++ https://github.com/ReactiveX/rxjs/blob/master/doc/observable.md
+* ++ http://reactivex.io/rxjs/manual/overview.html
 
 Concepts
 - Observable
