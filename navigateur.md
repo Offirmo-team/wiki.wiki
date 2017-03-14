@@ -23,8 +23,9 @@ Cas réel:
 * https://githubengineering.com/githubs-post-csp-journey/
 
 Outils
-* (Chrome) CSP Mitigator https://chrome.google.com/webstore/detail/csp-mitigator/gijlobangojajlbodabkpjpheeeokhfa
 * (web) CSP Evaluator https://csp-evaluator.withgoogle.com/
+* force CSP https://chrome.google.com/webstore/detail/caspr-enforcer/fekcdjkhlbjngkimekikebfegbijjafd
+* (marche pas) (Chrome) CSP Mitigator https://chrome.google.com/webstore/detail/csp-mitigator/gijlobangojajlbodabkpjpheeeokhfa
 
 
 
