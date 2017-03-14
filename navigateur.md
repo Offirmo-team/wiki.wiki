@@ -3,20 +3,23 @@ Voir aussi [[extension de navigateurs]]...
 ## Commun
 
 ### sécurité
+Voir https://developer.mozilla.org/en-US/docs/Web/HTTP -> sous-arbre "HTTP security"
 
 #### Content Security Policy
 Voir aussi [[extension de navigateurs#content-security-policy]]
 
-* https://content-security-policy.com/
-* + https://csp.withgoogle.com/docs/index.html
+* + Google dedicated site https://csp.withgoogle.com/docs/index.html
+  * https://csp.withgoogle.com/docs/strict-csp.html
+* Quick Reference Guide https://content-security-policy.com/
+* Intro MDN https://developer.mozilla.org/en-US/docs/Web/HTTP/CSP
+
+Terminologie:
 * https://developer.mozilla.org/en-US/docs/Web/API/Document/domain
 * https://developer.mozilla.org/en-US/docs/Web/Security/Same-origin_policy
 * https://developer.mozilla.org/en-US/docs/Web/Security/Subresource_Integrity
-* https://developer.mozilla.org/en-US/docs/Web/HTTP/CSP
-* https://csp.withgoogle.com/docs/strict-csp.html
-* https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Security-Policy
-* https://blogs.windows.com/msedgedev/2017/01/10/edge-csp-2/
-* + https://ponyfoo.com/articles/content-security-policy-in-express-apps
+
+API
+* list des directives https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Security-Policy
 
 Cas réel:
 * https://githubengineering.com/githubs-csp-journey/
@@ -27,6 +30,9 @@ Outils
 * force CSP https://chrome.google.com/webstore/detail/caspr-enforcer/fekcdjkhlbjngkimekikebfegbijjafd
 * (marche pas) (Chrome) CSP Mitigator https://chrome.google.com/webstore/detail/csp-mitigator/gijlobangojajlbodabkpjpheeeokhfa
 
+Cas particuliers
+* https://blogs.windows.com/msedgedev/2017/01/10/edge-csp-2/
+* + https://ponyfoo.com/articles/content-security-policy-in-express-apps
 
 
 ## [[Chrome]]
