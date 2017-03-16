@@ -240,6 +240,33 @@ http://blogs.codes-sources.com/cyril/archive/2008/01/26/javascript-mot-cle-delet
 ### modules
 * http://alistapart.com/article/the-design-of-code-organizing-javascript
 
+#### Utilisation de modules
+* AMD https://github.com/amdjs/amdjs-api/wiki/AMD
+* http://blog.startifact.com/posts/overwhelmed-by-javascript-dependencies.html
+* "the module pattern" http://alistapart.com/article/the-design-of-code-organizing-javascript
+
+#### Sources de modules
+* microlibs http://microjs.com/
+* http://www.unheap.com/
+* http://jster.net/
+* http://darsa.in/
+* pas mal http://www.thepetedesign.com/
+* http://sindresorhus.com/bower-components/
+
+
+#### Chargeur de ressources
+* http://www.netmagazine.com/features/essential-javascript-top-five-script-loaders
+* [[require.js]]
+* http://browserify.org/
+* https://github.com/amdjs/amdjs-api/wiki/Loader-Plugins
+polyfills, chargement conditionnel...
+* http://stackoverflow.com/questions/11763458/how-to-optimally-serve-and-load-javascript-files
+* http://stackoverflow.com/questions/5257923/how-to-load-local-script-files-as-fallback-in-cases-where-cdn-are-blocked-unavai/5522383#5522383
+* http://raptorjs.org/ (eBay)
+* [[yepnope.js]] a l'air simple et offre un excellent chargement conditionel. Il est inclus optionellement dans [[modernizr]] donc autant utiliser les 2 d'un coup
+
+
+
 ### Spécialités
 
 #### IIFE
