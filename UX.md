@@ -6,7 +6,8 @@ Conseils Google
 Autres
 * http://uxdesign.cc/
 * +++ bonnes pratiques http://goodui.org/ (http://improve.goodui.org/)
-
+* http://www.sitepoint.com/5-free-wireframe-applications/
+* https://developer.apple.com/library/ios/#documentation/UserExperience/Conceptual/MobileHIG/Introduction/Introduction.html
 
 ### design
 http://learndesignprinciples.com/index.html
@@ -36,10 +37,13 @@ http://learndesignprinciples.com/index.html
 #### responsive
 http://blog.froont.com/9-basic-principles-of-responsive-web-design/
 
-#### polices
-Voir aussi [[css#Typographie]]
+#### Typographie
+Voir [[css#Typographie]] pour la technique.
+
+* http://typographisme.net/post/Les-espaces-typographiques-et-le-web
+* Typographie sur le web http://edu.ca.edu/typo/
 * "Web Design is 95% Typography" https://ia.net/know-how/the-web-is-all-about-typography-period
-* +++ les meilleures http://thomasbyttebier.be/blog/the-best-ui-typeface-goes-unnoticed
+* +++ les meilleures polices http://thomasbyttebier.be/blog/the-best-ui-typeface-goes-unnoticed
 * support http://www.cssfontstack.com/
 
 Classiques
