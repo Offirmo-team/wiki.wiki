@@ -102,8 +102,6 @@ Conseils google :
 
 Autres
 * http://sixrevisions.com/project-management/website-architecture/
-* http://www.sitepoint.com/5-free-wireframe-applications/
-* https://developer.apple.com/library/ios/#documentation/UserExperience/Conceptual/MobileHIG/Introduction/Introduction.html
 * http://nobackend.org/
 
 Principes de conception
@@ -118,43 +116,10 @@ Principes de conception
 "one new framework every day"
 http://codeofrob.com/entries/a-comparison-of-various-js-frameworks-using-cold-hard-data.html
 
-* [[angular.js]]
-* [[react]]
-* côté serveur : voir [[node.js]]
+Voir [[angular.js]], [[react]]
 
 
 ### Modules
-
-#### Utilisation de modules
-* AMD https://github.com/amdjs/amdjs-api/wiki/AMD
-* http://killdream.github.io/2013/06/06/node-modules-to-rule-them-all.html
-* http://www.netmagazine.com/features/essential-javascript-top-five-script-loaders
-* http://blog.startifact.com/posts/overwhelmed-by-javascript-dependencies.html
-* http://flippinawesome.org/2013/07/01/building-a-javascript-library-with-grunt-js/
-* https://github.com/gfranko/amdclean
-* "the module pattern" http://alistapart.com/article/the-design-of-code-organizing-javascript
-
-#### Dépôts de modules
-* (outdated) bower http://sindresorhus.com/bower-components/
-* microlibs http://microjs.com/
-* https://github.com/component/component/wiki/Components
-
-#### Gestionnaire de modules
-* *npm*
-* (outdated) [[bower]] repo http://sindresorhus.com/bower-components/
-* http://jamjs.org/
-* http://browserify.org/
-* http://www.jsdb.io/?sort=trending
-* ...
-
-#### Chargeur de ressources
-* [[require.js]]
-* https://github.com/amdjs/amdjs-api/wiki/Loader-Plugins
-polyfills, chargement conditionnel...
-* http://stackoverflow.com/questions/11763458/how-to-optimally-serve-and-load-javascript-files
-* http://stackoverflow.com/questions/5257923/how-to-load-local-script-files-as-fallback-in-cases-where-cdn-are-blocked-unavai/5522383#5522383
-* http://raptorjs.org/ (eBay)
-* [[yepnope.js]] a l'air simple et offre un excellent chargement conditionel. Il est inclus optionellement dans [[modernizr]] donc autant utiliser les 2 d'un coup
 
 ### Composants de framework
 
@@ -208,15 +173,8 @@ puer
 ```bash
 serve
 ```
-* python SimpleHTTPServer
-```bash
-python -m SimpleHTTPServer 8080
-```
+* browser-sync
 
-### autres
-* [[yeoman]] http://yeoman.io/index.html
-* [[grunt]] http://gruntjs.com/ http://frederic-hemberger.de/artikel/grunt-buildtool-for-frontend-projects  http://gruntjs.com/getting-started
-* ...
 
 ## gestion d'utilisateurs
 * https://en.wikipedia.org/wiki/Social_login
@@ -238,10 +196,6 @@ Voir aussi [[css]]
 
 ### Typographie
 Voir [[css#Typographie]] pour la technique.
-
-Règles :
-* http://typographisme.net/post/Les-espaces-typographiques-et-le-web
-* Typographie sur le web http://edu.ca.edu/typo/
 
 *L’apostrophe est probablement le signe typographique le plus malmené de nos jours :
 ```bash
@@ -363,17 +317,6 @@ Threads
 
 ## libs
 
-### gros blocs
-* https://github.com/punkave/apostrophe
-* ghost getghost
-
-### [meta] repos de libs
-* http://www.unheap.com/
-* http://jster.net/
-* http://darsa.in/
-* pas mal http://www.thepetedesign.com/
-* http://sindresorhus.com/bower-components/
-
 ### test / debug / inspection
 * http://www.jsdb.io/view/conditioner
 
@@ -444,10 +387,6 @@ http://www.emoji-cheat-sheet.com/
 * http://firstopinion.github.io/formatter.js/demos.html
 * http://athaeryn.github.io/flyLabel.js/
 * http://creditcardjs.com/
-*
-##### Validation des données
-* https://github.com/folktale/data.validation
-* https://github.com/josdejong/ducktype
 
 ##### Champs de formulaires
 * sélecteurs
