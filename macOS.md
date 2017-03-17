@@ -43,6 +43,7 @@ Interface
   * https://brawersoftware.com/products/ubar
   * http://www.irradiatedsoftware.com/cinch/
   * http://www.irradiatedsoftware.com/sizeup/
+* screensave http://padbury.me/clock/
 * stretchly https://github.com/hovancik/stretchly/releases
 * https://www.virtualbox.org/wiki/Downloads
 * https://www.macbartender.com/
