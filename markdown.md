@@ -1,6 +1,6 @@
 
 ## Introduction
-Site officiel https://daringfireball.net/projects/markdown/ mais voir plutôt http://commonmark.org/
+* http://commonmark.org/
 
 
 ## implementations / flavors
@@ -12,7 +12,7 @@ http://commonmark.org/
 
 ### GitHub Flavored Markdown
 https://help.github.com/articles/github-flavored-markdown/
-
+* https://githubengineering.com/a-formal-spec-for-github-markdown/
 
 ## à trier
 * https://scotch.io/bar-talk/a-guide-to-markdown-for-simpler-web-writing
