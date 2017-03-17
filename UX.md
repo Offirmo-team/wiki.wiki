@@ -47,15 +47,25 @@ Voir [[css#Typographie]] pour la technique.
 * support http://www.cssfontstack.com/
 
 Classiques
+* Roboto (Google) http://www.google.com/design/spec/style/typography.html
+** https://fonts.google.com/specimen/Roboto
+** https://fonts.google.com/specimen/Roboto+Slab
+** https://fonts.google.com/specimen/Roboto+Condensed
+** https://fonts.google.com/specimen/Roboto+Mono
+* Ubuntu http://font.ubuntu.com/
+** https://fonts.google.com/specimen/Ubuntu
+** https://fonts.google.com/specimen/Ubuntu+Condensed
+* Fira Sans (Firefox) https://www.mozilla.org/en-US/styleguide/products/firefox-os/typeface/
+Autres
+** https://fonts.google.com/specimen/Fira+Sans
+** https://fonts.google.com/specimen/Fira+Mono
+* Noto, police Google avec bon support [[i18n]] http://www.google.com/get/noto/ https://fonts.google.com/earlyaccess
+** https://fonts.google.com/specimen/Noto+Sans
+** https://fonts.google.com/specimen/Noto+Serif
 * Lucida Grande (large)  http://lucidafonts.com/fonts/family/lucida-grande
 * Verdana (Microsoft, bien lisible, ex. pour mots de passes) http://www.microsoft.com/typography/fonts/family.aspx?FID=1
 * <strike>Helvetica</strike> serrée et peu lisible
 non-standard mais bien lisibles et vastes en support UTF-8 :
-* Roboto (Google) https://fonts.google.com/specimen/Roboto http://www.google.com/design/spec/style/typography.html
-* Noto, police Google avec bon support [[i18n]] http://www.google.com/get/noto/
-* Ubuntu http://font.ubuntu.com/
-* Fira Sans (Firefox) https://www.mozilla.org/en-US/styleguide/products/firefox-os/typeface/
-Autres
 * comic sans ;) http://www.comicsanscriminal.com/ comic neue http://comicneue.com/
 
 * http://www.w3schools.com/cssref/css_websafe_fonts.asp
