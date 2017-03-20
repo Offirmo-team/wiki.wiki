@@ -19,6 +19,7 @@ Reconnaissance
 * https://en.wikipedia.org/wiki/European_Engineer
 
 Web
+* chemins https://github.com/kamranahmedse/developer-roadmap
 * https://philipwalton.com/articles/how-to-become-a-great-front-end-engineer/
 
 Réflexion
