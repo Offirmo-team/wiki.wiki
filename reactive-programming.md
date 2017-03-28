@@ -18,6 +18,11 @@ Concepts
     * http://davesexton.com/blog/post/Hot-and-Cold-Observables.aspx
 - Observer
 - Subject (for multicast)
+  - http://davesexton.com/blog/post/To-Use-Subject-Or-Not-To-Use-Subject.aspx
+  - "using subjects" https://msdn.microsoft.com/en-us/library/hh242970(v=vs.103).aspx
+  - don't like subjects https://social.msdn.microsoft.com/Forums/en-US/bbf87eea-6a17-4920-96d7-2131e397a234/why-does-emeijer-not-like-subjects
+  - PublishSubject: ...
+  - ReplaySubject: ...
   - BehaviorSubject: “has a notion of "the current value". It stores the latest value emitted to its consumers, and whenever a new Observer subscribes, it will immediately receive the "current value" from the BehaviorSubject”
   - AsyncSubject: “only the last value of the Observable execution is sent to its observers, and only when the execution completes”
 - Subscription
