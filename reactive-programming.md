@@ -4,19 +4,20 @@ voir aussi [[react]], [[programmation fonctionelle]]
 cf. talk "comme une feuille excel"
 
 
-## RxJS
+## Observables (RxJS)
 
 ### intro
-
 * +++ https://github.com/ReactiveX/rxjs/blob/master/doc/observable.md
 * ++ http://reactivex.io/rxjs/manual/overview.html
 
 Concepts
 - Observable
-  - "generalization of functions"
-  - multicast = subject
+  - ~"generalization of functions"
+  - hot & cold
+    * http://blog.thoughtram.io/angular/2016/06/16/cold-vs-hot-observables.html#caveat-http-with-observables
+    * http://davesexton.com/blog/post/Hot-and-Cold-Observables.aspx
 - Observer
-- Subject
+- Subject (for multicast)
   - BehaviorSubject: “has a notion of "the current value". It stores the latest value emitted to its consumers, and whenever a new Observer subscribes, it will immediately receive the "current value" from the BehaviorSubject”
   - AsyncSubject: “only the last value of the Observable execution is sent to its observers, and only when the execution completes”
 - Subscription
@@ -46,10 +47,6 @@ Tutos
 * une intro avec schémas http://futurice.com/blog/top-7-tips-for-rxjava-on-android
 * https://medium.com/@andrestaltz/2-minute-introduction-to-rx-24c8ca793877
 * https://github.com/Reactive-Extensions/RxJS/tree/master/doc#getting-started-with-rxjs
-
-Concepts
-- http://blog.thoughtram.io/angular/2016/06/16/cold-vs-hot-observables.html#caveat-http-with-observables
-
 
 http://reactivex.io/rxjs/manual/overview.html#observable
 
