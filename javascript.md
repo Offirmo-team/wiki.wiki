@@ -90,9 +90,8 @@ Voir [[node.js]]
 ### page web
 * http://learn.jquery.com/javascript-101/running-code/
 * https://eager.io/blog/everything-I-know-about-the-script-tag/
-```javascript
+```html
 <!DOCTYPE html>
-```
 <html lang=en>
 <head>
 	<meta charset="utf-8">
@@ -107,6 +106,8 @@ Voir [[node.js]]
 	<noscript>Your browser either does not support JavaScript, or has it turned off.</noscript>
 </body>
 </html>
+```
+
 * séquence d'exécution :
   * http://stackoverflow.com/questions/1795438/load-and-execution-sequence-of-a-web-page
   * http://stackoverflow.com/questions/8996852/load-and-execute-order-of-scripts
