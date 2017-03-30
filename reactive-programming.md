@@ -16,6 +16,8 @@ Concepts
   - hot & cold
     * http://blog.thoughtram.io/angular/2016/06/16/cold-vs-hot-observables.html#caveat-http-with-observables
     * http://davesexton.com/blog/post/Hot-and-Cold-Observables.aspx
+- Operator
+  * +++ http://rxmarbles.com/
 - Observer
 - Subject (for multicast)
   - http://davesexton.com/blog/post/To-Use-Subject-Or-Not-To-Use-Subject.aspx
@@ -26,7 +28,6 @@ Concepts
   - BehaviorSubject: “has a notion of "the current value". It stores the latest value emitted to its consumers, and whenever a new Observer subscribes, it will immediately receive the "current value" from the BehaviorSubject”
   - AsyncSubject: “only the last value of the Observable execution is sent to its observers, and only when the execution completes”
 - Subscription
-- Operator
 - Scheduler
 
 Important
