@@ -2,6 +2,7 @@ voir aussi [[react]], [[programmation fonctionelle]]
 
 ## Intro
 cf. talk "comme une feuille excel"
+* http://www.reactivemanifesto.org/
 
 
 ## Observables (RxJS)
