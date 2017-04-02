@@ -10,6 +10,7 @@ cf. talk "comme une feuille excel"
 ### intro
 * +++ https://github.com/ReactiveX/rxjs/blob/master/doc/observable.md
 * ++ http://reactivex.io/rxjs/manual/overview.html
+* + http://staltz.com/how-to-debug-rxjs-code.html
 
 Concepts
 - Observable
