@@ -3,6 +3,10 @@
 ## général
 
 
+## javascript
+
+
+
 ## Front-end
 * http://popsnip.com/topic/36/Front-End-Interview-Techniques-and-Questions
 
@@ -11,4 +15,8 @@
 
 
 ## System design
+
+
+## Lead
+* +++ https://node-checklist.risingstack.com/
 
