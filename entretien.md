@@ -7,6 +7,7 @@ Voir [[développement logiciel]]
 
 * +++ http://blog.triplebyte.com/how-to-pass-a-programming-interview
 
+> Qui sont ces personnalités de l'Internet : Sergey Brin/Larry Page, David Filo/Jerry Yang, Rasmus Lerdorf, Linus Torvalds, Richard Stallman, Tim Berners-Lee. Citez-en d’autres.
 
 ### concepts
 * O notation https://rob-bell.net/2009/06/a-beginners-guide-to-big-o-notation/
