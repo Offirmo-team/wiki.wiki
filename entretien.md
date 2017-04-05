@@ -3,10 +3,26 @@
 +++ https://www.toptal.com/freelance/in-search-of-the-elite-few-finding-and-hiring-the-best-developers-in-the-industry
 
 ## général
-https://github.com/Offirmo-team/wiki/wiki/développement-logiciel
+Voir [[développement logiciel]]
+
+* +++ http://blog.triplebyte.com/how-to-pass-a-programming-interview
+
 
 ### concepts
 * O notation https://rob-bell.net/2009/06/a-beginners-guide-to-big-o-notation/
+* Hash tables
+* Linked lists
+* Trees
+  * Breadth-first search https://en.wikipedia.org/wiki/Breadth-first_search
+  * depth-first search
+* Quicksort, merge sort
+* Binary search
+* 2D arrays
+* Dynamic arrays
+* Binary search trees
+* Dynamic programming
+* Big-O analysis
+
 
 ### algorithmie
 * récursion
@@ -15,6 +31,8 @@ https://github.com/Offirmo-team/wiki/wiki/développement-logiciel
 
 
 ## javascript
+Voir [[javascript]]
+
 "JavaScript is a prototype-based scripting language with dynamic typing"
 
 * https://www.toptal.com/javascript#hiring-guide
@@ -22,16 +40,28 @@ https://github.com/Offirmo-team/wiki/wiki/développement-logiciel
 * http://thatjsdude.com/interview/js1.html
 
 ## Front-end
+Voir [[appli web]]
 * http://popsnip.com/topic/36/Front-End-Interview-Techniques-and-Questions
+* https://www.frontendjournal.com/most-common-technical-interview-question-for-frontend-developers/
+* http://blog.sourcing.io/interview-questions
 
 
 ## Back-end
+Voir [[API web]], [[serveur]], [[REST]]
+
+Général
+* http://blog.honeypot.io/5-interview-questions-for-a-backend-developer/
+
 
 ### node.js
 * node.js security https://blog.risingstack.com/node-js-security-checklist/
 ** https://blog.risingstack.com/node-hero-node-js-security-tutorial/
 
+
+
 ## System design
+* +++ https://github.com/donnemartin/system-design-primer
+* improve the speed of a slowly loading web page ?
 
 
 ## Lead
