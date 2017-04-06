@@ -45,6 +45,7 @@ Voir [[appli web]]
 * http://popsnip.com/topic/36/Front-End-Interview-Techniques-and-Questions
 * https://www.frontendjournal.com/most-common-technical-interview-question-for-frontend-developers/
 * http://blog.sourcing.io/interview-questions
+* http://thatjsdude.com/interview/index.html
 
 
 ## Back-end
