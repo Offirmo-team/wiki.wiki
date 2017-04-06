@@ -8,10 +8,11 @@ Voir https://developer.mozilla.org/en-US/docs/Web/HTTP -> sous-arbre "HTTP secur
 #### Content Security Policy
 Voir aussi [[extension de navigateurs#content-security-policy]]
 
-* + Google dedicated site https://csp.withgoogle.com/docs/index.html
+* ++ Google dedicated site https://csp.withgoogle.com/docs/index.html
   * https://csp.withgoogle.com/docs/strict-csp.html
 * Quick Reference Guide https://content-security-policy.com/
 * Intro MDN https://developer.mozilla.org/en-US/docs/Web/HTTP/CSP
+* ++ outil gratuit https://report-uri.io/
 
 Terminologie:
 * https://developer.mozilla.org/en-US/docs/Web/API/Document/domain
