@@ -1,5 +1,6 @@
 Voir aussi [[intégration continue]], [[design patterns]], [[concurrence]]
 
+Jokes http://eattheworldbook.com/content.html
 
 ## [[Sécurité]]
 Voir page dédiée [[Sécurité]].
