@@ -100,6 +100,7 @@ SOLID (object-oriented design) http://en.wikipedia.org/wiki/SOLID_(object-orient
 ## Bonnes pratiques
 
 ### Nommage
+* +++ https://hackernoon.com/software-complexity-naming-6e02e7e6c8cb
 
 Booleans:
 * No "onboarding" YES "isOnboarding" "hasOnboarding"
