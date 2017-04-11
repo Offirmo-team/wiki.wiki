@@ -100,6 +100,10 @@ SOLID (object-oriented design) http://en.wikipedia.org/wiki/SOLID_(object-orient
 ## Bonnes pratiques
 
 ### Nommage
+
+Booleans:
+* No "onboarding" YES "isOnboarding" "hasOnboarding"
+
 À éviter :
 * filterString -> filtre quoi ?
 * effets de bord
