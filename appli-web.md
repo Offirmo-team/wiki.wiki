@@ -1,7 +1,5 @@
 Voir aussi [[développement mobile]], [[javascript]], [[serveur]], [[API web]], [[css]], [[html]], [[yeoman]], [[webstorm]], [[bower]], [[bootstrap]], [[node.js]], [[AngularJS]], [[require.js]], [[express]], [[mocha]], [[chai]], [[backbone]], [[jquery]], [[module web]]...
 
-http://www.motherfuckingwebsite.com/ & http://bettermotherfuckingwebsite.com/
-
 ## Introduction
 single page webapp.
 
@@ -96,6 +94,10 @@ http://security.stackexchange.com/questions/58215/are-random-urls-a-safe-way-to-
 
 
 ## Conception
+Bonnes réflexions:
+* ++ "The website obesity crisis" http://idlewords.com/talks/website_obesity.htm
+* http://www.motherfuckingwebsite.com/ & http://bettermotherfuckingwebsite.com/
+
 Conseils google :
 * https://developers.google.com/web/fundamentals/
 * https://developers.google.com/webmasters/mobile-sites/
