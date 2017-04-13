@@ -3,6 +3,7 @@ voir aussi [[react]], [[programmation fonctionelle]]
 ## Intro
 cf. talk "comme une feuille excel"
 * http://www.reactivemanifesto.org/
+* the intro to reactive P you've been missing https://gist.github.com/staltz/868e7e9bc2a7b8c1f754
 
 
 ## Observables (RxJS)
@@ -11,7 +12,6 @@ cf. talk "comme une feuille excel"
 * +++ https://github.com/ReactiveX/rxjs/blob/master/doc/observable.md
 * ++ http://reactivex.io/rxjs/manual/overview.html
 * + http://staltz.com/how-to-debug-rxjs-code.html
-* the intro to reactive P you've been missing https://gist.github.com/staltz/868e7e9bc2a7b8c1f754
 
 Concepts
 - Observable
