@@ -10,6 +10,7 @@ https://www.typescriptlang.org/
 
 Advocacy
 * https://medium.com/javascript-scene/the-shocking-secret-about-static-types-514d39bf30a3
+* https://slack.engineering/typescript-at-slack-a81307fa288d
 
 
 ## installation
