@@ -14,7 +14,7 @@ cf. talk "comme une feuille excel"
 * + http://staltz.com/how-to-debug-rxjs-code.html
 
 Concepts
-- Observable
+- Observable, API http://reactivex.io/rxjs/class/es6/Observable.js~Observable.html
   - ~"generalization of functions"
   - hot & cold
     * http://blog.thoughtram.io/angular/2016/06/16/cold-vs-hot-observables.html#caveat-http-with-observables
