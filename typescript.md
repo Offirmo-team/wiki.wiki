@@ -1,6 +1,7 @@
 Une surcouche de typage pour [[javascript]]
 
 https://www.typescriptlang.org/
+* Doc https://www.typescriptlang.org/docs/handbook/basic-types.html
 
 ## Introduction
 * https://toddmotto.com/typescript-the-missing-introduction
