@@ -13,6 +13,20 @@ cf. talk "comme une feuille excel"
 * ++ http://reactivex.io/rxjs/manual/overview.html
 * + http://staltz.com/how-to-debug-rxjs-code.html
 
+```javascript
+const obs$ = Rx.Observable.create((observer) => {
+  observer.next(1)
+  // either:
+  observer.error(new Error('404'))
+  observer.complete()
+})
+observable.subscribe(
+  value => console.log(value),
+  err => console.error(value),
+  () => console.log('this is the end')
+)
+```
+
 Concepts
 - Observable, API http://reactivex.io/rxjs/class/es6/Observable.js~Observable.html
   - ~"generalization of functions"
