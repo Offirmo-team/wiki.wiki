@@ -16,10 +16,12 @@ Advocacy
 
 ## installation
 ```bash
-npm i --save-dev typescript typings ts-node
+npm i --save-dev typescript ts-node
+npm i --save tsmonad typescript-string-enums
 ```
 
 ## Utilisation
+fichiers **.ts** ou **.tsx**
 
 ### tool
 * https://www.typescriptlang.org/docs/handbook/tsconfig-json.html
@@ -51,16 +53,6 @@ interface JSONObject {
 }
 interface JSONArray extends Array<string | number | boolean | JSONObject | JSONArray> { }
 ```
-
-## installation
-```bash
-npm install --save-dev typescript typings
-npm i --save tsmonad
-```
-
-
-## Utilisation
-fichiers **.ts** ou **.tsx**
 
 ### Var definition
 ```typescript
