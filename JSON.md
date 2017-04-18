@@ -1,10 +1,9 @@
 Successeur du [[XML]]. Voir aussi [[YAML]].
 
+http://www.json.org/
 
 ## Introduction
 ...
-
-
 
 
 ## Utilisation / manipulation
@@ -28,9 +27,8 @@ Successeur du [[XML]]. Voir aussi [[YAML]].
 JSON with padding http://en.wikipedia.org/wiki/JSONP
 
 ### JSON-schema
-
-#### Intro
-https://github.com/bugventure/jsen/blob/master/schema.md
+Intro
+* https://bugventure.github.io/jsen/json-schema
 
 Spec
 * http://json-schema.org/
