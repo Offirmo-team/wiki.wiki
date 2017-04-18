@@ -44,6 +44,13 @@ npm i --save-dev typescript typings ts-node
   * optional values `{a: string, b?: number}`
   * enforcing key type `{ [k: string]: string }`
 
+Exemple: JSON Object (https://github.com/Microsoft/TypeScript/issues/1897)
+``` typescript
+interface JSONObject {
+    [k: string]: string | number | boolean | null | JSONArray | JSONObject
+}
+interface JSONArray extends Array<string | number | boolean | JSONObject | JSONArray> { }
+```
 
 ## installation
 ```bash
