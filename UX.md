@@ -1,3 +1,4 @@
+Voir aussi [[typographie]]
 
 Conseils Google
 * https://developers.google.com/web/fundamentals/design-and-ui/
