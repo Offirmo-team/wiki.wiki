@@ -14,6 +14,7 @@ Voir -> [[REST]], [[GraphQL]]
 
 
 ## Interface
+XXX swagger http://swagger.io/specification/
 
 ### Mime Types
 http://tools.ietf.org/html/rfc6838
