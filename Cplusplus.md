@@ -183,6 +183,9 @@ Fast Compressed Neural Networks http://fcnn.sourceforge.net/index.html#!
 
 ## Utilisation avancée
 
+### interfaçage
+https://github.com/charto/nbind
+
 ### Pointeurs de fonction
 Syntaxe très difficile. cf. http://www.devx.com/tips/Tip/13829
 ```c++
