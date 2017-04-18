@@ -18,9 +18,17 @@ React
 
 ## Installation
 
+### Brut
 * `jspm install react react-dom`
 * dev-tool
   * chrome https://chrome.google.com/webstore/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi/
+
+### create-react-app
+...
+
+### next
+À ESSAYER !!! https://zeit.co/blog/next2
+
 
 ## concepts
 
