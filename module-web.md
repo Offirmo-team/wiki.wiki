@@ -10,8 +10,10 @@ onn
 git_offirmo.sh
 yarn init
 echo "TODO" > CONTRIBUTING.md
-echo "\n## Contributing\nSee CONTRIBUTING.md\n" >> README.md
+printf "\n## Contributing\nSee CONTRIBUTING.md\n" >> README.md
 yarn add lodash
+yarn add -D typescript
+yarn add typescript-string-enums
 ```
 
 ## Conception
