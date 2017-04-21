@@ -5,6 +5,7 @@ Voir aussi [[npm]], [[bower]], [[git]]...
 
 ### Architecture
 * +++ toread http://2ality.com/2017/04/setting-up-multi-platform-packages.html
+  * +++ https://github.com/rollup/rollup/wiki/pkg.module
 * https://medium.com/@Rich_Harris/small-modules-it-s-not-quite-that-simple-3ca532d65de4
 
 ### Technique
