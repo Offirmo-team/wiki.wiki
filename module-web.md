@@ -1,5 +1,18 @@
 Voir aussi [[npm]], [[bower]], [[git]]...
 
+## Introduction
+...
+
+```bash
+echo 7 > .nvmrc
+nvm install
+onn
+git_offirmo.sh
+yarn init
+echo "TODO" > CONTRIBUTING.md
+echo "\n## Contributing\nSee CONTRIBUTING.md\n" >> README.md
+yarn add lodash
+```
 
 ## Conception
 
