@@ -1,6 +1,5 @@
 * [[citations inspirantes]]
 * [[idées de posts de blog]]
-* [[Windows]]
 
 Liens shopping
 * http://www.borderlinx.com/FR/fr/pages/shop-the-usa-with-paypal
@@ -49,6 +48,7 @@ Liens shopping
 * https://gettingthingsdone.com/store/product.php
 * https://www.google.com/get/cardboard/get-cardboard/
 * https://light.co/gallery
+* https://www.rockpapershotgun.com/2017/04/17/the-rpg-scrollbars-the-crpg-book-project/
 
 
 ## à trier
