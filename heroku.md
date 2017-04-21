@@ -45,7 +45,7 @@ https://devcenter.heroku.com/articles/getting-started-with-nodejs#introduction
 
 Données secrètes
 * http://stackoverflow.com/questions/7908667/how-to-deploy-heroku-app-with-secret-yaml-configuration-file-without-committing
-** https://devcenter.heroku.com/articles/config-vars
+  * https://devcenter.heroku.com/articles/config-vars
 Worker
 * https://devcenter.heroku.com/articles/asynchronous-web-worker-model-using-rabbitmq-in-node
 
