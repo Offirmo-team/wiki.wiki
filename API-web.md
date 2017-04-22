@@ -33,16 +33,7 @@ Voir aussi [[design patterns]]
 * ...
 
 ### Open API / swagger
-http://swagger.io/specification/
-* JSON
-* case sensitive
-* `swagger.json`
-* "You can code this Swagger file by hand in a text editor, or you can auto-generate it from annotations in your 
-source code."
-
-Voir aussi
-* http://azimi.me/2015/07/16/split-swagger-into-smaller-files.html Intéressant si on écrit sa spec à la main
-
+Voir [[swagger]]
 
 ## à trier
 * https://medium.com/@scbarrus/graphql-is-the-king-long-live-the-king-r-i-p-rest-cf04ce38f6c
