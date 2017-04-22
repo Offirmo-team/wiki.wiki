@@ -85,12 +85,12 @@ Appeler un template parent :
 {value}   normal escaping
 {value|h} force html escaping |h
 {value|j} force javascript Escaping |j
-{value|u} URL Escaping  |uc, |u
-{value|s} Suppress Escaping |s
-   Hello {name|u} encodes with JS native encodeURI
-   Hello {name|uc} encodes with JS native encodeURIComponent
    Hello {name|js} stringify JSON literal
    Hello {name|jp} parse JSON string to object
+{value|u} URL Escaping  |uc, |u
+   Hello {name|u} encodes with JS native encodeURI
+   Hello {name|uc} encodes with JS native encodeURIComponent
+{value|s} Suppress Escaping |s
 ```
 Filters can be chained
 ```javascript
