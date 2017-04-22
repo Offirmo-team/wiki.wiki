@@ -12,7 +12,7 @@ yarn init
 echo "TODO" > CONTRIBUTING.md
 printf "\n## Contributing\nSee CONTRIBUTING.md\n" >> README.md
 yarn add lodash
-yarn add -D typescript
+yarn add -D typescript @types/lodash npm-run-all
 yarn add typescript-string-enums
 ```
 
