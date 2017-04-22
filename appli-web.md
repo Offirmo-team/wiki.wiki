@@ -97,6 +97,7 @@ http://security.stackexchange.com/questions/58215/are-random-urls-a-safe-way-to-
 Bonnes réflexions:
 * ++ "The website obesity crisis" http://idlewords.com/talks/website_obesity.htm
 * http://www.motherfuckingwebsite.com/ & http://bettermotherfuckingwebsite.com/
+* http://www.theworldsworstwebsiteever.com/
 
 Conseils google :
 * https://developers.google.com/web/fundamentals/
