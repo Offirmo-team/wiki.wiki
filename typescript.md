@@ -132,6 +132,8 @@ https://palantir.github.io/tslint/
 * https://github.com/cbowdon/TsMonad
 * TJSON https://tonyarcieri.com/introducing-tjson-a-stricter-typed-form-of-json
 * https://github.com/typestyle/typestyle
+* https://github.com/raphaelfeng/typescript-state-machine
+* https://github.com/pelotom/runtypes
 * TypeScript String Enums
 ```typescript
 npm install --save typescript-string-enums
