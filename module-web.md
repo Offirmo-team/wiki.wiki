@@ -13,7 +13,9 @@ echo "TODO" > CONTRIBUTING.md
 printf "\n## Contributing\nSee CONTRIBUTING.md\n" >> README.md
 yarn add lodash
 yarn add -D typescript @types/lodash npm-run-all
+yarn add -D @types/node
 yarn add typescript-string-enums
+yarn add -D nodemon pre-commit
 ```
 
 ## Conception
