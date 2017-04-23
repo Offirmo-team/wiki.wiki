@@ -54,7 +54,14 @@ Advocacy
 
 Feedback
 * +++ https://deplinenoise.files.wordpress.com/2017/03/webtoolspostmortem.pdf
+* ++ https://kryogenix.org/code/browser/everyonehasjs.html
 
+Problèmes
+* MODULES
+* fragmentation
+* polyfills
+* tooling
+* fatigue
 
 ### Références
 * http://keith-wood.name/svg.html
