@@ -27,8 +27,9 @@ Réflexion
 
 
 ## Bases
-* [[MySQL]], [[PostgreSQL]]
-* [[Redis]] http://redis.io/
+* [[MySQL]]
+* [[PostgreSQL]]
+* [[Redis]]
 * CouchDB http://couchdb.apache.org/
   * hébergement http://www.iriscouch.com/service
 * [[LevelDB]]
