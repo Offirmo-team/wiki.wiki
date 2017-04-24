@@ -73,6 +73,21 @@ app.use(session({
 
 ## Utilisation
 
+```bash
+yarn add express
+yarn add -D @types/express
+
+yarn add express-session
+yarn add -D @types/express-session
+
+yarn add connect-redis
+yarn add -D @types/connect-redis
+
+yarn add connect-redis
+yarn add -D @types/connect-redis
+```
+
+
 ### Middlewares
 * https://www.safaribooksonline.com/blog/2014/03/10/express-js-middleware-demystified/
 
