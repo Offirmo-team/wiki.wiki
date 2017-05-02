@@ -6,6 +6,7 @@ Voir aussi [[développement logiciel]] et résumé [[Solutions de sécurité ful
 * vulgarisation https://www.mozilla.org/fr/teach/smarton/security/
 
 Real cases:
+* *cry* https://www.troyhunt.com/reckon-youve-seen-some-stupid-security-things-here-hold-my-beer/
 * Chrome https://www.chromium.org/Home/chromium-security
 * npm https://docs.npmjs.com/policies/security
 
