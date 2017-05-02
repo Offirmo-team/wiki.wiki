@@ -10,19 +10,21 @@ Voir [[développement logiciel]]
 > Qui sont ces personnalités de l'Internet : Sergey Brin/Larry Page, David Filo/Jerry Yang, Rasmus Lerdorf, Linus Torvalds, Richard Stallman, Tim Berners-Lee. Citez-en d’autres.
 
 ### concepts
-* O notation https://rob-bell.net/2009/06/a-beginners-guide-to-big-o-notation/
+* O notation, Big-O analysis https://rob-bell.net/2009/06/a-beginners-guide-to-big-o-notation/
 * Hash tables
 * Linked lists
 * Trees
   * Breadth-first search https://en.wikipedia.org/wiki/Breadth-first_search
-  * depth-first search
-* Quicksort, merge sort
+  * depth-first search https://en.wikipedia.org/wiki/Depth-first_search
+* Sort
+  * Quicksort https://en.wikipedia.org/wiki/Quicksort
+  * merge sort https://en.wikipedia.org/wiki/Merge_sort
 * Binary search
 * 2D arrays
 * Dynamic arrays
 * Binary search trees
 * Dynamic programming
-* Big-O analysis
+* ...
 
 
 ### algorithmie
