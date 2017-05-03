@@ -4,6 +4,15 @@ Voir aussi [[serveur]].
 ...
 
 
+## format d'une adresse électronique
+Incroyablement compliqué. Pas de regexp réellement valide.
+* https://en.wikipedia.org/wiki/Email_address (avec exemples)
+
+Du coup, normalization possible:
+* https://gitlab.com/ktsabolov/email-normalize
+* https://github.com/johnotander/normalize-email
+
+
 ## Envoi de courriels
 * http://stackoverflow.com/questions/12709239/again-sending-mail-through-php-from-an-ec2-instance/12945781#comment17562829_12945781
 * http://mandrill.com/features/
