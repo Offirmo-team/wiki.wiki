@@ -3,7 +3,9 @@ Successeur du [[XML]]. Voir aussi [[YAML]].
 http://www.json.org/
 
 ## Introduction
-...
+
+Alternatives
+- http://msgpack.org/index.html "It's like JSON. but fast and small."
 
 
 ## Utilisation / manipulation
