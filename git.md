@@ -44,6 +44,11 @@ Attention critique !
 * https://github.com/awslabs/git-secrets
 
 
+## bonnes pratiques
+* https://github.com/commitizen/conventional-commit-types
+* https://github.com/commitizen
+* https://github.com/conventional-changelog
+
 ## Utilisation générale
 
 ### spécifier son user/email
