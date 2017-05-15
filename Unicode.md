@@ -1,4 +1,4 @@
-Voir aussi [[i18n]], [[javascript]]
+Voir aussi [[i18n]], [[javascript]], [[emojis]]...
 
 ## Introduction
 
