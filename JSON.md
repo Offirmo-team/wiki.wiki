@@ -122,6 +122,6 @@ https://tools.ietf.org/html/rfc6901
 
 `"$ref": "#/info"`
 
-### logic
-http://jsonlogic.com/
-
+### logic / functions
+* http://jsonlogic.com/ "Build complex rules, serialize them as JSON, share them between front-end and back-end"
+* http://daily-javascript.com/articles/ljson/ "JSON extended with pure functions"
