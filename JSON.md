@@ -6,6 +6,7 @@ http://www.json.org/
 
 Alternatives
 - http://msgpack.org/index.html "It's like JSON. but fast and small."
+- [[YAML]]
 
 
 ## Utilisation / manipulation
