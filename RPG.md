@@ -1,9 +1,15 @@
 
-Types:
+Classification:
 * http://tvtropes.org/pmwiki/pmwiki.php/Main/WesternRPG
 * http://tvtropes.org/pmwiki/pmwiki.php/Main/EasternRPG
 * http://tvtropes.org/pmwiki/pmwiki.php/Main/WideOpenSandbox
 * console http://tvtropes.org/pmwiki/pmwiki.php/UsefulNotes/HowToPlayAConsoleRPG
+
+## Inspiration
+
+Mangas:
+* Lord Grim http://mangakakalot.com/chapter/quan_zhi_gao_shou/chapter_33
+* Dugeon http://mangakakalot.com/chapter/dungeon_ni_deai_o_motomeru_no_wa_machigatte_iru_darou_ka/chapter_71
 
 
 Butin:
