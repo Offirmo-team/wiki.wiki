@@ -5,8 +5,9 @@ http://www.json.org/
 ## Introduction
 
 Alternatives
-- http://msgpack.org/index.html "It's like JSON. but fast and small."
+- relaxed version http://hjson.org/ JS: https://github.com/hjson/hjson-js
 - [[YAML]]
+- http://msgpack.org/index.html "It's like JSON. but fast and small."
 
 
 ## Utilisation / manipulation
