@@ -28,6 +28,10 @@ APIs
 * FF available APIs https://developer.mozilla.org/en-US/Add-ons/WebExtensions/API
 * FF compatibility table https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Browser_support_for_JavaScript_APIs
 
+Tools
+* https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Getting_started_with_web-ext
+
+
 #### spécificités Chrome
 https://developer.chrome.com/extensions/packaging
 
