@@ -148,13 +148,14 @@ TODO exemple
 ## Techniques classiques
 
 ### en-tête de script
+http://stackoverflow.com/a/19622569/587407
+
 ```bash
-
-#! /bin/bash
-
-## http://stackoverflow.com/a/19622569/587407
-set -e
-trap 'exit' ERR
+#!/usr/bin/env bash
+## Supposedly run on a properly installed agent, see:
+## https://confluence.dashlane.com/display/WP/Bamboo+continuous+integration+-+ci
+set -u -e -o pipefail
+trap exit ERR
 ```
 
 ### se placer dans un dossier standard
