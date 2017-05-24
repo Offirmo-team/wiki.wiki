@@ -11,7 +11,7 @@ Ajout de capacités. Non trivial. Se poser la question d'un [[bookmarklet]].
 https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Content_Security_Policy#Default_Content_Security_Policy
 
 
-## API s
+## APIs
 
 ### "WebExtensions" (Chrome, FF, Edge...)
 WebExtensions : a cross-browser system for developing browser add-ons 
@@ -60,6 +60,26 @@ https://developer.apple.com/library/content/documentation/Tools/Conceptual/Safar
   * http://stackoverflow.com/questions/19197652/chrome-extension-to-send-message-from-popup-to-content-script
 * ...
 
+
+## Développement
+
+### Chrome
+- Go to `chrome://extensions` in your browser
+- Click 'Load unpacked extension' and choose the folder
+- To debug the background page, click 'Inspect views: background page'
+- To inspect the popup, you can right-click on it and click 'Inspect'
+
+### Firefox
+https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Temporary_Installation_in_Firefox
+- Go to `about:debugging` in your browser
+- Click on 'Load temporary add-on', and choose the manifest.json
+- To debug the background page, click 'Debug'
+- To inspect the popup, go to Tools > Web Developer > Browser Toolbox
+
+### Safari
+- Go to Develop > Show Extension Builder
+- At the bottom left, click the `+`, choose 'Add New Extension', and choose the folder xyz.safariextension
+- To debug the background page, click 'Inspect global page' in the extension builder
 
 
 ## Idées
