@@ -1,5 +1,11 @@
 Voir aussi [[javascript]]
 
+
+## écosystème
+* https://github.com/jiahaog/nativefier/
+
+
+## à trier
 * https://slack.engineering/building-hybrid-applications-with-electron-dc67686de5fb
 * https://stories.algolia.com/how-algolia-uses-electron-to-improve-internal-productivity-8e89efe60b59
 * https://www.smashingmagazine.com/2017/03/beyond-browser-web-desktop-apps/
