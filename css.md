@@ -4,6 +4,7 @@
 ## Introduction
 * http://fr.wikipedia.org/wiki/Feuilles_de_style_en_cascade
 * +++ http://iamvdo.me/blog/ce-que-vous-avez-toujours-voulu-savoir-sur-css
+* ++ https://x-team.com/blog/forc-fear-of-removing-css/
 * Réflexion http://motherfuckingwebsite.com/
   * et http://bettermotherfuckingwebsite.com/
 
