@@ -39,6 +39,9 @@ Spec
 * http://json-schema.org/documentation.html
 * http://json-schema.org/latest/json-schema-core.html#anchor8
 
+Store
+* http://schemastore.org/json/
+
 misc
 * http://swagger.io/specification/#schemaObject
 * https://tools.ietf.org/html/draft-zyp-json-schema-03
@@ -96,7 +99,7 @@ Example :
 ### Extensions
 +++ http://azimi.me/2015/07/16/split-swagger-into-smaller-files.html
 
-Exemple javascrip de résolution complète :
+Exemple javascript de résolution complète :
 ```js
 var resolve = require('json-refs').resolveRefs;
 var YAML = require('js-yaml');
