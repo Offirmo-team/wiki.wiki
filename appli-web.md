@@ -570,42 +570,6 @@ http://www.emoji-cheat-sheet.com/
 * ...
 
 
-## jeu
-
-Inventaire
-* http://packery.metafizzy.co/draggable.html
-
-Graphisme
-* CutJS http://dailyjs.com/2014/04/10/cutjs/ http://cutjs.org/
-
-Son
-* http://keithwhor.com/music/
-* http://01org.github.io/jWebAudio/
-* http://flippinawesome.org/2013/10/28/audio-synthesis-in-javascript/
-* http://blog.jetienne.com/blog/2014/02/18/webaudiox-a-dry-library-for-webaudio-api/
-
-frameworks
-* http://weblog.bocoup.com/building-multiplayer-html5-games-with-cloak/
-* https://playcanvas.com/
-* https://www.scirra.com/construct2
-* http://impactjs.com/
-
-
-### à trier
-* http://js13kgames.com/
-* http://phaser.io/
-* http://creativejs.com/2013/06/physically-based-rendering-physics-simulation/
-* pathfinding : https://github.com/prettymuchbryce/easystarjs
-* http://www.sitepoint.com/the-wds-title-sequence-explained-html5-and-css3-in-action/
-* http://www.sitepoint.com/html5-video-cross-browser-fall-backs
-* http://sitepointcom.createsend1.com/t/y-l-trkkhtk-xhjdtydht-bl/
-* http://coquette.maryrosecook.com/
-* téléphone comme contrôleur : http://www.muzzley.com/
-* http://jster.net/blog/mienfield-author-interview#.UVwg3Fcto78
-* http://microjs.com/#games
-* http://www.impressivewebs.com/demo-files/question-mark-js/
-* https://github.com/EvanBurchard/tyranoscript
-
 ## Qualité / test
 * http://www.sitepoint.com/adobe-shuts-browserlab/
 * http://www.sitepoint.com/modern-ie-browser-testing/
