@@ -33,6 +33,9 @@ JSON with padding http://en.wikipedia.org/wiki/JSONP
 ### JSON-schema
 Intro
 * https://bugventure.github.io/jsen/json-schema
+* https://cswr.github.io/JsonSchema/
+* https://jsonschema.net/
+ * ++ editor https://jsonschema.net/#/editor
 
 Spec
 * http://json-schema.org/
@@ -41,6 +44,8 @@ Spec
 
 Store
 * http://schemastore.org/json/
+  * GitHub https://github.com/SchemaStore/schemastore
+
 
 misc
 * http://swagger.io/specification/#schemaObject
