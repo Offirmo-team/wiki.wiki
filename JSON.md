@@ -16,6 +16,7 @@ Alternatives
 * `require(...)`
 * load-json-file
 * write-json-file
+* "Normalizes nested JSON according to a schema" https://github.com/paularmstrong/normalizr
 
 ### C++
 * Choix :
