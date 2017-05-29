@@ -1,5 +1,10 @@
 Voir aussi [[javascript]]
 
+## Introduction
+
+Advocacy:
+* https://githubengineering.com/how-four-native-developers-wrote-an-electron-app/
+
 
 ## écosystème
 * https://github.com/jiahaog/nativefier/
