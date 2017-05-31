@@ -12,6 +12,7 @@ Mangas:
 * Dugeon http://mangakakalot.com/chapter/dungeon_ni_deai_o_motomeru_no_wa_machigatte_iru_darou_ka/chapter_71
 * unique cheat http://mangakakalot.com/chapter/konjiki_no_moji_tsukai_yuusha_yonin_ni_makikomareta_unique_cheat/chapter_24
 * Customize http://mangakakalot.com/chapter/world_customize_creator/chapter_39
+* re:monster (XXX special NSFW) http://mangakakalot.com/chapter/remonster/chapter_31
 
 
 Butin:
