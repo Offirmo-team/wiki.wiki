@@ -1,5 +1,13 @@
 Voir aussi [[développement mobile]], [[Cordova]], [[iOs]]...
 
+
+## Appareils
+* https://oneplus.net/
+* https://www.essential.com/
+* https://store.google.com/category/phones
+* http://www.samsung.com/sg/smartphones/finder/
+
+
 ## Installation
 
 ### Android Studio
