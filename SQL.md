@@ -1,4 +1,4 @@
-Voir aussi [[MySQL]], [[PostgreSQL]]
+Voir aussi [[MySQL]], [[PostgreSQL]], [[SQLite]]...
 
 
 ```SQL
