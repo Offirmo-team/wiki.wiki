@@ -17,6 +17,7 @@ Mangas:
 * http://mangakakalot.com/chapter/doulou_dalu_manga/chapter_1
 * http://mangakakalot.com/chapter/douluo_dalu_ii_jueshui_tangmen/chapter_1
 * http://mangakakalot.com/chapter/douluo_dalu_3_the_legend_of_the_dragon_king/chapter_0.1
+* http://mangakakalot.com/chapter/spirit_blade_mountain/chapter_181
 
 I have read mainly, Douluo Dalu, Toaru No VRMMO Kadatsuki (Probs butchered that name), Xian Ni, The Great Conquerer and The Great Leader. 
 
