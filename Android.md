@@ -8,6 +8,11 @@ Voir aussi [[développement mobile]], [[Cordova]], [[iOs]]...
 * http://www.samsung.com/sg/smartphones/finder/
 
 
+## exotique
+* +++ http://www.jide.com/remixos
+* https://www.indiegogo.com/projects/chuwi-surbook-affordable-2-in-1-intel-pc-tablet--3#/
+
+
 ## Installation
 
 ### Android Studio
