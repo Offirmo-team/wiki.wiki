@@ -11,7 +11,7 @@ Mangas:
 * Lord Grim http://mangakakalot.com/chapter/quan_zhi_gao_shou/chapter_41.3
 * Dugeon http://mangakakalot.com/chapter/dungeon_ni_deai_o_motomeru_no_wa_machigatte_iru_darou_ka/chapter_71
 * unique cheat http://mangakakalot.com/chapter/konjiki_no_moji_tsukai_yuusha_yonin_ni_makikomareta_unique_cheat/chapter_24
-* Customize http://mangakakalot.com/chapter/world_customize_creator/chapter_39
+* Customize http://mangakakalot.com/chapter/world_customize_creator/chapter_40
 * re:monster (XXX special NSFW) http://mangakakalot.com/chapter/remonster/chapter_31
 * The legendary moonlight sculptor http://mangakakalot.com/chapter/the_legendary_moonlight_sculptor/chapter_100
 * http://mangakakalot.com/chapter/doulou_dalu_manga/chapter_1
