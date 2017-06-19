@@ -7,6 +7,7 @@ Voir aussi [[management]]
 * 10x
   * +++ https://medium.com/javascript-scene/getting-to-10x-results-what-any-developer-can-learn-from-the-best-54b6c296a5ef
   * http://www.effectiveengineer.com/blog/how-to-become-a-10x-engineer
+* suite http://www.effectiveengineer.com/blog/secret-to-growing-software-engineering-career
 
 ## rester pertinent et employable
 * https://www.linkedin.com/pulse/8-ways-always-stay-employable-changing-times-job-market-f-s-link
