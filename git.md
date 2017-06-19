@@ -1,4 +1,4 @@
-***git*** est un outil de [[gestion de configuration]] (ou [[SCM]]). Voir aussi [[github]], [[braid]].
+***git*** est un outil de [[gestion de configuration]] (ou [[SCM]]). Voir aussi [[github]], [[braid]], [[SVN]], [[Mercurial]], [[ClearCae]], [[CVS]]...
 
 Commandes les plus utiles :
 ```bash
