@@ -2,7 +2,11 @@ Voir aussi [[management]]
 
 ## Opérationel
 * SO skills list https://stackoverflow.com/company/salary/skills/web-developer
-
+* junior https://hackernoon.com/learn-to-code-in-2017-get-hired-and-have-fun-along-the-way-5ff4c1b1a790
+* senior https://hackernoon.com/developers-edge-how-to-become-a-senior-developer-f1ec1738cf45
+* 10x
+  * +++ https://medium.com/javascript-scene/getting-to-10x-results-what-any-developer-can-learn-from-the-best-54b6c296a5ef
+  * http://www.effectiveengineer.com/blog/how-to-become-a-10x-engineer
 
 ## rester pertinent et employable
 * https://www.linkedin.com/pulse/8-ways-always-stay-employable-changing-times-job-market-f-s-link
