@@ -1,23 +1,34 @@
 Voir aussi [[management]]
 
+## Opérationel
+* SO skills list https://stackoverflow.com/company/salary/skills/web-developer
+
+
+## rester pertinent et employable
 * https://www.linkedin.com/pulse/8-ways-always-stay-employable-changing-times-job-market-f-s-link
 * https://www.sitepoint.com/work-effectively-in-a-web-development-team/
 * https://stackoverflow.com/company/salary/skills/web-developer
 * https://docs.google.com/spreadsheets/d/1T7_syHUrNXXvgT8Eh8oJqxeWRXObTzQyPu7mRrDp5Og/edit#gid=186875827
 * JS project checklist https://github.com/bitovi/checklist
 
-Tendances:
+
+
+## Futur et tendances
 * http://www.zdnet.com/article/which-programming-languages-are-most-popular-and-what-does-that-even-mean/
 * http://www.lemonde.fr/campus/article/2016/09/19/les-developpeurs-rois-du-marche-de-l-emploi-en-france_4999772_4401467.html
 
-Salaire:
+
+## Salaire
 * $120,400 https://stackoverflow.com/company/salary/calculator?p=1&e=10&s=2
 * $97,768 https://buffer.com/salary?r=1&l=9&e=2&q=1
 * salaire des développeurs 2016 http://jobprod.com/salaires-developpeurs-2016/
 
-Reconnaissance
+
+## Reconnaissance / Street cred
 * https://en.wikipedia.org/wiki/European_Engineer
 
+
+## TOSORT
 Web
 * chemins https://github.com/kamranahmedse/developer-roadmap
 * https://philipwalton.com/articles/how-to-become-a-great-front-end-engineer/
