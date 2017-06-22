@@ -1,9 +1,25 @@
 
+## Introduction
+What is a RPG ?
+* http://sinisterdesign.net/what-makes-an-rpg-an-rpg-a-universal-definition/
+* http://zelda.gamepedia.com/RPG
+
+Key elements of an RPG:
+* Story and setting
+* Exploration and quests
+* Items and inventory
+* Character development
+* Experience and levels
+* Combat
+* User interface and graphics
+* Story and setting
+
 Classification:
-* http://tvtropes.org/pmwiki/pmwiki.php/Main/WesternRPG
-* http://tvtropes.org/pmwiki/pmwiki.php/Main/EasternRPG
-* http://tvtropes.org/pmwiki/pmwiki.php/Main/WideOpenSandbox
-* console http://tvtropes.org/pmwiki/pmwiki.php/UsefulNotes/HowToPlayAConsoleRPG
+* Western http://tvtropes.org/pmwiki/pmwiki.php/Main/WesternRPG
+* Eastern http://tvtropes.org/pmwiki/pmwiki.php/Main/EasternRPG
+* Open world http://tvtropes.org/pmwiki/pmwiki.php/Main/WideOpenSandbox
+* Console http://tvtropes.org/pmwiki/pmwiki.php/UsefulNotes/HowToPlayAConsoleRPG
+
 
 ## Inspiration
 
