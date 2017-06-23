@@ -2,7 +2,8 @@ Voir aussi [[management]]
 
 ## idéal
 * Charte éthique http://home.iesf.fr/offres/doc_inline_src/752/150731_Charte_ethique.pdf
-
+* https://developers.slashdot.org/story/17/05/23/1745236/coding-is-not-fun-its-technically-and-ethically-complex
+* https://developers.slashdot.org/story/17/03/01/1643251/programmers-are-confessing-their-coding-sins-to-protest-a-broken-job-interview-process
 
 ## Opérationel
 * SO skills list https://stackoverflow.com/company/salary/skills/web-developer
