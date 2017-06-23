@@ -1,5 +1,9 @@
 Voir aussi [[management]]
 
+## idéal
+* Charte éthique http://home.iesf.fr/offres/doc_inline_src/752/150731_Charte_ethique.pdf
+
+
 ## Opérationel
 * SO skills list https://stackoverflow.com/company/salary/skills/web-developer
 * junior https://hackernoon.com/learn-to-code-in-2017-get-hired-and-have-fun-along-the-way-5ff4c1b1a790
