@@ -38,11 +38,11 @@ Manuels
 * [[Chrome]]
 * [[Firefox]]
 * Interface
-  * (or not ?) https://bahoom.com/hyperswitch
-  * (or not ?) https://bahoom.com/hyperdock
-  * https://brawersoftware.com/products/ubar
+  * ++ http://www.irradiatedsoftware.com/sizeup/
+  * ++ Beta https://bahoom.com/hyperswitch
+  * XXX demo https://bahoom.com/hyperdock
   * http://www.irradiatedsoftware.com/cinch/
-  * http://www.irradiatedsoftware.com/sizeup/
+  * https://brawersoftware.com/products/ubar
 * screensave http://padbury.me/clock/
 * stretchly https://github.com/hovancik/stretchly/releases
 * https://www.virtualbox.org/wiki/Downloads
