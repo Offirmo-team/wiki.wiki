@@ -37,7 +37,7 @@ https://github.com/drduh/macOS-Security-and-Privacy-Guide (couvre aussi l'instal
 Manuels
 * [[Chrome]]
 * [[Firefox]]
-Interface
+* Interface
   * (or not ?) https://bahoom.com/hyperswitch
   * (or not ?) https://bahoom.com/hyperdock
   * https://brawersoftware.com/products/ubar
