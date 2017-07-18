@@ -41,7 +41,7 @@ bug ibus ? http://stackoverflow.com/questions/33651898/resolving-ibus-issue-ibus
 
 ### Réglages
 
-#### W2016
+#### W2017
 
 Appearance & behavior
 * Appearance
@@ -61,7 +61,6 @@ Keymap
   * "Run > step over" de "alt + pomme + R" à F10
   * "Run > step into" de "alt + pomme + R" à F11
 
-
 Editor
 * General
   * [x] change font size on ctrl+wheel
@@ -76,9 +75,9 @@ Editor
     * [x] mark modified tabs
     * [ ] show tab tooltips
     * tab limit : 100
-* Colors and Fonts
-  * Font
-    * [change] Fira Code (retina) 12 / Source Code Pro 13
+* Font
+  * [change] Fira Code (retina) 12 / Source Code Pro 13
+* Color Scheme
   * General
     * Text > Whitespaces : 230/230/230 E6E6E6 OR D6D6D6 (solarized)
   * Debugger
@@ -100,11 +99,9 @@ Editor
 Plugins
 ```
 .ignore
-AngularJS
-Apache config .htaccess
 Awesome Console
 BashSupport
-Bootstrap 3   https://github.com/JasonMortonNZ/bootstrap3-phpstorm-plugin
+Bootstrap 4
 CMD support
 Color Ide  <- for interface to follow editor color
 CommonJS AutoComplete
@@ -117,15 +114,20 @@ Grep Console  <-- + activer "ansi colors" http://stackoverflow.com/a/14584030/58
 ini4Idea .ini
 Inspection-JS
 Ionic Framework ?
-Key promoter
+Key promoter X
 Lines sorter
 gfm or Markdown support (do NOT use JetBrains Markdown support, very slow !)
 Override File Language
 Require.js plugin
 Show as...
-Unicode Browser (bof)
+SnakeYAML ?
+```
+
+old
+```
+AngularJS
+Apache config .htaccess
 Vagrant
-YAML
 ```
 
 Version Control
