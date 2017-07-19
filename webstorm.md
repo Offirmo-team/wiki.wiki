@@ -55,6 +55,7 @@ Appearance & behavior
   * [ ] use safe write
 
 Keymap
+* Mac OS X 10.5+
 * (macOS) remove "editor actions > Delete line" with pomme + backspace
 * (macOS) change run commands à la "Chrome"
   * "Run > Resume program" de "alt + pomme + R" à F8
