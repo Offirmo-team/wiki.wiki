@@ -57,6 +57,7 @@ Appearance & behavior
 Keymap
 * Mac OS X 10.5+
 * (macOS) remove "editor actions > Delete line" with pomme + backspace
+* (macOS) remove "go to definition" with altgr + space
 * (macOS) change run commands à la "Chrome"
   * "Run > Resume program" de "alt + pomme + R" à F8
   * "Run > step over" de "alt + pomme + R" à F10
@@ -86,7 +87,7 @@ Editor
 * Code style
   * unix separators
   * margin 120
-  * [ ] wrap on typing.  <<< à expérimenter
+  * [ ] wrap on typing.   NOO
   * default indent : tabs 3/3/0
 * Inspections
   * Javascript
