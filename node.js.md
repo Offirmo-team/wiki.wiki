@@ -142,7 +142,8 @@ Ex.
 
 
 ### Bonnes pratiques
-https://blog.heroku.com/archives/2014/3/11/node-habits
+* https://blog.heroku.com/archives/2014/3/11/node-habits
+* ++ http://goldbergyoni.com/checklist-best-practice-of-node-js-in-production/
 
 ### Gestion d'erreur
 * http://docs.nodejitsu.com/articles/errors/what-are-the-error-conventions
