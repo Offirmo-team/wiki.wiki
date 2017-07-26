@@ -45,6 +45,7 @@ Manuels
   * https://brawersoftware.com/products/ubar
 * screensave http://padbury.me/clock/
 * stretchly https://github.com/hovancik/stretchly/releases
+* https://freemacsoft.net/appcleaner/
 * https://www.virtualbox.org/wiki/Downloads
 * https://www.macbartender.com/
 * https://bjango.com/mac/istatmenus/
