@@ -1,5 +1,7 @@
 Voir page principale [[wordpress]]
 
+Voir plus bas pour OpenShift 2
+
 
 ## Installation du cœur
 * **(wp-cli auto)** accéder à l'application : l'installeur apparaît
@@ -221,9 +223,13 @@ utiliser cette technique : http://www.mcbsys.com/blog/2015/05/configure-wordpres
 * créer un appli PHP 5.4 / MySQL 5.5
 * ajouter phpmyadmin comme proposé
 * créer une clé
-* récupérer les identifiants et utiliser filezilla + pageant
+* récupérer les identifiants et utiliser filezilla "SFTP" + "fichier de clé" identifiant + clé privée
 
-Voir aussi les conseils ici https://disqus.com/home/discussion/openshift-blog/12_tips_for_hosting_wordpress_on_openshift/
+### uploader une sauvegarde
+Uploader le backup + importbuddy dans `app-root/runtime/repo`
+
+
+Voir aussi les conseils ici https://disqus.com/home/discussion/openshift-blog/12_tips_for_hosting_wordpress_on_openshift/. https://blog.openshift.com/12-tips-for-hosting-wordpress-on-openshift/
 
 #### Pointer le nom de domaine
 * https://help.openshift.com/hc/en-us/articles/202301854-How-can-I-set-up-my-own-domain-name-to-point-to-my-app-
