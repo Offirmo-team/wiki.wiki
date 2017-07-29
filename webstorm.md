@@ -93,6 +93,7 @@ Editor
   * Javascript
     * Code style issues
       * [ ] Unterminated statement
+      $ [ ] unneeded last commas (x2)
 * File encodings
   * tout UTF8
 * Spelling
