@@ -1,5 +1,7 @@
 See also [[google]]
 
+## Install
+
 Extensions
 * Suspender https://chrome.google.com/webstore/detail/the-great-suspender/klbibkeccnjlkjkiokjodocebajanakg
 * uMatrix https://chrome.google.com/webstore/detail/umatrix/ogfcmafjalglgifnmanfmnieipoejdcf
@@ -17,3 +19,10 @@ Dev
 * GitHub tab size https://chrome.google.com/webstore/detail/tab-size-on-github/ofjbgncegkdemndciafljngjbdpfmbkn
 * GitHub Wiki Search https://chrome.google.com/webstore/detail/wiki-search-for-github/gdifdhnjmjaidbajhapmbcbnoocoeooc
 
+
+## Hack
+
+### ExoBrowser
+* prez https://www.meetup.com/fr-FR/Nodejs-Paris/events/152949512/?eventId=152949512
+* https://github.com/spolu/exo_browser_save
+* https://github.com/breach/thrust
