@@ -5,6 +5,16 @@ Voir aussi [[management]]
 * https://developers.slashdot.org/story/17/05/23/1745236/coding-is-not-fun-its-technically-and-ethically-complex
 * https://developers.slashdot.org/story/17/03/01/1643251/programmers-are-confessing-their-coding-sins-to-protest-a-broken-job-interview-process
 
+## mesure
+* https://stackoverflow.com/company/salary/skills/web-developer?e=13&l=1
+* https://github.com/kamranahmedse/developer-roadmap
+
+## conseils
+* https://philipwalton.com/articles/how-to-become-a-great-front-end-engineer/
+* https://medium.com/javascript-scene/getting-to-10x-results-what-any-developer-can-learn-from-the-best-54b6c296a5ef
+* https://hackernoon.com/developers-edge-how-to-become-a-senior-developer-f1ec1738cf45
+
+
 ## Opérationel
 * SO skills list https://stackoverflow.com/company/salary/skills/web-developer
 * junior https://hackernoon.com/learn-to-code-in-2017-get-hired-and-have-fun-along-the-way-5ff4c1b1a790
