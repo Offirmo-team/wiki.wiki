@@ -1,3 +1,4 @@
+See also [[google]]
 
 Extensions
 * Suspender https://chrome.google.com/webstore/detail/the-great-suspender/klbibkeccnjlkjkiokjodocebajanakg
