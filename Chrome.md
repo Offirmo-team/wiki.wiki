@@ -26,3 +26,10 @@ Dev
 * prez https://www.meetup.com/fr-FR/Nodejs-Paris/events/152949512/?eventId=152949512
 * https://github.com/spolu/exo_browser_save
 * https://github.com/breach/thrust
+
+### via Electron
+pas de webextensions :-(
+* https://github.com/pfrazee/pfrazee.github.io/blob/moreaboutp2p/_posts/2015-09-08-building-electron-browser-pt1.md
+* https://github.com/pfrazee/electron-browser
+* https://github.com/beakerbrowser/beaker
+* https://gist.github.com/alexstrat/0bc561e769664fc9ab520b73c0a2dd2c
