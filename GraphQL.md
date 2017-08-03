@@ -1,9 +1,10 @@
 Voir aussi [[REST]], [[API web]]
 
 ## Intro
-https://graphql.guide/
-
+* https://graphql.guide/
+* https://www.howtographql.com/
 * ++ Intro + advocacy + demo https://www.compose.com/articles/use-all-the-databases-part-1/
+
 
 Écosystème
 * https://facebook.github.io/relay/
