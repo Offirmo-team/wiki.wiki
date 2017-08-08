@@ -20,3 +20,7 @@ npm install --save-dev webpack-load-plugins
 ```
 
 * http://webpack.github.io/docs/configuration.html
+
+
+## TOSORT
+* https://github.com/samccone/bundle-buddy
