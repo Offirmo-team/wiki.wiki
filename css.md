@@ -15,6 +15,7 @@ Références :
 * http://cdn.dzone.com/sites/all/files/refcardz/rc019-corecss1_online.pdf
 * http://cdn.dzone.com/sites/all/files/refcardz/rc025-corecss2_online.pdf
 * http://cdn.dzone.com/sites/all/files/refcardz/rc034-010d-css3.pdf
+* specificity: https://stuffandnonsense.co.uk/archives/css_specificity_wars.html
 
 Misc
 * ;-) http://saijogeorge.com/css-puns/
