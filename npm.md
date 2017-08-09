@@ -16,6 +16,10 @@ Fondamentaux
 * http://dontkry.com/posts/code/modules-the-right-way.html
 
 
+## sécurité
+* https://twitter.com/nzgb/status/892388610896429056
+
+
 ## Utilisation
 * Création d'un module : voir aussi [[module web]].
 * doit-on ajouter node_modules dans git ou pas ? http://www.futurealoof.com/posts/nodemodules-in-git.html
