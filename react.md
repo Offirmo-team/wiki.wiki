@@ -429,3 +429,4 @@ http://stackoverflow.com/questions/25026399/uncaught-error-invariant-violation-f
 * https://github.com/pheuter/essential-react
 * https://github.com/eferte/pres-reactjs
 * https://blog.risingstack.com/the-react-way-getting-started-tutorial/
+* https://daveceddia.com/create-react-app-express-production/
