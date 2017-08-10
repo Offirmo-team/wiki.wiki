@@ -95,6 +95,7 @@ Libs
 Voir [[node.js]]
 
 ### page web
+* +++ https://hackcabin.com/post/managing-async-dependencies-javascript/
 * http://learn.jquery.com/javascript-101/running-code/
 * https://eager.io/blog/everything-I-know-about-the-script-tag/
 ```html
