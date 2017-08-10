@@ -21,6 +21,10 @@ Classification:
 * Console http://tvtropes.org/pmwiki/pmwiki.php/UsefulNotes/HowToPlayAConsoleRPG
 
 
+## Théorie
+* https://en.wikipedia.org/wiki/GNS_theory
+
+
 ## Inspiration
 
 Mangas:
