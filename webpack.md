@@ -22,5 +22,7 @@ npm install --save-dev webpack-load-plugins
 * http://webpack.github.io/docs/configuration.html
 
 
+## avancé
+* https://medium.com/webpack/unambiguous-webpack-config-with-typescript-8519def2cac7
 ## TOSORT
 * https://github.com/samccone/bundle-buddy
