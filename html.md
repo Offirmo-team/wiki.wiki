@@ -184,15 +184,23 @@ all HTML5 types :
 ```html
 <input type="file">
 
+<form action="">
+   <label>
+      <input type="radio" name="foo" id="optionsRadios1" value="option1" disabled>
+      Option three is disabled
+   </label>
+   <label>
+      <input type="radio" name="foo" id="optionsRadios2" value="option2" disabled>
+      Option three is disabled
+   </label>
+</form>
+
 <label>
   <input type="checkbox" value="" disabled>
   Option two is disabled
 </label>
 
-<label>
-  <input type="radio" name="optionsRadios" id="optionsRadios3" value="option3" disabled>
-  Option three is disabled
-</label>
+
 
 <textarea rows="3"></textarea>
 
