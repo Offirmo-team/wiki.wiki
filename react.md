@@ -10,6 +10,7 @@ Tutoriels
 React
 * ++ https://egghead.io/series/react-fundamentals
 * ++ https://camjackson.net/post/9-things-every-reactjs-beginner-should-know
+* ++ https://www.robinwieruch.de/learn-react-before-using-redux/
 * http://facebook.github.io/react/docs/getting-started.html
   * http://facebook.github.io/react/docs/tutorial.html
 * http://blog.risingstack.com/the-react-way-getting-started-tutorial/
