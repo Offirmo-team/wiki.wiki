@@ -46,6 +46,8 @@ SOLID (object-oriented design) http://en.wikipedia.org/wiki/SOLID_(object-orient
 
 ## Concepts
 * O notation https://rob-bell.net/2009/06/a-beginners-guide-to-big-o-notation/
+* composition
+ * «software development is “the act of breaking a complex problem down into smaller problems, and composing simple solutions to form a complete solution to the complex problem.» https://medium.com/javascript-scene/composing-software-an-introduction-27b72500d6ea
 * programmation fonctionelle
   * http://jrsinclair.com/articles/2016/gentle-introduction-to-functional-javascript-intro/
   * Immutabilité https://auth0.com/blog/2016/03/23/intro-to-immutable-js/
