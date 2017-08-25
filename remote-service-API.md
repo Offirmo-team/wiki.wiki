@@ -15,6 +15,7 @@ Voir -> [[REST]], [[GraphQL]]
 
 ## Interface
 See [[swagger]]
+* Versionnage: https://stripe.com/blog/api-versioning
 
 ### Mime Types
 http://tools.ietf.org/html/rfc6838
