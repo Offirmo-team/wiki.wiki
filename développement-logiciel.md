@@ -1,4 +1,4 @@
-Voir aussi [[intégration continue]], [[design patterns]], [[concurrence]]
+Voir aussi [[intégration continue]], [[design patterns]], [[concurrence]], [[i18n]]...
 
 Jokes http://eattheworldbook.com/content.html
 
