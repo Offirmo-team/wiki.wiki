@@ -2,6 +2,7 @@ Voir aussi [[GraphQL]], [[API web]], [[http]], [[appli web]]
 
 
 ## Introduction
+* https://medium.freecodecamp.org/rest-apis-are-rest-in-peace-apis-long-live-graphql-d412e559d8e4
 * http://fr.slideshare.net/guilhermecaelum/rest-in-practice
 
 
