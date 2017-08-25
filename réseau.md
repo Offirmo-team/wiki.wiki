@@ -1,0 +1,1 @@
+http://www.verizoninternet.com/bookmark/how-wifi-works/
