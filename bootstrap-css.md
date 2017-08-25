@@ -22,3 +22,4 @@ http://mgcrea.github.io/angular-strap/
 
 * UI éditeur : https://builder.divshot.com/#/projects
 * templates http://bootstrapzero.com/
+* template http://coreui.io/
