@@ -1,6 +1,6 @@
 Un "framework" CSS léger. http://www.blueprintcss.org/
 
-**XXX Utiliser plutôt [[bootstrap]] !**
+**XXX Utiliser plutôt [[bootstrap css]] !**
 
 ## Introduction
 Blueprint est un ensemble de feuilles de style qui constituent une bonne base sur laquelle développer ses propres feuilles de style. De nombreux éléments sont pré-configurés.
