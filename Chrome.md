@@ -22,6 +22,10 @@ Dev
 
 ## Hack
 
+### puppeteer
+Headless Chrome Node API 
+https://github.com/GoogleChrome/puppeteer
+
 ### ExoBrowser
 * prez https://www.meetup.com/fr-FR/Nodejs-Paris/events/152949512/?eventId=152949512
 * https://github.com/spolu/exo_browser_save
