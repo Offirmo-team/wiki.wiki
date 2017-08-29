@@ -19,6 +19,10 @@ Sources :
 Installation : http://rubyforge.org/frs/?group_id=167
 
 ## Sécurité
+...
+
+## Installation
+...
 
 ## Utilisation
 
