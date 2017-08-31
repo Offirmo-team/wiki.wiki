@@ -10,6 +10,9 @@ Advocacy:
 * toolbox https://github.com/yoshuawuyts/electron-collection
 * https://github.com/jiahaog/nativefier/
 
+## alternatives
+* https://medium.com/dailyjs/put-your-electron-app-on-a-diet-with-electrino-c7ffdf1d6297
+
 
 ## à trier
 * https://slack.engineering/building-hybrid-applications-with-electron-dc67686de5fb
