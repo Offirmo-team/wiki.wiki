@@ -36,7 +36,7 @@ Mangas:
 * Dugeon http://mangakakalot.com/chapter/dungeon_ni_deai_o_motomeru_no_wa_machigatte_iru_darou_ka/chapter_75
 * unique cheat http://mangakakalot.com/chapter/konjiki_no_moji_tsukai_yuusha_yonin_ni_makikomareta_unique_cheat/chapter_28
 * Customize http://mangakakalot.com/chapter/world_customize_creator/chapter_41
-* re:monster (XXX special NSFW) http://mangakakalot.com/chapter/remonster/chapter_33
+* re:monster (XXX special NSFW) http://mangakakalot.com/chapter/remonster/chapter_34
 * Spirit blade mountain (XXX special NSFW) http://mangakakalot.com/chapter/spirit_blade_mountain/chapter_220
 
 I have read mainly, Douluo Dalu, Toaru No VRMMO Kadatsuki (Probs butchered that name), Xian Ni, The Great Conquerer and The Great Leader. 
