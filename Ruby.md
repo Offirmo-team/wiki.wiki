@@ -22,7 +22,15 @@ Installation : http://rubyforge.org/frs/?group_id=167
 ...
 
 ## Installation
-...
+Utiliser rvm
+
+### rvm
+https://rvm.io/
+```bash
+brew install gnupg
+gpg --keyserver hkp://keys.gnupg.net --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3
+```
+
 
 ## Utilisation
 
