@@ -21,6 +21,11 @@ https://docs.google.com/document/d/1DMacL7iwjSMPP0ytZfugpU4v0PWUK0BT6lhyaVEmlBQ/
 * Multiplayer board game
 * Multiplayer RPG
 
+Progressive web apps:
+* ++ bonne intro https://alistapart.com/article/yes-that-web-project-should-be-a-pwa
+* https://medium.com/@slightlylate/progressive-apps-escaping-tabs-without-losing-our-soul-3b93a8561955
+* + roadmap https://cloudfour.com/thinks/a-progressive-roadmap-for-your-progressive-web-app/
+
 
 ## [[Sécurité]]
 Voir aussi [[sécurité]] et [[javascript#sécurité]].
