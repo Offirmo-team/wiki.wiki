@@ -46,3 +46,7 @@ I have read mainly, Douluo Dalu, Toaru No VRMMO Kadatsuki (Probs butchered that 
 Butin:
 * https://www.giantbomb.com/color-coded-loot/3015-4702/
 * http://tvtropes.org/pmwiki/pmwiki.php/Main/ColorCodedItemTiers
+
+
+## Combats
+https://www.wired.com/2014/02/eve-online-battle-of-b-r/
