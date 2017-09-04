@@ -74,27 +74,9 @@ https://github.com/Offirmo/open-source-dev-env
 * http://origami.design/
 * https://github.com/almonk/shrink2
 
-brew :-(
-```bash
-su - admin
-brew install yarn gnupg
-```
+brew: à installer en tant qu'utilisateur
 
-Ruby (need brew gnupg)
-* L'installer en admind'abord pour être sûr d'avoir toutes les deps ?
-```bash
-gpg --keyserver hkp://keys.gnupg.net --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3
-\curl -sSL https://get.rvm.io | bash -s stable
-(reload terminal)
-rvm autolibs read-only    # cf http://stackoverflow.com/a/19696719/587407
-rvm install ruby-2.4
-which ruby
-which gem
-gem install bundle
-```
-
-```
-
+Ruby: voir [[Ruby#installation]]
 
 
 ## Utilisation
