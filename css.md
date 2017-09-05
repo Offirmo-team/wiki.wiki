@@ -102,6 +102,7 @@ On peut aussi donner plusieurs classes :
   * Selectionner à chaque quatre éléments, en comment par le premier `li:nth-child(4n-7)` /* or 4n+1 */
   * seulement les positions paires ou les impaires `li:nth-child(odd)` `li:nth-child(even)`
   * le dernier élément de la liste `li:last-child`
+    * tout sauf le dernier `:not(:last-child)`
   * l’avant-dernier élément de la liste `li:nth-last-child(2)`
 
 
