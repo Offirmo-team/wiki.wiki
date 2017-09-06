@@ -13,6 +13,7 @@ Voir :
   * https://dev.twitter.com/cards/overview
   * https://dev.twitter.com/cards/types/summary
   * **validator** https://cards-dev.twitter.com/validator
+  * XXX Twitter slightly crop the images sides
 * facebook
  * https://developers.facebook.com/docs/sharing/webmasters#markup
   * https://developers.facebook.com/docs/sharing/best-practices#tags
