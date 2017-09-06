@@ -12,11 +12,11 @@ Voir :
 | intro  	|   	| https://dev.twitter.com/cards/overview https://dev.twitter.com/cards/getting-started 	|   	|   	|
 | reference  	| https://developers.facebook.com/docs/sharing/webmasters#markup | https://dev.twitter.com/cards/markup https://dev.twitter.com/cards/types/summary https://dev.twitter.com/cards/types/summary-large-image 	| https://www.linkedin.com/help/linkedin/answer/46687/making-your-website-shareable-on-linkedin?lang=en  	|   	|
 | best practices  	| https://developers.facebook.com/docs/sharing/best-practices#tags  	|   	|   	|   	|
-| image absolute min size  	| 600 x 315  	|   	| 1200 x 627  	|   	|
+| image absolute min size  	| 600 x 315  	| 300x157  	| 1200 x 627  	|   	|
 | image recommended min size  	| 1200 x 630  	|   	|   	|   	|
-| image max size  	|   	|   	|   	|   	|
+| image max size  	|   	| 4096x4096  	|   	|   	|
 | image max weight  	| 8MB  	|   	| 5MB  	|   	|
-| image recommended ratio  	| 1.91:1  	|   	| 1.91:1  	|   	|
+| image recommended ratio  	| 1.91:1  	| 2:1  	| 1.91:1  	|   	|
 | share widget  	| https://developers.facebook.com/docs/plugins/share-button/#  	|   	| https://developer.linkedin.com/plugins/share  	| https://dev.twitter.com/web/tweet-button  	|
 | validator  	| https://developers.facebook.com/tools/debug/  	| https://cards-dev.twitter.com/validator  	|   	|   	|
 
