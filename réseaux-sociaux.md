@@ -20,6 +20,7 @@ Voir :
   * Use images that are at least 1200 x 630 pixels for the best display on high resolution devices. At the minimum, you should use images that are 600 x 315 pixels to display link page posts with larger images. Images can be up to 8MB in size. Should be close to 1.91:1 ratio
   * **validator** (need logged in) https://developers.facebook.com/tools/debug/
   * XXX the validator will not scrap a page again before 4 days, so be careful when debugging!
+  * XXX the validator seems to prefer the 1st big image of the page rather than the meta one!
 
 Images:
 * https://makeawebsitehub.com/social-media-image-sizes-cheat-sheet/
