@@ -5,29 +5,30 @@ Voir :
 * [[pinterest]]
 * ...
 
-## Shareable page
+## Shareability
+
+|   	| facebook  	| Twitter  	| LinkedIn  	| Slack  	|
+|:-:	|:-:	|:-:	|:-:	|:-:	|
+| intro  	|   	| https://dev.twitter.com/cards/overview https://dev.twitter.com/cards/getting-started 	|   	|   	|
+| reference  	| https://developers.facebook.com/docs/sharing/webmasters#markup | https://dev.twitter.com/cards/markup https://dev.twitter.com/cards/types/summary https://dev.twitter.com/cards/types/summary-large-image 	| https://www.linkedin.com/help/linkedin/answer/46687/making-your-website-shareable-on-linkedin?lang=en  	|   	|
+| best practices  	| https://developers.facebook.com/docs/sharing/best-practices#tags  	|   	|   	|   	|
+| image absolute min size  	| 600 x 315  	|   	| 1200 x 627  	|   	|
+| image recommended min size  	| 1200 x 630  	|   	|   	|   	|
+| image max size  	|   	|   	|   	|   	|
+| image max weight  	| 8MB  	|   	| 5MB  	|   	|
+| image recommended ratio  	| 1.91:1  	|   	| 1.91:1  	|   	|
+| share widget  	| https://developers.facebook.com/docs/plugins/share-button/#  	|   	| https://developer.linkedin.com/plugins/share  	| https://dev.twitter.com/web/tweet-button  	|
+| validator  	| https://developers.facebook.com/tools/debug/  	| https://cards-dev.twitter.com/validator  	|   	|   	|
+
+
 * facebook
-  * https://developers.facebook.com/docs/sharing/webmasters#markup
-  * https://developers.facebook.com/docs/sharing/best-practices#tags
-  * Use images that are at least 1200 x 630 pixels for the best display on high resolution devices. At the minimum, you should use images that are 600 x 315 pixels to display link page posts with larger images. Images can be up to 8MB in size. Should be close to 1.91:1 ratio
   * XXX the image link must be a full url
   * XXX the parser will not scrap a page again before 4 days, so be careful when debugging!
-  * XXX the parser seems to prefer the 1st big image of the page rather than the meta one!
-  * **validator** (need logged in) https://developers.facebook.com/tools/debug/
-  * **Share generator** https://developers.facebook.com/docs/plugins
+  * XXX the parser may prefer the 1st big image of the page rather than the meta one!
 * Twitter
   * NOTE: twitter is able to read some facebook og: properties
-  * https://dev.twitter.com/cards/overview
-  * https://dev.twitter.com/cards/types/summary
-  * **reference** https://dev.twitter.com/cards/markup
-  * **validator** https://cards-dev.twitter.com/validator
   * XXX Twitter slightly crop the images sides
 * Linkedin
-  * **Share generator** https://developer.linkedin.com/plugins/share
-  * are the image requirements specific to the LinkedIn sharing module:
-    * Max file size: 5 MB
-    * Minimum image dimensions: 1200 (w) x 627 (h) pixels
-    * Recommended ratio: 1.91:1
   * Images http://www.edigitalagency.com.au/linkedin/new-optimal-image-size-linkedin-posts/
 * Google http://schema.org/docs/gs.html
 
