@@ -5,7 +5,7 @@ Voir :
 * [[pinterest]]
 * ...
 
-## Shareable pages
+## Shareable page
 * facebook
   * https://developers.facebook.com/docs/sharing/webmasters#markup
   * https://developers.facebook.com/docs/sharing/best-practices#tags
@@ -19,6 +19,7 @@ Voir :
   * NOTE: twitter is able to read some facebook og: properties
   * https://dev.twitter.com/cards/overview
   * https://dev.twitter.com/cards/types/summary
+  * **reference** https://dev.twitter.com/cards/markup
   * **validator** https://cards-dev.twitter.com/validator
   * XXX Twitter slightly crop the images sides
 * Linkedin
