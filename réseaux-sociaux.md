@@ -7,7 +7,7 @@ Voir :
 
 ## Shareability
 
-|   	| facebook  	| Twitter  	| LinkedIn  	| Slack  	|
+|   	| facebook  	| Twitter  	| LinkedIn  	| Slack / misc  	|
 |:-:	|:-:	|:-:	|:-:	|:-:	|
 | intro  	|   	| https://dev.twitter.com/cards/overview https://dev.twitter.com/cards/getting-started 	|   	|   	|
 | reference  	| https://developers.facebook.com/docs/sharing/webmasters#markup | https://dev.twitter.com/cards/markup https://dev.twitter.com/cards/types/summary https://dev.twitter.com/cards/types/summary-large-image 	| https://www.linkedin.com/help/linkedin/answer/46687/making-your-website-shareable-on-linkedin?lang=en  	|   	|
@@ -17,6 +17,8 @@ Voir :
 | image max size  	|   	| 4096x4096  	|   	|   	|
 | image max weight  	| 8MB  	|   	| 5MB  	|   	|
 | image recommended ratio  	| 1.91:1  	| 2:1  	| 1.91:1  	|   	|
+| **1200x630** actual displayed size (retina) 	| ~968x542 (1:79, cropped) 	| ?	| ~1038x543 (1.91✓)  	| slack 800x418 (1.91✓) s 348x231 (1.5, cropped)   	|
+| **2048x1024** actual displayed size (retina) 	| ?	| ~1006x503 (2:1, cropped and zoomed)  	| ?	| ? 	|
 | share widget  	| https://developers.facebook.com/docs/plugins/share-button/#  	|   	| https://developer.linkedin.com/plugins/share  	| https://dev.twitter.com/web/tweet-button  	|
 | validator  	| https://developers.facebook.com/tools/debug/  	| https://cards-dev.twitter.com/validator  	|   	|   	|
 
