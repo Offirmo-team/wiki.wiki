@@ -24,6 +24,10 @@ Voir :
   * XXX Twitter slightly crop the images sides
 * Linkedin
   * **Share generator** https://developer.linkedin.com/plugins/share
+  * are the image requirements specific to the LinkedIn sharing module:
+    * Max file size: 5 MB
+    * Minimum image dimensions: 1200 (w) x 627 (h) pixels
+    * Recommended ratio: 1.91:1
   * Images http://www.edigitalagency.com.au/linkedin/new-optimal-image-size-linkedin-posts/
 * Google http://schema.org/docs/gs.html
 
