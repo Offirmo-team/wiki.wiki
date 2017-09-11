@@ -4,6 +4,9 @@ http://www.json.org/
 
 ## Introduction
 
+Is it a subset?
+* http://timelessrepo.com/json-isnt-a-javascript-subset
+
 Alternatives
 - relaxed versions:
   - https://github.com/timjansen/hanson
