@@ -16,22 +16,26 @@ Sources :
 * http://www.rubyist.net/~slagell/ruby/objinitialization.html
 * ...
 
-Installation : http://rubyforge.org/frs/?group_id=167
+Installation : 
 
 ## Sécurité
 ...
 
 ## Installation
-Utiliser rvm
+http://rubyforge.org/frs/?group_id=167
+
+Utiliser rvm:
 
 ### rvm
 https://rvm.io/
 ```bash
-brew install gnupg
+brew update
+brew doctor
+brew install gnupg openssl
 gpg --keyserver hkp://keys.gnupg.net --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3
 \curl -sSL https://get.rvm.io | bash -s stable
 rvm autolibs read-only    # cf http://stackoverflow.com/a/19696719/587407
-rvm install ruby-2.4
+rvm install ruby-2.4 --with-openssl-dir=`brew --prefix openssl`
 which ruby
 which gem
 gem install bundle
