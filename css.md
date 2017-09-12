@@ -112,6 +112,29 @@ http://davidwalsh.name/css-animation-callback
 
 ## Recettes (grands classiques)
 
+### bonnes couleurs
+* +++ http://clrs.cc/
+```
+Navy #001f3f
+Blue #0074D9
+Aqua #7FDBFF
+TEAL #39CCCC
+OLIVE #3D9970
+GREEN #2ECC40
+LIME #01FF70
+YELLOW #FFDC00
+ORANGE #FF851B
+RED #FF4136
+MAROON #85144b
+FUCHSIA #F012BE
+PURPLE #B10DC9
+BLACK #111111
+GRAY #AAAAAA
+SILVER #DDDDDD
+```
+![colors](https://user-images.githubusercontent.com/603503/30302780-b2b47966-97a6-11e7-9c8a-5c9b7dcb5ab0.png)
+
+
 ### border, margin, padding
 
 #### marge, padding et spacing
