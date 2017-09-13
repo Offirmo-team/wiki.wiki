@@ -15,6 +15,9 @@ Tutoriels
 * http://blog.risingstack.com/the-react-way-getting-started-tutorial/
 * + https://facebook.github.io/react/docs/thinking-in-react.html
 
+Advocacy
+* https://medium.freecodecamp.org/yes-react-is-taking-over-front-end-development-the-question-is-why-40837af8ab76
+
 
 ## Installation
 
