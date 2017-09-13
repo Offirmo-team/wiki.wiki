@@ -22,6 +22,7 @@ Base
 * http://en.wikipedia.org/wiki/JavaScript   http://fr.wikipedia.org/wiki/JavaScript
 * https://developer.mozilla.org/fr/Une_r%C3%A9introduction_%C3%A0_JavaScript
 * JavaScript: The World's Most Misunderstood Programming Language http://www.crockford.com/javascript/javascript.html
+* https://dev.to/arnavaggarwal/10-javascript-concepts-you-need-to-know-for-interviews
 
 Avancé
 * http://javascript.crockford.com/
