@@ -6,8 +6,7 @@ Site officiel  http://facebook.github.io/react/
 * https://github.com/facebook/react
 
 Tutoriels
-
-React
+* ++ quick https://medium.freecodecamp.org/all-the-fundamental-react-js-concepts-jammed-into-this-single-medium-article-c83f9b53eac2
 * ++ https://egghead.io/series/react-fundamentals
 * ++ https://camjackson.net/post/9-things-every-reactjs-beginner-should-know
 * ++ https://www.robinwieruch.de/learn-react-before-using-redux/
@@ -398,14 +397,18 @@ export function routes() {
 }
 ```
 
-
-
 ### perf
 https://facebook.github.io/react/docs/advanced-performance.html
 
 PureRenderMixin
 * Utile si utilisation d'immutable.js
 * https://facebook.github.io/react/docs/pure-render-mixin.html
+
+### Interesting modules
+* https://github.com/BananaBobby/react-awesome-scroll
+* https://github.com/atlassian/react-beautiful-dnd
+* liste https://github.com/brillout/awesome-react-components
+
 
 ### react native
 * https://arielelkin.github.io/articles/why-im-not-a-react-native-developer
