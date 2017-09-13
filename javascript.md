@@ -2,7 +2,6 @@ Voir aussi [[navigateur]], [[typescript]], [[appli web]], [[node.js]], [[express
 
 ## Introduction
 * complet http://superherojs.com/
-
 * https://developer.mozilla.org/en-US/docs/Web/JavaScript/A_re-introduction_to_JavaScript
 * http://jstherightway.org/
 * https://github.com/bebraw/jswiki/wiki/Beginner%27s-Resources
@@ -55,13 +54,16 @@ Advocacy
 Feedback
 * +++ https://deplinenoise.files.wordpress.com/2017/03/webtoolspostmortem.pdf
 * ++ https://kryogenix.org/code/browser/everyonehasjs.html
+* Problèmes
+** MODULES
+** fragmentation
+** polyfills
+** tooling
+** fatigue
 
-Problèmes
-* MODULES
-* fragmentation
-* polyfills
-* tooling
-* fatigue
+Fun
+* https://dayssincelastjavascriptframework.com/
+* http://gianlucaguarini.com/days-since-last-javascript-drama/
 
 ### Références
 * http://keith-wood.name/svg.html
