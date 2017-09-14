@@ -17,6 +17,10 @@ Voir les examples de bash-coding-style ci-après
 * http://www.davidpashley.com/articles/writing-robust-shell-scripts.html
 
 
+## installation
+* +++ http://www.joshstaiger.org/archives/2005/07/bash_profile_vs.html
+
+
 ## Conventions
 * https://github.com/icy/bash-coding-style
 * https://github.com/ralish/bash-script-template
