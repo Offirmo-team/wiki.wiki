@@ -39,5 +39,10 @@ Jours de la semaine :
 * *Friday* **Vendredi**
 * *Saturday* **Samedi**
 
+Tech :
+* veille techno = tech watch
+* astreinte = on duty
+
+
 Ton
 * http://oddline.blogspot.com.au/2010/10/i-never-said-she-stole-my-money-7.html
