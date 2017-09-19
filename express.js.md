@@ -91,6 +91,26 @@ yarn add -D @types/connect-redis
 ### Middlewares
 * https://www.safaribooksonline.com/blog/2014/03/10/express-js-middleware-demystified/
 
+```javascript
+function post(req, res, next) {
+    Promise.resolve().then(async function() {
+        verifyParams(req)
+        
+        ...
+
+        if (ok)
+            return res.status(200).send({status: 'SENT'});
+
+        const e = new Error('Failed to xyz');
+        e.httpStatusHint = 500;
+        log.error(e.message, {foo, bar});
+        throw e;
+    })
+    .catch(next);
+}
+```
+
+
 ### configuration
 The following settings are provided to alter how Express will behave:
 ```javascript
@@ -216,9 +236,13 @@ middlewares
 "Any middleware that has a length of 4 (4 arguments) is considered error middleware."
 * doc officielle http://expressjs.com/guide.html#error-handling
 ```javascript
-app.use(function(err, req, res, next){
-  console.error(err.stack);
-  res.send(500, 'Something broke!');
+const http = require('http');
+
+app.use(function errorHandler(err, req, res, next) {
+    if (!err) err = new Error('unknown error')
+    log.error('app error handler: request failed!', err);
+    const status = err.httpStatusHint || 500;
+    res.status(status).send(`Something broke! Our devs are already on it! [${status}: ${http.STATUS_CODES[status]}]`);
 });
 ```
 
