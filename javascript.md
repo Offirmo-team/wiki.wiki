@@ -134,6 +134,7 @@ TRÈS intéressant
 
 #### gestion d'erreur
 * https://stackoverflow.com/questions/11502052/throwing-strings-instead-of-errors
+* https://www.nczonline.net/blog/2009/03/10/the-art-of-throwing-javascript-errors-part-2/
 * http://blog.risingstack.com/node-js-best-practices/
   * Always check for errors in callbacks
   * Return on callbacks
