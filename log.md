@@ -22,6 +22,24 @@ Avec
 ⇒ réactif et content
 
 
+### bonnes pratiques
+
+Me
+> Hello, quick question: is it a good practice to log stack traces on error (nodeJs) or is it too costly for the > platform?
+
+Jacky C
+> 
+> it is fine to log stack traces, many people do include ourselves. Just make sure they are logged in json format otherwise each line will become a log line.
+> 
+> however if you want to do aggregated analysis on stack traces splunk is not the best tool
+> 
+> something like sentry is better for it
+> 
+> but if you just want to log it and check on it when debugging then it is fine
+
+Me
+> perfect, thanks a lot!
+
 ## À trier
 "Observabilité" http://dshaw.github.io/2012-10-realtimeconf/#/12/
 * *"Not logging, or severely limiting logging, is a ridiculous premature optimization."*
