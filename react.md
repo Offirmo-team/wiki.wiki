@@ -437,3 +437,4 @@ http://stackoverflow.com/questions/25026399/uncaught-error-invariant-violation-f
 * https://github.com/eferte/pres-reactjs
 * https://blog.risingstack.com/the-react-way-getting-started-tutorial/
 * https://daveceddia.com/create-react-app-express-production/
+* https://medium.com/merrickchristensen/function-as-child-components-5f3920a9ace9
