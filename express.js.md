@@ -312,14 +312,9 @@ var proxyquire = require('proxyquire');
 describe('Client routes', function () {
 
  beforeEach(function () {
-   app = express();
+   this.app = express();
 
-   errorHandler = function (err, req, res, next) {
-     if (!err) return next();
-     res.send(err.status, err.message);
-   };
-
-   clientRoutes = proxyquire(base + '/server/routes/client-routes', {
+   const clientRoutes = proxyquire(base + '/server/routes/client-routes', {
      '../middlewares/render-page': function () {
        return function (req, res) { res.send(200); };
      },
@@ -334,19 +329,23 @@ describe('Client routes', function () {
        }
      }
    });
+
+   this.app.use(clientRoutes)
+   this.app.use(function errorHandler(err, req, res, next) {
+     if (!err) err = new Error('FOO')
+     res.send(err.status || 500, err.message)
+   })
  });
 
  describe('GET /articles/:id', function () {
 
    it('should allow users with article:accessAllArticles permission', function (done) {
-     app.use(clientRoutes);
-
-     request(app)
-     .get('/articles/1')
-     .expect(200)
-     .expect('Content-Type', /json/)
-     .expect('Content-Length', '20')
-     .end(done);
+     request(this.app)
+       .get('/articles/1')
+       .expect(200)
+       .expect('Content-Type', /json/)
+       .expect('Content-Length', '20')
+       .end(done);
    });
 ```
 
