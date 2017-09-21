@@ -130,23 +130,28 @@ TRÈS intéressant
 * https://medium.com/javascript-scene/the-two-pillars-of-javascript-ee6f3281e7f3
 * https://medium.com/javascript-scene/the-two-pillars-of-javascript-pt-2-functional-programming-a63aa53a41a4
 
-Best practices
-http://blog.risingstack.com/node-js-best-practices/
-* Always check for errors in callbacks
-* Return on callbacks
-* Use try-catch in sync code only
-* Try to avoid this and new
-* Create small modules
-* Use good async patterns
-* Handling operational errors : whatever, but log everything
-* Handling programmer errors : Crash immediately
-* Do not reinvent the wheel
-* Use a style guide https://github.com/RisingStack/node-style-guide
+### Best practices
+
+#### gestion d'erreur
+* https://stackoverflow.com/questions/11502052/throwing-strings-instead-of-errors
+* http://blog.risingstack.com/node-js-best-practices/
+  * Always check for errors in callbacks
+  * Return on callbacks
+  * Use try-catch in sync code only
+  * Try to avoid this and new
+  * Create small modules
+  * Use good async patterns
+  * Handling operational errors : whatever, but log everything
+  * Handling programmer errors : Crash immediately
+  * Do not reinvent the wheel
+  * Use a style guide https://github.com/RisingStack/node-style-guide
+
 http://blog.risingstack.com/node-js-best-practices-part-2/
-* Consistent Style
-* Enforce JSHint / JSCS Rules
-* JS over JSON for configuration
-* Dependency Injection
+  * Consistent Style
+  * Enforce JSHint / JSCS Rules
+  * JS over JSON for configuration
+  * Dependency Injection
+
 http://thenodeway.io/introduction/
 * Structure
   * Build Small Modules
@@ -492,7 +497,6 @@ Avancé
 ```js
 Promise.resolve(value)
 Promise.reject(new Error('Whatever'));
-
 ```
 
 #### minimal / no deps
