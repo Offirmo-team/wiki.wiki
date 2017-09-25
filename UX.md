@@ -22,6 +22,7 @@ http://learndesignprinciples.com/index.html
 * à ne PAS faire http://theoatmeal.com/comics/websites_stop
 * vitesse http://www.webperformancetoday.com/2014/07/16/eight-tricks-improve-perceived-web-performance/
 * https://medium.com/philosophie-is-thinking/the-when-why-and-how-of-designing-in-browser-3c7fa2ebcb94
+* about flat UIs https://slashdot.org/story/17/09/05/1750238/its-official-users-navigate-flat-ui-designs-22-percent-slower
 * ...
 
 * http://darkhorseanalytics.com/blog/data-looks-better-naked/
