@@ -27,6 +27,9 @@ Classification:
 
 ## Inspiration
 
+Tabletop:
+* DM of the ring http://www.shamusyoung.com/twentysidedtale/?p=612
+
 Mangas:
 * The legendary moonlight sculptor http://mangakakalot.com/chapter/the_legendary_moonlight_sculptor/chapter_109
 * VRMMO http://mangakakalot.com/chapter/toaru_ossan_no_vrmmo_katsudouki/chapter_34
