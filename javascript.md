@@ -61,6 +61,7 @@ Feedback
 ** polyfills
 ** tooling
 ** fatigue
+** speed https://benchmarksgame.alioth.debian.org/u64q/javascript.html
 
 Fun
 * https://dayssincelastjavascriptframework.com/
