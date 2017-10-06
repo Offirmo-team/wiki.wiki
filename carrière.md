@@ -9,6 +9,14 @@ Voir aussi [[management]], [[entretien]]
 * https://stackoverflow.com/company/salary/skills/web-developer?e=13&l=1
 * https://github.com/kamranahmedse/developer-roadmap
 
+Some:
+* I consistently deliver the work I commit to both on time and with quality
+* I made meaningful contributions to the work we did together
+* I strive to see the bigger picture as well as focus on the details
+* I am willing to take smart calculated risks, openly accept failure, and learn from it
+* I give people the benefit of the doubt by seeking first to understand
+
+
 ## conseils
 * https://philipwalton.com/articles/how-to-become-a-great-front-end-engineer/
 * https://medium.com/javascript-scene/getting-to-10x-results-what-any-developer-can-learn-from-the-best-54b6c296a5ef
