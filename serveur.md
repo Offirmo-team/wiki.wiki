@@ -23,7 +23,8 @@ https://hynek.me/articles/hardening-your-web-servers-ssl-ciphers/
 ### micro-services
 Voir [[design patterns#microservices]], [[docker]]
 
-Service discovery: https://stripe.com/blog/service-discovery-at-stripe
+* Service discovery: https://stripe.com/blog/service-discovery-at-stripe
+* feedback https://thenewstack.io/airbnbs-10-takeaways-moving-microservices/
 
 
 ### API
