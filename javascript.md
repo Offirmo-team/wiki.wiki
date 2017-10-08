@@ -15,6 +15,9 @@ Références
 * https://github.com/ericelliott/essential-javascript-links
 * https://github.com/coodict/javascript-in-one-pic
 
+Meta
+* https://kryogenix.org/code/browser/everyonehasjs.html
+
 Base
 * https://github.com/bmkmanoj/js-by-examples
 * http://bonsaiden.github.com/JavaScript-Garden/
