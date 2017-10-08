@@ -41,6 +41,9 @@ Cas particuliers
 ## [[Edge]]
 
 ## [[Firefox]]
+Fonctionnement
+* https://mozillagfx.wordpress.com/2017/09/21/introduction-to-webrender-part-1-browsers-today/
+
 
 ## [[internet explorer]]
 Free Virtual Machines from IE8 to MS Edge https://developer.microsoft.com/en-us/microsoft-edge/tools/vms/
