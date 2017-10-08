@@ -1,2 +1,6 @@
 Voir aussi [[bitcoin]]
 
+
+Lists:
+* https://www.producthunt.com/e/crypto-projects-you-ll-love
+* https://thebitcoin.pub/t/wip-epic-bitcoin-resource-list-rocket-bomb-fire/
