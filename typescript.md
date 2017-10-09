@@ -13,6 +13,9 @@ Advocacy
 * https://medium.com/javascript-scene/the-shocking-secret-about-static-types-514d39bf30a3
 * https://slack.engineering/typescript-at-slack-a81307fa288d
 * https://redditblog.com/2017/06/30/why-we-chose-typescript/
+* https://engineering.tumblr.com/post/165261504692/flow-and-typescript
+* https://eng.lyft.com/typescript-at-lyft-64f0702346ea
+
 
 
 ## installation
