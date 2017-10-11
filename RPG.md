@@ -19,9 +19,16 @@ Classification:
 * Eastern http://tvtropes.org/pmwiki/pmwiki.php/Main/EasternRPG
 * Open world http://tvtropes.org/pmwiki/pmwiki.php/Main/WideOpenSandbox
 * Console http://tvtropes.org/pmwiki/pmwiki.php/UsefulNotes/HowToPlayAConsoleRPG
+* text based https://en.wikipedia.org/wiki/Online_text-based_role-playing_game 
+  * MUD https://en.wikipedia.org/wiki/MUD
+    * https://github.com/plamzi/MUDPortal-Web-App
+    * http://www.topmudsites.com/forums/index.php
+  * https://www.gameskinny.com/ld1qr/the-5-best-text-based-games-you-can-play-on-your-browser-right-now
+  * https://www.torn.com/ (feature list)
 
 
 ## Théorie
+* https://en.wikipedia.org/wiki/Bartle_taxonomy_of_player_types
 * https://en.wikipedia.org/wiki/GNS_theory
 
 
