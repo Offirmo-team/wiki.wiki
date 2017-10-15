@@ -55,6 +55,9 @@ Some:
 ## Reconnaissance / Street cred
 * https://en.wikipedia.org/wiki/European_Engineer
 
+## Management
+https://www.reddit.com/r/startups/comments/74pms1/my_manager_who_i_loved_recently_left_my_company_i/
+
 
 ## TOSORT
 Web
