@@ -95,6 +95,7 @@ https://help.github.com/categories/customizing-github-pages/
 http://jekyllthemes.org/
 
 Bons thèmes :
+* dev https://staticus.narro.co/
 * ++ https://github.com/yous/whiteglass
 * https://github.com/poole/hyde
 * https://github.com/poole/lanyon
