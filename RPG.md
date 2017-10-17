@@ -33,6 +33,8 @@ Classification:
 
 
 ## Inspiration
+Listes
+* http://au.ign.com/lists/top-100-rpgs/1
 
 Tabletop:
 * DM of the ring http://www.shamusyoung.com/twentysidedtale/?p=612
