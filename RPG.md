@@ -33,6 +33,11 @@ Classification:
 
 
 ## Inspiration
+
+Tabletop
+* [[DnD]]
+  * 5e http://blog.onslow-web.co.uk/5e/
+
 Listes
 * http://au.ign.com/lists/top-100-rpgs/1
 
@@ -49,7 +54,7 @@ RPGs
 Cultivation
 * http://mangakakalot.com/chapter/xian_ni/chapter_52
 * http://mangakakalot.com/chapter/doulou_dalu_manga/chapter_183
-* http://mangakakalot.com/chapter/douluo_dalu_ii_jueshui_tangmen/chapter_107
+* http://mangakakalot.com/chapter/douluo_dalu_ii_jueshui_tangmen/chapter_110
 * http://mangakakalot.com/chapter/douluo_dalu_3_the_legend_of_the_dragon_king/chapter_5.1
 * Spirit blade mountain (XXX special NSFW) http://mangakakalot.com/chapter/spirit_blade_mountain/chapter_220
 
