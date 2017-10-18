@@ -4,6 +4,7 @@ Official page https://dnd.wizards.com/dungeons-and-dragons
 
 ### references
 * 5e http://blog.onslow-web.co.uk/5e/
+* player's basic rules https://dnd.wizards.com/products/tabletop/players-basic-rules
 
 
 ## tools
