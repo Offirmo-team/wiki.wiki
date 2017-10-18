@@ -34,19 +34,27 @@ Classification:
 
 ## Inspiration
 
-Tabletop
+### existing
+
+#### Tabletop
 * [[DnD]]
+* DM of the ring http://www.shamusyoung.com/twentysidedtale/?p=612
+* OOTS
 
-
+#### digital
 Listes
 * http://au.ign.com/lists/top-100-rpgs/1
 
-Tabletop:
-* DM of the ring http://www.shamusyoung.com/twentysidedtale/?p=612
+Butin:
+* https://www.giantbomb.com/color-coded-loot/3015-4702/
+* http://tvtropes.org/pmwiki/pmwiki.php/Main/ColorCodedItemTiers
 
-Mangas:
+Stories
+* https://www.wired.com/2014/02/eve-online-battle-of-b-r/
 
-RPGs
+#### stories
+
+##### Mangas
 * The legendary moonlight sculptor http://mangakakalot.com/chapter/the_legendary_moonlight_sculptor/chapter_112
 * VRMMO http://mangakakalot.com/chapter/toaru_ossan_no_vrmmo_katsudouki/chapter_34
 * Lord Grim http://mangakakalot.com/chapter/quan_zhi_gao_shou/chapter_45.1
@@ -69,12 +77,3 @@ Pseudo-RPG
 
  The Great Conquerer and The Great Leader. 
 
-
-
-Butin:
-* https://www.giantbomb.com/color-coded-loot/3015-4702/
-* http://tvtropes.org/pmwiki/pmwiki.php/Main/ColorCodedItemTiers
-
-
-## Combats
-https://www.wired.com/2014/02/eve-online-battle-of-b-r/
