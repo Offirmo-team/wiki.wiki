@@ -1,4 +1,4 @@
-Voir aussi [[management]], [[entretien]]
+Voir aussi [[management]], [[entretien]], [[coaching]]...
 
 ## idéal
 * Charte éthique http://home.iesf.fr/offres/doc_inline_src/752/150731_Charte_ethique.pdf
