@@ -82,4 +82,4 @@ Pseudo-RPG
 
 * fantasy generators http://geekandsundry.com/how-to-spout-fantasy-gibberish-at-the-drop-of-a-hat-for-your-dd-campaign/
 * simple backstory generator http://www.whothefuckismydndcharacter.com/
-
+* map generator https://inkarnate.com/users/sign_in
