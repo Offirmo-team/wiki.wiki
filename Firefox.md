@@ -20,29 +20,29 @@ Voir aussi [[Windows]], [[macOs]]
 ### Extensions
 
 #### Indispensables
-* uMatrix
+* [uMatrix](https://addons.mozilla.org/en-US/firefox/addon/umatrix/) (or [uBlock](https://addons.mozilla.org/en-US/firefox/addon/ublock-origin/))
 * Dashlane / LastPass
-* download manager tweak
+* [download manager tweak](https://addons.mozilla.org/en-US/firefox/addon/download-manager-tweak/)
   * "Télécharger les fichiers vers..." -> "toujours demander"
   * "gestionnaire de téléchargements" -> "Ouvrir dans un onglet"
-* Hide Caption Titlebar Plus
+* [Hide Caption Titlebar Plus](https://addons.mozilla.org/en-US/firefox/addon/hide-caption-titlebar-plus-sma/)
   * system titlebar -> ... always hidden
 * et thème "faible taille" qui va avec https://addons.mozilla.org/fr/firefox/addon/fxopera/
 * Lazarus
 * pushbullet
-* remove cookies for site https://addons.mozilla.org/fr/firefox/addon/remove-cookies-for-site/
+* [remove cookies for site](https://addons.mozilla.org/fr/firefox/addon/remove-cookies-for-site/)
 * StartupMaster
-* Super Start
+* [Super Start](https://addons.mozilla.org/en-US/firefox/addon/super-start/)
   * en page de démarrage
   * mode compact
   * + mettre le mdp global
-* Tab Mix Plus
+* [Tab Mix Plus](https://addons.mozilla.org/en-US/firefox/addon/tab-mix-plus/)
   * Actions > Ouverture des onglets » Ouvrir des onglets depuis… (tout)
   * Actions > Fonctionnalités des onglets » ctrl-tab
   * Apparence > Onglet » Surligner… onglet courant
   * Menu > Menu contextuel des onglets » (en enlever)
 * Text Link
-* Tree Style Tab https://addons.mozilla.org/fr/firefox/addon/tree-style-tab/?src=search
+* [Tree Style Tab](https://addons.mozilla.org/en-US/firefox/addon/tree-style-tab/)
   * Position du panneau des onglets : à gauche
   * Menu : en enlever
   * Arborescence > -> Décocher "Lorsqu'une nouvelle arborescence apparaît..." et "Lorsqu'un onglet devient actif..."
