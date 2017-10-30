@@ -33,6 +33,7 @@ http://www.informit.com/promotions/promotion.aspx?promo=136685
 Intéressants :
 * http://cpp.developpez.com/redaction/data/pages/rubrique/cpp/gotw/index/
 * wikipédia : http://en.wikipedia.org/wiki/C%2B%2B
+* https://github.com/google/re2
 
 ## C++ 20xy
 http://snip.ly/lh0rj#http://meetingcpp.com/index.php/br/items/cpp-in-2016.html
