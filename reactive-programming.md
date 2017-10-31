@@ -9,6 +9,7 @@ cf. talk "comme une feuille excel"
 ## Observables (RxJS)
 
 ### intro
+* https://toddmotto.com/rxjs-observables-observers-operators
 * +++ https://github.com/ReactiveX/rxjs/blob/master/doc/observable.md
 * ++ http://reactivex.io/rxjs/manual/overview.html
 * + http://staltz.com/how-to-debug-rxjs-code.html
@@ -46,6 +47,9 @@ Concepts
   - AsyncSubject: “only the last value of the Observable execution is sent to its observers, and only when the execution completes”
 - Subscription
 - Scheduler
+
+
+* debugging https://blog.angularindepth.com/debugging-rxjs-4f0340286dd3
 
 Important
 * Beware of purity ! new Observer instance lazy-created on each subscribe !
