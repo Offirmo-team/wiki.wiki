@@ -9,6 +9,7 @@ Real cases:
 * *cry* https://www.troyhunt.com/reckon-youve-seen-some-stupid-security-things-here-hold-my-beer/
 * Chrome https://www.chromium.org/Home/chromium-security
 * npm https://docs.npmjs.com/policies/security
+* social https://motherboard.vice.com/en_us/article/qv34zb/how-i-socially-engineer-myself-into-high-security-facilities
 
 
 ## Pages spécialisées
