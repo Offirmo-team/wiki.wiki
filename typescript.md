@@ -156,3 +156,6 @@ export type Status = Enum<typeof Status>
 
 ### TS2339: Property 'assign' does not exist on type 'ObjectConstructor'
 should target="ES6" + having ES6 in lib[] (default)
+
+## TOSORT
+https://toddmotto.com/typescript-setters-getter
