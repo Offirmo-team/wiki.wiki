@@ -16,6 +16,7 @@ Advocacy
 * https://engineering.tumblr.com/post/165261504692/flow-and-typescript
 * https://eng.lyft.com/typescript-at-lyft-64f0702346ea
 * https://blog.acolyer.org/2017/09/19/to-type-or-not-to-type-quantifying-detectable-bugs-in-javascript/
+* used by Slack https://slack.engineering/growing-pains-migrating-slacks-desktop-app-to-browserview-2759690d9c7b
 
 
 
