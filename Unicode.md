@@ -3,6 +3,7 @@ Voir aussi [[i18n]], [[javascript]], [[emojis]]...
 ## Introduction
 
 ## Utilisation
+http://cldr.unicode.org/
 
 ### nettoyage
 https://github.com/felixge/node-unicode-sanitize/blob/master/index.js
