@@ -7,6 +7,7 @@ Voir aussi [[linux]], [[windows#dev env]], [[macOs# dev env]], [[Environnement d
 
 ## TOTEST
 * https://github.com/typicode/hotel
+* default editor https://micro-editor.github.io/index.html
 
 ## shell
 * http://ethanschoonover.com/solarized
