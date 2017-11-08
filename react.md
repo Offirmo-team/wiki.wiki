@@ -6,6 +6,7 @@ Site officiel  http://facebook.github.io/react/
 * https://github.com/facebook/react
 
 Tutoriels
+* +++ react/redux slides https://react-redux-bootcamp.herokuapp.com/
 * ++ quick https://medium.freecodecamp.org/all-the-fundamental-react-js-concepts-jammed-into-this-single-medium-article-c83f9b53eac2
 * ++ https://egghead.io/series/react-fundamentals
 * ++ https://camjackson.net/post/9-things-every-reactjs-beginner-should-know
