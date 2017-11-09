@@ -55,12 +55,12 @@ Stories
 #### stories
 
 ##### Mangas
-* The legendary moonlight sculptor http://mangakakalot.com/chapter/the_legendary_moonlight_sculptor/chapter_112
-* VRMMO http://mangakakalot.com/chapter/toaru_ossan_no_vrmmo_katsudouki/chapter_34
-* Lord Grim http://mangakakalot.com/chapter/quan_zhi_gao_shou/chapter_45.1
+* The legendary moonlight sculptor http://mangakakalot.com/chapter/the_legendary_moonlight_sculptor/chapter_116
+* VRMMO http://mangakakalot.com/chapter/toaru_ossan_no_vrmmo_katsudouki/chapter_36
+* Lord Grim http://mangakakalot.com/chapter/quan_zhi_gao_shou/chapter_49.3
 
 Cultivation
-* http://mangakakalot.com/chapter/xian_ni/chapter_52
+* http://mangakakalot.com/chapter/xian_ni/chapter_56
 * http://mangakakalot.com/chapter/doulou_dalu_manga/chapter_183
 * http://mangakakalot.com/chapter/douluo_dalu_ii_jueshui_tangmen/chapter_110
 * http://mangakakalot.com/chapter/douluo_dalu_3_the_legend_of_the_dragon_king/chapter_5.1
