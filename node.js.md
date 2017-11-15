@@ -27,6 +27,7 @@ blogs
 
 intéressant
 * https://engineering.gosquared.com/10-vital-aspects-of-building-a-node-js-application
+* 2017 https://github.com/i0natan/nodebestpractices
 
 ### Advocacy
 * https://www.talentbuddy.co/blog/building-with-node-js-at-netflix/
