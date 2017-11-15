@@ -78,3 +78,9 @@ Réseau
 
 Lead
 - https://node-checklist.risingstack.com/
+
+Coaching
+- https://medium.com/javascript-scene/struggling-to-find-great-senior-javascript-developers-mentorship-is-the-answer-d352ea3574eb
+
+Entretien
+- https://blog.ably.io/what-is-a-distributed-systems-engineer-f6c1d921acf8
