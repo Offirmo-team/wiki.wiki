@@ -1,5 +1,12 @@
 Voir aussi [[Cplusplus]]
 
+## Introduction
+
+### advocacy
+* -- The long goodbye to C http://esr.ibiblio.org/?p=7711
+
+## Tosort
+
 * http://c.learncodethehardway.org/book/
 * http://wiki.osdev.org/Main_Page
 * http://www.pgbovine.net/c-programming-tips.htm
