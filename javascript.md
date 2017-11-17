@@ -583,7 +583,8 @@ voir [[flux#Reactive extensions]]
 ### foreign interface
 
 C++
-* http://blog.scottfrees.com/getting-your-c-to-the-web-with-node-js?utm_source=nodeweekly&utm_medium=email
+* For node http://blog.scottfrees.com/getting-your-c-to-the-web-with-node-js^
+* For browser https://www.leaningtech.com/cheerp/
 
 ### accesseurs
 http://www.2ality.com/2015/08/object-literals-es5.html
