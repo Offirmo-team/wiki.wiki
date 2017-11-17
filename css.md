@@ -23,7 +23,11 @@ Misc
 
 
 ## Architecture
-* BEM methodology http://bem.info/
+* BEM methodology
+  * +++ https://csswizardry.com/2013/01/mindbemding-getting-your-head-round-bem-syntax/
+  * https://csswizardry.com/2015/08/bemit-taking-the-bem-naming-convention-a-step-further/
+  * http://bem.info/
+* ++ http://bradfrost.com/blog/post/atomic-web-design/
 * ITCSS http://www.creativebloq.com/web-design/manage-large-scale-web-projects-new-css-architecture-itcss-41514731
 * http://learnsemantic.com/
 * http://maintainablecss.com/chapters/reuse/
@@ -169,6 +173,8 @@ border-width: 1px 0px 0px 1px;
 #### Avancé
 * http://chrisbewick.com/blog/css/generating-double-borders-with-css/
 
+### forms
+https://jonathan-harrell.com/advanced-css-form-styling/
 
 ### positionnement
 * +++ http://www.barelyfitz.com/screencast/html-training/css/positioning/
