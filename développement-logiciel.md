@@ -136,6 +136,9 @@ Exemple pragmatique : https://facebook.github.io/react/blog/2016/02/19/new-versi
 * http://udidahan.com/2009/06/07/the-fallacy-of-reuse/
 
 
+## Open-source, community
+* Rust and the limits of swarm design http://esr.ibiblio.org/?p=7303
+
 ## Méthodologie
 * multi-tâches http://blog.valtech.fr/wp-content/uploads/Multitasking-Name-Game-FR.pdf
 * http://xprogramming.com/articles/refactoring-not-on-the-backlog/
