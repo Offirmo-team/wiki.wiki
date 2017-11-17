@@ -22,6 +22,7 @@ Types
 * Document stores http://off-scale.com/2012/05/nosql-data-versioning/
 
 Réflexion
+* https://dzone.com/articles/what-developers-need-to-know-about-databases
 * CAP & ACID http://thislongrun.blogspot.fr/2015/03/the-confusing-cap-and-acid-wording.html
 * http://blog.confluent.io/2015/03/04/turning-the-database-inside-out-with-apache-samza/
 
