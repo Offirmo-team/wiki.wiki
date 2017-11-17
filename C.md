@@ -1,4 +1,4 @@
-Voir aussi [[Cplusplus]], [[Go]], [[Rust]], [[dévelopement logiciel]]
+Voir aussi [[Cplusplus]], [[Go]], [[Rust]], [[développement logiciel]]
 
 ## Introduction
 
