@@ -42,7 +42,7 @@ Advocacy
 * Autobinding
 * backing instances
 * components https://facebook.github.io/react/docs/component-specs.html
-  * props `this.props.xyz` [`.propTypes`](https://github.com/facebook/prop-types) [+ext](https://github.com/airbnb/prop-types) `.defaultProps`
+  * props `this.props.xyz` [`.propTypes`](https://reactjs.org/docs/typechecking-with-proptypes.html) [+ext](https://github.com/airbnb/prop-types) `.defaultProps`
   * state
   * context `this.context` `.contextTypes`
   * lifecycle https://medium.com/react-ecosystem/react-components-lifecycle-ce09239010df
