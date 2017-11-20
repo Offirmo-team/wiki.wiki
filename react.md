@@ -47,6 +47,7 @@ Advocacy
   * context `this.context` `.contextTypes`
   * lifecycle https://medium.com/react-ecosystem/react-components-lifecycle-ce09239010df
   * patterns *container* components = behaviour vs *presentational* components = display (or hybrid) http://redux.js.org/docs/basics/UsageWithReact.html
+* components vs elements https://tylermcginnis.com/react-elements-vs-react-components/
 * stateless functions https://facebook.github.io/react/docs/reusable-components.html#stateless-functions
 
 
