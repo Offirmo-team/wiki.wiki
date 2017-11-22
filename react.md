@@ -28,12 +28,9 @@ Advocacy
 ## Installation
 
 ### Brut
-* `jspm install react react-dom`
+* `npm install -D react react-dom` **or through create-react-app**
 * dev-tool
   * chrome https://chrome.google.com/webstore/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi/
-
-### create-react-app
-...
 
 ### next
 À ESSAYER !!! https://zeit.co/blog/next2
@@ -336,6 +333,38 @@ https://facebook.github.io/react/docs/more-about-refs.html
 * boucles http://stackoverflow.com/questions/22876978/loop-inside-react-jsx
 * if `{ foo && <Foo ...> }`
 
+### context
+```jsx
+	static childContextTypes = {
+		onClick: PropTypes.func.isRequired,
+	}
+
+	getChildContext() {
+		return {
+			onClick: value => {
+				console.log('onClick', {value})
+			}
+		}
+	}
+
+
+	static contextTypes = {
+		onClick: PropTypes.func.isRequired,
+	}
+
+	this.context.onClick(42)
+```
+
+### cloning
+```jsx
+const children = React.Children.map(this.props.children, child => {
+        const { value } = child.props
+          return React.cloneElement(child, {
+              isActive: value === this.state.value,
+              onClick: () => {console.log(value); this.setState({value})},
+          })
+      })
+```
 
 
 ## test
