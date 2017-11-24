@@ -1,6 +1,6 @@
 
 Official pages:
-* 
+* https://www.ethereum.org/
 * wallet app
 * Create your own crypto-currency https://www.ethereum.org/token
 * https://www.ethereum.org/crowdsale
