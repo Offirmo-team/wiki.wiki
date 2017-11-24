@@ -10,6 +10,8 @@ Lists:
 Buy / sell
 * https://www.coinbase.com/
 * https://www.coinhouse.io/
+* https://shapeshift.io/
+* kraken
 
 Tosort
 * http://www.bpifrance-lehub.fr/mapping-decouvrez-lecosysteme-blockchain-francais/
