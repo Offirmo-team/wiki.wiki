@@ -9,3 +9,6 @@ Lists:
 Buy / sell
 * https://www.coinbase.com/
 * coinhouse
+
+Tosort
+* http://www.bpifrance-lehub.fr/mapping-decouvrez-lecosysteme-blockchain-francais/
