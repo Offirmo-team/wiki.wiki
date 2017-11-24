@@ -1,4 +1,4 @@
-Voir aussi [[bitcoin]]
+Voir aussi [[bitcoin]], [[ethereum]]
 
 
 Lists:
