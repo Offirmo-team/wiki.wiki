@@ -3,6 +3,9 @@ Voir aussi [[blockchain]], [[cryptocurrency]]
 ## Introduction
 * ++http://lopp.net/bitcoin.html
 
+Advocacy
+* https://news.slashdot.org/story/17/11/09/1317254/the-bitcoin-bubble
+
 
 ## investissement
 * https://news.slashdot.org/story/17/08/29/1938251/bitcoin-foundation-boss-urges-cautious-investment
