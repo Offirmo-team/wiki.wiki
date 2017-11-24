@@ -11,6 +11,8 @@ Official pages:
 Advocacy
 * https://dev.to/mveytsman/ive-seen-the-future-of-the-web-and-its-ethereum-apa
 
+Tutorial:
+* https://ethereumprice.org/how-to-buy-ethereum/
 
 Tools
 * https://etherscan.io/
