@@ -13,6 +13,7 @@ Advocacy
 
 Tutorial:
 * https://ethereumprice.org/how-to-buy-ethereum/
+* https://99bitcoins.com/how-to-read-ethereum-transactions/
 
 Tools
 * https://etherscan.io/
