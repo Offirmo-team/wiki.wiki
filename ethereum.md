@@ -20,6 +20,9 @@ Tools
 * in-browser wallet https://metamask.io/
 * trading tokens https://decentrex.com/
 
+Dev
+* https://gist.github.com/gititGoro/64884a6084b050c3d021805ace472275
+
 
 tosort
 * https://evancoin.com/ https://evancoin.com/how-to-get-free-evancoin/
