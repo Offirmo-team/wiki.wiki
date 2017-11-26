@@ -126,7 +126,7 @@ Voir aussi [[dev env]]
 ...
 
 ### Ubuntu
-* https://hackernoon.com/running-nodejs-on-linux-on-windows-88bd12993bae
+* https://msdn.microsoft.com/en-au/commandline/wsl/about
 
 ### old
 * TeraTerm Pro avec LogMeTT + collector : http://logmett.com/index.php?/products/teraterm.html
