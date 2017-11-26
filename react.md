@@ -58,6 +58,7 @@ Advocacy
 
 ### Bonnes pratiques
 +++ https://github.com/planningcenter/react-patterns
+* https://medium.freecodecamp.org/react-pattern-centralized-proptypes-f981ff672f3b
 
 ### API de base
 
