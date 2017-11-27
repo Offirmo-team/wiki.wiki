@@ -15,6 +15,25 @@ Tutorial:
 * https://ethereumprice.org/how-to-buy-ethereum/
 * https://99bitcoins.com/how-to-read-ethereum-transactions/
 
+
+## security
+
+
+## Installation
+
+### Ubuntu
+
+before installing:
+```bash
+sudo apt install gconf2 libappindicator1
+```
+
+then
+```bash
+sudo dpkg -i Ethereum...
+```
+
+## ecosystem
 Tools
 * https://etherscan.io/
 * in-browser wallet https://metamask.io/
@@ -24,7 +43,7 @@ Dev
 * https://gist.github.com/gititGoro/64884a6084b050c3d021805ace472275
 
 
-tosort
+## tosort
 * https://evancoin.com/ https://evancoin.com/how-to-get-free-evancoin/
 * https://medium.com/gitconnected/https-medium-com-zubairnahmed-react-ethereum-getting-started-with-the-minimum-toolset-required-part-1-of-4-9562efa23d18
 * http://ethdocs.org/en/latest/contracts-and-transactions/account-types-gas-and-transactions.html
