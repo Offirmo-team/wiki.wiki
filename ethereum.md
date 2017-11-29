@@ -36,6 +36,7 @@ sudo dpkg -i Ethereum...
 ## ecosystem
 Tools
 * https://etherscan.io/
+  * https://etherscan.io/address/0x<ether wallet public id>
 * in-browser wallet https://metamask.io/
 * trading tokens https://decentrex.com/
 
