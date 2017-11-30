@@ -2,7 +2,7 @@ Voir aussi [[javascript]], [[chai]], [[mocha]]...
 
 
 ## Intro
-http://sinonjs.org/docs/
+http://sinonjs.org/
 
 
 ## spy
@@ -39,7 +39,7 @@ jQuery.ajax.restore(); // Unwraps the spy
 
 
 ## stub
-http://sinonjs.org/docs/#stubs
+http://sinonjs.org/releases/v4.1.2/stubs/
 
 *Test stubs are functions (spies) with pre-programmed behavior. They support the full test spy API in addition to methods which can be used to alter the stub’s behavior. As spies, stubs can be either anonymous, or wrap existing functions.*
 
@@ -84,3 +84,12 @@ afterEach(() => sandbox.restore());
 
 
 ```
+
+
+
+
+## Problèmes rencontrés
+
+### TypeError: Attempted to wrap find which is already wrapped
+Arrive quand on re-stube une méthode déjà stubbée. Ne pas oublier de nettoyer ses stubs avec `restore()`.
+
