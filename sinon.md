@@ -6,7 +6,7 @@ http://sinonjs.org/
 
 
 ## spy
-http://sinonjs.org/docs/#spies
+http://sinonjs.org/releases/v4.1.2/spies/
 
 *A test spy is a function that records arguments, return value, the value of this and exception thrown (if any) for all its calls. A test spy can be an anonymous function or it can wrap an existing function.*
 
@@ -45,7 +45,7 @@ http://sinonjs.org/releases/v4.1.2/stubs/
 
 ```javascript
 stub = sinon.stub().yields();
-sinon.stub($.fn, 'show', function () { return this; });
+sinon.stub($.fn, 'show').callsFake(function () { return this; });
 sinon.stub().returns($q.when({ id: 3, type: 'image' })),
 sinon.stub(config, 'get').withArgs('foo:bar').returns(42);
 stub = sinon.stub(Foo.prototype, 'save').yields(null, { objets: [ { id: 42 } ]});
@@ -79,10 +79,11 @@ afterEach(function () {
 ## sandbox
 
 ```js
-const sandbox = sinon.createSandbox();
-afterEach(() => sandbox.restore());
+  let sandbox;
+  beforeEach(() => { sandbox = sinon.createSandbox(); });
+  afterEach(() => sandbox.restore());
 
-
+  sandbox.stub(tenantContext, 'fetchCurrentUser').resolves(userAdminResponse);
 ```
 
 
