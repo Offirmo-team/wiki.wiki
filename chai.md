@@ -127,9 +127,3 @@ pas propre à chai, mais tout sur la même page...
 
 ## Plugins
 TODO
-
-
-## Problèmes rencontrés
-
-### TypeError: Attempted to wrap find which is already wrapped
-Arrive quand on re-stube une méthode déjà stubbée. Ne pas oublier de nettoyer ses stubs avec `restore()`.
