@@ -1,0 +1,86 @@
+Voir aussi [[javascript]], [[chai]], [[mocha]]...
+
+
+## Intro
+http://sinonjs.org/docs/
+
+
+## spy
+http://sinonjs.org/docs/#spies
+
+*A test spy is a function that records arguments, return value, the value of this and exception thrown (if any) for all its calls. A test spy can be an anonymous function or it can wrap an existing function.*
+
+```javascript
+var sinonSpy = sinon.spy();
+expect( sinonSpy ).to.not.have.been.called;
+
+expect( sinonSpy ).to.have.been.calledOnce;
+expect( sinonSpy ).to.have.been.calledTwice;
+expect( sinonSpy ).to.have.been.calledThrice;
+```
+
+```javascript
+expect( sinonSpy ).to.have.been.calledWith(arg1, arg2, ...);
+
+expect( sinonSpy.firstCall.args[0] ).to.equals(...);
+.secondCall .thirdCall .lastCall
+```
+
+```javascript
+sinonSpy.reset();
+```
+
+```javascript
+sinon.spy(jQuery, "ajax");
+jQuery.getJSON("/some/resource");
+assert(jQuery.ajax.calledOnce);
+jQuery.ajax.restore(); // Unwraps the spy
+```
+
+
+## stub
+http://sinonjs.org/docs/#stubs
+
+*Test stubs are functions (spies) with pre-programmed behavior. They support the full test spy API in addition to methods which can be used to alter the stub’s behavior. As spies, stubs can be either anonymous, or wrap existing functions.*
+
+```javascript
+stub = sinon.stub().yields();
+sinon.stub($.fn, 'show', function () { return this; });
+sinon.stub().returns($q.when({ id: 3, type: 'image' })),
+sinon.stub(config, 'get').withArgs('foo:bar').returns(42);
+stub = sinon.stub(Foo.prototype, 'save').yields(null, { objets: [ { id: 42 } ]});
+Foo.prototype.save.restore();
+```
+
+Ex. LocalStorage
+
+
+## mock
+http://sinonjs.org/docs/#mocks
+
+*Mocks (and mock expectations) are fake methods (like spies) with pre-programmed behavior (like stubs) as well as pre-programmed expectations. A mock will fail your test if it is not used as expected.*
+
+### mocker l'horloge (clock)
+http://sinonjs.org/docs/#clock-api
+```javascript
+var clock;
+beforeEach(function () {
+  clock = sinon.useFakeTimers(0, 'Date'); // needed to have a reproducible timestamp
+});
+
+clock.tick(ms);
+
+afterEach(function () {
+  clock.restore();
+});
+```
+
+
+## sandbox
+
+```js
+const sandbox = sinon.createSandbox();
+afterEach(() => sandbox.restore());
+
+
+```
