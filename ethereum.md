@@ -37,7 +37,7 @@ sudo dpkg -i Ethereum...
 Tools
 * https://etherscan.io/
   * https://etherscan.io/address/0x<ether wallet public id>
-* in-browser wallet https://metamask.io/
+* in-browser wallet (???) https://metamask.io/
 * trading tokens https://decentrex.com/
 
 Dev
@@ -48,3 +48,4 @@ Dev
 * https://evancoin.com/ https://evancoin.com/how-to-get-free-evancoin/
 * https://medium.com/gitconnected/https-medium-com-zubairnahmed-react-ethereum-getting-started-with-the-minimum-toolset-required-part-1-of-4-9562efa23d18
 * http://ethdocs.org/en/latest/contracts-and-transactions/account-types-gas-and-transactions.html
+* https://www.ethereum.org/cli
