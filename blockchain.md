@@ -1,8 +1,12 @@
-Voir aussi [[bitcoin]]
+Voir aussi [[cryptocurrency]], [[bitcoin]], [[ethereum]]...
 
 ## Introduction
 * http://blockchaindemo.io/
 * ressources https://seanhan.withcoach.com/let-s-build-a-blockchain
+
+
+## Utiliser
+* https://www.hyperledger.org/
 
 
 
