@@ -23,6 +23,7 @@ Fonctions manquantes :
 ## Hébergement (Pages)
 * voir aussi [[jekyll]]
 
+* themes https://github.com/blog/2464-use-any-theme-with-github-pages
 * https://pages.github.com/
 * https://help.github.com/categories/github-pages-basics/
 * https://help.github.com/articles/further-reading-on-github-pages/
