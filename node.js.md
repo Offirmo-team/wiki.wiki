@@ -30,6 +30,7 @@ intéressant
 * 2017 https://github.com/i0natan/nodebestpractices
 
 ### Advocacy
+* 2017 https://github.com/maxpert/raspchat/releases/tag/v1.0.0-alpha
 * https://www.talentbuddy.co/blog/building-with-node-js-at-netflix/
 * http://nerds.airbnb.com/isomorphic-javascript-future-web-apps/
 * http://coding.smashingmagazine.com/2013/11/21/introduction-to-full-stack-javascript/
