@@ -1,4 +1,8 @@
-Voir aussi [[bitcoin]], [[ethereum]]
+Voir aussi [[bitcoin]], [[ethereum]], [[blockchain]]...
+
+Altcoins:
+* Tether https://tether.to/ fiat-backed
+* IOTA https://dev.to/brightdevs/iota---a-new-kid-in-the-cryptocurrency-town-7m8
 
 
 Lists:
