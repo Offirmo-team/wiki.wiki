@@ -14,6 +14,7 @@ Tools
 * https://jaxx.io/
 
 Exchanges (Buy / sell)
+* https://www.coinjar.com.au/
 * https://www.livingroomofsatoshi.com (no fees ???)
 * https://acx.io/ 1% (vraiment?)
 * https://www.btcmarkets.net/
