@@ -64,7 +64,7 @@ Cultivation
 * http://mangakakalot.com/chapter/doulou_dalu_manga/chapter_183
 * http://mangakakalot.com/chapter/douluo_dalu_ii_jueshui_tangmen/chapter_110
 * http://mangakakalot.com/chapter/douluo_dalu_3_the_legend_of_the_dragon_king/chapter_5.1
-* Spirit blade mountain (XXX special NSFW) http://mangakakalot.com/chapter/spirit_blade_mountain/chapter_220
+* Spirit blade mountain (XXX special NSFW) http://mangakakalot.com/chapter/spirit_blade_mountain/chapter_256
 
 Pseudo-RPG
 * Dugeon http://mangakakalot.com/chapter/dungeon_ni_deai_o_motomeru_no_wa_machigatte_iru_darou_ka/chapter_75
