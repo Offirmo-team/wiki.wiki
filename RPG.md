@@ -65,14 +65,17 @@ Cultivation
 * http://mangakakalot.com/chapter/douluo_dalu_ii_jueshui_tangmen/chapter_110
 * http://mangakakalot.com/chapter/douluo_dalu_3_the_legend_of_the_dragon_king/chapter_5.1
 * Spirit blade mountain (XXX special NSFW) http://mangakakalot.com/chapter/spirit_blade_mountain/chapter_256
+* http://mangakakalot.com/chapter/the_great_ruler/chapter_3
+* http://mangakakalot.com/chapter/the_great_conqueror/chapter_1
 
 Pseudo-RPG
-* Dugeon http://mangakakalot.com/chapter/dungeon_ni_deai_o_motomeru_no_wa_machigatte_iru_darou_ka/chapter_75
+* Dungeon http://mangakakalot.com/chapter/dungeon_ni_deai_o_motomeru_no_wa_machigatte_iru_darou_ka/chapter_75
   * http://manganel.com/chapter/dungeon_ni_deai_o_motomeru_no_wa_machigatte_iru_darou_ka_gaiden_sword_oratoria/chapter_1
   * http://manganel.com/manga/dungeon_ni_deai_o_motomeru_no_wa_machigatte_iru_darou_ka_4koma_kamisama_no_nichijou
   * http://manganel.com/manga/dungeon_ni_deai_o_motomeru_no_wa_machigatte_iru_darou_ka_familia_chronicle_episode_ryu
 * unique cheat http://mangakakalot.com/chapter/konjiki_no_moji_tsukai_yuusha_yonin_ni_makikomareta_unique_cheat/chapter_28
-* Customize http://mangakakalot.com/chapter/world_customize_creator/chapter_41
+* food dungeon http://mangakakalot.com/chapter/dungeon_meshi/chapter_1
+* Customize (XXX special NSFW) http://mangakakalot.com/chapter/world_customize_creator/chapter_44
 * re:monster (XXX special NSFW) http://mangakakalot.com/chapter/remonster/chapter_34
 
  The Great Conquerer and The Great Leader. 
