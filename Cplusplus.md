@@ -21,6 +21,7 @@ Voir aussi [[C++ 2011]], [[Développement C/C++]] (à merger), [[environnement d
 * http://chrismdp.github.com/2012/01/why-i-switched-from-ruby-back-to-c-plus-plus/
 * http://chrismdp.github.com/2012/01/switching-sol-trader-from-ruby-to-c-plus-plus-one-week-on/
   * http://dannorth.net/2010/08/30/introducing-deliberate-discovery/
+* -- https://developers.slashdot.org/story/17/11/27/039226/why-esr-hates-c-respects-java-and-thinks-go-but-not-rust-will-replace-c
 
 ### Divers
 Web frameworks C++ :
