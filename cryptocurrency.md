@@ -2,6 +2,8 @@ Voir aussi [[bitcoin]], [[ethereum]], [[blockchain]]...
 
 Altcoins:
 * Tether https://tether.to/ fiat-backed
+  * https://medium.com/@bitfinexed/the-mystery-of-the-bitfinex-tether-bank-and-why-this-is-suspicious-a8a6407a1241
+  * 
 * IOTA https://dev.to/brightdevs/iota---a-new-kid-in-the-cryptocurrency-town-7m8
 * Dash https://www.dash.org/ https://steemit.com/cryptocurrency/@meesterboom/is-dash-gonna-crash
 
@@ -12,6 +14,7 @@ Lists:
 
 Tools
 * https://jaxx.io/
+* https://www.finder.com.au/electrum-wallet-review
 
 Exchanges (Buy / sell)
 * https://www.coinjar.com.au/
