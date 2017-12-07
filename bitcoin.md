@@ -3,6 +3,7 @@ Voir aussi [[blockchain]], [[cryptocurrency]]
 ## Introduction
 * ++ http://lopp.net/bitcoin.html
 * ++ https://en.wikipedia.org/wiki/Bitcoin
+* https://en.wikipedia.org/wiki/Bitcoin_Core
 
 Officiel
 * https://github.com/bitcoin/bitcoin
