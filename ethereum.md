@@ -1,8 +1,10 @@
 See also [[cryptocurrency]], [[bitcoin]]
 
-Official pages:
+## Introduction
+
+Officiel:
 * https://www.ethereum.org/
-* wallet app
+* wallet app: Mist
 * Create your own crypto-currency https://www.ethereum.org/token
 * https://www.ethereum.org/crowdsale
 * https://www.ethereum.org/dao
