@@ -1,5 +1,14 @@
 Voir aussi [[bitcoin]], [[ethereum]], [[blockchain]]...
 
+## Introduction
+
+
+## Sécurité
+* https://bitcoin.org/en/secure-your-wallet
+
+
+## TOSORT
+
 Altcoins:
 * Tether https://tether.to/ fiat-backed
   * https://medium.com/@bitfinexed/the-mystery-of-the-bitfinex-tether-bank-and-why-this-is-suspicious-a8a6407a1241
