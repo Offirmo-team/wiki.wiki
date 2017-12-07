@@ -24,6 +24,7 @@ Tutorial:
 ## Installation
 
 ### Ubuntu
+https://github.com/ethereum/go-ethereum/wiki/Installation-Instructions-for-Ubuntu
 
 before installing:
 ```bash
