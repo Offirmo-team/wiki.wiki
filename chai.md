@@ -126,4 +126,5 @@ pas propre à chai, mais tout sur la même page...
 
 
 ## Plugins
-TODO
+* https://github.com/suchipi/chai-jest-snapshot
+
