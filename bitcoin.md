@@ -14,7 +14,8 @@ Advocacy
 * https://news.slashdot.org/story/17/11/09/1317254/the-bitcoin-bubble
 
 
-## Arnaques
+## Securite
+Arnaques
 * https://medium.com/@bitfinexed/wash-trading-bitcoin-how-bitfinex-benefits-from-fraudulent-trading-8bd66be73215
 * https://medium.com/@bitfinexed/the-bitfinex-dilemma-blow-up-now-or-try-a-hail-mary-to-retain-in-business-10b9d989359f
 * https://medium.com/@homakov/stop-calling-bitcoin-decentralized-cb703d69dc27
@@ -23,6 +24,11 @@ Advocacy
 ## Utilisation / Wallet
 * https://bitcoincore.org/en/download/
 * PPA 
+
+### inspection passive
+https://blockchain.info/largest-recent-transactions
+
+
 
 ## investissement
 * https://news.slashdot.org/story/17/08/29/1938251/bitcoin-foundation-boss-urges-cautious-investment
