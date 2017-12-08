@@ -26,6 +26,7 @@ Tools
 * https://www.finder.com.au/electrum-wallet-review
 
 Exchanges (Buy / sell)
+* EUR? https://www.coinbase.com/
 * https://www.coinjar.com.au/
 * https://www.livingroomofsatoshi.com (no fees ???)
 * https://acx.io/ 1% (vraiment?)
@@ -33,8 +34,8 @@ Exchanges (Buy / sell)
 * https://www.coinspot.com.au/
 * https://www.coinhouse.io/ 10%
 * https://shapeshift.io/
-* https://www.kraken.com/
-* https://www.coinbase.com/
+* XXX mauvaise r2putation https://www.kraken.com/
+
 
 Tosort
 * http://www.bpifrance-lehub.fr/mapping-decouvrez-lecosysteme-blockchain-francais/
