@@ -65,7 +65,7 @@ Cultivation
 * http://mangakakalot.com/chapter/douluo_dalu_ii_jueshui_tangmen/chapter_110
 * http://mangakakalot.com/chapter/douluo_dalu_3_the_legend_of_the_dragon_king/chapter_5.1
 * Spirit blade mountain (XXX special NSFW) http://mangakakalot.com/chapter/spirit_blade_mountain/chapter_256
-* http://mangakakalot.com/chapter/the_great_ruler/chapter_3
+* http://mangakakalot.com/chapter/the_great_ruler/chapter_58
 * http://mangakakalot.com/chapter/the_great_conqueror/chapter_1
 
 Pseudo-RPG
