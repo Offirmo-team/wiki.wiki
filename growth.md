@@ -13,6 +13,9 @@
 * onboarding
 
 
+## onboarding
+* https://www.useronboard.com/The-Elements-of-User-Onboarding-Intro.pdf
+
 
 ## advices
 
@@ -24,7 +27,6 @@
   * **No distraction, no repetition, no deviation** We cut the experience down to the absolute essentials. We stop making users do things twice and look for as many economies as possible - eg if I have uploaded an avatar for my Jira project, offer that as the picture for Confluence. Or suggest a space name based on a Jira project name.
 
 * activation / retention / onboarding https://medium.com/positiveslope/the-first-15-seconds-9590d7dabc "in the first 15 seconds of every new experience, people are lazy, vain, and selfish"
-
 
 * https://brianbalfour.com/welcome
 * https://brianbalfour.com/essays/why-focus-wins
