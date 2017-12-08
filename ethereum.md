@@ -42,6 +42,8 @@ Tools
   * https://etherscan.io/address/0x<ether wallet public id>
 * in-browser wallet (???) https://metamask.io/
 * trading tokens https://decentrex.com/
+* https://metamask.io/
+* https://www.cryptokitties.co/
 
 Dev
 * https://gist.github.com/gititGoro/64884a6084b050c3d021805ace472275
@@ -52,3 +54,4 @@ Dev
 * https://medium.com/gitconnected/https-medium-com-zubairnahmed-react-ethereum-getting-started-with-the-minimum-toolset-required-part-1-of-4-9562efa23d18
 * http://ethdocs.org/en/latest/contracts-and-transactions/account-types-gas-and-transactions.html
 * https://www.ethereum.org/cli
+* https://dev.to/5chdn/the-ethereum-blockchain-size-will-not-exceed-1tb-anytime-soon-58a
