@@ -6,12 +6,16 @@ Voir aussi [[blockchain]], [[cryptocurrency]]
 * https://en.wikipedia.org/wiki/Bitcoin_Core
 
 Officiel
-* https://github.com/bitcoin/bitcoin
+* https://github.com/bitcoin/
 * https://bitcoincore.org/en/download/
 * ?? https://bitcoin.org/en/
 
 Advocacy
 * https://news.slashdot.org/story/17/11/09/1317254/the-bitcoin-bubble
+
+History
+* https://medium.com/@rusty_lightning/the-three-economic-eras-of-bitcoin-d43bf0cf058a
+
 
 
 ## Securite
@@ -19,11 +23,14 @@ Arnaques
 * https://medium.com/@bitfinexed/wash-trading-bitcoin-how-bitfinex-benefits-from-fraudulent-trading-8bd66be73215
 * https://medium.com/@bitfinexed/the-bitfinex-dilemma-blow-up-now-or-try-a-hail-mary-to-retain-in-business-10b9d989359f
 * https://medium.com/@homakov/stop-calling-bitcoin-decentralized-cb703d69dc27
+* https://www.theguardian.com/technology/2017/dec/07/bitcoin-64m-cryptocurrency-stolen-hack-attack-marketplace-nicehash-passwords
 
 
 ## Utilisation / Wallet
 * https://bitcoincore.org/en/download/
 * PPA 
+* https://bitcoin.org/en/full-node#ubuntu-1610
+* https://jlopp.github.io/bitcoin-core-config-generator/
 
 ### inspection passive
 https://blockchain.info/largest-recent-transactions
