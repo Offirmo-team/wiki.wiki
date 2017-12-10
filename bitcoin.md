@@ -46,3 +46,8 @@ https://blockchain.info/largest-recent-transactions
 Tosort
 * https://bitcoinjs.org/
 * https://bitcore.io/
+* https://blockstream.com/2017/12/06/lightning-spec-electrifies-bitcoin-with-release-candidate.html
+* https://medium.com/@lightning_network/lightning-protocol-1-0-compatibility-achieved-f9d22b7b19c4
+* http://satoshi.nakamotoinstitute.org/posts/bitcointalk/428/
+
+
