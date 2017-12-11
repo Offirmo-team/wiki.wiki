@@ -28,7 +28,7 @@ Tools
 Exchanges (Buy / sell)
 * veut voir crédit en attente sur carte :[ https://www.coinbase.com/
 * AUD et lent, pas clair https://www.coinjar.com.au/
-* https://www.livingroomofsatoshi.com (no fees ???)
+* seulement sortie! https://www.livingroomofsatoshi.com (no fees ???)
 * https://acx.io/ 1% (vraiment?)
 * https://www.btcmarkets.net/
 * https://www.coinspot.com.au/
