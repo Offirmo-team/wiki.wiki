@@ -26,14 +26,14 @@ Tools
 * https://www.finder.com.au/electrum-wallet-review
 
 Exchanges (Buy / sell)
-* veut voir crédit en attente sur carte :[ https://www.coinbase.com/
 * AUD et lent, pas clair https://www.coinjar.com.au/
 * seulement sortie! https://www.livingroomofsatoshi.com (no fees ???)
-* https://acx.io/ 1% (vraiment?)
-* https://www.btcmarkets.net/
-* https://www.coinspot.com.au/
+* trade ou achat/vente ? https://acx.io/ 1% (vraiment?)
+* besoin ID australienne https://www.btcmarkets.net/
+* 2% https://www.coinspot.com.au/
 * EUR mais bloque si pas en France https://www.coinhouse.io/ 10%
 * https://shapeshift.io/
+* veut voir crédit en attente sur carte :[ https://www.coinbase.com/
 * XXX mauvaise r2putation https://www.kraken.com/
 
 
