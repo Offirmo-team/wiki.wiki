@@ -127,6 +127,7 @@ Voir aussi [[dev env]]
 
 ### Ubuntu
 * https://msdn.microsoft.com/en-au/commandline/wsl/about
+* https://dev.to/winebaths/getting-up-and-running-with-the-windows-subsystem-for-linux-8oc
 
 ### old
 * TeraTerm Pro avec LogMeTT + collector : http://logmett.com/index.php?/products/teraterm.html
