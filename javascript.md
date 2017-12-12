@@ -29,6 +29,7 @@ Base
 * https://dev.to/arnavaggarwal/10-javascript-concepts-you-need-to-know-for-interviews
 
 Avancé
+* https://blog.neufund.org/why-we-have-banned-default-exports-and-you-should-do-the-same-d51fdc2cf2ad
 * http://javascript.crockford.com/
 * http://code.google.com/p/jslibs/wiki/JavascriptTips
 * https://developer.mozilla.org/fr/JavaScript
