@@ -32,6 +32,12 @@ Arnaques
 * https://bitcoin.org/en/full-node#ubuntu-1610
 * https://jlopp.github.io/bitcoin-core-config-generator/
 
+### dans une VM
+Attention!
+* il faut utiliser prune
+* meme avec prune la VM va grossir: https://www.howtogeek.com/312883/how-to-shrink-a-virtualbox-virtual-machine-and-free-up-disk-space/
+
+
 ### inspection passive
 https://blockchain.info/largest-recent-transactions
 
