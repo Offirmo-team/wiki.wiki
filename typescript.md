@@ -9,6 +9,9 @@ https://www.typescriptlang.org/
 * release notes https://www.typescriptlang.org/docs/tutorial.html#toc-whats-new
 * https://www.typescriptlang.org/docs/tutorial.html
 
+News
+* +++ https://blog.mariusschulz.com/2017/12/01/typescript-2-4-weak-type-detection
+
 Advocacy
 * vs. flow https://twitter.com/housecor/status/911673327240073216
 * https://engineering.tumblr.com/post/165261504692/flow-and-typescript
