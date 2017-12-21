@@ -64,6 +64,10 @@ Si besoin, pour envoyer les mail, utiliser [[ssmtp]].
 Utilisés :
 * sydney http://demo.athemes.com/sydney/
 
+Magazine
+* https://www.elegantthemes.com/gallery/extra/
+
+
 Banques
 * http://wpmarmite.com/installer-theme-wordpress/
 * bons thèmes http://www.creativebloq.com/web-design/free-wordpress-themes-712429
