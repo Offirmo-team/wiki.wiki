@@ -60,6 +60,7 @@ SOLID (object-oriented design) http://en.wikipedia.org/wiki/SOLID_(object-orient
 
 ### OOP
 * http://www.smashcompany.com/technology/object-oriented-programming-is-an-expensive-disaster-which-must-end
+* https://dev.to/scottshipp/avoid-getters-and-setters-whenever-possible-c8m
 
 
 ## Langages
