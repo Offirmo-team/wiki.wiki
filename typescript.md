@@ -164,5 +164,9 @@ should target="ES6" + having ES6 in lib[] (default)
 ### error TS2304: Cannot find name 'console'
 bug. Ether @types/node or lib: "DOM" or `declare const console: any;`
 
+### build is sub-packaged
+Requiring directly a file from outside of the package. (maybe auto-added by IDE?)
+
+
 ## TOSORT
 https://toddmotto.com/typescript-setters-getter
