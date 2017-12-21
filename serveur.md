@@ -58,6 +58,7 @@ Voir page dédiée [[log]]
 * harp http://dailyjs.com/2013/10/07/harp/
 * SPA SEO http://prerender.io/
 * CORS https://github.com/jpillora/xdomain
+* memcached https://redditblog.com/2017/1/17/caching-at-reddit/
 
 
 ## Persistance
