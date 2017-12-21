@@ -72,6 +72,10 @@ Fun
 * https://dayssincelastjavascriptframework.com/
 * http://gianlucaguarini.com/days-since-last-javascript-drama/
 
+History
+* https://medium.com/dailyjs/heres-what-people-in-tech-had-to-say-about-javascript-when-it-debuted-in-1995-a4b81dc05b71
+
+
 ### Références
 * http://keith-wood.name/svg.html
 * bootstrap http://twitter.github.io/bootstrap/getting-started.html
