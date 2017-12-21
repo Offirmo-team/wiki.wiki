@@ -102,6 +102,12 @@ SOLID (object-oriented design) http://en.wikipedia.org/wiki/SOLID_(object-orient
 
 ## Bonnes pratiques
 
+### dev
+* https://dev.to/rpalo/wishful-coding-dpj
+
+### code review
+* https://dev.to/bosepchuk/a-code-review-checklist-prevents-stupid-mistakes-o6
+
 ### Nommage
 * +++ https://hackernoon.com/software-complexity-naming-6e02e7e6c8cb
 
@@ -118,6 +124,7 @@ Booleans:
 
 ### code propre
 * bon exemple https://philipwalton.com/articles/untangling-deeply-nested-promise-chains/
+* exemples https://dev.to/gonedark/a-month-of-clean-code-tips-709
 
 ### Divers
 * espaces
