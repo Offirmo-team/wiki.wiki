@@ -5,6 +5,10 @@ Voir aussi [[management]], [[entretien]], [[coaching]]...
 * https://developers.slashdot.org/story/17/05/23/1745236/coding-is-not-fun-its-technically-and-ethically-complex
 * https://developers.slashdot.org/story/17/03/01/1643251/programmers-are-confessing-their-coding-sins-to-protest-a-broken-job-interview-process
 
+## progression / par rapport aux débutants
+* https://dev.to/lpasqualis/7-ranks-of-coderhood-coder-programmer-computer-scientist-developer-engineer-architect-eca
+* https://dev.to/lpasqualis/the-5-problem-solving-skills-of-great-software-developers-4e6
+
 ## mesure
 * https://stackoverflow.com/company/salary/skills/web-developer?e=13&l=1
 * https://github.com/kamranahmedse/developer-roadmap
