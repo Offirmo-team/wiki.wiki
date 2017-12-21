@@ -3,14 +3,18 @@
 
 
 ## Concepts
-* funnel
-  * AARRR http://startitup.co/guides/374/aarrr-startup-metrics https://www.slideshare.net/dmc500hats/startup-metrics-for-pirates-long-version
+Funnel: AARRR http://startitup.co/guides/374/aarrr-startup-metrics https://www.slideshare.net/dmc500hats/startup-metrics-for-pirates-long-version
 * acquisition
 * activation
 * retention
 * revenue
 * referral
-* onboarding
+
+aquisition
+* https://brianbalfour.com/essays/customer-acquisition
+
+onboarding
+* https://www.useronboard.com/The-Elements-of-User-Onboarding-Intro.pdf
 
 Business models: https://www.reforge.com/blog/growth-metric-acquisition-monetization-virality
 * Ad
@@ -23,7 +27,7 @@ Retention, engagement
 
 
 ## onboarding
-* https://www.useronboard.com/The-Elements-of-User-Onboarding-Intro.pdf
+
 
 
 ## advices
