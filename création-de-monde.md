@@ -1,3 +1,6 @@
+Voir aussi [[modélisation d'univers]]
+
+
 https://worldbuilding.meta.stackexchange.com/questions/4037/new-blog-post-and-psithyrus-beat-his-time-and-previously-digital-mapmaking/4038#4038
 
 Villes:
