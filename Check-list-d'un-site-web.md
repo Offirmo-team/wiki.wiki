@@ -1,5 +1,7 @@
 (À compléter bien sûr)
 
+https://github.com/thedaviddias/Front-End-Checklist
+
 Vérifier l'internationalisation
 * Tout en UTF-8
 * Traductions complètes et à jour
