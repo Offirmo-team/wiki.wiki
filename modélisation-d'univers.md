@@ -1,4 +1,4 @@
-(pour jeu vidéo)
+Pour jeu. Voir aussi [[création de monde]]
 
 
 ## personnages
