@@ -27,7 +27,9 @@ Retention, engagement
 
 
 ## onboarding
-
+* intro https://www.useronboard.com/The-Elements-of-User-Onboarding-Intro.pdf
+* best practices https://uxplanet.org/best-practices-for-onboarding-92f3a9f0b21a
+* https://www.useronboard.com/
 
 
 ## advices
