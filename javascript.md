@@ -48,14 +48,20 @@ Tests
 * http://toys.usvsth3m.com/javascript-under-pressure/
 
 Advocacy
-* https://arc.applause.com/2016/03/22/javascript-is-the-worlds-dominant-programming-language/
-* http://arc.applause.com/2015/11/06/javascript-is-eating-the-world/
-* http://readwrite.com/2013/08/09/why-javascript-will-become-the-dominant-programming-language-of-the-enterprise
-* http://blog.codinghorror.com/javascript-the-lingua-franca-of-the-web/
-* The JavaScript World Domination https://medium.com/@slsoftworks/javascript-world-domination-af9ca2ee5070
-* language trends https://github.com/blog/2047-language-trends-on-github
-* The JavaScript Monster- eating the world  http://slides.com/flaki/js-eating-the-world#/
-* http://programming.oreilly.com/2013/04/will-javascript-take-over-the-programming-world.html
+* "Retiring Python as a Teaching Language" -> in favor of JavaScript http://prog21.dadgum.com/203.html 
+* 2016
+  * https://arc.applause.com/2016/03/22/javascript-is-the-worlds-dominant-programming-language/
+* 2015
+  * http://arc.applause.com/2015/11/06/javascript-is-eating-the-world/
+* 2013
+  * http://readwrite.com/2013/08/09/why-javascript-will-become-the-dominant-programming-language-of-the-enterprise
+  * http://programming.oreilly.com/2013/04/will-javascript-take-over-the-programming-world.html
+* x
+  * http://blog.codinghorror.com/javascript-the-lingua-franca-of-the-web/
+  * The JavaScript World Domination https://medium.com/@slsoftworks/javascript-world-domination-af9ca2ee5070
+  * language trends https://github.com/blog/2047-language-trends-on-github
+  * The JavaScript Monster- eating the world  http://slides.com/flaki/js-eating-the-world#/
+
 
 Feedback
 * +++ https://deplinenoise.files.wordpress.com/2017/03/webtoolspostmortem.pdf
