@@ -4,3 +4,5 @@ https://www.domain.com.au/news/developers-failing-to-build-apartments-for-austra
 * https://www.domain.com.au/advice/termites-rising-damp-and-asbestos-the-three-worst-problems-home-buyers-dread-20171206-gzwu1d/
 * https://www.domain.com.au/advice/first-homebuyer-mistakes-to-avoid-20161104-gsgugw/
 * 
+
+http://www.afr.com/personal-finance/look-at-the-owners-corporation-committee-before-you-buy-20171204-gzy9ej
