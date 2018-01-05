@@ -8,6 +8,7 @@ TOSORT
 * https://hackernoon.com/your-node-js-authentication-tutorial-is-wrong-f1a3bf831a46
 * https://medium.com/one-more-thing-studio/how-to-make-magic-links-with-node-1d164c036e29
 * https://medium.freecodecamp.org/securing-node-js-restful-apis-with-json-web-tokens-9f811a92bb52
+* https://dev.to/imthedeveloper/critique-my-plan-api-key-for-authentication-26i5
 
 
 Attaques
