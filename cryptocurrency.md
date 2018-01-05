@@ -29,7 +29,9 @@ Altcoins:
 * Tether https://tether.to/ fiat-backed
   * https://medium.com/@bitfinexed/the-mystery-of-the-bitfinex-tether-bank-and-why-this-is-suspicious-a8a6407a1241
   * 
-* IOTA https://dev.to/brightdevs/iota---a-new-kid-in-the-cryptocurrency-town-7m8
+* IOTA
+  * https://dev.to/brightdevs/iota---a-new-kid-in-the-cryptocurrency-town-7m8
+  * https://yro.slashdot.org/story/17/12/14/2212212/a-cryptocurrency-without-a-blockchain-has-been-built-to-outperform-bitcoin
 * Dash https://www.dash.org/ https://steemit.com/cryptocurrency/@meesterboom/is-dash-gonna-crash
 
 Lists:
