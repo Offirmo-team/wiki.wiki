@@ -4,6 +4,12 @@ Recueil d'articles de qualité sur le sujet. Voir aussi
 * [[javascript#sécurité]]
 * [[node.js#sécurité]]
 
+TOSORT
+* https://hackernoon.com/your-node-js-authentication-tutorial-is-wrong-f1a3bf831a46
+* https://medium.com/one-more-thing-studio/how-to-make-magic-links-with-node-1d164c036e29
+* https://medium.freecodecamp.org/securing-node-js-restful-apis-with-json-web-tokens-9f811a92bb52
+
+
 Attaques
 * The Problem With Securing Single Page Applications https://stormpath.com/blog/secure-single-page-app-problem/
 * CSRF / XSRF Cross Site Request Forgery
