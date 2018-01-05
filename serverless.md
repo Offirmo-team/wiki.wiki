@@ -1,4 +1,5 @@
-Voir aussi [[serveur]], [[authentification]]
+Voir aussi [[serveur]], [[Solutions de sécurité fullstack auth JWT]]
+
 
 ## Introduction
 
