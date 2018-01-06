@@ -161,11 +161,17 @@ export type Status = Enum<typeof Status>
 ### TS2339: Property 'assign' does not exist on type 'ObjectConstructor'
 should target="ES6" + having ES6 in lib[] (default)
 
-### error TS2304: Cannot find name 'console'
-bug. Ether @types/node or lib: "DOM" or `declare const console: any;`
+### TS2304: Cannot find name 'console'
+bug. Either:
+* `npm i -D @types/node`
+* `"lib": "DOM"`
+* `declare const console: any;`
 
 ### build is sub-packaged
 Requiring directly a file from outside of the package. (maybe auto-added by IDE?)
+
+### TS2354: This syntax requires an imported helper but module 'tslib' cannot be found
+add tslib...
 
 
 ## TOSORT
