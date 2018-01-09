@@ -12,6 +12,8 @@ https://hynek.me/articles/hardening-your-web-servers-ssl-ciphers/
 
 * server-less http://hecodes.com/2016/09/building-serverless-mesh-processing-microservice-node-js/
 * http://highscalability.com/blog/2015/11/9/a-360-degree-view-of-the-entire-netflix-stack.html
+* architecture en général https://plus.google.com/+RipRowan/posts/eVeouesvaVX
+
 
 #### C10K / C1M / C1Mavail
 * http://www.kegel.com/c10k.html#top
