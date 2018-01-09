@@ -207,7 +207,20 @@ res.send(200);
 ### Gestion des erreurs
 * https://www.safaribooksonline.com/blog/2014/03/12/error-handling-express-js-applications/
 * http://stackoverflow.com/questions/7151487/error-handling-principles-for-nodejs-express-apps
-
+* XXX attenntion aux erreurs HTTP avant de toucher express https://extranet.atlassian.com/pages/viewpage.action?pageId=3664314741
+```javascript
+const express = require('express');
+const app = express();
+ 
+// all your middleware and routes here
+ 
+const server = app.listen(8080, () => console.log('App listening on 8080'));
+ 
+server.on('clientError', (error, socket) => {
+  console.log(`Received invalid request. Error code ${error.code}`);
+  socket.end('HTTP/1.1 400 Bad Request\r\nConnection: close\r\n\r\n');
+});
+```
 #### signaler une erreur
 http://stackoverflow.com/questions/7716691/how-to-properly-handle-errors-in-express
 ```javascript
