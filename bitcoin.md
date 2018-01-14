@@ -14,6 +14,7 @@ Advocacy
 * https://news.slashdot.org/story/17/11/09/1317254/the-bitcoin-bubble
 
 History
+* 2018/01/08 https://slashdot.org/story/18/01/08/1713247/china-plans-to-kill-most-of-the-worlds-bitcoin-mining-operations
 * https://medium.com/@rusty_lightning/the-three-economic-eras-of-bitcoin-d43bf0cf058a
 
 
