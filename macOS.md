@@ -31,6 +31,8 @@ https://github.com/drduh/macOS-Security-and-Privacy-Guide (couvre aussi l'instal
       * libérer F11 et F12
     * Spotlight
       * libérer pomme espace
+* augmenter limite de fichiers https://gist.github.com/abernix/a7619b07b687bb97ab573b0dc30928a0
+
 
 ## Outils
 
