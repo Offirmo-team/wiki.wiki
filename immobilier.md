@@ -6,3 +6,6 @@ https://www.domain.com.au/news/developers-failing-to-build-apartments-for-austra
 * 
 
 http://www.afr.com/personal-finance/look-at-the-owners-corporation-committee-before-you-buy-20171204-gzy9ej
+
+Financing plan
+* https://www.domain.com.au/news/australia-ranked-as-one-of-worlds-most-stable-places-to-invest-20180109-h0fp60/
