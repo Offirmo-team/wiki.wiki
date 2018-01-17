@@ -52,6 +52,7 @@ Advocacy
 * components vs elements https://tylermcginnis.com/react-elements-vs-react-components/
 * stateless functions https://facebook.github.io/react/docs/reusable-components.html#stateless-functions
 * events https://levelup.gitconnected.com/how-exactly-does-react-handles-events-71e8b5e359f2
+* HOC Higher Order Components https://www.sitepoint.com/react-higher-order-components/
 
 
 ## Utilisation
@@ -336,26 +337,18 @@ https://facebook.github.io/react/docs/more-about-refs.html
 * if `{ foo && <Foo ...> }`
 
 ### context
+* Full 3-level example: http://javascript.tutorialhorizon.com/2015/06/06/using-context-and-childcontext-in-react/
+* bypassing shouldComponentUpdate() https://medium.com/@mweststrate/how-to-safely-use-react-context-b7e343eff076
 ```jsx
-	static childContextTypes = {
-		onClick: PropTypes.func.isRequired,
-	}
-
-	getChildContext() {
-		return {
-			onClick: value => {
-				console.log('onClick', {value})
-			}
-		}
-	}
-
-
-	static contextTypes = {
-		onClick: PropTypes.func.isRequired,
-	}
-
-	this.context.onClick(42)
+  componentDidMount() {
+    // subscribe to future theme changes
+    this.context.theme.subscribe(() => this.forceUpdate())
+}
 ```
+* HOC https://medium.com/react-ecosystem/how-to-handle-react-context-a7592dfdcbc
+* a lib that may be used https://github.com/acdlite/recompose
+
+
 
 ### cloning
 ```jsx
