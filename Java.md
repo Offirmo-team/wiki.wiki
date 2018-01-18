@@ -9,6 +9,19 @@ Advocacy
 
 ## Installation
 
+### MacOS
+* brew `brew cask xxx`
+* jenv http://www.jenv.be/
+```bash
+echo 'export PATH="$HOME/.jenv/bin:$PATH"' >> ~/.bash_profile
+echo 'eval "$(jenv init -)"' >> ~/.bash_profile
+jenv enable-plugin export
+jenv enable-plugin maven
+
+jenv versions
+jenv global ...
+```
+
 ### Ubuntu
 
 #### fichiers
