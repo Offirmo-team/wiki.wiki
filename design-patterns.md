@@ -33,6 +33,7 @@ http://martinfowler.com/bliki/CQRS.html
 * TOREAD http://capgemini.github.io/architecture/is-rest-best-microservices/
 * http://highscalability.com/blog/2014/4/8/microservices-not-a-free-lunch.html
 * http://www.infoq.com/research/adopting-microservice-architecture
+* 2018 http://www.dwmkerr.com/the-death-of-microservice-madness-in-2018/
 
 API
 
