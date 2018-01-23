@@ -1,5 +1,9 @@
 Voir aussi [[développement logiciel]], [[management]], [[entretien]], [[coaching]]...
 
+## TODO self improve
+* https://extranet.atlassian.com/pages/viewpage.action?pageId=3640921797
+
+
 ## idéal
 * Charte éthique http://home.iesf.fr/offres/doc_inline_src/752/150731_Charte_ethique.pdf
 * https://developers.slashdot.org/story/17/05/23/1745236/coding-is-not-fun-its-technically-and-ethically-complex
