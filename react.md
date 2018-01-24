@@ -200,6 +200,8 @@ ReactDOM.render(
 ```
 
 ### exemple complet en classe typescript
+* + see also https://dev.to/danhomola/react-higher-order-components-in-typescript-made-simple
+
 ```typescript
 import React from 'react';
 
