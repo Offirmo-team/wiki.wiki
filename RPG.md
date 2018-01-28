@@ -55,9 +55,27 @@ Stories
 #### stories
 
 ##### Mangas
+
+RPG
 * The legendary moonlight sculptor http://mangakakalot.com/chapter/the_legendary_moonlight_sculptor/chapter_116
 * VRMMO http://mangakakalot.com/chapter/toaru_ossan_no_vrmmo_katsudouki/chapter_36
 * Lord Grim http://mangakakalot.com/chapter/quan_zhi_gao_shou/chapter_49.3
+
+Other-worlder
+* unique cheat http://mangakakalot.com/chapter/konjiki_no_moji_tsukai_yuusha_yonin_ni_makikomareta_unique_cheat/chapter_28
+* The black healer http://mangakakalot.com/chapter/isekai_de_kuro_no_iyashi_te_tte_yobarete_imasu/chapter_11
+* Customize (XXX special NSFW) http://mangakakalot.com/chapter/world_customize_creator/chapter_44
+* re:monster (XXX special NSFW) http://mangakakalot.com/chapter/remonster/chapter_34
+
+Pseudo-RPG
+* Dungeon http://mangakakalot.com/chapter/dungeon_ni_deai_o_motomeru_no_wa_machigatte_iru_darou_ka/chapter_75
+  * http://manganel.com/chapter/dungeon_ni_deai_o_motomeru_no_wa_machigatte_iru_darou_ka_gaiden_sword_oratoria/chapter_1
+  * http://manganel.com/manga/dungeon_ni_deai_o_motomeru_no_wa_machigatte_iru_darou_ka_4koma_kamisama_no_nichijou
+  * http://manganel.com/manga/dungeon_ni_deai_o_motomeru_no_wa_machigatte_iru_darou_ka_familia_chronicle_episode_ryu
+* food dungeon http://mangakakalot.com/chapter/dungeon_meshi/chapter_1
+* The Great Leader http://mangakakalot.com/chapter/the_great_ruler/chapter_65
+* The Great Conquerer http://mangakakalot.com/chapter/the_great_conqueror/chapter_16
+* Dungeon seeker http://mangakakalot.com/chapter/dungeon_seeker/chapter_1
 
 Cultivation
 * http://mangakakalot.com/chapter/xian_ni/chapter_56
@@ -65,20 +83,7 @@ Cultivation
 * http://mangakakalot.com/chapter/douluo_dalu_ii_jueshui_tangmen/chapter_110
 * http://mangakakalot.com/chapter/douluo_dalu_3_the_legend_of_the_dragon_king/chapter_5.1
 * Spirit blade mountain (XXX special NSFW) http://mangakakalot.com/chapter/spirit_blade_mountain/chapter_256
-* http://mangakakalot.com/chapter/the_great_ruler/chapter_63
-* http://mangakakalot.com/chapter/the_great_conqueror/chapter_1
 
-Pseudo-RPG
-* Dungeon http://mangakakalot.com/chapter/dungeon_ni_deai_o_motomeru_no_wa_machigatte_iru_darou_ka/chapter_75
-  * http://manganel.com/chapter/dungeon_ni_deai_o_motomeru_no_wa_machigatte_iru_darou_ka_gaiden_sword_oratoria/chapter_1
-  * http://manganel.com/manga/dungeon_ni_deai_o_motomeru_no_wa_machigatte_iru_darou_ka_4koma_kamisama_no_nichijou
-  * http://manganel.com/manga/dungeon_ni_deai_o_motomeru_no_wa_machigatte_iru_darou_ka_familia_chronicle_episode_ryu
-* unique cheat http://mangakakalot.com/chapter/konjiki_no_moji_tsukai_yuusha_yonin_ni_makikomareta_unique_cheat/chapter_28
-* food dungeon http://mangakakalot.com/chapter/dungeon_meshi/chapter_1
-* Customize (XXX special NSFW) http://mangakakalot.com/chapter/world_customize_creator/chapter_44
-* re:monster (XXX special NSFW) http://mangakakalot.com/chapter/remonster/chapter_34
-
- The Great Conquerer and The Great Leader. 
 
 
 ## Tools
