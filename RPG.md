@@ -63,7 +63,7 @@ RPG
 
 Other-worlder
 * unique cheat http://mangakakalot.com/chapter/konjiki_no_moji_tsukai_yuusha_yonin_ni_makikomareta_unique_cheat/chapter_28
-* The black healer http://mangakakalot.com/chapter/isekai_de_kuro_no_iyashi_te_tte_yobarete_imasu/chapter_11
+* The black healer http://mangakakalot.com/chapter/isekai_de_kuro_no_iyashi_te_tte_yobarete_imasu/chapter_14
 * Customize (XXX special NSFW) http://mangakakalot.com/chapter/world_customize_creator/chapter_44
 * re:monster (XXX special NSFW) http://mangakakalot.com/chapter/remonster/chapter_34
 
