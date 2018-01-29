@@ -17,12 +17,17 @@ liste des options https://eslint.org/docs/rules/
 ### désactivations locales
 
 Comment outrepasser (seulement quand c'est vraiment légitime !) certains messages :
-https://github.com/eslint/eslint/issues/6903 https://stackoverflow.com/questions/27732209/turning-off-eslint-rule-for-a-specific-line
+* https://eslint.org/docs/user-guide/migrating-from-jscs#disabling-rules-inline
+* https://github.com/eslint/eslint/issues/6903
+* https://stackoverflow.com/questions/27732209/turning-off-eslint-rule-for-a-specific-line
 
 
 ```javascript
 
-/* eslint disable-next-line */
+/* eslint-disable */
+...
+/* eslint-enable */
+
 ...
 
 
