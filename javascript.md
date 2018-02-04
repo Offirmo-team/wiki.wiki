@@ -48,7 +48,9 @@ Tests
 * http://toys.usvsth3m.com/javascript-under-pressure/
 
 Advocacy
-* "Retiring Python as a Teaching Language" -> in favor of JavaScript http://prog21.dadgum.com/203.html 
+* +++ "Retiring Python as a Teaching Language" -> in favor of JavaScript http://prog21.dadgum.com/203.html 
+* 2018
+  * https://dev.to/remojansen/the-most-important-lesson-that-the-success-of-javascript-has-taught-us-4ike
 * 2016
   * https://arc.applause.com/2016/03/22/javascript-is-the-worlds-dominant-programming-language/
 * 2015
