@@ -9,7 +9,10 @@ Spécificités?
 
 
 ## Utilisation
+
+### Architecture
 * https://thenewstack.io/serverless-architecture-five-design-patterns/
+* websockets: Fanout https://hackernoon.com/serverless-websockets-with-aws-lambda-fanout-15384bd30354
 
 ### AWS
 * https://docs.aws.amazon.com/lambda/latest/dg/policy-templates.html
@@ -17,8 +20,8 @@ Spécificités?
 * https://aws.amazon.com/about-aws/whats-new/2017/11/lambda-at-edge-now-supports-content-based-dynamic-origin-selection-network-calls-from-viewer-events-and-advanced-response-generation/
 * https://docs.aws.amazon.com/lambda/latest/dg/get-started-create-function.html
 
-## Écosystème
 
+## Écosystème
 
 ### tools
 * https://github.com/apex/apex (tool)
