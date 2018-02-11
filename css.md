@@ -25,6 +25,7 @@ Misc
 ## Architecture
 * BEM methodology
   * +++ https://csswizardry.com/2013/01/mindbemding-getting-your-head-round-bem-syntax/
+  * extension ? https://assortment.io/posts/grandchild-elements-bem-css
   * https://csswizardry.com/2015/08/bemit-taking-the-bem-naming-convention-a-step-further/
   * http://bem.info/
 * ++ http://bradfrost.com/blog/post/atomic-web-design/
