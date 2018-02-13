@@ -1,4 +1,4 @@
-Voir aussi [[javascript]], [[jshint]]
+Voir aussi [[javascript]], [[tslint]], [[jshint]]
 
 ## Introduction
 
