@@ -1,4 +1,4 @@
-Voir aussi [[serveur]], [[Solutions de sécurité fullstack auth JWT]], [[courriel]]...
+Voir aussi [[serveur]], [[AWS]], [[Solutions de sécurité fullstack auth JWT]], [[courriel]]...
 
 
 ## Introduction
@@ -14,7 +14,7 @@ Spécificités?
 * https://thenewstack.io/serverless-architecture-five-design-patterns/
 * websockets: Fanout https://hackernoon.com/serverless-websockets-with-aws-lambda-fanout-15384bd30354
 
-### AWS
+### AWS Lambda
 * https://docs.aws.amazon.com/lambda/latest/dg/policy-templates.html
 * https://aws.amazon.com/lambda/faqs/
 * https://aws.amazon.com/about-aws/whats-new/2017/11/lambda-at-edge-now-supports-content-based-dynamic-origin-selection-network-calls-from-viewer-events-and-advanced-response-generation/
