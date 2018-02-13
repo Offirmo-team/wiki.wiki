@@ -2,7 +2,7 @@ Voir aussi [[serveur]], [[AWS]], [[Solutions de sécurité fullstack auth JWT]],
 
 
 ## Introduction
-
+* ++ advocacy, directory https://thepowerofserverless.info/
 
 ## Sécurité
 Spécificités?
