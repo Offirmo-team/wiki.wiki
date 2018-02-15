@@ -22,7 +22,7 @@ Liens shopping
 * http://sarahcandersen.com/page/108
 * xkcd
 * http://dragonsburn.tumblr.com/
-
+* http://www.joshuawright.net/slack-wyrm-158.html
 
 ## Mangas
 * Nausicaa (fini)
