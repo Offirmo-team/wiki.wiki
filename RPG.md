@@ -76,6 +76,7 @@ Pseudo-RPG
 * The Great Leader http://mangakakalot.com/chapter/the_great_ruler/chapter_65
 * The Great Conquerer http://mangakakalot.com/chapter/the_great_conqueror/chapter_16
 * Dungeon seeker http://mangakakalot.com/chapter/dungeon_seeker/chapter_1
+* http://mangakakalot.com/chapter/goblin_slayer/chapter_21
 
 Cultivation
 * http://mangakakalot.com/chapter/xian_ni/chapter_56
