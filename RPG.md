@@ -59,13 +59,14 @@ Stories
 RPG
 * The legendary moonlight sculptor http://mangakakalot.com/chapter/the_legendary_moonlight_sculptor/chapter_116
 * VRMMO http://mangakakalot.com/chapter/toaru_ossan_no_vrmmo_katsudouki/chapter_36
-* Lord Grim http://mangakakalot.com/chapter/quan_zhi_gao_shou/chapter_49.3
+* Lord Grim / the king's avatar http://mangakakalot.com/chapter/quan_zhi_gao_shou/chapter_55.3
+* https://www.nuklearpower.com/2001/03/02/episode-001-were-going-where/
 
 Other-worlder
-* unique cheat http://mangakakalot.com/chapter/konjiki_no_moji_tsukai_yuusha_yonin_ni_makikomareta_unique_cheat/chapter_28
+* unique cheat http://mangakakalot.com/chapter/konjiki_no_moji_tsukai_yuusha_yonin_ni_makikomareta_unique_cheat/chapter_36
 * The black healer http://mangakakalot.com/chapter/isekai_de_kuro_no_iyashi_te_tte_yobarete_imasu/chapter_14
 * reincarnated as a blade http://mangakakalot.com/chapter/tensei_shitara_ken_deshita/chapter_15
-* Customize (XXX special NSFW) http://mangakakalot.com/chapter/world_customize_creator/chapter_44
+* Customize (XXX special NSFW) http://mangakakalot.com/chapter/world_customize_creator/chapter_47
 * re:monster (XXX special NSFW) http://mangakakalot.com/chapter/remonster/chapter_34
 
 Pseudo-RPG
