@@ -28,6 +28,7 @@ Réflexion
 
 
 ## Bases
+* Dgraph https://dgraph.io/
 * [[MySQL]]
 * [[PostgreSQL]]
 * [[Redis]]
