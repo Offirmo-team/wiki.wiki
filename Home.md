@@ -5,7 +5,7 @@ Ce wiki contient mes notes personnelles sur différentes technologies de l'infor
 * tutoriels
 * références
 * etc.
-Ce wiki complète mon blog : http://offirmo.net et d'ailleurs [[idées de posts de blog]]
+Ce wiki complète mon blog : http://www.offirmo.net/blog et d'ailleurs [[idées de posts de blog]]
 
 ## Points d'entrée
 * [syntaxe des principaux langages de programmation](https://docs.google.com/spreadsheet/ccc?key=0AtLHgwXYff3zdDk3a3ZUdHRIWnNzbWl0S1hxQ0NHWXc)
