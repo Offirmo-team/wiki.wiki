@@ -66,6 +66,7 @@ Other-worlder
 * unique cheat http://mangakakalot.com/chapter/konjiki_no_moji_tsukai_yuusha_yonin_ni_makikomareta_unique_cheat/chapter_36
 * The black healer http://mangakakalot.com/chapter/isekai_de_kuro_no_iyashi_te_tte_yobarete_imasu/chapter_14
 * reincarnated as a blade http://mangakakalot.com/chapter/tensei_shitara_ken_deshita/chapter_15
+* reincarnated as a slime http://mangakakalot.com/chapter/tensei_shitara_slime_datta_ken/chapter_1
 * Customize (XXX special NSFW) http://mangakakalot.com/chapter/world_customize_creator/chapter_47
 * re:monster (XXX special NSFW) http://mangakakalot.com/chapter/remonster/chapter_34
 
