@@ -354,6 +354,13 @@ https://facebook.github.io/react/docs/more-about-refs.html
 
 ### cloning
 ```jsx
+let children = state.children.map(c => c.element)
+	children = React.Children.map(children, (child, index) => {
+		return (typeof child === 'string')
+			? child
+			: React.cloneElement(child, {key: `${index}`})
+	})
+
 const children = React.Children.map(this.props.children, child => {
         const { value } = child.props
           return React.cloneElement(child, {
