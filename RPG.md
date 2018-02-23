@@ -80,9 +80,10 @@ Pseudo-RPG
 * The Great Conquerer http://mangakakalot.com/chapter/the_great_conqueror/chapter_16
 * Dungeon seeker http://mangakakalot.com/chapter/dungeon_seeker/chapter_1
 * http://mangakakalot.com/chapter/goblin_slayer/chapter_21
+* http://www.joshuawright.net/slack-wyrm-250.html
 
 Cultivation
-* http://mangakakalot.com/chapter/xian_ni/chapter_56
+* http://mangakakalot.com/chapter/xian_ni/chapter_67
 * http://mangakakalot.com/chapter/doulou_dalu_manga/chapter_183
 * http://mangakakalot.com/chapter/douluo_dalu_ii_jueshui_tangmen/chapter_110
 * http://mangakakalot.com/chapter/douluo_dalu_3_the_legend_of_the_dragon_king/chapter_5.1
