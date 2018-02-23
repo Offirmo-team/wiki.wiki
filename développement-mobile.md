@@ -52,6 +52,8 @@ browserconfig.xml
 
 ### icônes / favicon
 * http://realfavicongenerator.net/
+** https://developers.google.com/web/fundamentals/web-app-manifest/
+** https://developer.mozilla.org/en-US/docs/Web/Manifest
 
 
 
