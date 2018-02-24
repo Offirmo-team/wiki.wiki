@@ -16,11 +16,15 @@ Liens shopping
   * https://www.youtube.com/watch?v=ZoHWcpz5oZM
   * https://www.youtube.com/watch?v=IPW_jYHZ45Y
 
+## Strips
+* https://zenpencils.com/
+* http://www.comic-rocket.com/read/bunny/1
+* xkcd
+* http://sarahcandersen.com/page/108
+
 ## webcomics
 * http://www.forthewicked.net
 * http://inverloch.seraph-inn.com/volume1.html
-* http://sarahcandersen.com/page/108
-* xkcd
 * http://dragonsburn.tumblr.com/
 * http://www.joshuawright.net/slack-wyrm-158.html
 
