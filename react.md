@@ -468,6 +468,9 @@ http://stackoverflow.com/questions/25026399/uncaught-error-invariant-violation-f
 
 ## À trier
 
+* https://github.com/donavon/render-props
+* http://americanexpress.io/faccs-are-an-antipattern/
+* https://github.com/perrin4869/react-stay-scrolled
 * modèle complet https://github.com/pheuter/essential-react
 * compilation d'articles
 * prez Omnilog https://github.com/eferte/pres-reactjs
