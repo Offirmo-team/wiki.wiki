@@ -22,12 +22,16 @@ blogs
 * http://blog.nodejs.org/
 * ...
 
-;-)
-* http://nodejsreactions.tumblr.com/
+
+
+
 
 intéressant
 * https://engineering.gosquared.com/10-vital-aspects-of-building-a-node-js-application
 * 2017 https://github.com/i0natan/nodebestpractices
+* https://github.com/LeCoupa/awesome-cheatsheets/blob/master/backend/node.js
+* ;-) http://nodejsreactions.tumblr.com/
+
 
 ### Advocacy
 * 2017 https://github.com/maxpert/raspchat/releases/tag/v1.0.0-alpha
