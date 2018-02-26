@@ -1,0 +1,116 @@
+Une [[base de donnée]] graphe distribuée.
+
+
+## Introduction
+https://dgraph.io/
+
+
+
+## Installation
+
+
+## Utilisation
+http://localhost:8000/
+
+```
+endpoint/alter:
+name: string @index(term) .
+age: int @index(int) .
+friend: uid @count .
+
+ENDPOINT: /MUTATE
+{
+  set {
+    _:michael <name> "Michael" .
+    _:michael <age> "39" .
+    _:michael <friend> _:amit .
+    _:michael <friend> _:sarah .
+    _:michael <friend> _:sang .
+    _:michael <friend> _:catalina .
+    _:michael <friend> _:artyom .
+    _:michael <owns_pet> _:rammy .
+
+    _:amit <name> "अमित"@hi .
+    _:amit <name> "অমিত"@bn .
+    _:amit <name> "Amit"@en .
+    _:amit <age> "35" .
+    _:amit <friend> _:michael .
+    _:amit <friend> _:sang .
+    _:amit <friend> _:artyom .
+
+    _:luke <name> "Luke"@en .
+    _:luke <name> "Łukasz"@pl .
+    _:luke <age> "77" .
+
+    _:artyom <name> "Артём"@ru .
+    _:artyom <name> "Artyom"@en .
+    _:artyom <age> "35" .
+
+    _:sarah <name> "Sarah" .
+    _:sarah <age> "55" .
+
+    _:sang <name> "상현"@ko .
+    _:sang <name> "Sang Hyun"@en .
+    _:sang <age> "24" .
+    _:sang <friend> _:amit .
+    _:sang <friend> _:catalina .
+    _:sang <friend> _:hyung .
+    _:sang <owns_pet> _:goldie .
+
+    _:hyung <name> "형신"@ko .
+    _:hyung <name> "Hyung Sin"@en .
+    _:hyung <friend> _:sang .
+
+    _:catalina <name> "Catalina" .
+    _:catalina <age> "19" .
+    _:catalina <friend> _:sang .
+    _:catalina <owns_pet> _:perro .
+
+    _:rammy <name> "Rammy the sheep" .
+
+    _:goldie <name> "Goldie" .
+
+    _:perro <name> "Perro" .
+  }
+}
+
+ENDPOINT: /QUERY
+{
+  everyone(func: anyofterms(name, "Michael Amit")) {
+    name
+    friend {
+      name@ru:ko:en
+      friend { expand(_all_) { expand(_all_) } }
+    }
+  }
+}
+{
+  find_michael(func: eq(name@., "Michael")) {
+    uid
+    name@.
+    age
+  }
+}
+{
+  find_someone(func: eq(name, "...name in here...")) {
+    name
+    age
+  }
+}
+{
+  find_someone(func: uid(...uid number here...)) {
+    name
+    age
+  }
+}
+{
+  michaels_friends(func: eq(name, "Michael")) {
+    name
+    age
+    friend {
+      name@.
+    }
+  }
+}
+
+
