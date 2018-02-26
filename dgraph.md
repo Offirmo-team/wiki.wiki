@@ -1,8 +1,14 @@
-Une [[base de donnée]] graphe distribuée.
+Une [[base de données orientée graphe]] distribuée.
 
 
 ## Introduction
 https://dgraph.io/
+> Dgraph is a distributed, low-latency, high throughput graph database, written in Go. It puts a lot of emphasis on good design, concurrency and minimizing network calls required to execute a query in a distributed environment.
+* graph
+* UTF-8
+* multi-locales https://tour.dgraph.io/basic/4/
+* geoloc
+
 
 https://tour.dgraph.io/basic/3/
 > There are two kinds of nodes in a graph, let’s call them nodes and values (or literals). In the example, nodes representing people have a name edge to a string value and an age edge to an int value. A value can’t have any edges coming out of it.
@@ -21,7 +27,8 @@ https://tour.dgraph.io/basic/3/
 
 
 ## Utilisation
-http://localhost:8000/
+* Query language https://docs.dgraph.io/query-language/
+* UX ("ratel") http://localhost:8000/
 
 ```
 endpoint/alter:
@@ -134,6 +141,10 @@ ENDPOINT: /QUERY
       name@.
     }
   }
+}
+schema(pred: [name, age, friend, owns_pet]) {
+  type
+  index
 }
 ```
 
