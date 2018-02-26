@@ -4,6 +4,7 @@ Une [[base de donnée]] graphe distribuée.
 ## Introduction
 https://dgraph.io/
 
+https://tour.dgraph.io/basic/3/
 > There are two kinds of nodes in a graph, let’s call them nodes and values (or literals). In the example, nodes representing people have a name edge to a string value and an age edge to an int value. A value can’t have any edges coming out of it.
 
 > Here are the types you can use to store values in Dgraph: (Dgraph Type/Description)
