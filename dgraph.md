@@ -31,12 +31,24 @@ https://tour.dgraph.io/basic/3/
 * UX ("ratel") http://localhost:8000/
 
 ```
-endpoint/alter:
+ENDPOINT: /ALTER
+
 name: string @index(term) .
 age: int @index(int) .
 friend: uid @count .
+industry: string @index(term) .
+boss_of: uid .
+boss_of: uid @reverse .
+
+director.film: uid @reverse @count .
+genre: uid @reverse .
+initial_release_date: dateTime @index(year) .
+name: string @index(term) .
+starring: uid @count .
+
 
 ENDPOINT: /MUTATE
+// _:myID <an_edge> "something"@en .
 {
   set {
     _:michael <name> "Michael" .
@@ -91,6 +103,20 @@ ENDPOINT: /MUTATE
     _:perro <name> "Perro" .
   }
 }
+{
+  delete {
+    # Delete a single triple
+    <0x1c3eb> <name> "Steven" .
+    <0x1c3eb> <age> "38" .
+
+    # Delete all triples for a given edge
+    <0x1c3eb> <friend> * .
+
+    # Delete all triples for a given node
+    <0x1c3eb> * * .
+  }
+}
+
 
 ENDPOINT: /QUERY
 {
@@ -145,6 +171,15 @@ ENDPOINT: /QUERY
 schema(pred: [name, age, friend, owns_pet]) {
   type
   index
+}
+{
+  expand(func: allofterms(name, "Michael")) {
+    expand(_all_) {
+      expand(_all_) {
+        expand(_all_)
+      }
+    }
+  }
 }
 ```
 
