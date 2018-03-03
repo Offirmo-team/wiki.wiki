@@ -459,6 +459,7 @@ PureRenderMixin
 
 
 ## Problèmes rencontrés
+Common https://dev.to/samerbuna/reactjs-frequently-facedproblems--l5g
 
 ### Unknown DOM property class. Did you mean className
 Utiliser className http://stackoverflow.com/questions/30968113/warning-unknown-dom-property-class-did-you-mean-classname
