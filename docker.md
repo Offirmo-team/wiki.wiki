@@ -1,7 +1,10 @@
-Voir aussi [[serveur]], [[appli web]], [[vagrant]]
+Voir aussi [[conteneur]], [[serveur]], [[appli web]], [[vagrant]]
 
 
 ## Introduction
+
+Termes
+* https://developers.redhat.com/blog/2018/02/22/container-terminology-practical-introduction/
 
 officiel
 * https://www.docker.io/
