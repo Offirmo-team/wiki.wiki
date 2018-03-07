@@ -3,6 +3,7 @@
 What is a RPG ?
 * http://sinisterdesign.net/what-makes-an-rpg-an-rpg-a-universal-definition/
 * http://zelda.gamepedia.com/RPG
+* http://www.futurehousepublishing.com/5-essential-things-every-good-fantasy-book-needs/
 
 Key elements of an RPG:
 * Story and setting
@@ -85,7 +86,7 @@ Pseudo-RPG
 Cultivation
 * http://mangakakalot.com/chapter/xian_ni/chapter_67
 * http://manganelo.com/chapter/wu_dong_qian_kun/chapter_64
-* http://mangakakalot.com/chapter/doulou_dalu_manga/chapter_183
+* http://mangakakalot.com/chapter/doulou_dalu_manga/chapter_197
 * http://mangakakalot.com/chapter/douluo_dalu_ii_jueshui_tangmen/chapter_110
 * http://mangakakalot.com/chapter/douluo_dalu_3_the_legend_of_the_dragon_king/chapter_5.1
 * Spirit blade mountain (XXX special NSFW) http://mangakakalot.com/chapter/spirit_blade_mountain/chapter_256
