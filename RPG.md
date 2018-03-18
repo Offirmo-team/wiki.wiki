@@ -55,15 +55,19 @@ Stories
 
 #### stories
 
-##### Mangas
+##### Comics & Mangas
 
-RPG
+Comics
+* http://www.lfg.co/page/1174/
+* http://www.joshuawright.net/slack-wyrm-250.html
+* https://www.nuklearpower.com/2001/03/02/episode-001-were-going-where/
+
+Mangas RPG-like
 * The legendary moonlight sculptor http://mangakakalot.com/chapter/the_legendary_moonlight_sculptor/chapter_116
 * VRMMO http://mangakakalot.com/chapter/toaru_ossan_no_vrmmo_katsudouki/chapter_36
 * Lord Grim / the king's avatar http://mangakakalot.com/chapter/quan_zhi_gao_shou/chapter_55.3
-* https://www.nuklearpower.com/2001/03/02/episode-001-were-going-where/
 
-Other-worlder
+Mangas other-worlder
 * unique cheat http://mangakakalot.com/chapter/konjiki_no_moji_tsukai_yuusha_yonin_ni_makikomareta_unique_cheat/chapter_36
 * The black healer http://mangakakalot.com/chapter/isekai_de_kuro_no_iyashi_te_tte_yobarete_imasu/chapter_14
 * reincarnated as a blade http://mangakakalot.com/chapter/tensei_shitara_ken_deshita/chapter_15
@@ -71,7 +75,7 @@ Other-worlder
 * Customize (XXX special NSFW) http://mangakakalot.com/chapter/world_customize_creator/chapter_47
 * re:monster (XXX special NSFW) http://mangakakalot.com/chapter/remonster/chapter_34
 
-Pseudo-RPG
+Mangas pseudo-RPG
 * Dungeon http://mangakakalot.com/chapter/dungeon_ni_deai_o_motomeru_no_wa_machigatte_iru_darou_ka/chapter_75
   * http://manganel.com/chapter/dungeon_ni_deai_o_motomeru_no_wa_machigatte_iru_darou_ka_gaiden_sword_oratoria/chapter_1
   * http://manganel.com/manga/dungeon_ni_deai_o_motomeru_no_wa_machigatte_iru_darou_ka_4koma_kamisama_no_nichijou
@@ -81,9 +85,8 @@ Pseudo-RPG
 * The Great Conquerer http://mangakakalot.com/chapter/the_great_conqueror/chapter_16
 * Dungeon seeker http://mangakakalot.com/chapter/dungeon_seeker/chapter_1
 * http://mangakakalot.com/chapter/goblin_slayer/chapter_21
-* http://www.joshuawright.net/slack-wyrm-250.html
 
-Cultivation
+Mangas cultivation
 * http://mangakakalot.com/chapter/xian_ni/chapter_67
 * http://manganelo.com/chapter/wu_dong_qian_kun/chapter_64
 * http://mangakakalot.com/chapter/doulou_dalu_manga/chapter_197
