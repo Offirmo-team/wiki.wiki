@@ -17,6 +17,12 @@ expect( sinonSpy ).to.not.have.been.called;
 expect( sinonSpy ).to.have.been.calledOnce;
 expect( sinonSpy ).to.have.been.calledTwice;
 expect( sinonSpy ).to.have.been.calledThrice;
+
+expect(spy.callCount).to.equal(3);
+expect(spy.notCalled)
+spy.calledOnce
+spy.calledThrice
+
 ```
 
 ```javascript
