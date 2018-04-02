@@ -45,3 +45,17 @@ console.log('bar');
 /* eslint-enable no-alert, no-console */
 
 ```
+
+Pour un dossier entier:
+`.eslintrc.js`
+```
+module.exports = {
+    root: false,
+    extends: '../.eslintrc.js',
+
+    rules: {
+        'foo': 'warn',
+        'bar': 'off',
+    },
+};
+```
