@@ -63,7 +63,7 @@ Comics
 * https://www.nuklearpower.com/2001/03/02/episode-001-were-going-where/
 
 Mangas RPG-like
-* The legendary moonlight sculptor http://mangakakalot.com/chapter/the_legendary_moonlight_sculptor/chapter_116
+* The legendary moonlight sculptor http://mangakakalot.com/chapter/the_legendary_moonlight_sculptor/chapter_117
 * VRMMO http://mangakakalot.com/chapter/toaru_ossan_no_vrmmo_katsudouki/chapter_36
 * Lord Grim / the king's avatar http://mangakakalot.com/chapter/quan_zhi_gao_shou/chapter_55.3
 
@@ -90,7 +90,7 @@ Mangas cultivation
 * http://mangakakalot.com/chapter/xian_ni/chapter_67
 * http://manganelo.com/chapter/wu_dong_qian_kun/chapter_64
 * http://mangakakalot.com/chapter/doulou_dalu_manga/chapter_197
-* http://mangakakalot.com/chapter/douluo_dalu_ii_jueshui_tangmen/chapter_110
+* http://mangakakalot.com/chapter/douluo_dalu_ii_jueshui_tangmen/chapter_132
 * http://mangakakalot.com/chapter/douluo_dalu_3_the_legend_of_the_dragon_king/chapter_5.1
 * Spirit blade mountain (XXX special NSFW) http://mangakakalot.com/chapter/spirit_blade_mountain/chapter_256
 
