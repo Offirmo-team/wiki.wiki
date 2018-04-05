@@ -6,6 +6,9 @@ officiel
 * site http://facebook.github.io/react/
 * repo https://github.com/facebook/react
 
+Quic ref:
+- official explanations about lifecycle methods https://reactjs.org/blog/2018/03/27/update-on-async-rendering.html
+
 Tutoriels
 * +++ react/redux slides https://react-redux-bootcamp.herokuapp.com/
 * ++ quick https://medium.freecodecamp.org/all-the-fundamental-react-js-concepts-jammed-into-this-single-medium-article-c83f9b53eac2
