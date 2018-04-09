@@ -59,10 +59,20 @@ Plusieurs moyens, cf. http://www.w3schools.com/css/css_howto.asp :
 <p style="color:sienna;margin-left:20px">This is a paragraph.</p>
 ```
 
-* déclarer le style en JS
+* modifier le style en JS XXX https://developers.google.com/web/updates/2018/03/cssom
 ```js
 element.style.opacity = 1
 ```
+
+* déclarer le style en JS: https://css-tricks.com/snippets/javascript/inject-new-css-rules/
+```js
+TODO
+```
+
+### variables
+- https://css-tricks.com/theming-with-variables-globals-and-locals/
+- test support https://twitter.com/ireaderinokun/status/976817789481734144
+
 
 ### Organisation
 * http://maintainablecss.com/
