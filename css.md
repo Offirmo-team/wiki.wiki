@@ -66,7 +66,20 @@ element.style.opacity = 1
 
 * déclarer le style en JS: https://css-tricks.com/snippets/javascript/inject-new-css-rules/
 ```js
-TODO
+// https://stackoverflow.com/a/13883978/587407
+
+// if you want to add css text
+var style = document.createElement('style');
+style.type = 'text/css';
+style.innerHTML = 'content';
+document.getElementsByTagName('head')[0].appendChild(style);
+
+// if you want to add css file
+var link = document.createElement('link');
+link.setAttribute('rel', 'stylesheet');
+link.setAttribute('type', 'text/css');
+link.setAttribute('href', 'css/my.css');
+document.getElementsByTagName('head')[0].appendChild(link);
 ```
 
 ### variables
