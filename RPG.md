@@ -69,9 +69,9 @@ Mangas RPG-like
 
 Mangas other-worlder
 * unique cheat http://mangakakalot.com/chapter/konjiki_no_moji_tsukai_yuusha_yonin_ni_makikomareta_unique_cheat/chapter_36
-* The black healer http://mangakakalot.com/chapter/isekai_de_kuro_no_iyashi_te_tte_yobarete_imasu/chapter_14
+* The black healer http://mangakakalot.com/chapter/isekai_de_kuro_no_iyashi_te_tte_yobarete_imasu/chapter_19
 * reincarnated as a blade http://mangakakalot.com/chapter/tensei_shitara_ken_deshita/chapter_15
-* reincarnated as a slime http://mangakakalot.com/chapter/tensei_shitara_slime_datta_ken/chapter_1
+* reincarnated as a slime http://mangakakalot.com/chapter/tensei_shitara_slime_datta_ken/chapter_38
 * Customize (XXX special NSFW) http://mangakakalot.com/chapter/world_customize_creator/chapter_47
 * re:monster (XXX special NSFW) http://mangakakalot.com/chapter/remonster/chapter_34
 
@@ -91,7 +91,7 @@ Mangas cultivation
 * http://manganelo.com/chapter/wu_dong_qian_kun/chapter_64
 * http://mangakakalot.com/chapter/doulou_dalu_manga/chapter_197
 * http://mangakakalot.com/chapter/douluo_dalu_ii_jueshui_tangmen/chapter_132
-* http://mangakakalot.com/chapter/douluo_dalu_3_the_legend_of_the_dragon_king/chapter_5.1
+* http://mangakakalot.com/chapter/douluo_dalu_3_the_legend_of_the_dragon_king/chapter_15
 * Spirit blade mountain (XXX special NSFW) http://mangakakalot.com/chapter/spirit_blade_mountain/chapter_256
 
 
