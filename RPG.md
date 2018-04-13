@@ -81,10 +81,10 @@ Mangas pseudo-RPG
   * http://manganel.com/manga/dungeon_ni_deai_o_motomeru_no_wa_machigatte_iru_darou_ka_4koma_kamisama_no_nichijou
   * http://manganel.com/manga/dungeon_ni_deai_o_motomeru_no_wa_machigatte_iru_darou_ka_familia_chronicle_episode_ryu
 * food dungeon http://mangakakalot.com/chapter/dungeon_meshi/chapter_1
-* The Great Leader http://mangakakalot.com/chapter/the_great_ruler/chapter_65
-* The Great Conquerer http://mangakakalot.com/chapter/the_great_conqueror/chapter_16
+* The Great Leader http://mangakakalot.com/chapter/the_great_ruler/chapter_70
+* The Great Conquerer http://mangakakalot.com/chapter/the_great_conqueror/chapter_17
 * Dungeon seeker http://mangakakalot.com/chapter/dungeon_seeker/chapter_1
-* http://mangakakalot.com/chapter/goblin_slayer/chapter_21
+* http://mangakakalot.com/chapter/goblin_slayer/chapter_23
 
 Mangas cultivation
 * http://mangakakalot.com/chapter/xian_ni/chapter_67
