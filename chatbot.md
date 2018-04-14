@@ -1,6 +1,10 @@
 
+* Microsoft bot framework https://dev.botframework.com/
+* facebook
+* google
 
-* https://dev.botframework.com/
+
+
 * https://github.com/andersonba/yve-bot
 
 Conception
