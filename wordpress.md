@@ -61,6 +61,9 @@ Si besoin, pour envoyer les mail, utiliser [[ssmtp]].
 
 ### Thèmes
 
+Belle banque:
+* http://themes.muffingroup.com/be/splash/
+
 Utilisés :
 * sydney http://demo.athemes.com/sydney/
 
