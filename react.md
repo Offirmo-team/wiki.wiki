@@ -101,7 +101,7 @@ class CoolComponent extends React.Component {
 
 	// inheriting :
 	// .state => NEVER mutate this.state directly, treat this.state as if it were immutable.
-	// .setState(nextState, [callback]) XXX asynchronous, don't expect this.state to mutate immediately
+	// this.setState(state => ({bubbles: state.bubbles.slice(0, -1)})) XXX asynchronous, don't expect this.state to mutate immediately
 	// .replaceState(nextState, [callback]) XXX do not use, pending removal
 	// .forceUpdate([callback])
 	// setProps
