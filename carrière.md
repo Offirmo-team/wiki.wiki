@@ -30,6 +30,7 @@ Some:
 
 
 ## conseils
+* http://boz.com/articles/career-cold-start.html
 * https://philipwalton.com/articles/how-to-become-a-great-front-end-engineer/
 * https://medium.com/javascript-scene/getting-to-10x-results-what-any-developer-can-learn-from-the-best-54b6c296a5ef
 * https://hackernoon.com/developers-edge-how-to-become-a-senior-developer-f1ec1738cf45
