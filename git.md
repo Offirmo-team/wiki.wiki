@@ -9,6 +9,8 @@ git status --untracked-files
 git stash save --include-untracked "WIP"
 
 CURRENT_BRANCH=`git rev-parse --abbrev-ref HEAD`; git checkout master; git pull; git checkout $CURRENT_BRANCH; git fetch origin master; git rebase origin/master
+
+git reset --hard HEAD^
 ```
 
 ## Introduction
