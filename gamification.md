@@ -1,4 +1,15 @@
+Voir aussi [[jeu vidéo]]
 
+## Introduction
+...
+
+
+## principes
+* https://www.gamasutra.com/view/feature/195806/chasing_the_whale_examining_the_.php?print=1
+* http://yukaichou.com/gamification-examples/octalysis-complete-gamification-framework/
+
+
+## techniques
 * https://developers.facebook.com/docs/reference/opengraph#object-type. "game.achievement"
   * This object type represents a specific achievement in a game. An app must be in the 'Games' category in App Dashboard to be able to use this object type. Every achievement has a `game:points` value associate with it. This is not related to the points the user has scored in the game, but is a way for the app to indicate the relative importance and scarcity of different achievements:
     * Each game gets a total of 1,000 points to distribute across its achievements
