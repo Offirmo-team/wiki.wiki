@@ -8,6 +8,7 @@ http://webpack.github.io/docs/what-is-webpack.html
 
 
 ## Utilisation
+* +++ configurator http://web.jakoblind.no/webpack-config/
 * https://webpack.github.io/docs/
 * tutorial http://webpack.github.io/docs/tutorials/getting-started/
 
