@@ -11,7 +11,8 @@ List
 
 Structure:
 1. google account
-* 1. project
+1. project
+
 
 * API key
 * client id
@@ -22,3 +23,4 @@ Structure:
 
 ### Error: The request does not have valid authentication credentials.
 
+### Uncaught TypeError: Cannot read property 'error' of undefined
