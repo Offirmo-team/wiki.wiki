@@ -11,7 +11,7 @@ List
 
 Structure:
 1. google account
-  1. project
+* 1. project
 
 * API key
 * client id
