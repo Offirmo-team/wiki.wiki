@@ -15,17 +15,20 @@ Google developers https://developers.google.com/
 
 ## Utilisation
 
+### Général
 Structure:
 1. google account
 1. project
-
 
 * API key
 * client id
 * scope
 
+### JavaScript
+https://developers.google.com/api-client-library/javascript/
 
-## Problemes rencontres
+
+## Problèmes rencontrés
 
 ### Error: The request does not have valid authentication credentials.
 
