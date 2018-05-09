@@ -18,6 +18,7 @@ Concepts
 * OAuth2 https://developers.google.com/api-client-library/javascript/features/authentication
 
 ## Utilisation
+Client lib https://developers.google.com/api-client-library/
 
 ### Général
 Structure:
@@ -30,12 +31,19 @@ Structure:
   * either just the API key is needed, either all 3: https://developers.google.com/api-client-library/javascript/features/authentication
 
 ### JavaScript
-https://developers.google.com/api-client-library/javascript/
 
-Demos:
-* http://www.offirmo.net/web-tech-experiments/browser/vanilla/saas_010_google_apis_sample.html
-* http://www.offirmo.net/web-tech-experiments/browser/vanilla/saas_004_google_people.html
-* http://www.offirmo.net/web-tech-experiments/browser/vanilla/saas_004_google_people.html
+#### browser
+Using the "google API Client Library" https://developers.google.com/api-client-library/javascript/start/start-js
+* Complete reference https://developers.google.com/api-client-library/javascript/reference/referencedocs
+* sample given by Google: https://github.com/google/google-api-javascript-client/blob/master/samples/authSample.html
+* Demos:
+  * http://www.offirmo.net/web-tech-experiments/browser/vanilla/saas_010_google_apis_sample.html
+  * http://www.offirmo.net/web-tech-experiments/browser/vanilla/saas_004_google_people.html
+  * http://www.offirmo.net/web-tech-experiments/browser/vanilla/saas_004_google_people.html
+
+#### node
+https://github.com/google/google-api-nodejs-client
+
 
 ## Problèmes rencontrés
 
