@@ -12,6 +12,10 @@ Google developers https://developers.google.com/
   * captcha https://developers.google.com/recaptcha/
   * ...
 
+Concepts
+* API Discovery Document https://developers.google.com/api-client-library/javascript/features/discovery
+* scope
+* OAuth2 https://developers.google.com/api-client-library/javascript/features/authentication
 
 ## Utilisation
 
@@ -19,14 +23,19 @@ Google developers https://developers.google.com/
 Structure:
 1. google account
 1. project
-
-* API key
-* client id
-* scope
+1. Auth infos:
+  * API key
+  * client id
+  * scope
+  * either just the API key is needed, either all 3: https://developers.google.com/api-client-library/javascript/features/authentication
 
 ### JavaScript
 https://developers.google.com/api-client-library/javascript/
 
+Demos:
+* http://www.offirmo.net/web-tech-experiments/browser/vanilla/saas_010_google_apis_sample.html
+* http://www.offirmo.net/web-tech-experiments/browser/vanilla/saas_004_google_people.html
+* http://www.offirmo.net/web-tech-experiments/browser/vanilla/saas_004_google_people.html
 
 ## Problèmes rencontrés
 
