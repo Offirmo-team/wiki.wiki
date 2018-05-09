@@ -1,4 +1,4 @@
-See also
+See also [[google]]
 
 ## Introduction
 Google developers https://developers.google.com/
@@ -6,7 +6,7 @@ Google developers https://developers.google.com/
 * all products https://developers.google.com/products/
 * Curated list
   * people https://developers.google.com/people/
-  * analytics https://developers.google.com/analytics/devguides/collection/analyticsjs/
+  * [[google analytics]] https://developers.google.com/analytics/devguides/collection/analyticsjs/
   * ...
 
 
