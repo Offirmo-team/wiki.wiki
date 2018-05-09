@@ -23,7 +23,8 @@ Client lib https://developers.google.com/api-client-library/
 ### Général
 Structure:
 1. google account
-1. project
+1. project / app
+  * must be verified: https://support.google.com/cloud/answer/7454865
 1. Auth infos:
   * API key
   * client id
