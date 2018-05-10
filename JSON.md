@@ -36,6 +36,9 @@ Alternatives
 ### JSONP
 JSON with padding http://en.wikipedia.org/wiki/JSONP
 
+### JWT JSON Web Token
+https://jwt.io/
+
 ### JSON-schema
 Intro
 * https://bugventure.github.io/jsen/json-schema
