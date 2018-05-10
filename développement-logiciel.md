@@ -6,6 +6,11 @@ Jokes http://eattheworldbook.com/content.html
 Voir page dédiée [[Sécurité]].
 
 
+## Expérience
+* https://www.stilldrinking.org/programming-sucks
+* https://medium.com/@samerbuna/software-engineering-is-different-from-programming-b108c135af26
+
+
 ## [[licences|licence]]
 Voir page dédiée [[licence]].
 
