@@ -235,6 +235,14 @@ a:hover {
   text-decoration: none;
 }
 ```
+* couleurs
+```css
+a:link,
+a:visited {color: var(--o⋄color__co212__blue);}
+a:hover,
+a:active {color: red;}
+```
+
 
 ### liste plate
 ```css
