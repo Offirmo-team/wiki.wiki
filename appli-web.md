@@ -38,6 +38,7 @@ Voir aussi [[sécurité]] et [[javascript#sécurité]].
 * exercice avec exemples concrets : http://www.slideshare.net/starbuck3000/trouvez-la-faille-confoo-2012
 * http://www.slideshare.net/snipeyhead/dotscale-2014
 * attaque https://blog.cloudflare.com/an-introduction-to-javascript-based-ddos/
+* attaque (2018) https://blog.innerht.ml/google-yolo/
 
 ### Généralité
 * https://stormpath.com/blog/secure-single-page-app-problem/
