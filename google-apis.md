@@ -13,7 +13,8 @@ Google developers https://developers.google.com/
   * ...
 
 Concepts
-* API Discovery Document https://developers.google.com/api-client-library/javascript/features/discovery
+* "[Google Data API](https://developers.google.com/gdata/docs/2.0/reference)" = older, often deprecated but not always vs "[discovery-based API](https://developers.google.com/discovery/v1/getting_started#background)" = newer
+  * API Discovery Document https://developers.google.com/api-client-library/javascript/features/discovery
 * scope
 * OAuth2 https://developers.google.com/api-client-library/javascript/features/authentication
 
