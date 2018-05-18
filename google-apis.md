@@ -43,6 +43,12 @@ Structure:
 ### JavaScript
 
 #### browser
+
+##### gdata APIs (the old ones)
+* https://code.google.com/archive/p/gdata-javascript-client/ (with examples)
+
+
+##### discovery APIs
 Using the "google API Client Library" https://developers.google.com/api-client-library/javascript/start/start-js
 * Complete reference https://developers.google.com/api-client-library/javascript/reference/referencedocs
 * sample given by Google: https://github.com/google/google-api-javascript-client/blob/master/samples/authSample.html
