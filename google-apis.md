@@ -22,14 +22,22 @@ Client lib https://developers.google.com/api-client-library/
 
 ### Général
 Structure:
+1. un domaine (= "property")
 1. google account
+1. un compte sur "search console" https://www.google.com/webmasters/tools/home
+   * then add a "property"
+1. un compte dev console https://console.developers.google.com/
+1. (optionnel) organisation
+1. (optionnel) "folder"
 1. project / app
-  * must be verified: https://support.google.com/cloud/answer/7454865
-1. Auth infos:
-  * API key
-  * client id
-  * scope
-  * either just the API key is needed, either all 3: https://developers.google.com/api-client-library/javascript/features/authentication
+   * must be verified: https://support.google.com/cloud/answer/7454865
+1. enable APIs (ex. people, contacts...)
+1. Credentials:
+   * "API key" (optionnel)
+   * "OAuth 2 client ID"
+   * either just the API key is needed, either all 3: https://developers.google.com/api-client-library/javascript/features/authentication
+   * scope
+
 
 ### JavaScript
 
