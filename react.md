@@ -378,6 +378,7 @@ const children = React.Children.map(this.props.children, child => {
 ## test
 * https://facebook.github.io/react/docs/test-utils.html
 * https://github.com/airbnb/enzyme
+* https://github.com/jamiebuilds/react-markers
 
 ### shallow rendering
 ```jsx
@@ -396,6 +397,11 @@ expect(
 
 
 ## Avancé
+
+### optimisation
+* +++ https://medium.com/doctolib-engineering/improve-react-performance-with-babel-16f1becfaa25
+* https://github.com/jamiebuilds/babel-react-optimize
+* +++ https://github.com/jamiebuilds/react-loadable
 
 ### [[redux]]
 voir [[redux]]
