@@ -1,4 +1,4 @@
-Voir aussi [[javascript]], [[bower]], [[jspm]], [[npm]], [[require.js]]...
+Voir aussi [[react]], [[babel]], [[javascript]], [[bower]], [[jspm]], [[npm]], [[require.js]]...
 
 https://webpack.github.io/
 
@@ -25,5 +25,10 @@ npm install --save-dev webpack-load-plugins
 
 ## avancé
 * https://medium.com/webpack/unambiguous-webpack-config-with-typescript-8519def2cac7
+
+### optimisation
+* https://github.com/darrenscerri/duplicate-package-checker-webpack-plugin
+
 ## TOSORT
 * https://github.com/samccone/bundle-buddy
+* https://github.com/jamiebuilds/is-webpack-bundle
