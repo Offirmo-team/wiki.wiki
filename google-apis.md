@@ -15,7 +15,8 @@ Google developers https://developers.google.com/
 Concepts
 * "[Google Data API](https://developers.google.com/gdata/docs/2.0/reference)" = older, often deprecated but not always vs "[discovery-based API](https://developers.google.com/discovery/v1/getting_started#background)" = newer
   * API Discovery Document https://developers.google.com/api-client-library/javascript/features/discovery
-* scope
+* scope (space separated list)
+  * `profile`, `email`, `https://www.googleapis.com/auth/contacts.readonly`
 * OAuth2 https://developers.google.com/api-client-library/javascript/features/authentication
 
 ## Utilisation
