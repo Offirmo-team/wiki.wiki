@@ -11,8 +11,9 @@ Voir page dédiée [[Sécurité]].
 * https://medium.com/@samerbuna/software-engineering-is-different-from-programming-b108c135af26
 
 
-## [[licences|licence]]
-Voir page dédiée [[licence]].
+## Concepts
+* [[licences|licence]]
+* Dette technique ohttps://engineering.riotgames.com/news/taxonomy-tech-debt
 
 
 ## Éthique
