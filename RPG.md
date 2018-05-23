@@ -73,11 +73,11 @@ Mangas other-worlder
 * reincarnated as a blade http://mangakakalot.com/chapter/tensei_shitara_ken_deshita/chapter_15
 * reincarnated as a slime http://mangakakalot.com/chapter/tensei_shitara_slime_datta_ken/chapter_38
 * Customize (XXX special NSFW) http://mangakakalot.com/chapter/world_customize_creator/chapter_47
-* re:monster (XXX special NSFW) http://mangakakalot.com/chapter/remonster/chapter_34
+* re:monster (XXX special NSFW) http://mangakakalot.com/chapter/remonster/chapter_42
 
 Mangas pseudo-RPG
-* Dungeon http://mangakakalot.com/chapter/dungeon_ni_deai_o_motomeru_no_wa_machigatte_iru_darou_ka/chapter_75
-  * http://manganel.com/chapter/dungeon_ni_deai_o_motomeru_no_wa_machigatte_iru_darou_ka_gaiden_sword_oratoria/chapter_1
+* Dungeon http://mangakakalot.com/chapter/dungeon_ni_deai_o_motomeru_no_wa_machigatte_iru_darou_ka/chapter_80
+  * http://manganel.com/chapter/dungeon_ni_deai_o_motomeru_no_wa_machigatte_iru_darou_ka_gaiden_sword_oratoria/chapter_73
   * http://manganel.com/manga/dungeon_ni_deai_o_motomeru_no_wa_machigatte_iru_darou_ka_4koma_kamisama_no_nichijou
   * http://manganel.com/manga/dungeon_ni_deai_o_motomeru_no_wa_machigatte_iru_darou_ka_familia_chronicle_episode_ryu
 * food dungeon http://mangakakalot.com/chapter/dungeon_meshi/chapter_1
