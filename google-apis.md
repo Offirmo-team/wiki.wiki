@@ -18,6 +18,8 @@ Concepts
 * scope (space separated list)
   * `profile`, `email`, `https://www.googleapis.com/auth/contacts.readonly`
 * OAuth2 https://developers.google.com/api-client-library/javascript/features/authentication
+* verified http://fellowtuts.com/google/app-isnt-verified-google-oauth-client-verification/
+
 
 ## Utilisation
 Client lib https://developers.google.com/api-client-library/
