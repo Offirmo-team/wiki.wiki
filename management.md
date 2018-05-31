@@ -25,7 +25,7 @@ managerial levels
 * https://www.reddit.com/r/startups/comments/74pms1/my_manager_who_i_loved_recently_left_my_company_i/
 * https://blog.producthunt.com/how-to-ship-your-product-with-ship-eb0e1586ae00
 
-### Empress questions
+### Emprising checklist
 ```
     I am given the resources and equipment to do my job.
     This is a physically safe place to work.
