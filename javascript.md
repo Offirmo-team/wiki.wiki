@@ -135,10 +135,19 @@ Voir [[node.js]]
 </head>
 <body>
 	<p>Javascript enabled page</p>
+
 	<script>
 		console.log("hello world");
 	</script>
+	<script type="module" src="module.js"></script>
+	<script type="module">
+	  // or an inline script
+	  import {helperMethod} from './providesHelperMethod.js';
+	  helperMethod();
+	</script>
+
 	<noscript>Your browser either does not support JavaScript, or has it turned off.</noscript>
+
 </body>
 </html>
 ```
