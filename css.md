@@ -30,6 +30,7 @@ Misc
 ## Architecture
 * BEM methodology
   * +++ https://csswizardry.com/2013/01/mindbemding-getting-your-head-round-bem-syntax/
+  * practical http://simurai.com/blog/2013/10/24/BEM-syntax-with-ux-in-mind
   * extension ? https://assortment.io/posts/grandchild-elements-bem-css
   * https://csswizardry.com/2015/08/bemit-taking-the-bem-naming-convention-a-step-further/
   * http://bem.info/
