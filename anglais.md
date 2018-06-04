@@ -46,3 +46,19 @@ Tech :
 
 Ton
 * http://oddline.blogspot.com.au/2010/10/i-never-said-she-stole-my-money-7.html
+
+## PTE
+
+### Star pronunciation
+Videos https://www.youtube.com/channel/UCfekvC0_1kAmhdOHULccXUg/videos
+
+Day 1
+* https://www.starpronunciation.com/free-resouces/speak-clear-english-tips/speak-clear-english-tip-1-speech-rate-volume/
+  * plus fort!
+  * moins vite!
+* https://www.starpronunciation.com/english-pronunciation-boot-camp-quick-fix-1/
+* https://www.starpronunciation.com/2013/07/how-to-check-the-pronunciation-of-english-words/
+
+Day 2
+* https://www.starpronunciation.com/english-pronunciation-tip-2-mouth-movements-in-english/
+* 
