@@ -58,7 +58,12 @@ Day 1
   * moins vite!
 * https://www.starpronunciation.com/english-pronunciation-boot-camp-quick-fix-1/
 * https://www.starpronunciation.com/2013/07/how-to-check-the-pronunciation-of-english-words/
+  * https://dictionary.cambridge.org/dictionary/english/dictionary
 
 Day 2
 * https://www.starpronunciation.com/english-pronunciation-tip-2-mouth-movements-in-english/
-* 
+* Accent reduction
+  * video https://www.youtube.com/watch?v=vB90Uqk3W-Q
+  * article https://www.nytimes.com/2007/06/05/business/worldbusiness/05iht-accents.1.6000898.html
+* https://www.starpronunciation.com/english-pronunciation-boot-camp-quick-fix-2/
+* https://www.starpronunciation.com/free-resouces/ all the English sounds
