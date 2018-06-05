@@ -47,10 +47,14 @@ Tech :
 Ton
 * http://oddline.blogspot.com.au/2010/10/i-never-said-she-stole-my-money-7.html
 
-## PTE
+## Ressources
+* grammar https://dictionary.cambridge.org/grammar/british-grammar/
+* book https://dictionary.cambridge.org/grammar/english-grammar-today/
 
-### Star pronunciation
-Videos https://www.youtube.com/channel/UCfekvC0_1kAmhdOHULccXUg/videos
+### PTE
+
+#### Star pronunciation
+Videos https://www.youtube.com/channel/UCfekvC0_1kAmhdOHULccXUg/videos https://vimeo.com/starpronunciation
 
 Day 1
 * https://www.starpronunciation.com/free-resouces/speak-clear-english-tips/speak-clear-english-tip-1-speech-rate-volume/
@@ -67,3 +71,13 @@ Day 2
   * article https://www.nytimes.com/2007/06/05/business/worldbusiness/05iht-accents.1.6000898.html
 * https://www.starpronunciation.com/english-pronunciation-boot-camp-quick-fix-2/
 * https://www.starpronunciation.com/free-resouces/ all the English sounds
+
+Day 3
+* https://www.starpronunciation.com/free-resouces/speak-clear-english-tips/english-pronunciation-on-the-phone-tip3/
+  * https://www.starpronunciation.com/speech-pronunciation-accent-tips/clearenglishphone/
+  * https://www.starpronunciation.com/2015/02/opening-moving-mouth/
+* https://www.starpronunciation.com/english-pronunciation-boot-camp-quick-fix-3/
+* https://www.starpronunciation.com/2013/02/which-accent/
+* https://www.starpronunciation.com/free-resouces/speak-clear-english-tips/the-perfect-voicemail-message-matters-tip4-voicemail-pronunciation/
+
+* tip #5 https://vimeo.com/66035320
