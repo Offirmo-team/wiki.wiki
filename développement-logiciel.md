@@ -9,7 +9,7 @@ Voir page dédiée [[Sécurité]].
 ## Expérience
 * https://www.stilldrinking.org/programming-sucks
 * https://medium.com/@samerbuna/software-engineering-is-different-from-programming-b108c135af26
-* incident = An event which is not part of the standard operation of an Atlassian Service and which causes disruption to or a reduction in the quality of services and customer productivity.
+* incident = An event which is not part of the standard operation of an Atlassian Service and which causes disruption to or a reduction in the quality of services and customer productivity. https://docs.google.com/forms/d/e/1FAIpQLSe6k0Z5yM3jrl9LJYrW0kKPbg2rVE4xlJpFVUOJcoukNRFgRQ/viewform
 
 ## Concepts
 * [[licences|licence]]
