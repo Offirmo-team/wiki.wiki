@@ -356,6 +356,7 @@ Outil externes
 
 
 ## Techniques avancées
+* https://jsblog.insiderattack.net/event-loop-and-the-big-picture-nodejs-event-loop-part-1-1cb67a182810
 * http://calv.info/an-introduction-to-nodes-new-streams/
 * http://www.apcoder.com/2013/10/03/twitter-bot-20-minutes-node-js/
 * http://flippinawesome.org/2013/09/30/building-multiplayer-games-with-node-js-and-socket-io/?
