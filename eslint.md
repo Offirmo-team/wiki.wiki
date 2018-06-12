@@ -20,6 +20,8 @@ Tuto
 * cascade d'options
 * rules: `off` -> `warn` -> `error`
 * Good envs: `"env": { … }`: `browser`, `node`, `shared-node-browser`, `mocha` https://eslint.org/docs/user-guide/configuring#specifying-environments
+* Good rules
+  * `'no-console': 'warn',`
 
 ### désactivations locales
 
