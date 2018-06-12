@@ -71,13 +71,14 @@ module.exports = {
 
 
 ## plugins
-`yarn add -D eslint-plugin-node eslint-plugin-json eslint-plugin-mocha eslint-plugin-chai-expect eslint-plugin-react typescript-eslint-parser`
+`yarn add -D eslint-plugin-prettier eslint-plugin-node eslint-plugin-json eslint-plugin-mocha eslint-plugin-chai-expect eslint-plugin-react typescript-eslint-parser`
 
 * https://github.com/mysticatea/eslint-plugin-node
 * https://github.com/azeemba/eslint-plugin-json
 * https://github.com/lo1tuma/eslint-plugin-mocha
 * https://github.com/turbo87/eslint-plugin-chai-expect
 * https://github.com/yannickcr/eslint-plugin-react
+* https://prettier.io/docs/en/eslint.html
 
 Typescript
 * https://github.com/eslint/typescript-eslint-parser
