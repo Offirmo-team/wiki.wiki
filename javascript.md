@@ -643,6 +643,10 @@ Let’s use obj in a REPL:
 
 ### Ajax
 Mieux vaut utiliser https://github.com/visionmedia/superagent et tests avec supertest
+
+### JSONP
+* dangereux!! https://miki.it/blog/2014/7/8/abusing-jsonp-with-rosetta-flash/
+* https://cameronspear.com/blog/exactly-what-is-jsonp/
 * http://fcargoet.evolix.net/2009/02/jsonp-avec-jquery/
 ```javascript
   var jqxhr = $.ajax({
