@@ -12,7 +12,14 @@ Tuto
 ## Utilisation
 
 ### options
-liste des options https://eslint.org/docs/rules/
+* getting started https://eslint.org/docs/user-guide/getting-started
+* bon départ:
+  * `yarn add -D eslint` ou `npm install eslint --save-dev`
+  * `./node_modules/.bin/eslint --init`
+* liste des options https://eslint.org/docs/rules/
+* cascade d'options
+* rules: `off` -> `warn` -> `error`
+* Good envs: `"env": { … }`: `browser`, `node`, `shared-node-browser`, `mocha` https://eslint.org/docs/user-guide/configuring#specifying-environments
 
 ### désactivations locales
 
