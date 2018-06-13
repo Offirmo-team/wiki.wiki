@@ -94,6 +94,7 @@ History
 
 ## Sécurité
 * +++ https://hackernoon.com/im-harvesting-credit-card-numbers-and-passwords-from-your-site-here-s-how-9a8cb347c5b5
+* ++ clickjacking and iframes https://blog.innerht.ml/google-yolo/
 * exercice http://escape.alf.nu/
 * voir aussi [[Node.js#Sécurité]] et [[Appli web#Sécurité]]e
 * ECMAScript 6 from an Attacker's Perspectiv http://www.slideshare.net/x00mario/es6-en
