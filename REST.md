@@ -13,6 +13,11 @@ In progress...
 ## Utilisation
 http://blog.mashape.com/post/67677513542/30-ways-to-make-rest-calls-in-node-js-php-python
 
+### champs
+Pas de standard, voir cas réel:
+![cas réel](https://user-images.githubusercontent.com/603503/41331702-ab41197e-6f1d-11e8-8e0c-79354d2c2fd0.png)
+
+
 ## Conception
 * pragmatic REST http://www.slideshare.net/apigee/rest-design-webinar
 * expérience heroku https://github.com/interagent/http-api-design
