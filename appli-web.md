@@ -34,7 +34,17 @@ Voir aussi [[sécurité]] et [[javascript#sécurité]].
 * https://www.owasp.org
   * TOP 10 dangers https://www.owasp.org/index.php/Top_10_2013-Top_10
   * reset mots de passe http://security.stackexchange.com/questions/105124/why-should-you-redirect-user-to-login-page-after-password-reset
-* CSRF http://yehg.net/lab/pr0js/articles/A_Most-Neglected_Fact_About_CSRF.pdf?1386252751
+
+Les classiques:
+* XSS "cross-site scripting"
+* CSRF "cross-site request forgery" http://yehg.net/lab/pr0js/articles/A_Most-Neglected_Fact_About_CSRF.pdf?1386252751
+* SSRF
+
+Technos:
+* same-origin (defeated by JSONP)
+* CORS "Cross-Origin Resource Sharing" https://frontendian.co/cors
+* CSP "Content Security Policy"
+
 * exercice avec exemples concrets : http://www.slideshare.net/starbuck3000/trouvez-la-faille-confoo-2012
 * http://www.slideshare.net/snipeyhead/dotscale-2014
 * attaque https://blog.cloudflare.com/an-introduction-to-javascript-based-ddos/
