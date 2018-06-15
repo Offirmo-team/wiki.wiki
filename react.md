@@ -29,6 +29,11 @@ Advocacy
 * https://medium.freecodecamp.org/yes-react-is-taking-over-front-end-development-the-question-is-why-40837af8ab76
 
 
+## sécurité
+Voir aussi [[appli web#Sécurité]]
+
+* https://medium.com/node-security/the-most-common-xss-vulnerability-in-react-js-applications-2bdffbcc1fa0
+
 ## Installation
 
 ### Brut
