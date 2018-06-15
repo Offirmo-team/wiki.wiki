@@ -22,9 +22,9 @@ https://docs.google.com/document/d/1DMacL7iwjSMPP0ytZfugpU4v0PWUK0BT6lhyaVEmlBQ/
 * Multiplayer RPG
 
 Progressive web apps:
-* ++ bonne intro https://alistapart.com/article/yes-that-web-project-should-be-a-pwa
+* (++) bonne intro https://alistapart.com/article/yes-that-web-project-should-be-a-pwa
 * https://medium.com/@slightlylate/progressive-apps-escaping-tabs-without-losing-our-soul-3b93a8561955
-* + roadmap https://cloudfour.com/thinks/a-progressive-roadmap-for-your-progressive-web-app/
+* (+) roadmap https://cloudfour.com/thinks/a-progressive-roadmap-for-your-progressive-web-app/
 
 
 ## [[Sécurité]]
@@ -49,9 +49,15 @@ Les classiques:
 * path traversal https://www.owasp.org/index.php/Path_Traversal
 
 Technos:
-* same-origin (defeated by JSONP)
-* CORS "Cross-Origin Resource Sharing" https://frontendian.co/cors
+* same-origin policy
+  * https://developer.mozilla.org/en-US/docs/Web/Security/Same-origin_policy
+  * very primitive, defeated by JSONP!
+* CORS "Cross-Origin Resource Sharing"
+  * = a request + response headers
+     * https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Access-Control-Allow-Origin
+  * https://frontendian.co/cors
 * CSP "Content Security Policy"
+  * https://developer.mozilla.org/en-US/docs/Web/HTTP/CSP
 
 * exercice avec exemples concrets : http://www.slideshare.net/starbuck3000/trouvez-la-faille-confoo-2012
 * http://www.slideshare.net/snipeyhead/dotscale-2014
