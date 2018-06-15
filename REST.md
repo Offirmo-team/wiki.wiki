@@ -7,7 +7,8 @@ Voir aussi [[GraphQL]], [[API web]], [[http]], [[appli web]]
 
 
 ## Sécurité
-In progress...
+* SSRF!
+ * may want to use PUT?
 
 
 ## Utilisation
