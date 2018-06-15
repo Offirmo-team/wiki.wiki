@@ -36,9 +36,10 @@ Voir aussi [[sécurité]] et [[javascript#sécurité]].
   * reset mots de passe http://security.stackexchange.com/questions/105124/why-should-you-redirect-user-to-login-page-after-password-reset
 
 Les classiques:
+* CSRF "cross-site request forgery" = lien dans un e-mail http://yehg.net/lab/pr0js/articles/A_Most-Neglected_Fact_About_CSRF.pdf?1386252751
 * XSS "cross-site scripting"
-* CSRF "cross-site request forgery" http://yehg.net/lab/pr0js/articles/A_Most-Neglected_Fact_About_CSRF.pdf?1386252751
 * SSRF
+* clicklacking! https://blog.innerht.ml/google-yolo/
 
 Technos:
 * same-origin (defeated by JSONP)
