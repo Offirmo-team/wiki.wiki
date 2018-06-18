@@ -140,7 +140,7 @@ voir [[svg]]
 http://jehiah.cz/a/tabindex
 
 ### favicones
-https://epicfavicongenerator.com/
+https://realfavicongenerator.net
 
 ```html
    <!-- Fav and touch icons -->
