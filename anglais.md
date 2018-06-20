@@ -1,3 +1,8 @@
+## liens rapides
+* https://dictionary.cambridge.org/dictionary/english/dictionary
+
+
+## fautes fréquentes
 Écrire son code en anglais, c'est bien. Mais encore faut-il éviter des fautes fréquentes et énervantes :
 
 * faux amis
@@ -47,8 +52,10 @@ Tech :
 Ton
 * http://oddline.blogspot.com.au/2010/10/i-never-said-she-stole-my-money-7.html
 
+
 ## Ressources
-* grammar https://dictionary.cambridge.org/grammar/british-grammar/
+* dictionnaire https://dictionary.cambridge.org/dictionary/english/dictionary
+* grammaire https://dictionary.cambridge.org/grammar/british-grammar/
 * book https://dictionary.cambridge.org/grammar/english-grammar-today/
 
 ### PTE
