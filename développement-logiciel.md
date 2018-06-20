@@ -19,9 +19,14 @@ Voir page dédiée [[Sécurité]].
 * robustness, risk evaluation
 * estimation
 * collaboration skills
-* IDE, tooling
+* IDE
 * tech watch
 * priorization
+* how to explain, how to give a talk
+* tooling, scripting
+* CI
+* security
+* certifications
 
 
 Other
