@@ -7,6 +7,22 @@ Voir page dédiée [[Sécurité]].
 
 
 ## Expérience
+
+* coding skills
+* UTF-8
+* time https://zachholman.com/talk/utc-is-enough-for-everyone-right
+* communication with the manager
+* PIE concept
+* agile / project pitfalls
+* architecturing vs. extending
+* incident management
+* robustness, risk evaluation
+* estimation
+* collaboration skills
+* IDE, tooling
+
+
+Other
 * https://www.stilldrinking.org/programming-sucks
 * https://medium.com/@samerbuna/software-engineering-is-different-from-programming-b108c135af26
 * incident = An event which is not part of the standard operation of an Atlassian Service and which causes disruption to or a reduction in the quality of services and customer productivity. https://docs.google.com/forms/d/e/1FAIpQLSe6k0Z5yM3jrl9LJYrW0kKPbg2rVE4xlJpFVUOJcoukNRFgRQ/viewform
