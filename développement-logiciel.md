@@ -20,6 +20,8 @@ Voir page dédiée [[Sécurité]].
 * estimation
 * collaboration skills
 * IDE, tooling
+* tech watch
+* priorization
 
 
 Other
