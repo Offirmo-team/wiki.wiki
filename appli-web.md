@@ -58,6 +58,8 @@ Technos:
   * https://frontendian.co/cors
 * CSP "Content Security Policy"
   * https://developer.mozilla.org/en-US/docs/Web/HTTP/CSP
+  * https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Security-Policy
+  * https://developers.google.com/web/fundamentals/security/csp/
 
 * exercice avec exemples concrets : http://www.slideshare.net/starbuck3000/trouvez-la-faille-confoo-2012
 * http://www.slideshare.net/snipeyhead/dotscale-2014
