@@ -17,12 +17,22 @@ Alternatives
 
 ## Utilisation / manipulation
 
+### bash
+https://stedolan.github.io/jq/
+
 ### javascript
 * `require(...)`
 * load-json-file
 * write-json-file
 * "Normalizes nested JSON according to a schema" https://github.com/paularmstrong/normalizr
 
+#### in scripts
+https://github.com/antonmedv/fx
+```
+  "scripts": {
+    "update:version": "cat package.json | fx 'x => {return {VERSION: x.version, BUILD_DATE: new Date()}}' > src/version.json"
+  },
+```
 ### C++
 * Choix :
   * http://stackoverflow.com/questions/245973/whats-the-best-c-json-parser
