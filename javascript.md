@@ -1,5 +1,9 @@
 Voir aussi [[navigateur]], [[typescript]], [[appli web]], [[node.js]], [[express.js]], [[AngularJS]], [[primus]], [[grunt]], [[mocha]], [[serveur]], [[backbone]], [[jQuery]], [[babel]]...
 
+## Liens rapides
+* +++ https://css-tricks.com/debouncing-throttling-explained-examples/
+* +++ http://drupalmotion.com/article/debounce-and-throttle-visual-explanation
+
 ## Introduction
 * https://medium.freecodecamp.org/whats-the-difference-between-javascript-and-ecmascript-cba48c73a2b5
 * complet http://superherojs.com/
@@ -8,7 +12,7 @@ Voir aussi [[navigateur]], [[typescript]], [[appli web]], [[node.js]], [[express
 * https://github.com/bebraw/jswiki/wiki/Beginner%27s-Resources
 * http://www.sitepoint.com/learn-javascript-online/
 * https://davidwalsh.name/essential-javascript-functions
-* https://github.com/MostlyAdequate/mostly-adequate-guide to fonctional programming
+* https://github.com/MostlyAdequate/mostly-adequate-guide to functional programming
 * http://es6katas.org/
 * http://perfectionkills.com/javascript-quiz-es6/
 
@@ -90,7 +94,6 @@ History
 * bootstrap http://twitter.github.io/bootstrap/getting-started.html
 * outils
   * http://jsonformatter.curiousconcept.com/
-
 
 
 ## Sécurité
