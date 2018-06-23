@@ -1,9 +1,11 @@
+Voir aussi [[google analytics]]
 
 ## Introduction
-
+https://philipwalton.com/articles/how-we-track-pageviews-is-all-wrong/
 
 ## Security
-PI
+* PII
+* DoS
 
 
 ## Concepts
@@ -37,5 +39,5 @@ Event
     * useragent	String	Browser's useragent	Mozilla/5.0 (Macintosh; Intel Mac OS X 10_12_5) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/58.0.3029.110 Safari/537.36
     * deviceId	String	Unique identifier for a mobile device	0BD566B4-C6F7-4230-8A5D-792A4952028B
     * device	String	Model name of physical device	iphone7,2
-    * os	String	Operating system	android, ios
+    * os	String	Operating system	 android, ios
     * osVersion	String	Operating system version	10
