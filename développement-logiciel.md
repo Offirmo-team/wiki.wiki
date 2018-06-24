@@ -9,6 +9,8 @@ Voir page dédiée [[Sécurité]].
 ## Expérience
 
 * coding skills
+* SCM, git
+* premature optim, complexity
 * UTF-8
 * time https://zachholman.com/talk/utc-is-enough-for-everyone-right
 * communication with the manager
