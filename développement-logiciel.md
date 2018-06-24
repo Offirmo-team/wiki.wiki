@@ -9,6 +9,9 @@ Voir page dédiée [[Sécurité]].
 ## Expérience
 
 * coding skills
+* ethics http://virtues-and-tenets.com/
+* safety
+* security
 * SCM, git
 * premature optim, complexity
 * UTF-8
