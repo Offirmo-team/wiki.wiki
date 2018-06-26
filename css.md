@@ -212,6 +212,7 @@ https://jonathan-harrell.com/advanced-css-form-styling/
 
 
 #### centrage
+* récent https://css-tricks.com/centering-the-newest-coolest-way-vs-the-oldest-coolest-way/
 * centrer un objet http://www.w3.org/Style/Examples/007/center
 * http://www.alsacreations.com/article/lire/539-Centrer-les-elements-ou-un-site-web-en-CSS.html
 * http://stackoverflow.com/questions/1062783/css-left-and-right-alignment-on-the-same-line
