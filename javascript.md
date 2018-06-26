@@ -127,6 +127,9 @@ Libs
 Voir [[node.js]]
 
 ### page web
+![async-defer](https://user-images.githubusercontent.com/603503/41890227-df4e750c-7951-11e8-9b98-5b913b22f264.png) (source https://developers.google.com/web/fundamentals/primers/modules)
+
+* https://developers.google.com/web/fundamentals/primers/modules
 * +++ https://hackcabin.com/post/managing-async-dependencies-javascript/
 * http://learn.jquery.com/javascript-101/running-code/
 * https://eager.io/blog/everything-I-know-about-the-script-tag/
