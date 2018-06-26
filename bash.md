@@ -3,6 +3,7 @@ Voir aussi [[Shell]], [[Administration unix]], [[ksh]], [[sh]].
 
 ## Introduction
 * +++ http://www.bash.academy/
+* recettes https://github.com/dylanaraps/pure-bash-bible
 * Belle manpage http://man.cx/bash%281%29
 * Gros rappel syntaxe : https://docs.google.com/spreadsheet/ccc?key=0AtLHgwXYff3zdDk3a3ZUdHRIWnNzbWl0S1hxQ0NHWXc#gid=0
 * http://codex.wordpress.org/UNIX_Shell_Skills
