@@ -34,6 +34,7 @@ intéressant
 
 
 ### Advocacy
+* 2018/06 https://www.thenativeweb.io/blog/2018-06-12-15-47-from-node-to-go-there-and-back-again/
 * 2017 https://github.com/maxpert/raspchat/releases/tag/v1.0.0-alpha
 * https://www.talentbuddy.co/blog/building-with-node-js-at-netflix/
 * http://nerds.airbnb.com/isomorphic-javascript-future-web-apps/
