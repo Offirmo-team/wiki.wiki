@@ -12,6 +12,7 @@ https://philipwalton.com/articles/how-we-track-pageviews-is-all-wrong/
 
 * An object is the fundamental unit of a product.  For Jira, it is an issue. For Confluence, it's a page. For Stride, it's a message. also: A specific type of content which has actions that can be performed on it. Objects live inside (and inherit their permissions from) a container.
 * A container is something that holds objects. For Jira, it is a project. For Confluence, it's a space. For Stride, it's a room or conversation. Also: Something that holds objects. Object permissions are inherited from the container. For example, a project holds issues and a space holds pages. Ex. spaces, projects, rooms...
+* A collection A set of objects from different products displayed in aggregate. Examples: JIRA Boards, JIRA filters
 
 Event Types
 * **Screen** Fire when a user navigates to a particular screen, drawer, modal, or inline-dialog
