@@ -17,30 +17,31 @@ https://philipwalton.com/articles/how-we-track-pageviews-is-all-wrong/
 Event Types
 * **Screen** Fire when a user navigates to a particular screen, drawer, modal, or inline-dialog
 * **UI** Fire when a user interacts with a user interface element such as a button, text field, and link
-* **Track** Fire when an actor successfully completes a product action such as creating a Jira issue or viewing a Confluence page
-* **Operational** Fire when a user triggers an internal UI component event such as its initialisation
+* **Track** Fire when an actor successfully completes a product action such as creating a Jira issue or viewing a Confluence page.  Note that Track events indicate an action has occurred, not the intention to take an action. For example, clicking on a comment box is a UI event, but once the comment has been saved and created, that is a track event. Often need to fire a duplicate event, client side and server side.
+* **Operational** Fire when a user triggers an internal UI component event such as its initialisation. They enable us to see the performance of UI components and optimise their loading patterns (e.g. lazy loading). These events are not used to measure user actions, but rather the performance of UI components.
 
 Examples:
 * screen
   * **grammar**: *user viewed* [someScreen]
-  * screens: screen, modal, drawer, loader, inlineDialog (but not ~tab~)
+  * screens: screen, modal, drawer, loader, inlineDialog (but not ~tab~) (tooltip?)
   * naming a screen: Entity Name + Source Type (ex. backlog screen) or action/verb + actionSubject + Source Type (ex. createIssueModal)
   * examples `viewed.some_screen` or `viewed siteAccessScreen`
 * UI
   * **grammar**: *user performed* [action *on* actionSubject] *from* [source *in* object,container]
-  * actions: clicked, scrolled
-  * action subject: button, link, textField
-  * examples `clicked link`
+  * actions: clicked, scrolled, collapsed, expanded, dragStarted, pressed, selected, (viewed?)
+  * action subject: button, link, textField, tooltip
+  * examples `clicked link`, `shortcut pressed`
 * track
-  * **grammar**: *user performed* [action *on* actionSubject] *from* [source *in* object,container]
+  * **grammar**: [actor] *performed* [action *on* actionSubject] *from* [source *in* object,container]
+  * actors: user, bots, system (ex. cron)
   * actions: created
   * action subject: comment (container / object / element / collection)
-  * examples `created comment` (client side)
+  * examples `created comment` (client side), `created comment` (server side), `app installed`, form submitted (client), profile updated,
 * ops
   * **grammar**: *user performed* [action *on* actionSubject] *from* [source *in* object,container]
   * actions: initialised
   * action subject: editor
-  * examples `created comment` (server side)
+  * examples `repository pushed`, `token removeFailed`
 
 
 Event
