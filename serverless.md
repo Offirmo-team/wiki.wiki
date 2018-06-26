@@ -7,6 +7,8 @@ Voir aussi [[serveur]], [[AWS]], [[Solutions de sécurité fullstack]], [[auth]]
 ## Sécurité
 Spécificités?
 
+Attention aux boucles https://medium.com/@asankha/lambda-programming-errors-that-could-cost-you-thousands-of-dollars-a-day-265dfac354f
+
 
 ## Utilisation
 
@@ -24,6 +26,11 @@ Spécificités?
 
 ### Workers
 https://blog.cloudflare.com/cloudflare-workers-unleashed/
+
+
+## developpement
+https://medium.freecodecamp.org/the-best-ways-to-test-your-serverless-applications-40b88d6ee31e
+
 
 
 ## Écosystème
