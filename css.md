@@ -3,6 +3,7 @@
 ## Liens rapides
 * +++ http://jonibologna.com/flexbox-cheatsheet/
 * +++ https://csswizardry.com/2013/01/mindbemding-getting-your-head-round-bem-syntax/
+  * https://css-tricks.com/combining-the-powers-of-sem-and-bio-for-improving-css/
 * +++ http://www.barelyfitz.com/screencast/html-training/css/positioning/
 
 ## Introduction
