@@ -10,6 +10,12 @@ git stash save --include-untracked "WIP"
 
 CURRENT_BRANCH=`git rev-parse --abbrev-ref HEAD`; git checkout master; git pull; git checkout $CURRENT_BRANCH; git fetch origin master; git rebase origin/master
 
+LAST_COMMIT_AUTHOR=`git log -1 --pretty=format:'%an'`
+echo "LAST_COMMIT_AUTHOR:" $LAST_COMMIT_AUTHOR
+
+CURRENT_BRANCH=`git rev-parse --abbrev-ref HEAD`
+echo "CURRENT_BRANCH:" $CURRENT_BRANCH
+
 git reset --hard HEAD^
 ```
 
