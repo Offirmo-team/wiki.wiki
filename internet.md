@@ -1,0 +1,1 @@
+https://whois.icann.org/en/lookup?name=
