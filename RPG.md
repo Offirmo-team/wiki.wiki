@@ -64,7 +64,7 @@ Comics
 
 Mangas RPG-like
 * The legendary moonlight sculptor http://mangakakalot.com/chapter/the_legendary_moonlight_sculptor/chapter_117
-* VRMMO http://mangakakalot.com/chapter/toaru_ossan_no_vrmmo_katsudouki/chapter_36
+* VRMMO http://mangakakalot.com/chapter/toaru_ossan_no_vrmmo_katsudouki/chapter_42
 * Lord Grim / the king's avatar http://mangakakalot.com/chapter/quan_zhi_gao_shou/chapter_55.3
 
 Mangas other-worlder
