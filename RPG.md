@@ -68,7 +68,7 @@ Mangas RPG-like
 * Lord Grim / the king's avatar http://mangakakalot.com/chapter/quan_zhi_gao_shou/chapter_55.3
 
 Mangas other-worlder
-* unique cheat http://mangakakalot.com/chapter/konjiki_no_moji_tsukai_yuusha_yonin_ni_makikomareta_unique_cheat/chapter_36
+* unique cheat http://mangakakalot.com/chapter/konjiki_no_moji_tsukai_yuusha_yonin_ni_makikomareta_unique_cheat/chapter_37
 * The black healer http://mangakakalot.com/chapter/isekai_de_kuro_no_iyashi_te_tte_yobarete_imasu/chapter_19
 * reincarnated as a blade http://mangakakalot.com/chapter/tensei_shitara_ken_deshita/chapter_15
 * reincarnated as a slime http://mangakakalot.com/chapter/tensei_shitara_slime_datta_ken/chapter_38
