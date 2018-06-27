@@ -72,6 +72,9 @@ Mangas other-worlder
 * The black healer http://mangakakalot.com/chapter/isekai_de_kuro_no_iyashi_te_tte_yobarete_imasu/chapter_19
 * reincarnated as a blade http://mangakakalot.com/chapter/tensei_shitara_ken_deshita/chapter_15
 * reincarnated as a slime http://mangakakalot.com/chapter/tensei_shitara_slime_datta_ken/chapter_38
+* i am a spider, so what? http://mangakakalot.com/chapter/kumo_desu_ga_nani_ka/chapter_28.2
+* the shield hero
+* spice and wolf?
 * Customize (XXX special NSFW) http://mangakakalot.com/chapter/world_customize_creator/chapter_47
 * re:monster (XXX special NSFW) http://mangakakalot.com/chapter/remonster/chapter_42
 
