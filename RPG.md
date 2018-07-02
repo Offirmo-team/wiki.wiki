@@ -93,8 +93,8 @@ Mangas cultivation
 * http://mangakakalot.com/chapter/xian_ni/chapter_67
 * http://manganelo.com/chapter/wu_dong_qian_kun/chapter_64
 * http://mangakakalot.com/chapter/doulou_dalu_manga/chapter_197
-* http://mangakakalot.com/chapter/douluo_dalu_ii_jueshui_tangmen/chapter_132
-* http://mangakakalot.com/chapter/douluo_dalu_3_the_legend_of_the_dragon_king/chapter_15
+* http://mangakakalot.com/chapter/douluo_dalu_ii_jueshui_tangmen/chapter_209
+* http://mangakakalot.com/chapter/douluo_dalu_3_the_legend_of_the_dragon_king/chapter_17
 * Spirit blade mountain (XXX special NSFW) http://mangakakalot.com/chapter/spirit_blade_mountain/chapter_256
 
 
