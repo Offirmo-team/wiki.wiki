@@ -57,6 +57,13 @@ Ton
 * dictionnaire https://dictionary.cambridge.org/dictionary/english/dictionary
 * grammaire https://dictionary.cambridge.org/grammar/british-grammar/
 * book https://dictionary.cambridge.org/grammar/english-grammar-today/
+* prononciation: https://forvo.com/search/histogram/en/
+* Pearson complex words https://www.english.com/gse/teacher-toolkit/user/vocabulary?page=1405&sort=gse;asc&gseRange=76;85&audience=GL
+
+Possibles
+* http://e4b.com.au/courses/
+* http://www.e4french.com.au/
+
 
 ### PTE
 
