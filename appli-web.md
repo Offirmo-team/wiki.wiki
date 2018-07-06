@@ -63,6 +63,7 @@ Technos:
   * can be set in a meta!
   * 1. create it https://www.cspisawesome.com/content_security_policies
   * 2. evaluate it https://csp-evaluator.withgoogle.com/
+* résumé https://www.future-processing.pl/blog/improving-security-of-your-web-application-with-security-headers/
 
 * exercice avec exemples concrets : http://www.slideshare.net/starbuck3000/trouvez-la-faille-confoo-2012
 * http://www.slideshare.net/snipeyhead/dotscale-2014
