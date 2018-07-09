@@ -31,7 +31,7 @@ Voir [[développement logiciel]]
 ### algorithmie
 * récursion
 * https://en.wikipedia.org/wiki/Depth-first_search
-
+* Dynamic programming https://dev.to/nikolaotasevic/dynamic-programming--7-steps-to-solve-any-dp-interview-problem-3870
 
 
 ## javascript
