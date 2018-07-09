@@ -1,13 +1,21 @@
-## Bienvenue !
+## Personal notes here.
 
-Ce wiki contient mes notes personnelles sur différentes technologies de l'information :
-* présentations
-* tutoriels
-* références
-* etc.
-Ce wiki complète mon blog : http://www.offirmo.net/blog et d'ailleurs [[idées de posts de blog]]
+## Index
 
-## Points d'entrée
+* Top
+* 2è rang [[How to write potent copy]], [[design]]
+* [[Carrière]]: [[entretien]], [[coaching]], [[anglais]]
+* Technos futures: [[serverless]], [[AWS]], [[blockchain]], [[IA Intelligence artificielle]], [[iot internet des objets]], [[open data]], [[VR réalité virtuelle]]
+* Hobby: [[création de monde]], [[modélisation d'univers]], 
+* [[Divers]]: [[films]], [[vie]], [[immobilier]], [[matériel]]
+
+* good [[analytics]], [[gamification]], 
+
+
+[[faits]], [[pre onboarding]]
+
+
+## OLD
 * [syntaxe des principaux langages de programmation](https://docs.google.com/spreadsheet/ccc?key=0AtLHgwXYff3zdDk3a3ZUdHRIWnNzbWl0S1hxQ0NHWXc)
 
 * **développement général** : [[sécurité]], [[serveur]], [[i18n]], [[regexp]], [[licence]], [[design patterns]], [[git]], [[développement logiciel]], [[test unitaire]], [[intégration continue]], [[concurrence]], [[conventions de codage]]…
