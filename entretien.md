@@ -7,6 +7,7 @@ Voir [[développement logiciel]]
 
 * +++ http://blog.triplebyte.com/how-to-pass-a-programming-interview
 * ++ https://github.com/mr-mig/every-programmer-should-know
+* tech https://dev.to/anze_kop1tar/acronyms-you-should-know-when-going-to-a-job-interview-369l
 
 > Qui sont ces personnalités de l'Internet : Sergey Brin/Larry Page, David Filo/Jerry Yang, Rasmus Lerdorf, Linus Torvalds, Richard Stallman, Tim Berners-Lee. Citez-en d’autres.
 
