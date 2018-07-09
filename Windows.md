@@ -34,6 +34,7 @@ Windows defender
 
 ### Indispensables
 * backup https://technet.microsoft.com/en-us/magazine/2009.04.utilityspotlight.aspx
+* https://www.7-zip.org/download.html
 * [[firefox]], [[chrome]]
 * PicPick
   * "save to..." -> Image file
