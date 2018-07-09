@@ -18,6 +18,7 @@ Voir aussi [[C++ 2011]], [[Développement C/C++]] (à merger), [[environnement d
 * http://conception.developpez.com/livres/?page=livresProc#L9782744023279
 
 ### Advocacy
+* -- https://developers.slashdot.org/story/18/07/07/0342201/is-c-a-really-terrible-language
 * http://chrismdp.github.com/2012/01/why-i-switched-from-ruby-back-to-c-plus-plus/
 * http://chrismdp.github.com/2012/01/switching-sol-trader-from-ruby-to-c-plus-plus-one-week-on/
   * http://dannorth.net/2010/08/30/introducing-deliberate-discovery/
