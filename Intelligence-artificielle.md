@@ -5,3 +5,5 @@ https://research.googleblog.com/2016/05/announcing-syntaxnet-worlds-most.html
 ## fails
 * http://www.breitbart.com/tech/2017/12/01/google-translate-criticized-for-sexist-algorithms/
 * http://www.breitbart.com/tech/2017/11/24/google-called-distasteful-survey-child-sex-abuse-article/
+* https://tech.slashdot.org/story/18/07/06/1737204/facebook-apologizes-after-flagging-declaration-of-independence-as-hate-speech
+* https://tech.slashdot.org/story/18/07/06/2227206/google-adsense-banned-a-random-webpage-about-a-32-year-old-bill-because-it-was-about-sexual-abuse
