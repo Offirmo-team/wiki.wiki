@@ -58,6 +58,8 @@ Stories
 ##### Comics & Mangas
 
 Comics
+* http://www.girlgeniusonline.com/comic.php?date=20180706
+* https://www.gunnerkrigg.com/?p=1900
 * http://www.lfg.co/page/1174/
 * http://www.joshuawright.net/slack-wyrm-250.html
 * https://www.nuklearpower.com/2001/03/02/episode-001-were-going-where/
@@ -73,7 +75,7 @@ Mangas other-worlder
 * reincarnated as a blade http://mangakakalot.com/chapter/tensei_shitara_ken_deshita/chapter_15
 * reincarnated as a slime http://mangakakalot.com/chapter/tensei_shitara_slime_datta_ken/chapter_38
 * i am a spider, so what? http://mangakakalot.com/chapter/kumo_desu_ga_nani_ka/chapter_28.2
-* the shield hero
+* the shield hero https://fanfox.net/manga/tate_no_yuusha_no_nariagari/v07/c025/1.html
 * spice and wolf?
 * Customize (XXX special NSFW) http://mangakakalot.com/chapter/world_customize_creator/chapter_47
 * re:monster (XXX special NSFW) http://mangakakalot.com/chapter/remonster/chapter_42
