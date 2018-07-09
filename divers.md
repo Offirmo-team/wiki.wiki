@@ -15,6 +15,7 @@ Liens shopping
   * https://www.youtube.com/watch?v=FLqft-ICVQo
   * https://www.youtube.com/watch?v=ZoHWcpz5oZM
   * https://www.youtube.com/watch?v=IPW_jYHZ45Y
+* https://www.cnet.com/pictures/11-great-movies-you-can-watch-for-free-on-youtube/
 
 ## Strips
 * https://zenpencils.com/
@@ -32,7 +33,7 @@ Liens shopping
 * Nausicaa (fini)
 * Doraemon (fini)
 * History's strongest disciple (fini)
-* Reborn
+* Reborn (fini)
 * space brothers
 * The Gamer
 * Jin
