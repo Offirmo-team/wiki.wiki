@@ -33,6 +33,9 @@ https://dev.to/ivancrneto/what-id-like-to-hear-from-an-experienced-developer-whe
 * CI
 * security
 * certifications
+* presentation skills, explanation skills
+* writing skills
+* QA skills
 
 
 Other
