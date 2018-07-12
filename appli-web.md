@@ -55,6 +55,7 @@ Technos:
 * CORS "Cross-Origin Resource Sharing"
   * = a request + response headers
      * https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Access-Control-Allow-Origin
+  * OR a property on rsrc links https://developer.mozilla.org/en-US/docs/Web/HTML/Element/script#attr-crossorigin
   * https://frontendian.co/cors
 * CSP "Content Security Policy"
   * https://developer.mozilla.org/en-US/docs/Web/HTTP/CSP
