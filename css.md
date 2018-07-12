@@ -1,7 +1,8 @@
 **C**ascading **S**tyle **S**heets : feuilles de style en cascade. Voir aussi [[design]], [[html]], [[javascript]], [[bootstrap css]], [[tachyons]], [[famo.us]], [[blueprint css]], [[compile to css]]...
 
 ## Liens rapides
-* +++ http://jonibologna.com/flexbox-cheatsheet/
+* +++ flexbox http://jonibologna.com/flexbox-cheatsheet/ https://css-tricks.com/snippets/css/a-guide-to-flexbox/
+* ++ grid https://css-tricks.com/snippets/css/complete-guide-grid/
 * +++ https://csswizardry.com/2013/01/mindbemding-getting-your-head-round-bem-syntax/
   * https://css-tricks.com/combining-the-powers-of-sem-and-bio-for-improving-css/
 * +++ http://www.barelyfitz.com/screencast/html-training/css/positioning/
