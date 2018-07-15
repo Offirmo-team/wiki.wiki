@@ -55,3 +55,6 @@ Dev
 * http://ethdocs.org/en/latest/contracts-and-transactions/account-types-gas-and-transactions.html
 * https://www.ethereum.org/cli
 * https://dev.to/5chdn/the-ethereum-blockchain-size-will-not-exceed-1tb-anytime-soon-58a
+* https://ethereum.stackexchange.com/questions/1847/can-i-do-a-pruned-fast-sync
+* https://ethereum.stackexchange.com/questions/1845/why-isnt-fast-sync-the-default
+* https://ethereum.stackexchange.com/questions/4659/is-there-a-dynamic-pruning-in-geth-fast
