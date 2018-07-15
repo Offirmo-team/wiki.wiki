@@ -1,6 +1,10 @@
 Voir aussi [[bitcoin]], [[ethereum]], [[blockchain]]...
 
 ## Introduction
+Voir [[blockchain]]
+
+À tester:
+* https://www.producthunt.com/posts/cryptokitties
 
 
 ## Sécurité
@@ -21,6 +25,7 @@ Exchanges (Buy / sell)
 * https://shapeshift.io/
 * veut voir crédit en attente sur carte :[ https://www.coinbase.com/
 * XXX mauvaise r2putation https://www.kraken.com/
+* https://www.revolut.com/au/cryptocurrency
 
 
 ## TOSORT
@@ -49,4 +54,4 @@ Tools
 Tosort
 * http://www.bpifrance-lehub.fr/mapping-decouvrez-lecosysteme-blockchain-francais/
 * https://ripple.com/
-
+* https://blog.producthunt.com/golden-kitty-awards-winners-7c2628e5f429
