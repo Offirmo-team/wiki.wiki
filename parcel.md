@@ -49,3 +49,6 @@ package.json
 		"start": "run-s clean start:parcel"
 	}
 ```
+
+## Problèmes rencontrés
+
