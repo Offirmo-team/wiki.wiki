@@ -5,6 +5,9 @@ Critères
 * écoles https://bettereducation.com.au/school/Primary/nsw/map/sydney_top_primary_schools_map_ft.html
 * http://www.abs.gov.au/ausstats/abs@.nsf/mf/6524.0.55.002
 
+Prix
+* https://www.domain.com.au/advice/how-to-set-the-perfect-price-guide-for-your-home-in-sydneys-real-estate-market-20180403-h0xplf/
+
 
 1st home
 * https://www.domain.com.au/advice/termites-rising-damp-and-asbestos-the-three-worst-problems-home-buyers-dread-20171206-gzwu1d/
@@ -15,3 +18,9 @@ http://www.afr.com/personal-finance/look-at-the-owners-corporation-committee-bef
 
 Financing plan
 * https://www.domain.com.au/news/australia-ranked-as-one-of-worlds-most-stable-places-to-invest-20180109-h0fp60/
+* https://www.equifax.com.au/
+* fractional property https://www.domain.com.au/news/another-fractional-property-investment-platform-emerges-in-australian-market-20180121-h0ksvx/
+* https://domacom.com.au/the-domacom-fund/
+
+Investissements
+* https://www.domain.com.au/news/why-yanchep-and-alkimos-are-fast-becoming-some-of-perths-most-popular-spots-20180409-h0yjea/
