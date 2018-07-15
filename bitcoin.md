@@ -19,12 +19,15 @@ History
 
 
 
-## Securite
+## Sécurité
 Arnaques
 * https://medium.com/@bitfinexed/wash-trading-bitcoin-how-bitfinex-benefits-from-fraudulent-trading-8bd66be73215
 * https://medium.com/@bitfinexed/the-bitfinex-dilemma-blow-up-now-or-try-a-hail-mary-to-retain-in-business-10b9d989359f
 * https://medium.com/@homakov/stop-calling-bitcoin-decentralized-cb703d69dc27
 * https://www.theguardian.com/technology/2017/dec/07/bitcoin-64m-cryptocurrency-stolen-hack-attack-marketplace-nicehash-passwords
+
+mauvais usage
+* https://bitzuma.com/posts/five-ways-to-lose-money-with-bitcoin-change-addresses/
 
 
 ## Utilisation / Wallet
@@ -32,11 +35,13 @@ Arnaques
 * PPA 
 * https://bitcoin.org/en/full-node#ubuntu-1610
 * https://jlopp.github.io/bitcoin-core-config-generator/
+* https://bitcoin.org/en/full-node#initial-block-downloadibd
 
 ### dans une VM
 Attention!
 * il faut utiliser prune
 * meme avec prune la VM va grossir: https://www.howtogeek.com/312883/how-to-shrink-a-virtualbox-virtual-machine-and-free-up-disk-space/
+* shared folder https://stackoverflow.com/questions/26740113/virtualbox-shared-folder-permissions
 
 
 ### inspection passive
@@ -56,5 +61,6 @@ Tosort
 * https://blockstream.com/2017/12/06/lightning-spec-electrifies-bitcoin-with-release-candidate.html
 * https://medium.com/@lightning_network/lightning-protocol-1-0-compatibility-achieved-f9d22b7b19c4
 * http://satoshi.nakamotoinstitute.org/posts/bitcointalk/428/
-
+* https://www.producthunt.com/posts/my-first-bitcoin-from-square-cash
+* https://bitcoinmagazine.com/articles/understanding-the-lightning-network-part-building-a-bidirectional-payment-channel-1464710791/ https://bitcoin.stackexchange.com/questions/43700/how-does-the-lightning-network-work-in-simple-terms
 
