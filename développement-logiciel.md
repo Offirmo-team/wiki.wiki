@@ -1,4 +1,4 @@
-Voir aussi [[intégration continue]], [[design patterns]], [[concurrence]], [[i18n]]...
+Voir aussi [[entretien]], [[intégration continue]], [[design patterns]], [[concurrence]], [[i18n]]...
 
 Jokes http://eattheworldbook.com/content.html
 
@@ -8,6 +8,7 @@ Voir page dédiée [[Sécurité]].
 
 ## Expérience
 * +++ https://github.com/kamranahmedse/developer-roadmap
+* +++ https://github.com/donnemartin/system-design-primer
 https://dev.to/ivancrneto/what-id-like-to-hear-from-an-experienced-developer-when-i-was-a-beginner-438g
 
 * coding skills
