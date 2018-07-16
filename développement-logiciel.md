@@ -7,6 +7,7 @@ Voir page dédiée [[Sécurité]].
 
 
 ## Expérience
+* +++ https://github.com/kamranahmedse/developer-roadmap
 https://dev.to/ivancrneto/what-id-like-to-hear-from-an-experienced-developer-when-i-was-a-beginner-438g
 
 * coding skills
