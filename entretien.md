@@ -1,3 +1,4 @@
+Voir aussi [[développement logiciel]].
 
 ## Introduction
 +++ https://www.toptal.com/freelance/in-search-of-the-elite-few-finding-and-hiring-the-best-developers-in-the-industry
