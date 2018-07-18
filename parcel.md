@@ -52,3 +52,6 @@ package.json
 
 ## Problèmes rencontrés
 
+### "Unexpected token" on ES6 stuff in node_modules
+1) may need to expose the source in package.json "source"
+2) the whole chain to this module needs a .babelrc
