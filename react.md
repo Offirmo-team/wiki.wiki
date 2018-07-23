@@ -405,6 +405,11 @@ expect(
 ## Avancé
 
 ### optimisation
+* https://cdb.reacttraining.com/react-inline-functions-and-performance-bdff784f5578
+* React beautiful DnD
+** https://medium.com/@alexandereardon/performance-optimisations-for-react-applications-b453c597b191
+** https://medium.com/@alexandereardon/performance-optimisations-for-react-applications-round-2-2042e5c9af97
+** https://medium.com/@alexandereardon/dragging-react-performance-forward-688b30d40a33
 * +++ https://medium.com/doctolib-engineering/improve-react-performance-with-babel-16f1becfaa25
 * https://github.com/jamiebuilds/babel-react-optimize
 * +++ https://github.com/jamiebuilds/react-loadable
