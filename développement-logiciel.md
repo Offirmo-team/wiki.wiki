@@ -9,7 +9,8 @@ Voir page dédiée [[Sécurité]].
 ## Expérience
 * +++ https://github.com/kamranahmedse/developer-roadmap
 * +++ https://github.com/donnemartin/system-design-primer
-https://dev.to/ivancrneto/what-id-like-to-hear-from-an-experienced-developer-when-i-was-a-beginner-438g
+* https://dev.to/ivancrneto/what-id-like-to-hear-from-an-experienced-developer-when-i-was-a-beginner-438g
+* débutant https://it.slashdot.org/story/17/08/18/1626219/developer-accidentally-deletes-three-month-of-work-with-visual-studio-code
 
 * coding skills
 * ethics http://virtues-and-tenets.com/
