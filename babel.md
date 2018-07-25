@@ -7,17 +7,30 @@ https://babeljs.io/
 * http://jamesknelson.com/using-es6-in-the-browser-with-babel-6-and-webpack/
 
 
-## Utilisation
+## Installation
+
 
 ```bash
 yarn add -D babel-cli babel-preset-env babel-preset-stage-0
 ```
-* babelrc: https://babeljs.io/docs/en/babelrc.html
+
+## Utilisation
 
 ### ne pas l'utiliser ?
 neded ?
 * http://node.green/
 * http://kangax.github.io/compat-table/es6/#ff-shorthand-methods-note
+
+### utiliser
+* write a babelrc: https://babeljs.io/docs/en/babelrc.html
+
+```json
+"scripts": {
+  "clean": "rm -rf dist .cache",
+  "build:prod": "BABEL_ENV=production babel src --out-dir dist/esm",
+  "build": "run-s clean build:prod",
+```
+
 
 ### preset-env
 Config preset-env = browserlist
