@@ -9,21 +9,23 @@ https://babeljs.io/
 
 ## Utilisation
 
+```bash
+yarn add -D babel-cli babel-preset-env babel-preset-stage-0
+```
+* babelrc: https://babeljs.io/docs/en/babelrc.html
+
 ### ne pas l'utiliser ?
 neded ?
 * http://node.green/
 * http://kangax.github.io/compat-table/es6/#ff-shorthand-methods-note
 
 ### preset-env
-```bash
-npm add -D babel-preset-env babel-preset-stage-0
-```
 Config preset-env = browserlist
 * https://jamie.build/last-2-versions
 * http://browserl.ist/?q=last+2+Firefox+versions 
 * https://github.com/browserslist/browserslist#queries
 
-final config: `.babelrc`
+simple config: `.babelrc`
 ```
 {
   "presets": [
@@ -40,5 +42,46 @@ final config: `.babelrc`
     ],
     "stage-0"
   ]
+}
+```
+
+
+advanced config: `.babelrc`
+```
+{
+  "env": {
+    "development": {
+      "plugins": [
+        "transform-flow-strip-types",
+        "transform-class-properties"
+      ],
+      "presets": [
+        [
+          "env",
+          {
+            "targets": {
+              "browsers": [
+                "last 2 Chrome versions",
+                "last 2 Firefox versions"
+              ]
+            }
+          }
+        ],
+        "stage-3",
+        "flow"
+      ]
+    }
+  },
+  "production": {
+    "plugins": [
+      "transform-flow-strip-types",
+      "transform-class-properties"
+    ],
+    "presets": [
+      ["env", { "modules": false }],
+      "stage-3",
+      "flow"
+    ]
+  }
 }
 ```
