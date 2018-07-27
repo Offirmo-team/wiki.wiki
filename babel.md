@@ -23,7 +23,7 @@ neded ?
 
 ### utiliser
 * write a babelrc: https://babeljs.io/docs/en/babelrc.html
-
+* call babel https://babeljs.io/docs/en/babel-cli
 ```json
 "scripts": {
   "clean": "rm -rf dist .cache",
