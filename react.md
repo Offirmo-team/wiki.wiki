@@ -404,7 +404,9 @@ expect(
 
 ## Avancé
 
-### optimisation
+### perfs / optimisation
+https://facebook.github.io/react/docs/advanced-performance.html
+
 * https://cdb.reacttraining.com/react-inline-functions-and-performance-bdff784f5578
 * React beautiful DnD
 ** https://medium.com/@alexandereardon/performance-optimisations-for-react-applications-b453c597b191
@@ -414,19 +416,32 @@ expect(
 * https://github.com/jamiebuilds/babel-react-optimize
 * +++ https://github.com/jamiebuilds/react-loadable
 
-### [[redux]]
-voir [[redux]]
+PureRenderMixin
+* Utile si utilisation d'immutable.js
+* https://facebook.github.io/react/docs/pure-render-mixin.html
 
-### stack
+
+## stack
 react n'est qu'un composant, il faut bâtir sa stack. Recommendations ?
-* [[redux]]
+
+* liste https://github.com/brillout/awesome-react-components
+
+Bons:
+* util https://github.com/theKashey/react-focus-lock
+* util https://github.com/jossmac/react-scrolllock
+* tooltips https://github.com/FezVrasta/react-popper
+* https://github.com/atlassian/react-beautiful-dnd
+
+
+À voir:
+* [[redux]] <- pas forcément
 * react addons https://facebook.github.io/react/docs/addons.html
   * `react-addons-pure-render-mixin`
 * react-router
 * react-tap-event-plugin
-?
-* https://github.com/coryhouse/react-slingshot
 * https://github.com/JedWatson/classnames
+* https://github.com/BananaBobby/react-awesome-scroll
+
 
 ### react-router
 https://github.com/reactjs/react-router
@@ -461,17 +476,6 @@ export function routes() {
 }
 ```
 
-### perf
-https://facebook.github.io/react/docs/advanced-performance.html
-
-PureRenderMixin
-* Utile si utilisation d'immutable.js
-* https://facebook.github.io/react/docs/pure-render-mixin.html
-
-### Interesting modules
-* https://github.com/BananaBobby/react-awesome-scroll
-* https://github.com/atlassian/react-beautiful-dnd
-* liste https://github.com/brillout/awesome-react-components
 
 
 ### react native
