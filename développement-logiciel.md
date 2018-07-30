@@ -2,6 +2,9 @@ Voir aussi [[entretien]], [[intégration continue]], [[design patterns]], [[conc
 
 Jokes http://eattheworldbook.com/content.html
 
+https://christianheilmann.com/2018/06/25/developer-relations-revelations-not-all-is-glamour-and-fun/
+
+
 ## [[Sécurité]]
 Voir page dédiée [[Sécurité]].
 
