@@ -77,13 +77,18 @@ Voir aussi [[appli web#Sécurité]]
 
 Composant "stateles" : https://medium.com/@joshblack/stateless-components-in-react-0-14-f9798f8b992d#.g1n3ka57q
 ```jsx
-const FAB = ({children, onClick}) => (
+function FAB({children, onClick}) {
+    return (
 	<div id="fab">
 		<FloatingActionButton onClick={onClick}>
 			{children}
 		</FloatingActionButton>
 	</div>
-)
+    )
+}
+FAB.defaultProps = {
+    onClick: () => {},
+}
 ```
 
 ```jsx
