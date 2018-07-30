@@ -20,6 +20,7 @@ http://redux.js.org/
 
 
 Intéressants :
+* do we need it? https://medium.com/@dan_abramov/you-might-not-need-redux-be46360cf367
 * rationale http://stackoverflow.com/questions/32461229/why-use-redux-over-facebook-flux/32920459#32920459
 * downsides http://stackoverflow.com/questions/32021763/what-could-be-the-downsides-of-using-redux-instead-of-flux/32916602#32916602
 * ++ simplest react-redux example https://github.com/jackielii/simplest-redux-example/blob/master/index.js
