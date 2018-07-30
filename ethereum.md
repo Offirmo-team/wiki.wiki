@@ -18,7 +18,8 @@ Tutorial:
 * https://99bitcoins.com/how-to-read-ethereum-transactions/
 
 
-## security
+## sécurité
+* http://www.pauric.blog/How-To-Hack-Ethereum-Contracts-The-Easy-Way/
 
 
 ## Installation
