@@ -1,4 +1,4 @@
-Une surcouche de typage pour [[javascript]]
+Une surcouche de typage pour [[javascript]]. Voir aussi [[flow]].
 
 https://www.typescriptlang.org/
 * Doc https://www.typescriptlang.org/docs/handbook/basic-types.html
