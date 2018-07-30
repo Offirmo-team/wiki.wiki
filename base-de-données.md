@@ -6,6 +6,8 @@ Classements : http://db-engines.com/en/ranking
 
 ## Introduction
 
+Classification: https://www.allthingsdistributed.com/2018/06/purpose-built-databases-in-aws.html ![databases](https://user-images.githubusercontent.com/603503/43380721-7d0557a6-9415-11e8-87ed-f4851136482f.png)
+
 Concepts
 * creation, retrieval, update, and deletion (CRUD)
 * CAP Theorem : https://en.wikipedia.org/wiki/CAP_theorem
