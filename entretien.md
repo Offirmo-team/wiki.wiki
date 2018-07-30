@@ -1,5 +1,7 @@
 Voir aussi [[développement logiciel]].
 
+C'est un skill.
+
 ## Introduction
 +++ https://www.toptal.com/freelance/in-search-of-the-elite-few-finding-and-hiring-the-best-developers-in-the-industry
 
@@ -13,6 +15,7 @@ Voir [[développement logiciel]]
 > Qui sont ces personnalités de l'Internet : Sergey Brin/Larry Page, David Filo/Jerry Yang, Rasmus Lerdorf, Linus Torvalds, Richard Stallman, Tim Berners-Lee. Citez-en d’autres.
 
 ### concepts
+* data structures https://dev.to/fahimulhaq/top-8-data-structures-for-coding-interviews-and-practice-interview-questions-2pb
 * O notation, Big-O analysis https://rob-bell.net/2009/06/a-beginners-guide-to-big-o-notation/
 * Hash tables
 * Linked lists
