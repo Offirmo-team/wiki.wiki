@@ -1,3 +1,9 @@
+Voir aussi [[dévelopement logiciel]
+
+
+## Techniques
+* https://jvns.ca/blog/2017/03/20/blogging-principles/
+* https://christianheilmann.com/2018/06/28/developer-relations-revelations-presenting-at-conference-is-much-more-than-your-talk/
 
 ## Outils
 
