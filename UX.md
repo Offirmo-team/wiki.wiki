@@ -9,6 +9,7 @@ Autres
 * +++ bonnes pratiques http://goodui.org/ (http://improve.goodui.org/)
 * http://www.sitepoint.com/5-free-wireframe-applications/
 * https://developer.apple.com/library/ios/#documentation/UserExperience/Conceptual/MobileHIG/Introduction/Introduction.html
+* Crafting beautiful UX with API requests https://uxdesign.cc/crafting-beautiful-ux-with-api-requests-56e7dcc2f58e
 
 ### design
 http://learndesignprinciples.com/index.html
