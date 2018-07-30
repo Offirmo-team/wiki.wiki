@@ -5,6 +5,7 @@ Voir aussi [[navigateur]], [[typescript]], [[appli web]], [[node.js]], [[express
 * +++ http://drupalmotion.com/article/debounce-and-throttle-visual-explanation
 
 ## Introduction
+* "What you wish you'd known before getting into JavaScript?" https://news.ycombinator.com/item?id=17466391 
 * https://medium.freecodecamp.org/whats-the-difference-between-javascript-and-ecmascript-cba48c73a2b5
 * complet http://superherojs.com/
 * https://developer.mozilla.org/en-US/docs/Web/JavaScript/A_re-introduction_to_JavaScript
