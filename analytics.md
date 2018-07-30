@@ -65,3 +65,7 @@ Event
     * device	String	Model name of physical device	iphone7,2
     * os	String	Operating system	 android, ios
     * osVersion	String	Operating system version	10
+
+
+## Outils
+* beacon https://www.smashingmagazine.com/2018/07/logging-activity-web-beacon-api/
