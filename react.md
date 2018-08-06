@@ -64,6 +64,7 @@ Voir aussi [[appli web#Sécurité]]
 * stateless functions https://facebook.github.io/react/docs/reusable-components.html#stateless-functions
 * events https://levelup.gitconnected.com/how-exactly-does-react-handles-events-71e8b5e359f2
 * HOC Higher Order Components https://www.sitepoint.com/react-higher-order-components/
+* good practices http://jxnblk.com/writing/posts/defining-component-apis-in-react/
 
 
 ## Utilisation
