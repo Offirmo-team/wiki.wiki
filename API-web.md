@@ -2,7 +2,10 @@ Voir aussi [[appli web]], [[développement logiciel]]
 
 Restricting: https://developers.google.com/web/updates/2018/06/feature-policy
 
-* A list: https://developer.mozilla.org/en/docs/Web/API
+* A list
+  * https://developer.mozilla.org/en/docs/Web/API
+  * https://developer.microsoft.com/en-us/microsoft-edge/platform/status/
+
 * WebRTC https://deepstreamhub.com/tutorials/protocols/webrtc-intro/
 * [[Service Worker]]
 * Page Lifecycle API (with graph) https://developers.google.com/web/updates/2018/07/page-lifecycle-api
