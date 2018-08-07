@@ -41,43 +41,7 @@ http://learndesignprinciples.com/index.html
 #### responsive
 http://blog.froont.com/9-basic-principles-of-responsive-web-design/
 
-#### Typographie
-Voir [[css#Typographie]] pour la technique.
-
-* http://typographisme.net/post/Les-espaces-typographiques-et-le-web
-* Typographie sur le web http://edu.ca.edu/typo/
-* "Web Design is 95% Typography" https://ia.net/know-how/the-web-is-all-about-typography-period
-* +++ les meilleures polices http://thomasbyttebier.be/blog/the-best-ui-typeface-goes-unnoticed
-* support http://www.cssfontstack.com/
-
-Classiques
-* Roboto (Google) http://www.google.com/design/spec/style/typography.html
-  * https://fonts.google.com/specimen/Roboto
-  * https://fonts.google.com/specimen/Roboto+Slab
-  * https://fonts.google.com/specimen/Roboto+Condensed
-  * https://fonts.google.com/specimen/Roboto+Mono
-* Ubuntu http://font.ubuntu.com/
-  * https://fonts.google.com/specimen/Ubuntu
-  * https://fonts.google.com/specimen/Ubuntu+Condensed
-* Fira Sans (Firefox) https://www.mozilla.org/en-US/styleguide/products/firefox-os/typeface/
-Autres
-  * https://fonts.google.com/specimen/Fira+Sans
-  * https://fonts.google.com/specimen/Fira+Mono
-* Noto, police Google avec bon support [[i18n]] http://www.google.com/get/noto/ https://fonts.google.com/earlyaccess
-  * https://fonts.google.com/specimen/Noto+Sans
-  * https://fonts.google.com/specimen/Noto+Serif
-* Lucida Grande (large)  http://lucidafonts.com/fonts/family/lucida-grande
-* Verdana (Microsoft, bien lisible, ex. pour mots de passes) http://www.microsoft.com/typography/fonts/family.aspx?FID=1
-* <strike>Helvetica</strike> serrée et peu lisible
-non-standard mais bien lisibles et vastes en support UTF-8 :
-* comic sans ;) http://www.comicsanscriminal.com/ comic neue http://comicneue.com/
-
-* http://www.w3schools.com/cssref/css_websafe_fonts.asp
-* http://practicaltypography.com
-  1. http://practicaltypography.com/typography-in-ten-minutes.html
-  1. http://practicaltypography.com/summary-of-key-rules.html
-  * http://practicaltypography.com/system-fonts.html
-  * http://practicaltypography.com/helvetica-and-arial-alternatives.html
+#### [[Typographie]]
 
 #### Diagrammes
 http://www.anychart.com/chartopedia/
