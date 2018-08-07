@@ -139,12 +139,13 @@ git ls-files --deleted -z | xargs -0 git rm
 ```
 
 ### Annuler des modifications
+
 #### Avant commit
 Pour revenir à la dernière version commitée :
 ```bash
 git reset
 ```
-Pour restaurer un fichie unique :
+Pour restaurer un fichier unique :
 ```bash
 git checkout --force <fichier>
 ```
@@ -215,6 +216,15 @@ http://aralbalkan.com/1905/  http://git-scm.com/book/en/Git-Basics-Tagging
 git tag -a v0.9.1 -m 'version 0.9.1'
 git push --tags
 ```
+
+### nettoyer un repo
+effacer tous les fichiers ignorés: https://stackoverflow.com/a/42185640/587407
+```bash
+git clean -ffdx -n.  <-- -n = show but don't do it
+git clean -ffdx
+```
+untracked: https://koukia.ca/how-to-remove-local-untracked-files-from-the-current-git-branch-571c6ce9b6b1
+
 
 ### stash
 https://www.kernel.org/pub/software/scm/git/docs/git-stash.html
