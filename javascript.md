@@ -53,6 +53,7 @@ Tests
 * http://toys.usvsth3m.com/javascript-under-pressure/
 
 Advocacy
+* 2018 competition: dart 2 https://medium.com/dartlang/dart-2-stable-and-the-dart-web-platform-3775d5f8eac7
 * ++ 2018https://twitter.com/TheLarkInn/status/1006746626617008128
 * +++ "Retiring Python as a Teaching Language" -> in favor of JavaScript http://prog21.dadgum.com/203.html 
 * 2018
