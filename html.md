@@ -17,6 +17,13 @@ HTML5
 
 ## Sécurité
 
+### iframes
+always risky.
+
+Attacks:
+* https://www.evonide.com/side-channel-attacking-browsers-through-css3-features/
+
+
 ### sub-windows
 * https://dev.to/ben/the-targetblank-vulnerability-by-example
 * https://mathiasbynens.github.io/rel-noopener/
