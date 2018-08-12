@@ -28,9 +28,17 @@ Classification:
   * https://www.torn.com/ (feature list)
 
 
+## Classification (parentale)
+TODO
+
+
 ## Théorie
 * https://en.wikipedia.org/wiki/Bartle_taxonomy_of_player_types
 * https://en.wikipedia.org/wiki/GNS_theory
+
+
+## Scénario
+* +++ http://www.critical-hits.net/blog/2009/07/23/robin-laws-revisited-the-complete-series/
 
 
 ## Inspiration
