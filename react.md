@@ -439,6 +439,7 @@ Bons:
 * util https://github.com/jossmac/react-scrolllock
 * tooltips https://github.com/FezVrasta/react-popper
 * https://github.com/atlassian/react-beautiful-dnd
+* animation https://github.com/drcmda/react-spring
 
 
 À voir:
