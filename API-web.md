@@ -11,3 +11,4 @@ Restricting: https://developers.google.com/web/updates/2018/06/feature-policy
 * [[Service Worker]]
 * Page Lifecycle API (with graph) https://developers.google.com/web/updates/2018/07/page-lifecycle-api
 * ReportingObserver https://developers.google.com/web/updates/2018/07/reportingobserver
+* Navigator https://developer.mozilla.org/en-US/docs/Web/API/Navigator/sendBeacon
