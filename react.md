@@ -12,6 +12,7 @@ Quick ref:
 
 
 Tutoriels
+* before: https://www.robinwieruch.de/javascript-fundamentals-react-requirements/
 * Plan: https://github.com/adam-golab/react-developer-roadmap
 * +++ react/redux slides https://react-redux-bootcamp.herokuapp.com/
 * ++ quick https://medium.freecodecamp.org/all-the-fundamental-react-js-concepts-jammed-into-this-single-medium-article-c83f9b53eac2
