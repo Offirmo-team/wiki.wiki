@@ -1,6 +1,6 @@
 **H**yper**T**ext **M**arkup **L**anguage, le [[langage de balisage]] majoritairement utilisé pour représenter une page web.
 
-Voir aussi : [[css]], [[appli web]], [[javascript]], [[famo.us]], [[http]]...
+Voir aussi : [[développement web]], [[css]], [[appli web]], [[javascript]], [[famo.us]], [[http]]...
 
 
 ## Introduction
