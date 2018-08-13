@@ -37,6 +37,7 @@ Voir aussi [[sécurité]] et [[javascript#sécurité]].
   * reset mots de passe http://security.stackexchange.com/questions/105124/why-should-you-redirect-user-to-login-page-after-password-reset
 
 Les classiques:
+* juste public... https://medium.freecodecamp.org/discovering-the-hidden-mine-of-credentials-and-sensitive-information-8e5ccfef2724
 * CSRF "cross-site request forgery" = lien dans un e-mail https://www.owasp.org/index.php/Cross-Site_Request_Forgery_(CSRF)
   * http://yehg.net/lab/pr0js/articles/A_Most-Neglected_Fact_About_CSRF.pdf?1386252751
 * XSS "cross-site scripting" = "affichage" d'un contenu utilisateur
