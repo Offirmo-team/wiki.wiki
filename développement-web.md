@@ -12,3 +12,4 @@ Voir aussi [[appli web]], [[développement logiciel]]...
 * http://www.mandalagaba.com/
 * http://paperjs.org/
 * framework https://ptsjs.org/
+* https://css-tricks.com/solving-lifes-problems-with-css/
