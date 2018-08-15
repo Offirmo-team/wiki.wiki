@@ -11,6 +11,7 @@ managerial levels
 
 
 ## culture
+* trust checklist https://www.inc.com/dom-price/do-your-employees-really-trust-you-10-questions-every-leader-should-ask.html
 * http://www.effectiveengineer.com/blog/what-makes-a-good-engineering-culture
 * onboarding http://www.effectiveengineer.com/blog/how-to-build-a-good-onboarding-process-for-new-hires-at-a-startup
 * https://slackhq.com/the-5-essential-slack-channels-you-didnt-know-your-team-needed-a047d0c5acb3
