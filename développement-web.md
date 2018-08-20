@@ -18,4 +18,5 @@ Voir aussi [[appli web]], [[développement logiciel]]...
 * water paint https://codepen.io/pimskie/full/VBNdZP/
 * zoetrope effect https://danielcwilson.com/blog/2018/08/optical-fun-zoetrope/
 * effects sketchbook https://winkervsbecks.github.io/sketchbook/
+* https://varun.ca/reuleaux-polygons/
 
