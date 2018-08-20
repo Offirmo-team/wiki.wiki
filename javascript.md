@@ -33,6 +33,7 @@ Base
 * https://developer.mozilla.org/fr/Une_r%C3%A9introduction_%C3%A0_JavaScript
 * JavaScript: The World's Most Misunderstood Programming Language http://www.crockford.com/javascript/javascript.html
 * https://dev.to/arnavaggarwal/10-javascript-concepts-you-need-to-know-for-interviews
+* intro to JS events https://www.permadi.com/tutorial/jsEventBubbling/index.html
 
 Avancé
 * https://blog.neufund.org/why-we-have-banned-default-exports-and-you-should-do-the-same-d51fdc2cf2ad
