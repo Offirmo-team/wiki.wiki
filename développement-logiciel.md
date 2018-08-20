@@ -9,7 +9,24 @@ https://christianheilmann.com/2018/06/25/developer-relations-revelations-not-all
 Voir page dédiée [[Sécurité]].
 
 
-## Expérience
+## expérience
+
+### patterns
+https://medium.com/@joaomilho/festina-lente-e29070811b84
+
+### facts
+* more than 1 thing https://dev.to/karan/being-average-in--1-things-is-easier-and-more-valuable-than-being-excellent-at-1-thing-1epm
+* = travail en général https://dev.to/kaydacode/5-things-i-wish-i-could-tell-my-past-self-32e7
+* 25 tips for new devs https://dev.to/aspittel/25-tips-for-new-developers-advice-from-a-mostly-self-taught-software-engineer-1ff1
+* 1 year to improve drag and drop https://medium.com/@alexandereardon/beautiful-drag-and-drop-a-year-in-review-1febc3fac7ce
+* http://en.wikipedia.org/wiki/Unusual_software_bug#Heisenbug
+* http://ftp.sunet.se/jargon/html/magic-story.html
+* print on tuesday https://bugs.launchpad.net/ubuntu/+source/cupsys/+bug/255161
+* static analysis http://www.altdevblogaday.com/2011/12/24/static-code-analysis/
+* XP épisode http://www.objectmentor.com/resources/articles/xpepisode.htm
+* exemple de difficulté d'évolution des langages : http://blog.xebia.fr/2007/05/10/des-closures-en-java/
+
+### tosort
 * +++ https://github.com/kamranahmedse/developer-roadmap
 * +++ https://github.com/donnemartin/system-design-primer
 * https://dev.to/ivancrneto/what-id-like-to-hear-from-an-experienced-developer-when-i-was-a-beginner-438g
@@ -194,20 +211,6 @@ Exemple pragmatique : https://facebook.github.io/react/blog/2016/02/19/new-versi
 ## Méthodologie
 * multi-tâches http://blog.valtech.fr/wp-content/uploads/Multitasking-Name-Game-FR.pdf
 * http://xprogramming.com/articles/refactoring-not-on-the-backlog/
-
-
-## expérience
-
-### patterns
-https://medium.com/@joaomilho/festina-lente-e29070811b84
-
-### facts
-* http://en.wikipedia.org/wiki/Unusual_software_bug#Heisenbug
-* http://ftp.sunet.se/jargon/html/magic-story.html
-* print on tuesday https://bugs.launchpad.net/ubuntu/+source/cupsys/+bug/255161
-* static analysis http://www.altdevblogaday.com/2011/12/24/static-code-analysis/
-* XP épisode http://www.objectmentor.com/resources/articles/xpepisode.htm
-* exemple de difficulté d'évolution des langages : http://blog.xebia.fr/2007/05/10/des-closures-en-java/
 
 
 ## Modèle économique
