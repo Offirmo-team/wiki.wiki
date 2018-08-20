@@ -13,3 +13,9 @@ Voir aussi [[appli web]], [[développement logiciel]]...
 * http://paperjs.org/
 * framework https://ptsjs.org/
 * https://css-tricks.com/solving-lifes-problems-with-css/
+* Fake 3D effect with depth map https://codepen.io/robin-dela/pen/vaQQNL
+* Chromatic aberration effect https://codepen.io/robin-dela/full/oMOeGg/
+* water paint https://codepen.io/pimskie/full/VBNdZP/
+* zoetrope effect https://danielcwilson.com/blog/2018/08/optical-fun-zoetrope/
+* effects sketchbook https://winkervsbecks.github.io/sketchbook/
+
