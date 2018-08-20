@@ -15,6 +15,7 @@ Voir page dédiée [[Sécurité]].
 https://medium.com/@joaomilho/festina-lente-e29070811b84
 
 ### facts
+* https://hackernoon.com/why-senior-devs-write-dumb-code-and-how-to-spot-a-junior-from-a-mile-away-27fa263b101a
 * more than 1 thing https://dev.to/karan/being-average-in--1-things-is-easier-and-more-valuable-than-being-excellent-at-1-thing-1epm
 * = travail en général https://dev.to/kaydacode/5-things-i-wish-i-could-tell-my-past-self-32e7
 * 25 tips for new devs https://dev.to/aspittel/25-tips-for-new-developers-advice-from-a-mostly-self-taught-software-engineer-1ff1
