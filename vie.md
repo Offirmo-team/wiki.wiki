@@ -5,3 +5,6 @@ Voir aussi [[investissement]]
 
 Regrets
 * https://fr.aleteia.org/2018/07/04/les-regrets-les-plus-souvent-entendus-sur-un-lit-de-mort/
+
+Bonheur
+* https://putanumonit.com/2017/02/10/get-rich-slowly/
