@@ -7,7 +7,7 @@ officiel
 * repo https://github.com/facebook/react
 
 Quick ref:
-- official explanations about lifecycle methods https://reactjs.org/blog/2018/03/27/update-on-async-rendering.html ! + ce [schéma](https://twitter.com/dan_abramov/status/981898378115256320): ![s](https://user-images.githubusercontent.com/603503/38397822-2187f9e8-3983-11e8-9a39-52c5a74b3c72.jpg) [version interactive](http://projects.wojtekmaj.pl/react-lifecycle-methods-diagram/)
+- offiscial explanations about lifecycle methods https://reactjs.org/blog/2018/03/27/update-on-async-rendering.html ! + ce [schéma](https://twitter.com/dan_abramov/status/981898378115256320): ![s](https://user-images.githubusercontent.com/603503/38397822-2187f9e8-3983-11e8-9a39-52c5a74b3c72.jpg) [version interactive](http://projects.wojtekmaj.pl/react-lifecycle-methods-diagram/)
 - https://github.com/deepsweet/hocs
 
 
@@ -436,9 +436,10 @@ react n'est qu'un composant, il faut bâtir sa stack. Recommendations ?
 * liste https://github.com/brillout/awesome-react-components
 
 Bons:
+* https://github.com/klarna/higher-order-components
+* https://github.com/acdlite/recompose/blob/master/docs/API.md
 * util https://github.com/theKashey/react-focus-lock
 * util https://github.com/jossmac/react-scrolllock
-* tooltips https://github.com/FezVrasta/react-popper
 * https://github.com/atlassian/react-beautiful-dnd
 * animation https://github.com/drcmda/react-spring
 
