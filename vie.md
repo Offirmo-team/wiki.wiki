@@ -3,6 +3,9 @@ Voir aussi [[investissement]]
 * Offset your carbon emissions with our reforestation program | Greenfleet Australia https://greenfleet.com.au/Individuals/Offset-Emissions
 * Everyday Abolitionist: Discover What You Can Do To Help Stop Modern Slavery / Human Trafficking https://www.amazon.com/dp/B079VRKS2V/
 
+Advices
+* http://www.chicagotribune.com/news/columnists/chi-schmich-sunscreen-column-column.html
+
 Regrets
 * https://fr.aleteia.org/2018/07/04/les-regrets-les-plus-souvent-entendus-sur-un-lit-de-mort/
 
