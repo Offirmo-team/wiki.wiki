@@ -1,3 +1,4 @@
+Voir aussi [[management]]
 
 ## Contributing
 
