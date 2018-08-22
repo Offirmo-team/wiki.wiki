@@ -11,6 +11,7 @@ Voir aussi [[appli web]], [[développement logiciel]]...
 Voir aussi [[D3]]
 
 * +++ https://generativeartistry.com/
+* +++ Perlin noise https://codepen.io/vcomics/full/djqNrm/
 * http://www.mandalagaba.com/
 * http://paperjs.org/
 * framework https://ptsjs.org/
