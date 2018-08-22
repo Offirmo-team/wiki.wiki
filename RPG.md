@@ -1,3 +1,4 @@
+Voir aussi [[création de monde]], [[modélisation d'univers]]...
 
 ## Introduction
 What is a RPG ?
