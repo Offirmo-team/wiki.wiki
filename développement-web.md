@@ -8,6 +8,8 @@ Voir aussi [[appli web]], [[développement logiciel]]...
 
 
 ## Art
+Voir aussi [[D3]]
+
 * +++ https://generativeartistry.com/
 * http://www.mandalagaba.com/
 * http://paperjs.org/
