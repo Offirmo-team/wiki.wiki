@@ -1,4 +1,4 @@
-Voir aussi [[carrière]], [[gestion de projet]]
+Voir aussi [[carrière]], [[organisation]], [[gestion de projet]]
 
 http://randsinrepose.com/archives/the-rands-test/
 
