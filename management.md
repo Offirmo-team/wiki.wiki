@@ -25,6 +25,8 @@ managerial levels
 * https://ask.slashdot.org/story/17/04/03/2116252/ask-slashdot-how-do-you-deal-with-a-terrible-tech-manager
 * https://www.reddit.com/r/startups/comments/74pms1/my_manager_who_i_loved_recently_left_my_company_i/
 * https://blog.producthunt.com/how-to-ship-your-product-with-ship-eb0e1586ae00
+* https://hbr.org/2017/08/high-performing-teams-need-psychological-safety-heres-how-to-create-it
+* https://www.fastcompany.com/1683268/5-monster-management-lessons-from-pixar
 
 ### Emprising checklist
 ```
