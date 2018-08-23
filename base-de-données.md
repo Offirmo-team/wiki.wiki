@@ -31,6 +31,7 @@ Réflexion
 
 ## Bases
 * Dgraph https://dgraph.io/
+* [[FaunaDB]]
 * [[MySQL]]
 * [[PostgreSQL]]
 * [[Redis]]
