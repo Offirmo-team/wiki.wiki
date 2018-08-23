@@ -7,6 +7,7 @@ Concepts
 * https://app.fauna.com/documentation/reference/glossary
 
 Doc
+* very simple guide / structure https://blog.fauna.com/getting-started-w-faunadb-quickstart-guide
 * tutorial https://app.fauna.com/tutorials/hello
 * CRUD tutorial https://app.fauna.com/documentation/howto/crud
 * query API https://app.fauna.com/documentation/reference/queryapi
@@ -14,6 +15,11 @@ Doc
 
 Advocacy
 * https://thenewstack.io/faunadb-harnesses-serverless-cloud/
+
+
+## Sécurité
+* hierarchical sec https://blog.fauna.com/secure-hierarchical-multi-tenancy-patterns
+* security reference https://app.fauna.com/documentation/intro/security
 
 
 ## Utilisation
