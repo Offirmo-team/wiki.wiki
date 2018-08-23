@@ -1,4 +1,4 @@
-Successeur du [[XML]]. Voir aussi [[YAML]].
+Successeur du [[XML]]. Voir aussi [[YAML]], [TOML](https://github.com/toml-lang/toml).
 
 http://www.json.org/
 
