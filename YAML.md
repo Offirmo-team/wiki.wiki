@@ -1,4 +1,4 @@
-Voir aussi [[JSON]]
+Voir aussi [[JSON]], [TOML](https://github.com/toml-lang/toml).
 
 http://yaml.org/
 
