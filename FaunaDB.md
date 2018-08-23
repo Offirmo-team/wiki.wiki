@@ -1,5 +1,7 @@
 Voir aussi [[base de données]]
 
+Cloud dashboard: https://dashboard.fauna.com/
+
 ## Introduction
 "FaunaDB is a NoSQL database for mission-critical data that provides 100% ACID transactions, operational simplicity, a document-relational data model and query interface, and a fully-redundant deployment architecture."
 
@@ -20,6 +22,7 @@ Advocacy
 ## Sécurité
 * hierarchical sec https://blog.fauna.com/secure-hierarchical-multi-tenancy-patterns
 * security reference https://app.fauna.com/documentation/intro/security
+* https://blog.fauna.com/data-security-in-the-age-of-cloud-native-apps
 
 
 ## Utilisation
