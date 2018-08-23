@@ -16,6 +16,9 @@ Attention aux boucles https://medium.com/@asankha/lambda-programming-errors-that
 * https://thenewstack.io/serverless-architecture-five-design-patterns/
 * websockets: Fanout https://hackernoon.com/serverless-websockets-with-aws-lambda-fanout-15384bd30354
 
+### open frameworks
+* https://serverless.com/framework/
+
 ### AWS Lambda
 * +++ simple app https://sigma.slappforge.com/
 
