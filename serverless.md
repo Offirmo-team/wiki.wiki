@@ -18,6 +18,7 @@ Attention aux boucles https://medium.com/@asankha/lambda-programming-errors-that
 
 ### open frameworks
 * https://serverless.com/framework/
+* https://github.com/apex/apex
 
 ### AWS Lambda
 * +++ simple app https://sigma.slappforge.com/
@@ -38,12 +39,10 @@ https://medium.freecodecamp.org/the-best-ways-to-test-your-serverless-applicatio
 
 ## Écosystème
 
-### tools
-* https://github.com/apex/apex (tool)
-
 ### DB
 * https://aws.amazon.com/blogs/aws/in-the-works-amazon-aurora-serverless/
 * https://serverless.com/blog/serverless-aurora-future-of-data/
+* faunadb https://fauna.com/
 
 
 ### node
