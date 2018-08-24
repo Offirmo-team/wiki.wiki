@@ -27,8 +27,10 @@ Advocacy
 
 ## installation
 ```bash
-npm i --save-dev typescript ts-node
-npm i --save tsmonad typescript-string-enums
+yarn add -D typescript tslib
+yarn add -D tslint ts-node eslint typescript-eslint-parser prettier
+yarn add -D typescript-string-enums tsmonad
+yarn add -D @types/node 
 ```
 
 ## Utilisation
