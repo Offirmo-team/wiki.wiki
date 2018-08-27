@@ -1,6 +1,12 @@
 Voir aussi [[modélisation d'univers]], [[RPG]], [[scénario]]…
 
 
+## Outils
+* https://worldbuilding.stackexchange.com/
+
+
+## cartes
+
 https://worldbuilding.meta.stackexchange.com/questions/4037/new-blog-post-and-psithyrus-beat-his-time-and-previously-digital-mapmaking/4038#4038
 
 Villes:
