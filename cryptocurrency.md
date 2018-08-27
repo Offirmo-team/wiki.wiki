@@ -55,3 +55,4 @@ Tosort
 * http://www.bpifrance-lehub.fr/mapping-decouvrez-lecosysteme-blockchain-francais/
 * https://ripple.com/
 * https://blog.producthunt.com/golden-kitty-awards-winners-7c2628e5f429
+* https://www.producthunt.com/newsletter/1157
