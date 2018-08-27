@@ -10,6 +10,8 @@ Voir aussi [[API web]], [[appli web]], [[développement logiciel]]...
 ## Art
 Voir aussi [[D3]]
 
+* math https://theorem.js.org/
+* bg effects https://blog.logrocket.com/advanced-effects-with-css-background-blend-modes-4b750198522a
 * +++ https://generativeartistry.com/
 * +++ Perlin noise https://codepen.io/vcomics/full/djqNrm/
 * http://www.mandalagaba.com/
