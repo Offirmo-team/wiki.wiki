@@ -30,6 +30,8 @@ Regles de Pixar https://nofilmschool.com/2012/06/22-rules-storytelling-pixar
 1. You gotta identify with your situation/characters, can't just write ‘cool'. What would make YOU act that way?
 1. What's the essence of your story? Most economical telling of it? If you know that, you can build out from there.
 
+commented https://static1.squarespace.com/static/52675998e4b07faca3f636a5/t/527f0a75e4b012bf9e7361c5/1384057461885/Pixar22RulesAnalyzed_Bugaj.pdf
+
 
 * https://www.fastcompany.com/3023275/tell-better-stories-in-2014-storytelling-insight-from-margaret-atwood-ricky-gervais-and-many
 
