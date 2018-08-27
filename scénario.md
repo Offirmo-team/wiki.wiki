@@ -1,7 +1,7 @@
 Voir aussi [[création de monde]], [[RPG]]
 
 ## Introduction
-
+* Creativite https://zenhabits.net/pixar/
 
 ## Généralités
 
@@ -40,7 +40,16 @@ commented https://static1.squarespace.com/static/52675998e4b07faca3f636a5/t/527f
 * +++ http://www.critical-hits.net/blog/2009/07/23/robin-laws-revisited-the-complete-series/
 
 
+## seminal works
+* https://en.wikipedia.org/wiki/She:_A_History_of_Adventure
+* https://en.wikipedia.org/wiki/The_Princess_and_the_Goblin
+
+
 ## Outils et resources
 * https://writing.stackexchange.com/
 * https://worldbuilding.stackexchange.com/
 * https://scifi.stackexchange.com/
+
+bonnes questions S/O
+* https://worldbuilding.stackexchange.com/questions/120849/why-would-surrounding-countries-not-claim-accessible-habitable-and-unclaimed-l
+
