@@ -10,3 +10,6 @@ Voir aussi [[création de monde]], [[RPG]]
 
 
 ## Outils et resources
+* https://writing.stackexchange.com/
+* https://worldbuilding.stackexchange.com/
+* https://scifi.stackexchange.com/
