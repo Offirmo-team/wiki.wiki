@@ -50,6 +50,7 @@ sitemap
 ## Perfs
 Vérifier les perfs / tenue en charge
 * https://developers.google.com/speed/pagespeed/insights/
+* https://frontendnews.io/editions/2018-08-22-a-brief-guide-to-webpagetest
 * siege http://www.joedog.org/siege-home/
 
 Vérifier la résilience
