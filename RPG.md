@@ -38,8 +38,8 @@ TODO
 * https://en.wikipedia.org/wiki/GNS_theory
 
 
-## Scénario
-* +++ http://www.critical-hits.net/blog/2009/07/23/robin-laws-revisited-the-complete-series/
+## [[Scénario]]
+Voir [[scénario]]
 
 
 ## Inspiration
