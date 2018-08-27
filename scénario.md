@@ -6,7 +6,7 @@ Voir aussi [[création de monde]], [[RPG]]
 ## Généralités
 
 ### Conseils
-Regles de Pixar https://www.fastcompany.com/3018559/pixars-22-rules-of-storytelling-visualized
+Regles de Pixar https://nofilmschool.com/2012/06/22-rules-storytelling-pixar
 1. You admire a character for trying more than for their successes.
 1. You gotta keep in mind what's interesting to you as an audience, not what's fun to do as a writer. They can be v. different.
 1. Trying for theme is important, but you won't see what the story is actually about til you're at the end of it. Now rewrite.
