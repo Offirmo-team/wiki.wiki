@@ -6,7 +6,7 @@
 * 2è rang [[How to write potent copy]], [[design]]
 * [[Carrière]]: [[entretien]], [[coaching]], [[anglais]]
 * Technos futures: [[serverless]], [[AWS]], [[blockchain]], [[IA Intelligence artificielle]], [[iot internet des objets]], [[open data]], [[VR réalité virtuelle]]
-* Hobby: [[création de monde]], [[modélisation d'univers]], 
+* Hobby: [[création de monde]], [[modélisation d'univers]], [[scénario]]
 * [[Divers]]: [[films]], [[vie]], [[immobilier]], [[matériel]]
 
 * good [[analytics]], [[gamification]], 
