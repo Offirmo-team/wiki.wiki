@@ -36,6 +36,10 @@ commented https://static1.squarespace.com/static/52675998e4b07faca3f636a5/t/527f
 * https://www.fastcompany.com/3023275/tell-better-stories-in-2014-storytelling-insight-from-margaret-atwood-ricky-gervais-and-many
 
 
+### Personages
+* best heroes and villains https://en.wikipedia.org/wiki/AFI%27s_100_Years...100_Heroes_%26_Villains
+
+
 ### RPG
 * +++ http://www.critical-hits.net/blog/2009/07/23/robin-laws-revisited-the-complete-series/
 
