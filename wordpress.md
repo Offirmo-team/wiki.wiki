@@ -200,3 +200,4 @@ https://twitter.com/wpbeginner
 * http://premium.wpmudev.org/blog/pro-sites-3-5/
 * http://premium.wpmudev.org/blog/using-free-wp-themes/
 * https://premium.wpmudev.org/blog/theme-modification-plugin/
+* https://www.elegantthemes.com/gallery/divi/
