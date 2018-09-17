@@ -1,7 +1,7 @@
 Voir aussi [[jeu vidéo]]
 
 ## Introduction
-...
+https://games.slashdot.org/story/18/08/26/0738230/videogame-developers-are-making-it-harder-to-stop-playing
 
 
 ## principes
