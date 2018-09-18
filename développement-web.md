@@ -3,8 +3,14 @@ Voir aussi [[API web]], [[appli web]], [[développement logiciel]]...
 ## Apprendre
 * https://internetingishard.com/
 * +++ web architecture https://engineering.videoblocks.com/web-architecture-101-a3224e126947
-* TODO mozilla
 * https://dev.to/jsguru_io/dos-and-donts-for-javascript-newbies--5dkl
+
+Débutants:
+* mozilla
+  * https://developer.mozilla.org/en-US/docs/Learn/HTML
+  * https://developer.mozilla.org/en-US/docs/Learn/CSS
+  * https://developer.mozilla.org/en-US/docs/Learn/JavaScript
+* https://snipcart.com/blog/javascript-beginner-intro-exercises
 
 
 ## Art
