@@ -11,6 +11,7 @@ Débutants:
   * https://developer.mozilla.org/en-US/docs/Learn/CSS
   * https://developer.mozilla.org/en-US/docs/Learn/JavaScript
 * https://snipcart.com/blog/javascript-beginner-intro-exercises
+* CSS specificity http://batificity.com/
 
 
 ## Art
