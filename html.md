@@ -100,6 +100,7 @@ abbr, eventsource, mark, meter, time, progress, output, bb { display:inline; }
 
 ### balises sémantiques
 http://playground.html5rocks.com/#semantic_markup
+* **main** https://developer.mozilla.org/en-US/docs/Web/HTML/Element/main
 * **article** + **header**, **section** : article représente un texte indépendant, une portion de contenu, comme par exemple un article de journal, de blog ou de forum
 * **aside** est destiné au contenu tangentiel, une sorte de bonus au contenu principal, que ce soit pour un article ou l'ensemble d'un document HTML.
 * **dialog**
