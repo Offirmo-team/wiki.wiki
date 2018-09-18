@@ -10,6 +10,8 @@ Voir aussi [[API web]], [[appli web]], [[développement logiciel]]...
 ## Art
 Voir aussi [[D3]]
 
+* +++ https://www.artnome.com/news/2018/8/8/generative-art-finds-its-prodigy
+* +++ https://www.artnome.com/news/2018/8/8/why-love-generative-art
 * math https://theorem.js.org/
 * bg effects https://blog.logrocket.com/advanced-effects-with-css-background-blend-modes-4b750198522a
 * +++ https://generativeartistry.com/
@@ -24,4 +26,5 @@ Voir aussi [[D3]]
 * zoetrope effect https://danielcwilson.com/blog/2018/08/optical-fun-zoetrope/
 * effects sketchbook https://winkervsbecks.github.io/sketchbook/
 * https://varun.ca/reuleaux-polygons/
+* CSS backgrounds https://codier.io/challenge/S1TPAriI7
 
