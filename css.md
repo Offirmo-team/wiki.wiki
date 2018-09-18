@@ -404,7 +404,8 @@ http://www.commentcamarche.net/faq/9119-changer-l-aspect-du-curseur-en-css
 * http://css-tricks.com/perfect-full-page-background-image/
 
 ### animations
-https://blog.gyrosco.pe/smooth-css-animations-7d8ffc2c1d29#.zv08hu9yv
+* on demand http://animista.net/
+* 10 principles for smooth web animations https://blog.gyrosco.pe/smooth-css-animations-7d8ffc2c1d29
 
 
 
