@@ -5,6 +5,8 @@ Voir aussi [[investissement]]
 
 Advices
 * http://www.chicagotribune.com/news/columnists/chi-schmich-sunscreen-column-column.html
+* https://yukaichou.com/choose-your-game/
+* https://yukaichou.com/know-your-attributes/
 * Bonheur
   * https://putanumonit.com/2017/02/10/get-rich-slowly/
 
