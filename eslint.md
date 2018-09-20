@@ -76,7 +76,7 @@ module.exports = {
 
 
 ## plugins
-`yarn add -D eslint-plugin-node eslint-plugin-json eslint-plugin-mocha eslint-plugin-chai-expect eslint-plugin-react`
+`yarn add -D eslint-plugin-node eslint-plugin-json eslint-plugin-mocha eslint-plugin-chai-expect eslint-plugin-react eslint-plugin-import`
 
 * https://github.com/mysticatea/eslint-plugin-node
 * https://github.com/azeemba/eslint-plugin-json
@@ -84,6 +84,7 @@ module.exports = {
 * https://github.com/turbo87/eslint-plugin-chai-expect
 * https://github.com/yannickcr/eslint-plugin-react
 * https://prettier.io/docs/en/eslint.html
+* https://github.com/benmosher/eslint-plugin-import
 
 À tester
 * https://github.com/amilajack/eslint-plugin-compat
