@@ -5,9 +5,9 @@ Voir aussi [[investissement]]
 
 Advices
 * http://www.chicagotribune.com/news/columnists/chi-schmich-sunscreen-column-column.html
+* Bonheur
+  * https://putanumonit.com/2017/02/10/get-rich-slowly/
 
 Regrets
 * https://fr.aleteia.org/2018/07/04/les-regrets-les-plus-souvent-entendus-sur-un-lit-de-mort/
 
-Bonheur
-* https://putanumonit.com/2017/02/10/get-rich-slowly/
