@@ -23,6 +23,11 @@ Tuto
 * Good rules
   * `'no-console': 'warn',`
 
+### rules
+* `Severity should be one of the following: 0 = off, 1 = warn, 2 = error`
+* alternative (plus lisible): `off`, `warn` or `error`
+* complex `'linebreak-style': ['error', 'unix'],`
+
 ### désactivations locales
 
 Comment outrepasser (seulement quand c'est vraiment légitime !) certains messages :
