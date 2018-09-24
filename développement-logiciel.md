@@ -5,6 +5,12 @@ Jokes http://eattheworldbook.com/content.html
 https://christianheilmann.com/2018/06/25/developer-relations-revelations-not-all-is-glamour-and-fun/
 
 
+## Éthique
+* http://virtues-and-tenets.com/
+* https://medium.freecodecamp.com/dark-genius-how-programmers-at-uber-volkswagen-and-zenefits-helped-their-employers-break-the-law-b7a7939c6591
+* https://www.acm.org/about-acm/acm-code-of-ethics-and-professional-conduct
+
+
 ## [[Sécurité]]
 Voir page dédiée [[Sécurité]].
 
@@ -34,7 +40,6 @@ https://medium.com/@joaomilho/festina-lente-e29070811b84
 * débutant https://it.slashdot.org/story/17/08/18/1626219/developer-accidentally-deletes-three-month-of-work-with-visual-studio-code
 
 * coding skills
-* ethics http://virtues-and-tenets.com/
 * safety
 * security
 * SCM, git
@@ -65,16 +70,21 @@ https://medium.com/@joaomilho/festina-lente-e29070811b84
 Other
 * https://www.stilldrinking.org/programming-sucks
 * https://medium.com/@samerbuna/software-engineering-is-different-from-programming-b108c135af26
-* incident = An event which is not part of the standard operation of an Atlassian Service and which causes disruption to or a reduction in the quality of services and customer productivity. https://docs.google.com/forms/d/e/1FAIpQLSe6k0Z5yM3jrl9LJYrW0kKPbg2rVE4xlJpFVUOJcoukNRFgRQ/viewform
+
 
 ## Concepts
 * [[licences|licence]]
-* Dette technique ohttps://engineering.riotgames.com/news/taxonomy-tech-debt
-
-
-## Éthique
-* https://medium.freecodecamp.com/dark-genius-how-programmers-at-uber-volkswagen-and-zenefits-helped-their-employers-break-the-law-b7a7939c6591
-* https://www.acm.org/about-acm/acm-code-of-ethics-and-professional-conduct
+* Dette technique https://engineering.riotgames.com/news/taxonomy-tech-debt
+* O notation https://rob-bell.net/2009/06/a-beginners-guide-to-big-o-notation/
+* composition
+ * «software development is “the act of breaking a complex problem down into smaller problems, and composing simple solutions to form a complete solution to the complex problem.» https://medium.com/javascript-scene/composing-software-an-introduction-27b72500d6ea
+* programmation fonctionelle
+  * http://jrsinclair.com/articles/2016/gentle-introduction-to-functional-javascript-intro/
+  * Immutabilité https://auth0.com/blog/2016/03/23/intro-to-immutable-js/
+  * Monades http://jrsinclair.com/articles/2016/marvellously-mysterious-javascript-maybe-monad/
+* incident = An event which is not part of the standard operation of an Atlassian Service and which causes disruption to or a reduction in the quality of services and customer productivity. https://docs.google.com/forms/d/e/1FAIpQLSe6k0Z5yM3jrl9LJYrW0kKPbg2rVE4xlJpFVUOJcoukNRFgRQ/viewform
+* langages
+  * wars https://developers.slashdot.org/story/18/08/29/1711248/is-julia-the-next-big-programming-language-mit-thinks-so-as-version-10-lands
 
 
 ## Principes
@@ -104,16 +114,6 @@ SOLID (object-oriented design) http://en.wikipedia.org/wiki/SOLID_(object-orient
 * L - LSP - Liskov substitution principle
 * I - ISP - Interface segregation principle
 * D - DIP - Dependency inversion principle
-
-
-## Concepts
-* O notation https://rob-bell.net/2009/06/a-beginners-guide-to-big-o-notation/
-* composition
- * «software development is “the act of breaking a complex problem down into smaller problems, and composing simple solutions to form a complete solution to the complex problem.» https://medium.com/javascript-scene/composing-software-an-introduction-27b72500d6ea
-* programmation fonctionelle
-  * http://jrsinclair.com/articles/2016/gentle-introduction-to-functional-javascript-intro/
-  * Immutabilité https://auth0.com/blog/2016/03/23/intro-to-immutable-js/
-  * Monades http://jrsinclair.com/articles/2016/marvellously-mysterious-javascript-maybe-monad/
 
 ## Paradigmes
 
