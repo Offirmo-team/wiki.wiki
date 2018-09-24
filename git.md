@@ -1,5 +1,9 @@
 ***git*** est un outil de [[gestion de configuration]] (ou [[SCM]]). Voir aussi [[github]], [[braid]], [[SVN]], [[Mercurial]], [[ClearCase]], [[CVS]]...
 
+## liens rapides
+* http://justinhileman.info/article/git-pretty/full/
+![justinhileman-git-pretty](https://cloud.githubusercontent.com/assets/603503/11169480/d8a3014c-8bb9-11e5-9dd6-a1788c2d193c.png)
+
 Commandes les plus utiles :
 ```bash
 git clone --recursive ...
