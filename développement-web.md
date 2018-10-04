@@ -17,6 +17,7 @@ Débutants:
 ## Art
 Voir aussi [[D3]]
 
+* https://dev.to/aspittel/intro-to-generative-art-2hi7
 * +++ https://www.artnome.com/news/2018/8/8/generative-art-finds-its-prodigy
 * +++ https://www.artnome.com/news/2018/8/8/why-love-generative-art
 * math https://theorem.js.org/
@@ -34,4 +35,5 @@ Voir aussi [[D3]]
 * effects sketchbook https://winkervsbecks.github.io/sketchbook/
 * https://varun.ca/reuleaux-polygons/
 * CSS backgrounds https://codier.io/challenge/S1TPAriI7
+* https://codepen.io/shubniggurath/full/wEymZN/
 
