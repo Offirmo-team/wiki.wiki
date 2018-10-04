@@ -9,6 +9,7 @@ https://christianheilmann.com/2018/06/25/developer-relations-revelations-not-all
 * http://virtues-and-tenets.com/
 * https://medium.freecodecamp.com/dark-genius-how-programmers-at-uber-volkswagen-and-zenefits-helped-their-employers-break-the-law-b7a7939c6591
 * https://www.acm.org/about-acm/acm-code-of-ethics-and-professional-conduct
+* https://postmeritocracy.org/
 
 
 ## [[Sécurité]]
