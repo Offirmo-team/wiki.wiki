@@ -53,5 +53,8 @@ package.json
 ## Problèmes rencontrés
 
 ### "Unexpected token" on ES6 stuff in node_modules
-1) may need to expose the source in package.json "source"
-2) the whole chain to this module needs a .babelrc
+1) need to expose the un-transpiled source in package.json "source"
+2) the whole chain to this module needs a .babelrc (and maybe "source")
+
+### Duplicate plugin/preset detected
+Look at plugin AND preset in all the chain (cf. above)
