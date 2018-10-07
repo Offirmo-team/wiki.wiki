@@ -59,7 +59,7 @@ Voir aussi [[appli web#Sécurité]]
 * components https://facebook.github.io/react/docs/component-specs.html
   * props `this.props.xyz` [`.propTypes`](https://reactjs.org/docs/typechecking-with-proptypes.html) [+ext](https://github.com/airbnb/prop-types) `.defaultProps`
   * state
-  * context `this.context` `.contextTypes`
+  * context (as a prop or whatever through a Consumer)
   * lifecycle https://medium.com/react-ecosystem/react-components-lifecycle-ce09239010df
   * patterns *container* components = behaviour vs *presentational* components = display (or hybrid) http://redux.js.org/docs/basics/UsageWithReact.html
 * components vs elements https://tylermcginnis.com/react-elements-vs-react-components/
@@ -358,18 +358,7 @@ https://facebook.github.io/react/docs/more-about-refs.html
 * if `{ foo && <Foo ...> }`
 
 ### context
-* Full 3-level example: http://javascript.tutorialhorizon.com/2015/06/06/using-context-and-childcontext-in-react/
-* bypassing shouldComponentUpdate() https://medium.com/@mweststrate/how-to-safely-use-react-context-b7e343eff076
-```jsx
-  componentDidMount() {
-    // subscribe to future theme changes
-    this.context.theme.subscribe(() => this.forceUpdate())
-}
-```
-* HOC https://medium.com/react-ecosystem/how-to-handle-react-context-a7592dfdcbc
-* a lib that may be used https://github.com/acdlite/recompose
-
-
+https://reactjs.org/docs/context.html
 
 ### cloning
 ```jsx
