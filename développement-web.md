@@ -36,4 +36,5 @@ Voir aussi [[D3]]
 * https://varun.ca/reuleaux-polygons/
 * CSS backgrounds https://codier.io/challenge/S1TPAriI7
 * https://codepen.io/shubniggurath/full/wEymZN/
+* https://medium.com/creative-coding-space/generative-coding-the-nature-of-code-ported-to-three-js-629b9724c02e
 
