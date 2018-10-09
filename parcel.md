@@ -1,4 +1,4 @@
-Voir aussi [[webpack]]
+Voir aussi [[webpack]], [[babel]]...
 
 ## Introduction
 https://parceljs.org/
