@@ -1,4 +1,4 @@
-Voir aussi [[javascript]]
+Voir aussi [[javascript]], [[webpack]], [[parcel]]...
 
 ## Introduction
 https://babeljs.io/
@@ -98,3 +98,6 @@ advanced config: `.babelrc`
   }
 }
 ```
+
+## Problèmes rencontrés
+* "How do we want to handle `.babelrc` lookup in 7.x?" https://github.com/babel/babel/issues/6766
