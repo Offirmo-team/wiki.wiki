@@ -33,6 +33,9 @@ https://medium.com/@joaomilho/festina-lente-e29070811b84
 * static analysis http://www.altdevblogaday.com/2011/12/24/static-code-analysis/
 * XP épisode http://www.objectmentor.com/resources/articles/xpepisode.htm
 * exemple de difficulté d'évolution des langages : http://blog.xebia.fr/2007/05/10/des-closures-en-java/
+* https://linux.slashdot.org/story/18/09/16/172217/the-linux-kernel-has-grown-by-225000-lines-of-code-this-year-with-contributions-from-about-3300-developers
+* https://idle.slashdot.org/story/18/09/16/0431250/research-proving-people-dont-rtfm-resent-over-featured-products-wins-ig-nobel-prize
+
 
 ### tosort
 * +++ https://github.com/kamranahmedse/developer-roadmap
