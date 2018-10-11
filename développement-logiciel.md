@@ -18,8 +18,18 @@ Voir page dédiée [[Sécurité]].
 
 ## expérience
 
+### débats
+* Software disenchantment http://tonsky.me/blog/disenchantment/
+
+
 ### patterns
-https://medium.com/@joaomilho/festina-lente-e29070811b84
+
+#### light
+* https://medium.com/@joaomilho/festina-lente-e29070811b84
+
+#### dark
+* ...
+
 
 ### facts
 * https://hackernoon.com/why-senior-devs-write-dumb-code-and-how-to-spot-a-junior-from-a-mile-away-27fa263b101a
@@ -35,6 +45,7 @@ https://medium.com/@joaomilho/festina-lente-e29070811b84
 * exemple de difficulté d'évolution des langages : http://blog.xebia.fr/2007/05/10/des-closures-en-java/
 * https://linux.slashdot.org/story/18/09/16/172217/the-linux-kernel-has-grown-by-225000-lines-of-code-this-year-with-contributions-from-about-3300-developers
 * https://idle.slashdot.org/story/18/09/16/0431250/research-proving-people-dont-rtfm-resent-over-featured-products-wins-ig-nobel-prize
+* big migration in python (JS is not the only hard world) https://blogs.dropbox.com/tech/2018/09/how-we-rolled-out-one-of-the-largest-python-3-migrations-ever/
 
 
 ### tosort
