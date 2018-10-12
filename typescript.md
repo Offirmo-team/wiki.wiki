@@ -4,6 +4,7 @@ https://www.typescriptlang.org/
 * Doc https://www.typescriptlang.org/docs/handbook/basic-types.html
 
 ## Introduction
+* ++ TypeScript Progression Ladder http://www.techladder.io/?tech=typescript
 * https://toddmotto.com/typescript-the-missing-introduction
 * https://github.com/Microsoft/TypeScript/wiki/Roadmap
 * release notes https://www.typescriptlang.org/docs/tutorial.html#toc-whats-new
