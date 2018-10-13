@@ -131,7 +131,7 @@ Libs
 Voir [[node.js]]
 
 ### page web
-![async-defer](https://user-images.githubusercontent.com/603503/41890227-df4e750c-7951-11e8-9b98-5b913b22f264.png) (source https://developers.google.com/web/fundamentals/primers/modules)
+![async-defer](https://user-images.githubusercontent.com/603503/46903470-14860d00-cf21-11e8-9dbb-d212f8b59e4d.png) (source https://developers.google.com/web/fundamentals/primers/modules)
 
 * https://developers.google.com/web/fundamentals/primers/modules
 * +++ https://hackcabin.com/post/managing-async-dependencies-javascript/
