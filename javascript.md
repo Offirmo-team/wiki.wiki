@@ -25,6 +25,7 @@ Meta
 * https://kryogenix.org/code/browser/everyonehasjs.html
 
 Base
+* pour apprendre: https://tylermcginnis.com/javascript-visualizer/
 * 2018 some fundamentals https://www.robinwieruch.de/javascript-fundamentals-react-requirements/
 * https://github.com/bmkmanoj/js-by-examples
 * http://bonsaiden.github.com/JavaScript-Garden/
