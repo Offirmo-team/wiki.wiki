@@ -251,6 +251,10 @@ Objet très spécial
 * http://stackoverflow.com/questions/1382107/whats-a-good-way-to-extend-error-in-javascript
 * http://www.ecma-international.org/ecma-262/5.1/#sec-15.11.1
 
+#### dangerous functions
+* sort must **always** be used with a sort function: `[1, 10, 2].sort() -> [1, 10, 2]`
+* parseInt must **always** be passed a base, and should never be used in map(parseInt)
+
 #### questions d'entretien
 * http://www.toptal.com/javascript/interview-questions
 
