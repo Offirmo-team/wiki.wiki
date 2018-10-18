@@ -136,7 +136,7 @@ Voir [[node.js]]
 
 * https://developers.google.com/web/fundamentals/primers/modules
 * +++ https://hackcabin.com/post/managing-async-dependencies-javascript/
-* https://www.html5rocks.com/en/tutorials/speed/script-loading/
+* "Deep dive into the murky waters of script loading" https://www.html5rocks.com/en/tutorials/speed/script-loading/
 * http://learn.jquery.com/javascript-101/running-code/
 * https://eager.io/blog/everything-I-know-about-the-script-tag/
 ```html
