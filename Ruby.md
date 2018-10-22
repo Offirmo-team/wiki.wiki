@@ -3,6 +3,7 @@ Voir aussi [[gemme]], [[Ruby on Rails]] et [[rvm]]
 ## Introduction
 
 Tutos :
+* +++ https://blog.calendly.com/ruby-gotchas-javascript-developer/
 * http://tryruby.org/
 * http://www.caliban.org/ruby/rubyguide.shtml
 * ...
