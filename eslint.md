@@ -37,7 +37,7 @@ Comment outrepasser (seulement quand c'est vraiment légitime !) certains messag
 
 
 ```javascript
-
+/* global foo */
 /* eslint-disable */
 ...
 /* eslint-enable */
