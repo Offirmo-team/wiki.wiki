@@ -27,3 +27,4 @@ Investissements
 * https://www.domain.com.au/advice/why-rentvesting-is-more-affordable-than-buying-a-home-to-live-in-and-why-it8217s-not-for-everyone-20180724-h12fiv-753826/
 * https://www.domain.com.au/advice/how-data-can-help-property-investors-identify-gentrification-before-it-happens-20180706-h12cl6-751611/
 * https://www.domain.com.au/advice/the-five-things-i-wish-i-had-known-before-becoming-a-rentvestor-20180123-h0l6ti/
+* https://www.domain.com.au/advice/five-questions-to-ask-yourself-before-selling-an-investment-property-772009/
