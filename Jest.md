@@ -10,3 +10,9 @@ Utilisé avec Enzyme https://airbnb.io/enzyme/docs/guides/jest.html
 
 ## testing React
 
+
+
+## Problèmes rencontrés
+
+### clear cache
+`./node_modules/.bin/jest --clearCache`
