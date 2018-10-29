@@ -8,7 +8,8 @@ Voir aussi [[html]], [[css]]
 
 ### html
 
-Jack: This exact thing has confused me before. You need to give <svg> elements a namespace in JS for some reason. Try creating the element like:
+Pb: I'm trying to dynamically insert SVGs via javascript. However they simply aren't showing up<br>
+R: Jack: This exact thing has confused me before. You need to give <svg> elements a namespace in JS for some reason. Try creating the element like:
 ```js
 document.createElementNS('http://www.w3.org/2000/svg', 'svg')
 ```
