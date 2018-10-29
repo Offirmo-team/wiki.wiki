@@ -6,6 +6,13 @@ Voir aussi [[html]], [[css]]
 
 ## Intégration
 
+### html
+
+Jack: This exact thing has confused me before. You need to give <svg> elements a namespace in JS for some reason. Try creating the element like:
+```js
+document.createElementNS('http://www.w3.org/2000/svg', 'svg')
+```
+
 
 ## Techniques
 http://www.der-schepp.de/css-masking/mouse.html
