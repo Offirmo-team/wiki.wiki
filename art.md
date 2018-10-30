@@ -19,13 +19,14 @@
 ### AI art
 
 ### art génératif
+* https://www.artnome.com/news/2018/8/8/generative-art-finds-its-prodigy
 
 
 ## carrière
 
 
 ## faits
-
+* 20181014 - https://www.artnome.com/news/2018/10/13/the-ai-art-at-christies-is-not-what-you-think
 
 ## nouvelles
 * https://www.artnome.com/
