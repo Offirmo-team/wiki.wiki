@@ -26,6 +26,7 @@
 
 
 ## faits
+* 20181026 - https://www.bloomberg.com/news/articles/2018-10-25/ai-generated-portrait-is-sold-for-432-500-in-an-auction-first
 * 20181014 - https://www.artnome.com/news/2018/10/13/the-ai-art-at-christies-is-not-what-you-think
 
 ## nouvelles
