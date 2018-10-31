@@ -21,6 +21,9 @@
 ### art génératif
 * https://www.artnome.com/news/2018/8/8/generative-art-finds-its-prodigy
 
+#### idées
+* invaders https://codepen.io/ge1doot/full/gBdOWR/
+
 
 ## carrière
 
