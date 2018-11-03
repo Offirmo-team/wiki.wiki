@@ -1,5 +1,7 @@
 Voir aussi [[javascript]]
 
+Voir aussi semi-concurrent https://github.com/GoogleChromeLabs/carlo
+
 ## Introduction
 
 Advocacy:
