@@ -1,5 +1,16 @@
 Voir aussi [[Windows]], [[Ubuntu]]...
 
+
+## Introduction
+
+
+## histoires
+
+* https://mobile.slashdot.org/story/18/10/30/2329251/how-a-helium-leak-disabled-every-iphone-in-a-medical-facility
+
+
+
+
 ## PC
 
 ### machines
