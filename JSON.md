@@ -1,6 +1,6 @@
 Successeur du [[XML]]. Voir aussi [[YAML]], [TOML](https://github.com/toml-lang/toml).
 
-http://www.json.org/
+http://www.json.org/ + in JavaScript https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON
 
 ## Introduction
 
