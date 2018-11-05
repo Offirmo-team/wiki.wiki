@@ -1,8 +1,7 @@
 Voir aussi [[entretien]], [[intégration continue]], [[design patterns]], [[concurrence]], [[i18n]], [[développement mobile]], [[développement web]]...
 
-Jokes http://eattheworldbook.com/content.html
-
-https://christianheilmann.com/2018/06/25/developer-relations-revelations-not-all-is-glamour-and-fun/
+## Introduction
+...
 
 
 ## Éthique
@@ -53,6 +52,9 @@ Voir page dédiée [[Sécurité]].
 * +++ https://github.com/donnemartin/system-design-primer
 * https://dev.to/ivancrneto/what-id-like-to-hear-from-an-experienced-developer-when-i-was-a-beginner-438g
 * débutant https://it.slashdot.org/story/17/08/18/1626219/developer-accidentally-deletes-three-month-of-work-with-visual-studio-code
+* Jokes http://eattheworldbook.com/content.html
+* https://christianheilmann.com/2018/06/25/developer-relations-revelations-not-all-is-glamour-and-fun/
+
 
 * coding skills
 * safety
@@ -236,6 +238,10 @@ Exemple pragmatique : https://facebook.github.io/react/blog/2016/02/19/new-versi
 
 ## Légal
 * https://www.dropbox.com/transparency/principles
+
+### scuntorph problem
+* https://www.reddit.com/r/gaming/comments/9sl8gp/list_of_banned_words_in_red_dead_2/
+
 
 
 ## Culture
