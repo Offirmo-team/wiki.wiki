@@ -15,7 +15,11 @@ Voir aussi [[entretien]], [[intégration continue]], [[design patterns]], [[conc
 Voir page dédiée [[Sécurité]].
 
 
-## expérience
+## apprendre et progresser
+* https://dev.to/geekgalgroks/the-introverts-guide-to-professional-development-3408
+
+
+## expériences
 
 ### débats
 * Software disenchantment http://tonsky.me/blog/disenchantment/
