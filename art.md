@@ -14,19 +14,22 @@
 
 ### mes idées ?
 * cite prior work or list the tools and frameworks that you use to create your art
-
+* invaders https://codepen.io/ge1doot/full/gBdOWR/
 
 ### AI art
 
 ### art génératif
 * https://www.artnome.com/news/2018/8/8/generative-art-finds-its-prodigy
 
-#### idées
-* invaders https://codepen.io/ge1doot/full/gBdOWR/
-
 
 ## carrière
 
+### ecosystème
+* https://sculpturebythesea.com/bondi/sponsors/
+  * https://sculpturebythesea.com/the-clitheroe-foundation-emerging-artists-mentor-program/
+
+Australia
+* https://www.the-national.com.au/
 
 ## faits
 * 20181026 - https://www.bloomberg.com/news/articles/2018-10-25/ai-generated-portrait-is-sold-for-432-500-in-an-auction-first
