@@ -27,6 +27,7 @@ Meta
 Base
 * pour apprendre: https://tylermcginnis.com/javascript-visualizer/
 * 2018 some fundamentals https://www.robinwieruch.de/javascript-fundamentals-react-requirements/
+* 2018 fundamentals x33 https://github.com/leonardomso/33-js-concepts
 * https://github.com/bmkmanoj/js-by-examples
 * http://bonsaiden.github.com/JavaScript-Garden/
 * https://developer.mozilla.org/en/JavaScript/Guide
