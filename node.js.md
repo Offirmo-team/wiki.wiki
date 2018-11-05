@@ -28,6 +28,7 @@ blogs
 
 intéressant
 * https://engineering.gosquared.com/10-vital-aspects-of-building-a-node-js-application
+* 2018 best practices https://serverless.com/blog/common-node8-mistakes-in-lambda/
 * 2017 https://github.com/i0natan/nodebestpractices
 * https://github.com/LeCoupa/awesome-cheatsheets/blob/master/backend/node.js
 * ;-) http://nodejsreactions.tumblr.com/
