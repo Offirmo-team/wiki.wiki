@@ -327,3 +327,4 @@ Techniques :
 * https://hackernoon.com/50-data-structure-and-algorithms-interview-questions-for-programmers-b4b1ac61f5b0
 * https://dev.to/jhotterbeekx/my-solution-is-the-best-1pjk
 * https://dev.to/aviaryan/why-you-should-do-competitive-programming-even-if-a-little-1hf8
+* https://scotch.io/bar-talk/5-tips-to-write-better-conditionals-in-javascript
