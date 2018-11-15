@@ -10,42 +10,50 @@
 
 
 ## art digital
-Voir aussi [[D3]]
+
 * https://raredigitalartfestival.splashthat.com/
+
+### concepts
+* https://varun.ca/reuleaux-polygons/
+
+### Frameworks
+* [[D3]]
+* https://p5js.org/
+* math https://theorem.js.org/
+* Paper.js "The Swiss Army Knife of Vector Graphics Scripting" http://paperjs.org/showcase/
+* Pts https://ptsjs.org/demo/
 
 ### mes idées ?
 * cite prior work or list the tools and frameworks that you use to create your art
 * invaders https://codepen.io/ge1doot/full/gBdOWR/
 
-### AI art
 
 ### art génératif
 * https://dev.to/aspittel/intro-to-generative-art-2hi7
 * +++ https://www.artnome.com/news/2018/8/8/generative-art-finds-its-prodigy
 * +++ https://www.artnome.com/news/2018/8/8/why-love-generative-art
 
+### AI art
+...
+
+
 ### à trier
-* math https://theorem.js.org/
 * bg effects https://blog.logrocket.com/advanced-effects-with-css-background-blend-modes-4b750198522a
 * +++ https://generativeartistry.com/
 * +++ Perlin noise https://codepen.io/vcomics/full/djqNrm/
 * http://www.mandalagaba.com/
-* http://paperjs.org/
-* framework https://ptsjs.org/
 * https://css-tricks.com/solving-lifes-problems-with-css/
 * Fake 3D effect with depth map https://codepen.io/robin-dela/pen/vaQQNL
 * Chromatic aberration effect https://codepen.io/robin-dela/full/oMOeGg/
 * water paint https://codepen.io/pimskie/full/VBNdZP/
 * zoetrope effect https://danielcwilson.com/blog/2018/08/optical-fun-zoetrope/
 * effects sketchbook https://winkervsbecks.github.io/sketchbook/
-* https://varun.ca/reuleaux-polygons/
 * CSS backgrounds https://codier.io/challenge/S1TPAriI7
 * https://codepen.io/shubniggurath/full/wEymZN/
 * https://medium.com/creative-coding-space/generative-coding-the-nature-of-code-ported-to-three-js-629b9724c02e
 * https://codepen.io/robin-dela/full/aQvrgZ/
 * https://codepen.io/ma77os/full/mzoZBz/
 * http://www.datasketch.es/
-
 
 
 ## carrière
