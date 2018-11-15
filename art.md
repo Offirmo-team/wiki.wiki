@@ -24,6 +24,7 @@
 * math https://theorem.js.org/
 * Paper.js "The Swiss Army Knife of Vector Graphics Scripting" http://paperjs.org/showcase/
 * Pts https://ptsjs.org/demo/
+* g9 http://omrelli.ug/g9/gallery/ for interactive graphics
 
 ### mes idées ?
 * cite prior work or list the tools and frameworks that you use to create your art
