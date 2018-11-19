@@ -10,6 +10,11 @@ Utilisé avec Enzyme https://airbnb.io/enzyme/docs/guides/jest.html
 
 ## Utilisation
 
+### basique
+
+### Configuration
+Create-react-app: `put the initialization code in src/setupTests.js. This file will be loaded automatically.`
+
 ### Extension
 https://github.com/jest-community/jest-extended
 ```
