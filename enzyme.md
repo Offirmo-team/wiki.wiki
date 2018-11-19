@@ -2,14 +2,31 @@ Tests for [[react]] + [[jest]]
 
 https://github.com/airbnb/enzyme
 
-Voir aussi:
-* https://facebook.github.io/react/docs/test-utils.html
-* https://github.com/jamiebuilds/react-markers
-
-
 ## Recettes
 
 ### shallow
+```
+import { shallow } from "enzyme";
+
+const page = await shallow(<Component {...props} />);
+const state = page.state();
+expect(state.foo).toBe(42);
+```
+
+### mount
+```
+import { mount } from "enzyme";
+
+
+```
+
+### common
+
+```
+```
+
+## Voir aussi
+* https://facebook.github.io/react/docs/test-utils.html
 ```jsx
 let renderer = ReactTestUtils.createRenderer()
 renderer.render(<ActionsMenu {...props} />)
@@ -23,12 +40,4 @@ expect(
 ).to.be.true
 ````
 
-### mount
-```
-
-```
-
-### common
-
-```
-```
+* https://github.com/jamiebuilds/react-markers
