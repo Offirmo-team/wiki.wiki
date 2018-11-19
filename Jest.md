@@ -16,6 +16,12 @@ https://github.com/jest-community/jest-extended
 yarn add -D jest-extended
 ```
 
+?
+```
+yarn add -D  jest-environment-jsdom
+yarn add -D jest-environment-jsdom-global
+```
+
 ### testing React
 ...
 
