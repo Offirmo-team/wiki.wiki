@@ -8,8 +8,12 @@ https://github.com/airbnb/enzyme
 ```
 import { shallow } from "enzyme";
 
-const page = await shallow(<Component {...props} />);
-const state = page.state();
+const wrapper = await mount(<ErrorBoundary name="test">Foo</ErrorBoundary>);
+
+console.log(wrapper.debug())
+expect(wrapper.equals("Foo")).toBe(true)
+
+const state = wrapper.state();
 expect(state.foo).toBe(42);
 ```
 
