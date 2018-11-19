@@ -16,7 +16,7 @@ Voir antisèche https://docs.google.com/spreadsheets/d/1qaRhEWk2SelW7ORe1CL1yUjy
 Mocker fonctions:
 ```
 const foo = jest.fn()
-
+const mockCallback = jest.fn(x => 42 + x)
 ```
 ### Configuration
 Create-react-app: `put the initialization code in src/setupTests.js. This file will be loaded automatically.`
