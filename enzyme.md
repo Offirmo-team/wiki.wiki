@@ -5,7 +5,7 @@ https://github.com/airbnb/enzyme
 ## Recettes
 
 ### shallow
-```
+```jsx
 import { shallow } from "enzyme";
 
 const wrapper = await mount(<ErrorBoundary name="test">Foo</ErrorBoundary>);
@@ -18,7 +18,7 @@ expect(state.foo).toBe(42);
 ```
 
 ### mount
-```
+```jsx
 import { mount } from "enzyme";
 
 
@@ -26,7 +26,7 @@ import { mount } from "enzyme";
 
 ### common
 
-```
+```jsx
 page.update();
 await page.find("button").simulate("click");
 await currentEventLoopEnd();
