@@ -23,6 +23,10 @@ import { mount } from "enzyme";
 ### common
 
 ```
+page.update();
+await page.find("button").simulate("click");
+await currentEventLoopEnd();
+expect(mock).toHaveBeenCalledTimes(1);
 ```
 
 ## Voir aussi
