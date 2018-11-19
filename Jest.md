@@ -18,6 +18,15 @@ Mocker fonctions:
 const foo = jest.fn()
 const mockCallback = jest.fn(x => 42 + x)
 ```
+
+Attendre la fin de l'event loop:
+```
+function currentEventLoopEnd() {
+  return new Promise(resolve => setImmediate(resolve));
+}
+await currentEventLoopEnd();
+```
+
 ### Configuration
 Create-react-app: `put the initialization code in src/setupTests.js. This file will be loaded automatically.`
 
