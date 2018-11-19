@@ -13,7 +13,11 @@ Utilisé avec Enzyme https://airbnb.io/enzyme/docs/guides/jest.html
 ### basique
 Voir antisèche https://docs.google.com/spreadsheets/d/1qaRhEWk2SelW7ORe1CL1yUjyL5Jj5w9uCtqvgS9RgDg/edit#gid=0
 
+Mocker fonctions:
+```
+const foo = jest.fn()
 
+```
 ### Configuration
 Create-react-app: `put the initialization code in src/setupTests.js. This file will be loaded automatically.`
 
