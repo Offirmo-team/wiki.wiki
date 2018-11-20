@@ -8,20 +8,20 @@ https://github.com/airbnb/enzyme
 ```jsx
 import { shallow } from "enzyme";
 
-const wrapper = await mount(<ErrorBoundary name="test">Foo</ErrorBoundary>);
 
-console.log(wrapper.debug())
-expect(wrapper.equals("Foo")).toBe(true)
-
-const state = wrapper.state();
-expect(state.foo).toBe(42);
 ```
 
 ### mount
 ```jsx
 import { mount } from "enzyme";
 
+const wrapper = mount(<ErrorBoundary name="test">Foo</ErrorBoundary>);
 
+console.log(wrapper.debug())
+expect(wrapper.equals("Foo")).toBe(true)
+
+const state = wrapper.state();
+expect(state.foo).toBe(42);
 ```
 
 ### common
