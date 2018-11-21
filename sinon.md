@@ -67,17 +67,16 @@ http://sinonjs.org/docs/#mocks
 *Mocks (and mock expectations) are fake methods (like spies) with pre-programmed behavior (like stubs) as well as pre-programmed expectations. A mock will fail your test if it is not used as expected.*
 
 ### mocker l'horloge (clock)
-http://sinonjs.org/docs/#clock-api
+https://sinonjs.org/releases/v7.1.1/fake-timers/
 ```javascript
-var clock;
 beforeEach(function () {
-  clock = sinon.useFakeTimers(0, 'Date'); // needed to have a reproducible timestamp
+  this.clock = sinon.useFakeTimers({}); // needed to have a reproducible timestamp
 });
 
-clock.tick(ms);
+this.clock.tick(ms);
 
 afterEach(function () {
-  clock.restore();
+  this.clock.restore();
 });
 ```
 
