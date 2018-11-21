@@ -20,20 +20,28 @@ const wrapper = mount(<ErrorBoundary name="test">Foo</ErrorBoundary>);
 
 ### common
 
+Check what was rendered:
 ```jsx
-
 console.log(wrapper.debug())
 expect(wrapper.equals("Foo")).toBe(true)
+```
 
-expect(wrapper.find(SomeComponent)).toHaveLength(1);
-
-const state = wrapper.state();
-expect(state.foo).toBe(42);
-
-wrapper.update();
+Stimulate:
+```jsx
+wrapper.update(); ???
 wrapper.find("button").simulate("click");
 await currentEventLoopEnd();
 expect(mock).toHaveBeenCalledTimes(1);
+```
+
+Inspect a sub component and how it was called:
+```jsx
+    const underlying = wrapper.find(SomeComponent);
+    expect(underlying).toHaveLength(1);
+    expect(underlying.prop("foo")).toEqual('bar');
+
+const state = wrapper.state();
+expect(state.foo).toBe(42);
 ```
 
 ## Voir aussi
