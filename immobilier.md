@@ -12,7 +12,8 @@ Prix
 1st home
 * https://www.domain.com.au/advice/termites-rising-damp-and-asbestos-the-three-worst-problems-home-buyers-dread-20171206-gzwu1d/
 * https://www.domain.com.au/advice/first-homebuyer-mistakes-to-avoid-20161104-gsgugw/
-* 
+* https://medium.com/s/thenewnew/6-things-no-one-tells-first-time-homebuyers-4c2b6e897e2e
+
 
 http://www.afr.com/personal-finance/look-at-the-owners-corporation-committee-before-you-buy-20171204-gzy9ej
 
