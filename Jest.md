@@ -5,7 +5,7 @@ Voir aussi [[react]], [[enzyme]]...
 
 https://jestjs.io/docs/en/getting-started
 
-Utilisé avec [[Enzyme]] https://airbnb.io/enzyme/docs/guides/jest.html
+
 
 
 ## Utilisation
@@ -43,7 +43,7 @@ yarn add -D jest-environment-jsdom-global
 ```
 
 ### testing React
-...
+Utilisé avec [[Enzyme]] https://airbnb.io/enzyme/docs/guides/jest.html
 
 
 
