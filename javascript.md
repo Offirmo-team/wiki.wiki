@@ -133,8 +133,11 @@ Libs
 Voir [[node.js]]
 
 ### page web
+Voir [[web app]]
+
 ![async-defer](https://user-images.githubusercontent.com/603503/46903470-14860d00-cf21-11e8-9dbb-d212f8b59e4d.png) (source https://developers.google.com/web/fundamentals/primers/modules)
 
+* ++ https://jakearchibald.com/2017/es-modules-in-browsers/
 * https://developers.google.com/web/fundamentals/primers/modules
 * +++ https://hackcabin.com/post/managing-async-dependencies-javascript/
 * "Deep dive into the murky waters of script loading" https://www.html5rocks.com/en/tutorials/speed/script-loading/
