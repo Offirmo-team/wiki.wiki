@@ -133,7 +133,7 @@ Libs
 Voir [[node.js]]
 
 ### page web
-Voir [[web app]]
+Voir aussi [[appli web]]
 
 ![async-defer](https://user-images.githubusercontent.com/603503/46903470-14860d00-cf21-11e8-9dbb-d212f8b59e4d.png) (source https://developers.google.com/web/fundamentals/primers/modules)
 
