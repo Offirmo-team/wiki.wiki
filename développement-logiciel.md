@@ -214,6 +214,7 @@ Booleans:
 ### Divers
 * espaces
 * commentaires /* */ à limiter, seulement jsdoc (aide à comenter rapidement une partie de code)
+  * https://blog.codinghorror.com/coding-without-comments/
 * toujours traiter les cas rares en premier
 * indentation sur chaînage (.truc) et html
 
