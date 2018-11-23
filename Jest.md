@@ -42,7 +42,7 @@ jest.mock("../../utils/logger", () => () => ({
 
 ### recettes
 Attendre la fin de l'event loop:
-```
+```js
 function currentEventLoopEnd() {
   return new Promise(resolve => setImmediate(resolve));
 }
@@ -54,12 +54,12 @@ Create-react-app: `put the initialization code in src/setupTests.js. This file w
 
 ### Extension
 https://github.com/jest-community/jest-extended
-```
+```bash
 yarn add -D jest-extended
 ```
 
 ?
-```
+```bash
 yarn add -D  jest-environment-jsdom
 yarn add -D jest-environment-jsdom-global
 ```
