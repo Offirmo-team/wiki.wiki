@@ -22,6 +22,11 @@ Obtenir un certificat :
 * https://sslmate.com/  (cf. https://konklone.com/post/switch-to-https-now-for-free)
 
 
+## Version
+* 2
+* 3 https://daniel.haxx.se/blog/2018/11/11/http-3/
+
+
 ## Concepts / références
 
 ### codes d'erreur / status codes
