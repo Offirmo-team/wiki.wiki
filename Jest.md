@@ -14,7 +14,7 @@ https://jestjs.io/docs/en/getting-started
 Voir antisèche https://docs.google.com/spreadsheets/d/1qaRhEWk2SelW7ORe1CL1yUjyL5Jj5w9uCtqvgS9RgDg/edit#gid=0
 
 Mocker fonctions:
-```
+```js
 const foo = jest.fn()
 const mockCallback = jest.fn(x => 42 + x)
 expect(window.parent.postMessage).toHaveBeenCalledTimes(1);
@@ -24,7 +24,19 @@ mockCallback.mockClear()
 ```
 
 Mocker modules:
-```
+```js
+import { sendAnalytics } from "../../utils/analytics-client";
+jest.mock("../../utils/analytics-client");
+expect(sendEncounteredErrorAnalytics).toHaveBeenCalledTimes(1);
+
+
+jest.mock("../../utils/logger", () => () => ({
+  log: jest.fn(),
+  info: jest.fn(),
+  warn: jest.fn(),
+  error: jest.fn()
+}));
+
 ```
 
 
