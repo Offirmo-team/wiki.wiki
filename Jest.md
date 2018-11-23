@@ -17,8 +17,18 @@ Mocker fonctions:
 ```
 const foo = jest.fn()
 const mockCallback = jest.fn(x => 42 + x)
+expect(window.parent.postMessage).toHaveBeenCalledTimes(1);
+expect(window.parent.postMessage).toHaveBeenCalledWith(...
+expect(window.addEventListener.mock.calls[0][0]).toEqual("message");
+mockCallback.mockClear()
 ```
 
+Mocker modules:
+```
+```
+
+
+### recettes
 Attendre la fin de l'event loop:
 ```
 function currentEventLoopEnd() {
