@@ -17,6 +17,7 @@ Voir page dédiée [[Sécurité]].
 
 ## apprendre et progresser
 * https://dev.to/geekgalgroks/the-introverts-guide-to-professional-development-3408
+* https://dev.to/stealthmusic/the-three-stages-of-a-developer-hp4
 
 
 ## expériences
