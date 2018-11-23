@@ -246,9 +246,9 @@ Exemple pragmatique : https://facebook.github.io/react/blog/2016/02/19/new-versi
 ## Légal
 * https://www.dropbox.com/transparency/principles
 
-### scuntorph problem
+### scunthorpe problem
 * https://www.reddit.com/r/gaming/comments/9sl8gp/list_of_banned_words_in_red_dead_2/
-
+* https://tech.slashdot.org/story/18/08/29/2044221/the-scunthorpe-problem-has-never-really-been-solved
 
 
 ## Culture
