@@ -106,6 +106,7 @@ Other
 * incident = An event which is not part of the standard operation of an Atlassian Service and which causes disruption to or a reduction in the quality of services and customer productivity. https://docs.google.com/forms/d/e/1FAIpQLSe6k0Z5yM3jrl9LJYrW0kKPbg2rVE4xlJpFVUOJcoukNRFgRQ/viewform
 * langages
   * wars https://developers.slashdot.org/story/18/08/29/1711248/is-julia-the-next-big-programming-language-mit-thinks-so-as-version-10-lands
+* ++ concurrency https://slikts.github.io/concurrency-glossary/
 
 
 ## Principes
