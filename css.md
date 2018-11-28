@@ -270,6 +270,8 @@ li {
 http://stackoverflow.com/questions/5306640/how-to-set-bullet-colors-in-ul-li-html-lists-via-css-without-using-any-images-or
 
 ### overflow
+Tous: https://www.brunildo.org/test/Overflowxy2.html
+
 Texte monoligne avec ellipse si dépassement
 ```css
 .title {
