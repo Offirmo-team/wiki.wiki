@@ -8,9 +8,13 @@
 * crypto art https://www.artnome.com/news/2018/1/14/what-is-cryptoart
 * dankness
 
+## veille
+* https://www.artsy.net/
 
 ## art digital
 * https://raredigitalartfestival.splashthat.com/
+* https://www.artsy.net/gene/geometric
+
 
 ### concepts
 * https://varun.ca/reuleaux-polygons/
