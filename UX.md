@@ -7,11 +7,10 @@ Conseils Google
 Autres
 * http://uxdesign.cc/
 * +++ bonnes pratiques http://goodui.org/ (http://improve.goodui.org/)
-* http://www.sitepoint.com/5-free-wireframe-applications/
 * https://developer.apple.com/library/ios/#documentation/UserExperience/Conceptual/MobileHIG/Introduction/Introduction.html
 * Crafting beautiful UX with API requests https://uxdesign.cc/crafting-beautiful-ux-with-api-requests-56e7dcc2f58e
 
-### design
+## design
 http://learndesignprinciples.com/index.html
 
 * ++ user flows https://uxdesign.cc/the-biggest-wtf-in-design-right-now-87139f367d66
@@ -35,28 +34,41 @@ http://learndesignprinciples.com/index.html
 * The 5-Point Rule
 * The 98% Rule
 
-#### icônes
+### icônes
 * pas top "The best icon is a text label" http://thomasbyttebier.be/blog/the-best-icon-is-a-text-label
 
-#### responsive
+### responsive
 http://blog.froont.com/9-basic-principles-of-responsive-web-design/
 
-#### [[Typographie]]
+## [[Typographie]]
+Voir page dédiée.
 
-#### Diagrammes
-http://www.anychart.com/chartopedia/
 
-### Architecture de page
+## Architecture de page
 * Bon exemple http://engineering.flipboard.com/2014/03/web-layouts/
 * parallaxe https://medium.com/@dhg/82ced812e61c
 
-#### outils
+
+## outils
 * [[inkscape]]
 * https://projectparfait.adobe.com/
 
-### themes
+Wireframing:
+conseils: https://www.creativebloq.com/advice/how-to-create-better-wireframes
+* free http://framebox.org/
+* https://wireframe.cc/
+* https://balsamiq.cloud/
+* https://app.moqups.com/
 
-#### couleurs
+
+### Diagrammes
+http://www.anychart.com/chartopedia/
+
+
+
+## themes
+
+### couleurs
 * +++ http://www.colorhunt.co/
 * ++ https://github.com/rekire/MaterialColorGenerator
 * ++ http://colorsupplyyy.com/app/
