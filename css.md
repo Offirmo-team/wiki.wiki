@@ -15,6 +15,9 @@
 * ++ https://x-team.com/blog/forc-fear-of-removing-css/
 * Réflexion http://motherfuckingwebsite.com/
   * et http://bettermotherfuckingwebsite.com/
+    * https://evenbettermotherfucking.website/
+      * https://bestmotherfucking.website/
+        * https://thebestmotherfucking.website/
 * +++ abus ;) https://dev.to/abdelrahman3d/css-abuse-31gp
 
 Références :
