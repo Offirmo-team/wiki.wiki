@@ -3,6 +3,7 @@ Voir aussi [[serveur]], [[AWS]], [[Solutions de sécurité fullstack]], [[auth]]
 
 ## Introduction
 * ++ advocacy, directory https://thepowerofserverless.info/
+* ++ alternate to Lambda https://blog.cloudflare.com/cloud-computing-without-containers/
 
 ## Sécurité
 Spécificités?
