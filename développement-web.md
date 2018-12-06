@@ -6,6 +6,7 @@ Voir aussi [[API web]], [[appli web]], [[développement logiciel]]...
 
 Débutants:
 * https://internetingishard.com/
+* https://bitsofco.de/what-exactly-is-the-dom/
 * mozilla
   * https://developer.mozilla.org/en-US/docs/Learn/HTML
   * https://developer.mozilla.org/en-US/docs/Learn/CSS
