@@ -7,6 +7,9 @@
 * +++ https://csswizardry.com/2013/01/mindbemding-getting-your-head-round-bem-syntax/
   * https://css-tricks.com/combining-the-powers-of-sem-and-bio-for-improving-css/
 * +++ http://www.barelyfitz.com/screencast/html-training/css/positioning/
+Tools
+* https://shapy.app/
+
 
 ## Introduction
 * +++ Francine http://diana-adrianne.com/purecss-francine/
@@ -35,6 +38,9 @@ Misc
 
 
 ## Architecture
+CSS reset: https://bitsofco.de/a-look-at-css-resets-in-2018/
+
+
 * BEM methodology
   * +++ https://csswizardry.com/2013/01/mindbemding-getting-your-head-round-bem-syntax/
   * practical http://simurai.com/blog/2013/10/24/BEM-syntax-with-ux-in-mind
