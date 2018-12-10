@@ -40,6 +40,9 @@ https://medium.freecodecamp.org/the-best-ways-to-test-your-serverless-applicatio
 
 ## Écosystème
 
+### monitoring
+https://pages.nodesource.com/lambda-platform-signup-nw.html
+
 ### DB
 * https://aws.amazon.com/blogs/aws/in-the-works-amazon-aurora-serverless/
 * https://serverless.com/blog/serverless-aurora-future-of-data/
