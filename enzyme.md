@@ -1,6 +1,8 @@
 Tests for [[react]] + [[jest]]
 
 https://github.com/airbnb/enzyme
+* https://djangostars.com/blog/what-and-how-to-test-with-enzyme-and-jest-full-instruction-on-react-component-testing/
+
 
 ## Recettes
 
