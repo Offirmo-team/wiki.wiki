@@ -9,6 +9,7 @@ Voir aussi [[entretien]], [[intégration continue]], [[design patterns]], [[conc
 * https://medium.freecodecamp.com/dark-genius-how-programmers-at-uber-volkswagen-and-zenefits-helped-their-employers-break-the-law-b7a7939c6591
 * https://www.acm.org/about-acm/acm-code-of-ethics-and-professional-conduct
 * https://postmeritocracy.org/
+* https://tech.slashdot.org/story/18/11/26/1550211/airlines-face-crack-down-on-use-of-exploitative-algorithm-that-splits-up-families-on-flights
 
 
 ## [[Sécurité]]
