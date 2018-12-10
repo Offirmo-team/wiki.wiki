@@ -4,7 +4,7 @@ Voir aussi [[cloud]], [[virtualisation]]
 
 ## Introduction
 * +++ explication des services https://www.expeditedssl.com/aws-in-plain-english
-
+= +++ explanation diagrams https://www.awsgeek.com/
 
 ## Services
 
