@@ -109,7 +109,8 @@ Other
 * langages
   * wars https://developers.slashdot.org/story/18/08/29/1711248/is-julia-the-next-big-programming-language-mit-thinks-so-as-version-10-lands
 * ++ concurrency https://slikts.github.io/concurrency-glossary/
-
+* premature optimization
+  * Latency Numbers Every Programmer Should Know https://people.eecs.berkeley.edu/~rcs/research/interactive_latency.html
 
 ## Principes
 Basics of the Unix Philosophy http://www.faqs.org/docs/artu/ch01s06.html
