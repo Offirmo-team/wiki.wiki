@@ -69,7 +69,8 @@ intéressant
 Pour express, voir la page dédiée [[express.js]]
 
 ### outils
-https://www.npmjs.com/package/nsp
+* list https://github.com/lirantal/awesome-nodejs-security
+* https://www.npmjs.com/package/nsp
 
 ## Installation et mise à jour
 http://www.joyent.com/blog/installing-node-and-npm/
