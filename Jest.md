@@ -24,21 +24,39 @@ mockCallback.mockClear()
 ```
 
 Mocker modules:
+
+1. local
 ```js
+
 import { sendAnalytics } from "../../utils/analytics-client";
 jest.mock("../../utils/analytics-client");
-expect(sendEncounteredErrorAnalytics).toHaveBeenCalledTimes(1);
+expect(sendAnalytics).toHaveBeenCalledTimes(1);
 
-
+// aussi
 jest.mock("../../utils/logger", () => () => ({
   log: jest.fn(),
   info: jest.fn(),
   warn: jest.fn(),
   error: jest.fn()
 }));
-
 ```
 
+2. partagé
+```js
+const logger = {
+  log: jest.fn(),
+  info: jest.fn(),
+  warn: jest.fn(),
+  error: jest.fn()
+}
+export default get() => logger
+```
+```js
+import getLogger from "../../utils/logger"
+jest.mock("../../utils/logger")
+
+expect(getLogger().error).toHave...
+```
 
 ### recettes
 Attendre la fin de l'event loop:
@@ -73,3 +91,7 @@ Utilisé avec [[Enzyme]] https://airbnb.io/enzyme/docs/guides/jest.html
 
 ### clear cache
 `./node_modules/.bin/jest --clearCache`
+Also: using `--no-cache`
+
+### Can't see the logs
+`--maxWorkers=1` `--runInBand`
