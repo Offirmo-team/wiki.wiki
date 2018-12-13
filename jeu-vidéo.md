@@ -29,3 +29,6 @@ Game programming patterns http://gameprogrammingpatterns.com/contents.html
 ### mondes ouverts
 
 * AC Odyssey vs. RDR2 https://www.kotaku.com.au/2018/10/red-dead-redemption-2-defiantly-bucks-open-world-trends/
+
+## Histoire
+* Doom https://games.slashdot.org/story/18/12/11/1513205/doom-turns-25-the-fps-that-wowed-players-gummed-up-servers-and-enraged-admins
