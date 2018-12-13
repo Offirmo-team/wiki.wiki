@@ -4,6 +4,23 @@ Voir aussi [[RPG]], [[gamification]], [[appli web]], [[réalité virtuelle]]...
 ## Introduction
 
 
+## sécurité / conformité
+
+### conformité
+
+#### PEGI
+TODO
+
+### Chine
+* https://games.slashdot.org/story/18/12/11/085206/china-to-force-changes-to-20-popular-games-ban-9-including-fortnite-and-pubg -> https://www.reddit.com/r/gaming/comments/a4w3ux/chinas_ethics_board_reviews_20_popular_online/
+  * Overly revealing female characters
+  * rewards given based on rank
+  * distorted concepts of history and culture
+  * inharmonious chatroom
+  * game missions include fraud
+  * Game visuals promote incorrect values
+  * Blood and gore
+  * vulgar content.
 
 ## Design
 
