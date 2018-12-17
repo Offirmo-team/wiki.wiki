@@ -28,8 +28,22 @@ Général
 * dark menu and dock
 * small
 * always show scrollbars
-Security
-* ...
+
+Mission control
+* [ ] automatically rearrange spaces
+* [ ] displays have separate spaces
+* dashboard as overlay
+* remove the shortcuts
+
+Languages & Region
+* Australia
+* Preferred languages: add french
+
+Security & Privacy
+* show location icon when...
+* analytics: off
+* advertising
+
 Spotlight
 * libérer pomme espace pour Alfred (ou pas ?)
 * Désactiver l'indexation de zones lourdes / privée (git, disques usb): `.cache` `.npm` `.nvm` `.ssh` 
