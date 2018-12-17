@@ -16,9 +16,9 @@ https://github.com/drduh/macOS-Security-and-Privacy-Guide (couvre aussi l'instal
 * Bépo http://bepo.fr/wiki/Installation
 * App store:
   * xcode !!!
-  * Dashlane
-  * Slack
-  * https://itunes.apple.com/fr/app/the-unarchiver/id425424353?mt=12
+  * Dashlane (ou pas? tel direct si possible)
+  * Slack (ou pas, via station)
+  * aller dans le store et réinstaller
 
 ## Réglages
 * Désactiver Boot Chime http://osxdaily.com/2012/11/04/disable-mac-boot-chime/
@@ -31,6 +31,9 @@ https://github.com/drduh/macOS-Security-and-Privacy-Guide (couvre aussi l'instal
       * libérer F11 et F12
     * Spotlight
       * libérer pomme espace
+      * privacy: `.cache` `.npm` `.nvm` `.ssh` `work/src`
+  * Time Machine
+    * exclude: ![screen shot 2018-12-17 at 17 35 59](https://user-images.githubusercontent.com/603503/50070496-53d32180-0222-11e9-8dee-ef164601b003.png)
 * augmenter limite de fichiers https://gist.github.com/abernix/a7619b07b687bb97ab573b0dc30928a0
 
 
