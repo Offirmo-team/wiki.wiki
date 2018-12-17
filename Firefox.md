@@ -21,8 +21,8 @@ Voir aussi [[Windows]], [[macOs]]
 * [uMatrix](https://addons.mozilla.org/en-US/firefox/addon/umatrix/) (or [uBlock](https://addons.mozilla.org/en-US/firefox/addon/ublock-origin/))
 * Dashlane / LastPass
 * pushbullet
-* privacy badger
-* Tree Tabs
+* privacy badger https://addons.mozilla.org/en-US/firefox/addon/privacy-badger17/
+* Tree Tabs https://addons.mozilla.org/en-US/firefox/addon/tree-tabs/
 * RightToClick https://addons.mozilla.org/fr/firefox/addon/righttoclick/
 
 #### Seulement sur PC perso
