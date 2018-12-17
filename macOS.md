@@ -21,20 +21,40 @@ https://github.com/drduh/macOS-Security-and-Privacy-Guide (couvre aussi l'instal
   * aller dans le store et réinstaller
 
 ## Réglages
-* Désactiver Boot Chime http://osxdaily.com/2012/11/04/disable-mac-boot-chime/
-* Désactiver l'indexation de zones lourdes / lentes (git, disques usb)
-* trackpad:
-  * right click
-* clavier
-  * Raccourcis
+
+Général
+* dark menu and dock
+* small
+* always show scrollbars
+Security
+* ...
+Spotlight
+* libérer pomme espace pour Alfred (ou pas ?)
+* Désactiver l'indexation de zones lourdes / privée (git, disques usb): `.cache` `.npm` `.nvm` `.ssh` 
+
+***
+
+clavier
+* Raccourcis
     * Mission control
       * libérer F11 et F12
-    * Spotlight
-      * libérer pomme espace
-      * privacy: `.cache` `.npm` `.nvm` `.ssh` `work/src`
+trackpad
+* right click
+
+***
+iCloud
+* ...
+
+***
+
   * Time Machine
     * exclude: ![screen shot 2018-12-17 at 17 35 59](https://user-images.githubusercontent.com/603503/50070496-53d32180-0222-11e9-8dee-ef164601b003.png)
+
+***
+
 * augmenter limite de fichiers https://gist.github.com/abernix/a7619b07b687bb97ab573b0dc30928a0
+* Désactiver Boot Chime http://osxdaily.com/2012/11/04/disable-mac-boot-chime/
+
 
 
 ## Outils
