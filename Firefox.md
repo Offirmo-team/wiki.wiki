@@ -8,6 +8,9 @@ Voir aussi [[Windows]], [[macOs]]
 * corriger le niveau de zoom : https://support.mozilla.org/fr/questions/963759
 * Personnaliser la barre d'outils :
   * density: compact
+* `about:preferences`
+  * Restore previous session
+  * Ctrl tab
 * `about:config`
   * `browser.newtab.url` --> `about:superstart`
   * `browser.newtabpage.enabled` --> false
