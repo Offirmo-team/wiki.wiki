@@ -5,11 +5,9 @@ Voir aussi [[Windows]], [[macOs]]
 ## Personalisation
 
 ### Réglages de base
-* clic-droit > désactiver barre d'outil des modules
 * corriger le niveau de zoom : https://support.mozilla.org/fr/questions/963759
 * Personnaliser la barre d'outils :
-  * petites icônes
-* empêcher le blocage du copier-coller about:config dom.event.clipboardevents.enabled false http://digiwonk.wonderhowto.com/how-to/re-enable-copy-paste-annoying-sites-block-0155910/
+  * density: compact
 * `about:config`
   * `browser.newtab.url` --> `about:superstart`
   * `browser.newtabpage.enabled` --> false
