@@ -38,9 +38,11 @@ Misc
 
 
 ## Architecture
+
+### resets
 CSS reset: https://bitsofco.de/a-look-at-css-resets-in-2018/
 
-
+### org
 * BEM methodology
   * +++ https://csswizardry.com/2013/01/mindbemding-getting-your-head-round-bem-syntax/
   * practical http://simurai.com/blog/2013/10/24/BEM-syntax-with-ux-in-mind
@@ -52,6 +54,10 @@ CSS reset: https://bitsofco.de/a-look-at-css-resets-in-2018/
 * http://learnsemantic.com/
 * http://maintainablecss.com/chapters/reuse/
 * https://medium.com/maintainable-react-apps/journey-to-enjoyable-maintainable-styling-with-react-itcss-and-css-in-js-632cfa9c70d6
+
+### frameworks
+
+* W3.css https://dev.to/imalittletester/style-beautiful-web-pages-without-writing-any-css-using-w3css-45ee
 
 
 
