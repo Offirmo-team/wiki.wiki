@@ -19,6 +19,8 @@ https://github.com/drduh/macOS-Security-and-Privacy-Guide (couvre aussi l'instal
   * Dashlane (ou pas? tel direct si possible)
   * Slack (ou pas, via station)
   * aller dans le store et réinstaller
+* dropbox https://www.dropbox.com/install
+
 
 ## Réglages
 
@@ -62,6 +64,7 @@ iCloud
 Manuels
 * [[Chrome]]
 * [[Firefox]]
+* station getstation.com
 * Interface
   * ++ http://www.irradiatedsoftware.com/sizeup/
   * ++ Beta https://bahoom.com/hyperswitch
@@ -89,17 +92,12 @@ Manuels
 https://github.com/Offirmo/open-source-dev-env
 
 * [[webstorm]]
-* http://brew.sh/
+* http://brew.sh/ à installer en tant qu'utilisateur
 * https://www.iterm2.com/
 * http://kdiff3.sourceforge.net/
 * git-cola (voir mon build)
-* http://blog.fosketts.net/2015/10/06/the-best-mac-os-x-terminal-font-glass-tty-vt220/
 * https://hyper.is/
 * see also https://dev.to/mrkaran/my-development-setup-on-a-macbook
-* http://origami.design/
-* https://github.com/almonk/shrink2
-
-brew: à installer en tant qu'utilisateur
 
 Ruby: voir [[Ruby#installation]]
 
