@@ -25,6 +25,7 @@ Voir [[css#Typographie]] pour la technique.
 
 Classiques
 * Roboto (Google) http://www.google.com/design/spec/style/typography.html
+  * https://blog.prototypr.io/what-should-designers-know-about-the-roboto-typeface-b98f6b83c57e
   * https://fonts.google.com/specimen/Roboto
   * https://fonts.google.com/specimen/Roboto+Slab
   * https://fonts.google.com/specimen/Roboto+Condensed
