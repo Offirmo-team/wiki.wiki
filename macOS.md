@@ -116,7 +116,30 @@ https://github.com/Offirmo/open-source-dev-env
 
 * [[webstorm]]
 
+iTerm2
 * https://www.iterm2.com/
+
+General
+* [ ] Closing: untick "confirm.." x2
+* [x] load preferences from `/Users/xxxx/work/src/off/open-source-dev-env/misc/iterm2/prefs`
+* [x] save changes when quit
+
+Appearance
+* ...
+
+Profiles
+* colors
+  * load from opensource-dev-env/misc solarized
+* text
+  * Fira Code retina 13pt
+* Terminal
+  * unlimited scrollback
+  * terminal may report window title
+
+Keys
+* ...
+
+
 * http://kdiff3.sourceforge.net/
 * git-cola (voir mon build)
 * https://hyper.is/
