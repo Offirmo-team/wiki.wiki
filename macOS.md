@@ -80,7 +80,7 @@ Time Machine
 ## Outils
 * http://brew.sh/ à installer en tant qu'utilisateur
 ```bash
-brew cask install dropbox adobe-acrobat-reader station virtualbox
+brew cask install iterm2 dropbox adobe-acrobat-reader station virtualbox
 brew cask install alfred
 ```
 
