@@ -614,6 +614,19 @@ http://www.emoji-cheat-sheet.com/
 * http://www.sitepoint.com/modern-ie-browser-testing/
 
 
+## Performance
+
+Metriques: https://bitsofco.de/what-is-first-input-delay/
+- FID First input delay = tracks the delay between the time a user can attempt to interact with a part of the site, and the time that the interface is able to respond to that interaction
+- apdex
+- TTI time to interactive = refers to the point at which a user can reliably interact with the content on the website, such as clicking links or entering text into input fields.
+- FCP First Contentful Paint = refers to the point at which the browser renders any information from the DOM
+- FM First Meaningful = first useful bit of content is rendered on the screen
+- FP, FMP, TTYL
+
+mesure https://web.dev/measure
+
+
 ## Problèmes rencontrés
 
 ### Compatibilité navigateurs
