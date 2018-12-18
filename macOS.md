@@ -1,5 +1,6 @@
 Voir aussi [[iDevice]], [[Windows]], [[Linux]], [[BÉPO]], [[dev env]]...
 
+https://github.com/Offirmo/open-source-dev-env
 
 ## Sécurité
 https://github.com/drduh/macOS-Security-and-Privacy-Guide (couvre aussi l'installation)
@@ -63,8 +64,11 @@ iCloud
 
 ***
 
-  * Time Machine
-    * exclude: ![screen shot 2018-12-17 at 17 35 59](https://user-images.githubusercontent.com/603503/50070496-53d32180-0222-11e9-8dee-ef164601b003.png)
+Users and groups
+* remove some startup apps
+
+Time Machine
+* exclude: ![screen shot 2018-12-17 at 17 35 59](https://user-images.githubusercontent.com/603503/50070496-53d32180-0222-11e9-8dee-ef164601b003.png)
 
 ***
 
