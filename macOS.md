@@ -74,6 +74,11 @@ iCloud
 
 
 ## Outils
+* http://brew.sh/ à installer en tant qu'utilisateur
+```bash
+brew cask install dropbox adobe-acrobat-reader station virtualbox
+brew cask install alfred
+```
 
 Manuels
 * [[Chrome]]
@@ -106,7 +111,7 @@ Manuels
 https://github.com/Offirmo/open-source-dev-env
 
 * [[webstorm]]
-* http://brew.sh/ à installer en tant qu'utilisateur
+
 * https://www.iterm2.com/
 * http://kdiff3.sourceforge.net/
 * git-cola (voir mon build)
