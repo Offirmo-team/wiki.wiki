@@ -85,6 +85,23 @@ echo "   `git config --get user.name` (`git config --get user.email`)"
 ### Double config boulot / perso
 * https://gist.github.com/jexchan/2351996
 * http://superuser.com/questions/272465/using-multiple-ssh-public-keys
+```
+[remote "origin"]
+	url = git@offirmo.github.com:Offirmo/offirmo-monorepo.git
+	fetch = +refs/heads/*:refs/remotes/origin/*
+[branch "master"]
+	remote = origin
+	merge = refs/heads/master
+[user]
+	email = offirmo.net@gmail.com
+	name = Offirmo
+[github]
+	user = Offirmo
+[color]
+	ui = auto
+[push]
+	default = simple
+```
 
 ### config en général
 Une Configuration Git Aux Petits Oignons http://www.git-attitude.fr/2013/04/03/configuration-git
