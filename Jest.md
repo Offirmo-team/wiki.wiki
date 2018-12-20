@@ -20,7 +20,7 @@ const mockCallback = jest.fn(x => 42 + x)
 expect(window.parent.postMessage).toHaveBeenCalledTimes(1);
 expect(window.parent.postMessage).toHaveBeenCalledWith(...
 expect(window.addEventListener.mock.calls[0][0]).toEqual("message");
-mockCallback.mockClear()
+mockCallback.mockClear() // https://jestjs.io/docs/en/mock-function-api#mockfnmockclear
 ```
 
 Mocker modules:
