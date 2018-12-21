@@ -62,3 +62,7 @@ expect(
 ````
 
 * https://github.com/jamiebuilds/react-markers
+
+## Problèmes rencontrés
+
+### Invariant Violation: mockConstructor(...): Nothing was returned from render. This usually means a return statement is missing. Or, to render nothing, return null.
