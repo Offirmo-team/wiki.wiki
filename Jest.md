@@ -75,6 +75,10 @@ https://github.com/jest-community/jest-extended
 ```bash
 yarn add -D jest-extended
 ```
+```jsx
+toBeString
+toBeFunction
+```
 
 ?
 ```bash
