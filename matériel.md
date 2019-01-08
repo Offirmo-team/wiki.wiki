@@ -59,6 +59,10 @@ Vérifs si occasion
 * http://mac-gratuit.fr/telecharger/CoconutBattery.html
 * https://checkcoverage.apple.com/fr/fr/
 
+Vente d'occasion:
+* "What to do before you sell, give away, or trade in your Mac" https://support.apple.com/en-my/HT201065
+* https://www.imore.com/how-to-prepare-mac-for-sale
+
 
 
 ## nomade
