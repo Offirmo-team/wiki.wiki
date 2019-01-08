@@ -17,6 +17,7 @@ Doc
 
 Advocacy
 * https://thenewstack.io/faunadb-harnesses-serverless-cloud/
+* 2018 https://www.datanami.com/2018/12/12/has-faunadb-cracked-the-code-for-global-transactionality/
 
 
 ## Sécurité
