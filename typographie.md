@@ -45,3 +45,6 @@ Autres
 * <strike>Helvetica</strike> serrée et peu lisible
 non-standard mais bien lisibles et vastes en support UTF-8 :
 * comic sans ;) http://www.comicsanscriminal.com/ comic neue http://comicneue.com/
+* dyslexie https://www.dyslexia-reading-well.com/dyslexia-font.html
+  * https://www.opendyslexic.org/
+  * Dyslexie https://www.dyslexiefont.com/en/typeface/
