@@ -50,9 +50,7 @@ Pattern effects
 * +++ https://yuanchuan.name/2018/05/06/unicode-patterns.html
 * +++ (suite) https://css-tricks.com/more-unicode-patterns/
 * CSS backgrounds https://codier.io/challenge/S1TPAriI7
-
 * bg effects https://blog.logrocket.com/advanced-effects-with-css-background-blend-modes-4b750198522a
-
 * effet 3D http://theme-for-a-dream.com/
 * http://www.mandalagaba.com/
 * https://css-tricks.com/solving-lifes-problems-with-css/
@@ -61,7 +59,7 @@ Pattern effects
 * water paint https://codepen.io/pimskie/full/VBNdZP/
 * zoetrope effect https://danielcwilson.com/blog/2018/08/optical-fun-zoetrope/
 * effects sketchbook https://winkervsbecks.github.io/sketchbook/
-
+* https://tympanus.net/codrops/2018/12/27/awesome-demos-from-2018/
 * https://codepen.io/shubniggurath/full/wEymZN/
 * https://medium.com/creative-coding-space/generative-coding-the-nature-of-code-ported-to-three-js-629b9724c02e
 * https://codepen.io/robin-dela/full/aQvrgZ/
