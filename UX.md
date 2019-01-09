@@ -1,4 +1,4 @@
-Voir aussi [[typographie]]
+Voir aussi [[typographie]], [[design]]...
 
 Conseils Google
 * https://developers.google.com/web/fundamentals/design-and-ui/
@@ -9,6 +9,10 @@ Autres
 * +++ bonnes pratiques http://goodui.org/ (http://improve.goodui.org/)
 * https://developer.apple.com/library/ios/#documentation/UserExperience/Conceptual/MobileHIG/Introduction/Introduction.html
 * Crafting beautiful UX with API requests https://uxdesign.cc/crafting-beautiful-ux-with-api-requests-56e7dcc2f58e
+* close icon https://medium.com/tap-to-dismiss/tap-to-dismiss-fbc66bdf500a
+* Little UI details https://codepen.io/tyrellrummage/full/ZJPXgy/
+* Optical Effects in User Interfaces https://medium.muz.li/optical-effects-9fca82b4cd9a
+
 
 ## design
 http://learndesignprinciples.com/index.html
