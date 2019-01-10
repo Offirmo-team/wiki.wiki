@@ -177,7 +177,8 @@ grr
 
 
 ## à tester
-https://twitter.com/wpbeginner
+* https://www.elegantthemes.com/gallery/divi/
+* https://twitter.com/wpbeginner
 * http://www.wpbeginner.com/wp-tutorials/how-to-move-wordpress-to-a-new-host-or-server-with-no-downtime/
 * https://wordpress.org/plugins/duplicator/
 * 1ers plugins : https://wordpress.org/plugins/tags/security
