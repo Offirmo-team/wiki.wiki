@@ -12,6 +12,7 @@ Officiel:
 
 Advocacy
 * https://dev.to/mveytsman/ive-seen-the-future-of-the-web-and-its-ethereum-apa
+* -- https://news.slashdot.org/story/19/01/08/1337252/coinbase-suspends-ethereum-classic-etc-trading-after-double-spend-attacks
 
 Tutorial:
 * https://ethereumprice.org/how-to-buy-ethereum/
