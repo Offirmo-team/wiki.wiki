@@ -10,7 +10,7 @@
 * https://30-seconds.github.io/30-seconds-of-css/
 
 Tools
-* https://shapy.app/
+* gradient shape editor https://shapy.app/
 
 
 ## Introduction
