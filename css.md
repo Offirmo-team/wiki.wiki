@@ -11,6 +11,7 @@
 
 Tools
 * gradient shape editor https://shapy.app/
+* animations https://greensock.com/
 
 
 ## Introduction
