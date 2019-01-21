@@ -61,6 +61,8 @@ Voir page dédiée [[Sécurité]].
 * débutant https://it.slashdot.org/story/17/08/18/1626219/developer-accidentally-deletes-three-month-of-work-with-visual-studio-code
 * Jokes http://eattheworldbook.com/content.html
 * https://christianheilmann.com/2018/06/25/developer-relations-revelations-not-all-is-glamour-and-fun/
+* https://mxstbr.com/thoughts/tech-choice-regrets-at-spectrum/
+* https://blog.kentcdodds.com/write-tests-not-too-many-mostly-integration-5e8c7fff591c
 
 
 * coding skills
