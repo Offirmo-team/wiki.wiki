@@ -188,6 +188,7 @@ all HTML5 types :
 * search
 * tel
 * color
+* analyse: https://www.smashingmagazine.com/2019/01/html5-input-types/
 
 ```html
 <input type="file">
