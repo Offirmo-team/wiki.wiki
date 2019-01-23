@@ -81,21 +81,31 @@ Voir aussi [[appli web#Sécurité]]
 
 Composant "stateles" : https://medium.com/@joshblack/stateless-components-in-react-0-14-f9798f8b992d#.g1n3ka57q
 ```jsx
-function FAB({children, onClick}) {
-    return (
-	<div id="fab">
-		<FloatingActionButton onClick={onClick}>
-			{children}
-		</FloatingActionButton>
-	</div>
-    )
+import React, { Component, Fragment } from 'react'
+import PropTypes from 'prop-types'
+
+const SomeViewM = React.memo(
+   function SomeView({children, onClick}) {
+      return (
+         <div id="fab">
+            <FloatingActionButton onClick={onClick}>
+               {children}
+            </FloatingActionButton>
+         </div>
+      )
+   }
+)
+SomeView.propTypes = {
+   onClick: PropTypes.func,
 }
-FAB.defaultProps = {
-    onClick: () => {},
+SomeView.defaultProps = {
+   onClick: () => {},
 }
 ```
 
 ```jsx
+import ReactDOM from 'react-dom'
+
 var foo = React.createElement('li', null, 'First Text Content');
 ReactDOM.render(foo, document.getElementById('example'));
 ```
@@ -108,13 +118,21 @@ import ReactDOM from 'react-dom'
 
 // https://facebook.github.io/react/docs/reusable-components.html
 class CoolComponent extends React.Component {
+   static propTypes = {
+      ...
+   }
+   static defaultProps = {
+      initialCount: 0
+   }
 
-	constructor (props) {
-		console.info('~~ constructor', arguments)
-		super(props)
-		// TODO define initial state
-		this.state = { ... }
-	}
+   state = {
+      ...
+   }
+
+   constructor (props) {
+      console.info('~~ constructor', arguments)
+      super(props)
+   }
 
 	// inheriting :
 	// .state => NEVER mutate this.state directly, treat this.state as if it were immutable.
@@ -197,16 +215,6 @@ class CoolComponent extends React.Component {
 		console.info('~~ componentWillUnmount', arguments)
 
 	}
-}
-
-// https://facebook.github.io/react/docs/reusable-components.html#prop-validation
-CoolComponent.propTypes = {
-	initialCount: PropTypes.number,
-	children: PropTypes.element.isRequired
-}
-
-CoolComponent.defaultProps = {
-	initialCount: 0
 }
 
 // CoolComponent.mixins
