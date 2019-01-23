@@ -102,8 +102,9 @@ ReactDOM.render(foo, document.getElementById('example'));
 
 ### exemple complet en classe ES6
 ```js
-import React from 'react';
-import ReactDOM from 'react-dom';
+import React, { Component, Fragment } from 'react'
+import PropTypes from 'prop-types'
+import ReactDOM from 'react-dom'
 
 // https://facebook.github.io/react/docs/reusable-components.html
 class CoolComponent extends React.Component {
@@ -200,8 +201,8 @@ class CoolComponent extends React.Component {
 
 // https://facebook.github.io/react/docs/reusable-components.html#prop-validation
 CoolComponent.propTypes = {
-	initialCount: React.PropTypes.number,
-	children: React.PropTypes.element.isRequired
+	initialCount: PropTypes.number,
+	children: PropTypes.element.isRequired
 }
 
 CoolComponent.defaultProps = {
@@ -223,7 +224,8 @@ ReactDOM.render(
 * + see also https://dev.to/danhomola/react-higher-order-components-in-typescript-made-simple
 
 ```typescript
-import React from 'react';
+import React from 'react'
+import PropTypes from 'prop-types'
 
 export interface State {
 }
@@ -300,51 +302,52 @@ HTML Entities, Custom HTML Attributes
 `this.props`
 
 #### propTypes
-https://facebook.github.io/react/docs/reusable-components.html#prop-validation
+* https://reactjs.org/docs/typechecking-with-proptypes.html
+  * https://github.com/facebook/prop-types
+* https://facebook.github.io/react/docs/reusable-components.html#prop-validation
+
 ```js
-React.PropTypes.array,
-React.PropTypes.bool,
-React.PropTypes.func,
-React.PropTypes.number,
-React.PropTypes.object,
-React.PropTypes.string,
+import PropTypes from 'prop-types'
 
-// Anything that can be rendered: numbers, strings, elements or an array (or fragment) containing these types.
-React.PropTypes.node,
+PropTypes.bool,
+PropTypes.func,
+PropTypes.number,
+PropTypes.object,
+PropTypes.string,
+PropTypes.element, // A React element.
+PropTypes.node, // Anything that can be rendered: numbers, strings, elements or an array (or fragment) containing these types
 
-// A React element.
-React.PropTypes.element,
+PropTypes.array,
+PropTypes.arrayOf(PropTypes.number),
+
 
 // You can also declare that a prop is an instance of a class. This uses JS's instanceof operator.
-React.PropTypes.instanceOf(Message),
+PropTypes.instanceOf(Message),
 
 // You can ensure that your prop is limited to specific values by treating it as an enum.
-React.PropTypes.oneOf(['News', 'Photos']),
+PropTypes.oneOf(['News', 'Photos']),
 
 // An object that could be one of many types
-React.PropTypes.oneOfType([
-      React.PropTypes.string,
-      React.PropTypes.number,
-      React.PropTypes.instanceOf(Message)
+PropTypes.oneOfType([
+      PropTypes.string,
+      PropTypes.number,
+      PropTypes.instanceOf(Message)
 ]),
 
-// An array of a certain type
-React.PropTypes.arrayOf(React.PropTypes.number),
-
 // An object with property values of a certain type
-React.PropTypes.objectOf(React.PropTypes.number),
+PropTypes.objectOf(PropTypes.number),
 
 // An object taking on a particular shape
-React.PropTypes.shape({
-      color: React.PropTypes.string,
-      fontSize: React.PropTypes.number
+PropTypes.shape({
+      color: PropTypes.string,
+      fontSize: PropTypes.number
 }),
 
 // You can chain any of the above with `isRequired` to make sure a warning is shown if the prop isn't provided.
-React.PropTypes.func.isRequired,
+PropTypes.func.isRequired,
 
 // A value of any data type
-requiredAny: React.PropTypes.any.isRequired,
+requiredAny: PropTypes.any.isRequired,
 ```
 custom possible.
 
