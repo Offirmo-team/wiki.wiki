@@ -25,6 +25,7 @@ Meta
 * https://kryogenix.org/code/browser/everyonehasjs.html
 
 Base
+* 2019 https://venturebeat.com/2019/01/29/hackerrank-developer-skills-report-2019/
 * pour apprendre: https://tylermcginnis.com/javascript-visualizer/
 * 2018 some fundamentals https://www.robinwieruch.de/javascript-fundamentals-react-requirements/
 * 2018 fundamentals x33 https://github.com/leonardomso/33-js-concepts
