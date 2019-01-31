@@ -394,8 +394,11 @@ const children = React.Children.map(this.props.children, child => {
 ## test
 Voir [[enzyme]]
 
-
 ## Avancé
+
+### create-react-app
+https://medium.com/curated-by-versett/dont-eject-your-create-react-app-b123c5247741
+
 
 ### perfs / optimisation
 https://facebook.github.io/react/docs/advanced-performance.html
