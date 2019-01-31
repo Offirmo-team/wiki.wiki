@@ -8,7 +8,7 @@ C'est un skill.
 ## général
 Voir [[développement logiciel]]
 
-* +++ http://blog.triplebyte.com/how-to-pass-a-programming-interview
+* +++ http://blog.triplebyte.com/how-to-pass-a-programming-interview https://dev.to/triplebyte/how-to-pass-a-programming-interview-2g2k
 * ++ https://github.com/mr-mig/every-programmer-should-know
 * tech https://dev.to/anze_kop1tar/acronyms-you-should-know-when-going-to-a-job-interview-369l
 
