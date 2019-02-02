@@ -57,6 +57,11 @@ http://en.wikipedia.org/wiki/HATEOAS
 * http://www.theoryinpractice.net/post/14843929966/practical-hateoas-pimping-geekzone-part-1
 
 
+## Outils
+* https://insomnia.rest/
+* https://www.getpostman.com/
+
+
 ## à trier
 * http://thereisnorightway.blogspot.co.uk/2012/05/api-example-using-rest.html
 * http://stackoverflow.com/questions/5661596/do-i-need-a-content-type-for-http-get-requests
