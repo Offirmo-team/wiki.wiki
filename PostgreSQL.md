@@ -9,6 +9,9 @@ http://www.ibm.com/developerworks/library/os-postgresecurity/
 
 ## Installation
 
+### cloud
+* heroku
+
 ### [[Ubuntu]]
 ```bash
 sudo apt-get install postgresql
@@ -34,8 +37,15 @@ SHOW config_file;
 sudo /etc/init.d/postgresql restart
 ```
 
+
 ## Utilisation : requêtage
 Voir aussi [[SQL]]
+
+### Outils
+* officiel https://www.pgadmin.org/
+* https://www.jetbrains.com/datagrip/
+* all https://wiki.postgresql.org/wiki/PostgreSQL_Clients
+
 
 ### SELECT
 ```bash
