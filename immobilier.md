@@ -4,6 +4,11 @@ Critères
 * https://www.realestate.com.au/news/drives-popular-rental-burbs-australia/
 * écoles https://bettereducation.com.au/school/Primary/nsw/map/sydney_top_primary_schools_map_ft.html
 * http://www.abs.gov.au/ausstats/abs@.nsf/mf/6524.0.55.002
+* https://thenewdaily.com.au/money/property/2019/01/28/what-homebuyers-should-know-about-the-nbn/
+* transports
+* aéroport
+* épuration
+
 
 Prix
 * https://www.domain.com.au/advice/how-to-set-the-perfect-price-guide-for-your-home-in-sydneys-real-estate-market-20180403-h0xplf/
