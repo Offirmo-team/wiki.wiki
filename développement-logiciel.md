@@ -20,7 +20,7 @@ Voir page dédiée [[Sécurité]].
 * https://dev.to/geekgalgroks/the-introverts-guide-to-professional-development-3408
 * https://dev.to/stealthmusic/the-three-stages-of-a-developer-hp4
 * algorithmes http://jeffe.cs.illinois.edu/teaching/algorithms/
-
+* https://www.inc.com/jt-odonnell/what-20-somethings-need-to-know-about-complaining-to-hr.html
 
 ## expériences
 
