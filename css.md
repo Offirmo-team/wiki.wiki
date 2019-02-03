@@ -477,6 +477,7 @@ https://css-tricks.com/snippets/css/css-diagnostics/
 * ...
 
 #### flex / flexbox
+* http://www.heydonworks.com/article/the-flexbox-holy-albatross
 * +++ http://jonibologna.com/flexbox-cheatsheet/
 * http://www.flexboxpatterns.com/home
 * Quick Tip: How z-index and Auto Margins Work in Flexbox https://www.sitepoint.com/quick-tip-how-z-index-and-auto-margins-work-in-flexbox/
@@ -521,7 +522,9 @@ Solution : http://www.geekicon.net/thinktank/index.shtml/article/643
 
 
 ### divers
-Bulles en javascript : http://blogs.sitepoint.com/pure-css3-speech-bubbles/
+* Bulles en javascript : http://blogs.sitepoint.com/pure-css3-speech-bubbles/
+* containment (optimisation) https://blogs.igalia.com/mrego/2019/01/11/an-introduction-to-css-containment/
+
 
 ### !important
 http://babylon-design.com/le-hack-css-important/
