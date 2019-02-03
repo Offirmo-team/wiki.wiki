@@ -15,6 +15,10 @@ Voir aussi [[entretien]], [[intégration continue]], [[design patterns]], [[conc
 ## [[Sécurité]]
 Voir page dédiée [[Sécurité]].
 
+## histoire
+* https://retrocomputing.stackexchange.com/questions/8946/how-big-is-a-mainframe
+* https://en.wikipedia.org/wiki/History_of_computing_hardware
+
 
 ## apprendre et progresser
 * https://dev.to/geekgalgroks/the-introverts-guide-to-professional-development-3408
