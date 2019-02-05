@@ -40,6 +40,10 @@ Misc
 * https://css-tricks.com/snippets/css/
 
 
+## Sécurité
+https://frontarm.com/james-k-nelson/how-can-i-use-css-in-js-securely/
+
+
 ## Architecture
 
 ### resets
