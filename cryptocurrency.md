@@ -3,6 +3,10 @@ Voir aussi [[bitcoin]], [[ethereum]], [[blockchain]]...
 ## Introduction
 Voir [[blockchain]]
 
+Advocacy
+* -- https://ia.acs.org.au/article/2019/crypto-ceo-dies--263-million-lost.html
+
+
 À tester:
 * https://www.producthunt.com/posts/cryptokitties
 
