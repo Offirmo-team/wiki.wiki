@@ -481,6 +481,8 @@ https://css-tricks.com/snippets/css/css-diagnostics/
 * ...
 
 #### flex / flexbox
+* https://flexbox.ninja/
+  * "holy grail" pattern
 * http://www.heydonworks.com/article/the-flexbox-holy-albatross
 * +++ http://jonibologna.com/flexbox-cheatsheet/
 * http://www.flexboxpatterns.com/home
