@@ -9,7 +9,9 @@ Advocacy
 
 Concepts
 * options https://www.dotnetperls.com/option-scala https://www.tutorialspoint.com/scala/scala_options.htm 
+* future 
 * monads https://medium.com/@sinisalouc/demystifying-the-monad-in-scala-cc716bb6f534
+  * https://underscore.io/blog/posts/2015/04/14/free-monads-are-simple.html
 * quasiquotes https://docs.scala-lang.org/overviews/quasiquotes/intro.html
 
 Some doc
