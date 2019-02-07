@@ -8,8 +8,12 @@ Advocacy
 * https://www.toptal.com/scala/why-should-i-learn-scala
 
 Concepts
-* https://medium.com/@sinisalouc/demystifying-the-monad-in-scala-cc716bb6f534
+* options https://www.dotnetperls.com/option-scala https://www.tutorialspoint.com/scala/scala_options.htm 
+* monads https://medium.com/@sinisalouc/demystifying-the-monad-in-scala-cc716bb6f534
 * quasiquotes https://docs.scala-lang.org/overviews/quasiquotes/intro.html
+
+Some doc
+* https://www.dotnetperls.com/#scala
 
 Ecosystem
 * scalaz https://github.com/scalaz/scalaz
