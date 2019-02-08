@@ -336,6 +336,7 @@ Voir [[courriel]].
 ## performances
 * http://www.24joursdeweb.fr/2014/le-web-mobile-et-la-performance/
 * http://aerotwist.com/blog/my-performance-audit-workflow/
+* https://developers.google.com/web/fundamentals/performance/user-centric-performance-metrics
 
 ### Outils
 https://www.dareboost.com/fr/home
