@@ -104,6 +104,8 @@ Other
 
 ## Concepts
 * [[licences|licence]]
+* https://codepen.io/tigt/post/why-are-they-called-throttling-and-debouncing-anyway
+* https://en.wikipedia.org/wiki/Scunthorpe_problem
 * Dette technique https://engineering.riotgames.com/news/taxonomy-tech-debt
 * O notation https://rob-bell.net/2009/06/a-beginners-guide-to-big-o-notation/
 * composition
