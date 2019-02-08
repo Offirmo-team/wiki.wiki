@@ -9,7 +9,7 @@ Docs générales
 * APIs [[API web]]
 * checklist https://frontendchecklist.io/
 
-### Techniques
+### Concepts
 https://docs.google.com/document/d/1DMacL7iwjSMPP0ytZfugpU4v0PWUK0BT6lhyaVEmlBQ/edit#
 * Offline & Realtime Synchronization
 * Offline Access Policies
@@ -26,6 +26,10 @@ Progressive web apps:
 * (++) bonne intro https://alistapart.com/article/yes-that-web-project-should-be-a-pwa
 * https://medium.com/@slightlylate/progressive-apps-escaping-tabs-without-losing-our-soul-3b93a8561955
 * (+) roadmap https://cloudfour.com/thinks/a-progressive-roadmap-for-your-progressive-web-app/
+
+
+### techniques
+* https://developers.google.com/web/updates/2019/02/rendering-on-the-web
 
 
 ## [[Sécurité]]
@@ -137,6 +141,7 @@ Bonnes réflexions:
 * ++ "The website obesity crisis" http://idlewords.com/talks/website_obesity.htm
 * http://www.motherfuckingwebsite.com/ & http://bettermotherfuckingwebsite.com/
 * http://www.theworldsworstwebsiteever.com/
+* https://michel.codes/blogs/ui-as-an-afterthought
 
 Conseils google :
 * https://developers.google.com/web/fundamentals/
@@ -176,6 +181,11 @@ Choix
 * ++++ http://garann.github.io/template-chooser/
 
 [[dustjs]] par linkedin
+
+
+## Performance
+*
+
 
 ## outils
 
