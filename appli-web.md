@@ -185,7 +185,7 @@ Choix
 
 ## Performance
 * https://developers.google.com/web/fundamentals/performance/rail
-* velocirender
+* velocirender https://www.bitovi.com/blog/announcing-velocirender
 
 
 ## outils
