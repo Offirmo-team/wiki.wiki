@@ -184,7 +184,8 @@ Choix
 
 
 ## Performance
-*
+* https://developers.google.com/web/fundamentals/performance/rail
+* velocirender
 
 
 ## outils
