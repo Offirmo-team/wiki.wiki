@@ -1,6 +1,8 @@
 Voir aussi [[MySQL]], [[PostgreSQL]], [[SQLite]]...
 
 
+https://dev.to/helenanders26/sql-series-from-a-to-z-2pk9
+
 ```SQL
 SELECT * FROM CITY WHERE CITY.COUNTRYCODE = 'USA' AND CITY.POPULATION > 100000;
 SELECT NAME FROM CITY WHERE CITY.COUNTRYCODE = 'USA' AND CITY.POPULATION > 120000;
