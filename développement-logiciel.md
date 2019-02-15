@@ -1,6 +1,7 @@
 Voir aussi [[entretien]], [[intégration continue]], [[design patterns]], [[concurrence]], [[i18n]], [[développement mobile]], [[développement web]]...
 
 ## Introduction
+* https://blog.usejournal.com/10-signs-you-will-suck-at-programming-5497a6a52c5c
 ...
 
 
@@ -21,6 +22,7 @@ Voir page dédiée [[Sécurité]].
 
 
 ## apprendre et progresser
+* https://dev.to/pavlosisaris/how-to-transition-from-junior-to-mid-level-developer-part-1-4gig
 * https://dev.to/geekgalgroks/the-introverts-guide-to-professional-development-3408
 * https://dev.to/stealthmusic/the-three-stages-of-a-developer-hp4
 * algorithmes http://jeffe.cs.illinois.edu/teaching/algorithms/
