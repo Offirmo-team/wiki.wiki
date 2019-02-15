@@ -480,7 +480,8 @@ https://css-tricks.com/snippets/css/css-diagnostics/
 * http://www.alsacreations.com/actu/lire/111-display-vous-connaissez.html
 * ...
 
-#### flex / flexbox
+#### flex / flexbox / grid
+* 2019 https://css-irl.info/to-grid-or-to-flex/
 * https://flexbox.ninja/
   * "holy grail" pattern
 * http://www.heydonworks.com/article/the-flexbox-holy-albatross
