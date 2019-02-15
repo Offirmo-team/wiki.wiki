@@ -1,4 +1,4 @@
-Voir aussi [[linux]], [[windows#dev env]], [[macOs# dev env]], [[Environnement de dev open source virtualisé (VOSDE)]], [[Webstorm]]
+Voir aussi [[linux]], [[windows#dev env]], [[macOs# dev env]], [[Environnement de dev open source virtualisé (VOSDE)]], [[Webstorm]], [[VS Code]]
 
 ## polices
 * Input (configurer : "source code pro style") http://input.fontbureau.com/download/
