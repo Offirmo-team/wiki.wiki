@@ -16,6 +16,11 @@ Key elements of an RPG:
 * User interface and graphics
 * Story and setting
 
+MMORPG
+* https://en.wikipedia.org/wiki/List_of_massively_multiplayer_online_role-playing_games
+
+
+## éthique
 Classification:
 * Western http://tvtropes.org/pmwiki/pmwiki.php/Main/WesternRPG
 * Eastern http://tvtropes.org/pmwiki/pmwiki.php/Main/EasternRPG
@@ -29,13 +34,23 @@ Classification:
   * https://www.torn.com/ (feature list)
 
 
-## Classification (parentale)
+### Classification (parentale)
 TODO
 
 
-## Théorie
+
+## Théorie / concepts
 * https://en.wikipedia.org/wiki/Bartle_taxonomy_of_player_types
 * https://en.wikipedia.org/wiki/GNS_theory
+
+### classes
+* 2019 https://www.statista.com/statistics/276318/distribution-of-world-of-warcraft-characters-by-class/
+
+### Butin / items
+* https://www.giantbomb.com/color-coded-loot/3015-4702/
+* http://tvtropes.org/pmwiki/pmwiki.php/Main/ColorCodedItemTiers
+
+
 
 
 ## [[Scénario]]
@@ -55,12 +70,9 @@ Voir [[scénario]]
 Listes
 * http://au.ign.com/lists/top-100-rpgs/1
 
-Butin:
-* https://www.giantbomb.com/color-coded-loot/3015-4702/
-* http://tvtropes.org/pmwiki/pmwiki.php/Main/ColorCodedItemTiers
-
 Stories
 * https://www.wired.com/2014/02/eve-online-battle-of-b-r/
+* https://blog.benjojo.co.uk/post/eve-online-bgp-internet
 
 #### stories
 
