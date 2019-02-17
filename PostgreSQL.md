@@ -10,18 +10,16 @@ http://www.ibm.com/developerworks/library/os-postgresecurity/
 ## Installation
 
 ### cloud
-* heroku
+* [[heroku]], inline addon or:
+```bash
+heroku addons:add heroku-postgresql:dev
+heroku pg:promote HEROKU_POSTGRESQL_CHARCOAL_URL
+```
 
 ### [[Ubuntu]]
 ```bash
 sudo apt-get install postgresql
 sudo apt-get install libpq-dev
-```
-
-### [[heroku]]
-```bash
-heroku addons:add heroku-postgresql:dev
-heroku pg:promote HEROKU_POSTGRESQL_CHARCOAL_URL
 ```
 
 ### config
@@ -38,16 +36,35 @@ sudo /etc/init.d/postgresql restart
 ```
 
 
-## Utilisation : requêtage
-Voir aussi [[SQL]]
+## Utilisation
 
-### Outils
+### Clients
 * officiel https://www.pgadmin.org/
 * https://www.jetbrains.com/datagrip/
 * all https://wiki.postgresql.org/wiki/PostgreSQL_Clients
 
+## connecteurs
 
-### SELECT
+### [[node.js]]
+* http://www.craigkerstiens.com/2015/11/30/massive-node-postgres-an-overview-and-intro/
+  * http://www.craigkerstiens.com/2015/12/08/massive-json/
+* http://rob.conery.io/2015/03/13/bringing-the-power-of-postgres-to-nodejs/
+  * et astuces http://rob.conery.io/category/postgres/
+* https://github.com/brianc/node-postgres
+* bookshelf / knex
+* rdb Object Relational Mapper for postgres https://www.npmjs.org/package/rdb
+* postgres terminal ui https://github.com/bulkan/pggy
+* This is not an ORM, it's a bit more than a query tool https://github.com/robconery/massive-js
+  * https://massive-js.readthedocs.io/en/v2/
+  * http://www.craigkerstiens.com/2015/11/30/massive-node-postgres-an-overview-and-intro/
+
+
+### requêtage
+Voir aussi [[SQL]]
+
+
+
+#### SELECT
 ```bash
 SELECT * FROM users;
 ```
@@ -65,7 +82,7 @@ WHERE
   users.created_at >= date '2014-08-01'
 ```
 
-### WHERE
+#### WHERE
 ```bash
 WHERE
  users.created_at >= date '2014-08-01'
@@ -76,7 +93,7 @@ WHERE (metadata->'some_key') IS NULL
 AND some_id IS NOT NULL
 ```
 
-### ORDER
+#### ORDER
 ```bash
 ORDER BY
   users.created_at ASC,
@@ -84,7 +101,7 @@ ORDER BY
 ```
 
 
-### Gros exemples
+#### Gros exemples
 ```bash
 SELECT
  temp.twitter_export_date,
@@ -136,24 +153,11 @@ ORDER BY
 ```
 
 
-### DELETE
+#### DELETE
 ```bash
 DELETE FROM table WHERE id=123;
 ```
 http://sql.sh/cours/delete
-
-## Utilisation : connecteurs
-
-### [[node.js]]
-* http://www.craigkerstiens.com/2015/11/30/massive-node-postgres-an-overview-and-intro/
-  * http://www.craigkerstiens.com/2015/12/08/massive-json/
-* http://rob.conery.io/2015/03/13/bringing-the-power-of-postgres-to-nodejs/
-  * et astuces http://rob.conery.io/category/postgres/
-* https://github.com/brianc/node-postgres
-* bookshelf / knex
-* rdb Object Relational Mapper for postgres https://www.npmjs.org/package/rdb
-* postgres terminal ui https://github.com/bulkan/pggy
-* This is not an ORM, it's a bit more than a query tool https://github.com/robconery/massive-js
 
 ## Avancé
 
