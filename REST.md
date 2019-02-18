@@ -24,6 +24,7 @@ Pas de standard, voir cas réel:
 ## Conception
 * pragmatic REST http://www.slideshare.net/apigee/rest-design-webinar
 * expérience heroku https://github.com/interagent/http-api-design
+  * gitbook https://geemus.gitbooks.io/http-api-design/content/en/
 * http://restalk-patterns.org/
 
 
