@@ -1,9 +1,16 @@
 Voir aussi [[base de données]].
 
 ## Introduction
+Une base de données "couteau suisse". Fonctionalités:
+* transactions
+* no-sql-like: JSON
+  * https://www.postgresql.org/docs/current/functions-json.html
+  * https://www.postgresql.org/docs/current/datatype-json.html
+* http://rachbelaid.com/postgres-full-text-search-is-good-enough/
 
 Récent:
 * 2019 https://modern-sql.com/blog/2019-02/postgresql-11
+
 
 
 ## Sécurité
