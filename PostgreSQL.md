@@ -69,6 +69,9 @@ sudo /etc/init.d/postgresql restart
   * http://www.craigkerstiens.com/2015/11/30/massive-node-postgres-an-overview-and-intro/
 
 
+### Schéma
+* https://dba.stackexchange.com/questions/45589/what-are-the-valid-formats-of-a-postgresql-schema-name
+
 ### requêtage
 Voir aussi [[SQL]]
 
