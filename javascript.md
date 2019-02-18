@@ -4,6 +4,10 @@ Voir aussi [[navigateur]], [[typescript]], [[appli web]], [[node.js]], [[express
 * +++ https://css-tricks.com/debouncing-throttling-explained-examples/ ([legacy broken](http://drupalmotion.com/article/debounce-and-throttle-visual-explanation))
 
 ## Introduction
+Changements récents
+* 2019 http://2ality.com/2018/02/ecmascript-2019.html
+
+Divers
 * "What you wish you'd known before getting into JavaScript?" https://news.ycombinator.com/item?id=17466391 
 * https://medium.freecodecamp.org/whats-the-difference-between-javascript-and-ecmascript-cba48c73a2b5
 * complet http://superherojs.com/
