@@ -2,7 +2,7 @@ Voir aussi [[navigateur]], [[typescript]], [[appli web]], [[node.js]], [[express
 
 ## Liens rapides
 * +++ https://css-tricks.com/debouncing-throttling-explained-examples/
-* +++ http://drupalmotion.com/article/debounce-and-throttle-visual-explanation
+* +++ https://css-tricks.com/debouncing-throttling-explained-examples/ ([legacy, broken](http://drupalmotion.com/article/debounce-and-throttle-visual-explanation))
 
 ## Introduction
 * "What you wish you'd known before getting into JavaScript?" https://news.ycombinator.com/item?id=17466391 
