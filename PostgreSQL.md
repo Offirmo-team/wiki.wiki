@@ -2,6 +2,9 @@ Voir aussi [[base de données]].
 
 ## Introduction
 
+Récent:
+* 2019 https://modern-sql.com/blog/2019-02/postgresql-11
+
 
 ## Sécurité
 http://www.ibm.com/developerworks/library/os-postgresecurity/
