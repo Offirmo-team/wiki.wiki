@@ -6,7 +6,8 @@ Voir aussi [[serveur]], [[AWS]], [[Solutions de sécurité fullstack]], [[auth]]
 * ++ alternate to Lambda https://blog.cloudflare.com/cloud-computing-without-containers/
 
 ## Sécurité
-Spécificités?
+
+Spécificités: https://github.com/puresec/sas-top-10
 
 Attention aux boucles https://medium.com/@asankha/lambda-programming-errors-that-could-cost-you-thousands-of-dollars-a-day-265dfac354f
 
