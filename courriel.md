@@ -1,7 +1,7 @@
 Voir aussi [[serveur]].
 
 ## Introduction
-...
+Attention au SPAM !
 
 
 ## éléments
@@ -38,36 +38,34 @@ newsletter litmus : http://litmus.com/subscribe
 Test
 * +++ http://www.boomeranggmail.com/respondable/
 
-
 ### technique
 
-#### Templates / frameworks
-* Template fiable ? : http://tedgoas.github.io/Cerberus/
-* https://litmus.com/blog/go-responsive-with-these-7-free-email-templates-from-stamplia
-* http://team-email.co.uk/crowder/
-* http://blog.mailgun.com/transactional-html-email-templates/
-* https://github.com/bevacqua/campaign
+Can I use?
+* https://templates.mailchimp.com/resources/email-client-css-support/
+* https://caniuse.email/
 
 Techniques
-* https://caniuse.email/
 * http://www.alsacreations.com/tuto/lire/1533-un-e-mail-en-html-responsive-multi-clients.html
 * http://designfestival.com/how-to-test-your-html-email-newsletter-before-you-hit-send/
 * http://fr.blog.doodle.com/2012/09/27/doodle-passe-au-html/
   * http://www.campaignmonitor.com/guides/coding/guidelines/
   * http://mailchimp.blogs.com/blog/2006/01/im_a_web_design.html
 
-
-## Outils
+Outils
 * https://litmus.com
 * http://mailin.io/
 * [[mandrill]]
 
-IMAP servers
-* http://www.dovecot.org/
+Templates / frameworks
+* Template fiable ? : http://tedgoas.github.io/Cerberus/
+* https://litmus.com/blog/go-responsive-with-these-7-free-email-templates-from-stamplia
+* http://team-email.co.uk/crowder/
+* http://blog.mailgun.com/transactional-html-email-templates/
+* https://github.com/bevacqua/campaign
 
 
 
-### SPAM
+## SPAM
 http://www.dmarc.org/
 
 éviter le classement en spam
@@ -82,3 +80,7 @@ http://www.dmarc.org/
 
 
 ## à trier
+
+IMAP servers
+* http://www.dovecot.org/
+
