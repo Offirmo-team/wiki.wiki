@@ -4,7 +4,9 @@ Voir aussi [[serveur]].
 ...
 
 
-## format d'une adresse électronique
+## éléments
+
+### adresse électronique
 Incroyablement compliqué. Pas de regexp réellement valide.
 * https://en.wikipedia.org/wiki/Email_address (avec exemples)
 
@@ -23,22 +25,23 @@ Du coup, normalization possible:
 ??
 
 
-## Techniques
+## Contenu
+
+### Conception
+
 newsletter litmus : http://litmus.com/subscribe
 * https://litmus.com/blog/how-to-write-the-perfect-subject-line-infographic/subject-line-infographic
 * https://litmus.com/blog/a-guide-to-animated-gifs-in-email
 * https://litmus.com/blog/25-days-of-inspirational-emails
-* http://blog.boomerangapp.com/2016/02/7-tips-for-getting-more-responses-to-your-emails-with-data/
+* formulation http://blog.boomerangapp.com/2016/02/7-tips-for-getting-more-responses-to-your-emails-with-data/
 
-Outil
+Test
 * +++ http://www.boomeranggmail.com/respondable/
-* http://www.emaillistverify.com/
-* https://github.com/SparkPost/heml
 
 
-## Mise en forme
+### technique
 
-### Templates / frameworks
+#### Templates / frameworks
 * Template fiable ? : http://tedgoas.github.io/Cerberus/
 * https://litmus.com/blog/go-responsive-with-these-7-free-email-templates-from-stamplia
 * http://team-email.co.uk/crowder/
@@ -46,11 +49,13 @@ Outil
 * https://github.com/bevacqua/campaign
 
 Techniques
+* https://caniuse.email/
 * http://www.alsacreations.com/tuto/lire/1533-un-e-mail-en-html-responsive-multi-clients.html
 * http://designfestival.com/how-to-test-your-html-email-newsletter-before-you-hit-send/
 * http://fr.blog.doodle.com/2012/09/27/doodle-passe-au-html/
   * http://www.campaignmonitor.com/guides/coding/guidelines/
   * http://mailchimp.blogs.com/blog/2006/01/im_a_web_design.html
+
 
 ## Outils
 * https://litmus.com
@@ -61,10 +66,6 @@ IMAP servers
 * http://www.dovecot.org/
 
 
-## Contenu
-
-### Formulation
-http://blog.boomerangapp.com/2016/02/7-tips-for-getting-more-responses-to-your-emails-with-data/
 
 ### SPAM
 http://www.dmarc.org/
@@ -74,6 +75,10 @@ http://www.dmarc.org/
 
 * Instructions pour les expéditeurs de messages en masse https://support.google.com/mail/answer/81126
 * http://wpformation.com/newsletters-ne-finissent-en-spam
-* outil de validation http://www.mail-tester.com/
+* outil de validation
+  * http://www.mail-tester.com/
+  * http://www.emaillistverify.com/
+  * https://github.com/SparkPost/heml
+
 
 ## à trier
