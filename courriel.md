@@ -62,6 +62,7 @@ Templates / frameworks
 * http://team-email.co.uk/crowder/
 * http://blog.mailgun.com/transactional-html-email-templates/
 * https://github.com/bevacqua/campaign
+* https://github.com/SparkPost/heml
 
 
 
@@ -76,7 +77,6 @@ http://www.dmarc.org/
 * outil de validation
   * http://www.mail-tester.com/
   * http://www.emaillistverify.com/
-  * https://github.com/SparkPost/heml
 
 
 ## à trier
