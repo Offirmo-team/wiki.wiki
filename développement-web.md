@@ -13,3 +13,6 @@ Débutants:
   * https://developer.mozilla.org/en-US/docs/Learn/JavaScript
 * https://snipcart.com/blog/javascript-beginner-intro-exercises
 * CSS specificity http://batificity.com/
+* JS
+  * https://blog.risingstack.com/learn-javascript-for-free/
+    * https://www.w3schools.com/js/exercise_js.asp?filename=exercise_js_variables1
