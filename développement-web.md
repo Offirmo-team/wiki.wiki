@@ -16,3 +16,4 @@ Débutants:
 * JS
   * https://blog.risingstack.com/learn-javascript-for-free/
     * https://www.w3schools.com/js/exercise_js.asp?filename=exercise_js_variables1
+  * https://learnjavascript.online/app.html
