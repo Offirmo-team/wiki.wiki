@@ -271,6 +271,9 @@ Objet très spécial
 #### crazy
 * https://stackoverflow.com/questions/48270127/can-a-1-a-2-a-3-ever-evaluate-to-true
 
+#### getter setter
+* https://staltz.com/javascript-getter-setter-pyramid.html
+
 ### OO / héritage
 
 #### Constructeur
