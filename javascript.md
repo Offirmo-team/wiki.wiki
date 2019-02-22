@@ -6,6 +6,7 @@ Voir aussi [[navigateur]], [[typescript]], [[appli web]], [[node.js]], [[express
 ## Introduction
 Changements récents
 * 2019 http://2ality.com/2018/02/ecmascript-2019.html
+* finally https://frontarm.com/james-k-nelson/will-finally-run-quiz/
 
 Divers
 * "What you wish you'd known before getting into JavaScript?" https://news.ycombinator.com/item?id=17466391 
