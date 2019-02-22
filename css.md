@@ -231,6 +231,7 @@ border-width: 1px 0px 0px 1px;
 
 #### Avancé
 * http://chrisbewick.com/blog/css/generating-double-borders-with-css/
+* https://blogs.igalia.com/mrego/2019/01/11/an-introduction-to-css-containment/
 
 ### forms
 https://jonathan-harrell.com/advanced-css-form-styling/
