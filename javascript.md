@@ -2,6 +2,7 @@ Voir aussi [[navigateur]], [[typescript]], [[appli web]], [[node.js]], [[express
 
 ## Liens rapides
 * +++ https://css-tricks.com/debouncing-throttling-explained-examples/ ([legacy broken](http://drupalmotion.com/article/debounce-and-throttle-visual-explanation))
+* An emoji guide for your commit messages https://gitmoji.carloscuesta.me/
 
 ## Introduction
 Changements récents
