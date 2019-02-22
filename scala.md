@@ -20,3 +20,11 @@ Some doc
 Ecosystem
 * scalaz https://github.com/scalaz/scalaz
 
+
+
+À trier:
+* https://medium.com/@sinisalouc/demystifying-the-monad-in-scala-cc716bb6f534
+* https://underscore.io/blog/posts/2015/04/14/free-monads-are-simple.html
+* bits https://www.dotnetperls.com/#scala
+* https://blog.knoldus.com/functional-error-handling-in-scala/
+* https://alvinalexander.com/scala/concurrency-with-scala-futures-tutorials-examples
