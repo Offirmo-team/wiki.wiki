@@ -1,18 +1,28 @@
 Voir aussi [[appli web]], [[développement logiciel]]
 
 ## listes
-Restricting: https://developers.google.com/web/updates/2018/06/feature-policy
+* https://developer.mozilla.org/en/docs/Web/API
+* https://developer.microsoft.com/en-us/microsoft-edge/platform/status/
 
-* A list
-  * https://developer.mozilla.org/en/docs/Web/API
-  * https://developer.microsoft.com/en-us/microsoft-edge/platform/status/
 
-## Liste
-* WebRTC https://deepstreamhub.com/tutorials/protocols/webrtc-intro/
+
+## Sélection
+
+Bases
 * [[Service Worker]]
 * Page Lifecycle API (with graph) https://developers.google.com/web/updates/2018/07/page-lifecycle-api
 * ReportingObserver https://developers.google.com/web/updates/2018/07/reportingobserver
-* Navigator https://developer.mozilla.org/en-US/docs/Web/API/Navigator/sendBeacon
+* Navigator (beacon) https://developer.mozilla.org/en-US/docs/Web/API/Navigator/sendBeacon
+
+Communication
+* WebRTC https://deepstreamhub.com/tutorials/protocols/webrtc-intro/
+* broadcast channel https://developer.mozilla.org/en-US/docs/Web/API/Broadcast_Channel_API
+* channel messaging https://developer.mozilla.org/en-US/docs/Web/API/Channel_Messaging_API
+
+
+## Avancé
+Restricting: https://developers.google.com/web/updates/2018/06/feature-policy
+
 
 ## Pseudo
 * WebTorrent https://hacks.mozilla.org/2018/08/dweb-building-a-resilient-web-with-webtorrent/
