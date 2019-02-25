@@ -48,6 +48,9 @@ Fonctionnement
 ## [[internet explorer]]
 Free Virtual Machines from IE8 to MS Edge https://developer.microsoft.com/en-us/microsoft-edge/tools/vms/
 
+* manga ;) https://manganelo.com/chapter/at918385/chapter_1
+
+
 ## [[Opera]]
 
 ## [[Safari]]
