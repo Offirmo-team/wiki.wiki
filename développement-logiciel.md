@@ -32,7 +32,7 @@ Voir page dédiée [[Sécurité]].
 
 ### débats
 * Software disenchantment http://tonsky.me/blog/disenchantment/
-
+* rewrite or not? https://medium.com/@herbcaudill/lessons-from-6-software-rewrite-stories-635e4c8f7c22
 
 ### patterns
 
