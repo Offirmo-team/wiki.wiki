@@ -15,6 +15,9 @@ managerial levels
 * http://www.effectiveengineer.com/blog/what-makes-a-good-engineering-culture
 * onboarding http://www.effectiveengineer.com/blog/how-to-build-a-good-onboarding-process-for-new-hires-at-a-startup
 * https://slackhq.com/the-5-essential-slack-channels-you-didnt-know-your-team-needed-a047d0c5acb3
+* erreurs https://www.linkedin.com/pulse/best-people-quit-do-trust-boss-integrity-far-most-oleg-vishnepolsky/
+* bons articles https://www.atlassian.com/blog
+
 
 ## 1 on 1
 * https://m.signalvnoise.com/how-to-have-an-honest-one-on-one-with-an-employee-24bbddeb0f47
