@@ -16,6 +16,9 @@ Voir -> [[REST]], [[GraphQL]]
 ## Interface
 See [[swagger]]
 * Versionnage: https://stripe.com/blog/api-versioning
+* rpc
+  * https://www.jsonrpc.org/specification
+  * gRPC
 
 ### Mime Types
 http://tools.ietf.org/html/rfc6838
