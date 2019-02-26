@@ -27,6 +27,8 @@ Voir page dédiée [[Sécurité]].
 * https://dev.to/stealthmusic/the-three-stages-of-a-developer-hp4
 * algorithmes http://jeffe.cs.illinois.edu/teaching/algorithms/
 * https://www.inc.com/jt-odonnell/what-20-somethings-need-to-know-about-complaining-to-hr.html
+* pas seulement code https://dev.to/somedood/programming-is-hard-2p87
+
 
 ## expériences
 
