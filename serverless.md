@@ -20,7 +20,13 @@ Attention aux boucles https://medium.com/@asankha/lambda-programming-errors-that
 
 ### open frameworks
 * https://serverless.com/framework/
+  * https://serverless.com/blog/framework-release-v138-websockets/
 * https://github.com/apex/apex
+
+### Netlify
+* https://www.netlify.com/docs/functions/
+* https://functions.netlify.com/examples/
+
 
 ### AWS Lambda
 * +++ simple app https://sigma.slappforge.com/
