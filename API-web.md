@@ -16,6 +16,7 @@ Bases
 
 Communication
 * WebRTC https://deepstreamhub.com/tutorials/protocols/webrtc-intro/
+  * https://peerjs.com/
 * broadcast channel https://developer.mozilla.org/en-US/docs/Web/API/Broadcast_Channel_API
 * channel messaging https://developer.mozilla.org/en-US/docs/Web/API/Channel_Messaging_API
 
