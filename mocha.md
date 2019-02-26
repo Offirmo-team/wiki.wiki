@@ -44,6 +44,31 @@ it('should work', function(signalAsyncTestFinished) {
 it('should work', function() { return <promise> }
 ```
 
+Attendre fin de l'event loop:
+```js
+function currentEventLoopEnd() {
+  return new Promise(resolve => setImmediate(resolve))
+}
+await currentEventLoopEnd()
+```
+
+Complètement contrôler le temps: https://sinonjs.org/releases/v7.2.4/fake-timers/
+```js
+import sinon from 'sinon'
+
+beforeEach(function (){
+  this.clock = sinon.useFakeTimers()
+})
+afterEach(function (){
+  this.clock.restore()
+})
+
+it('should timeout', function() {
+this.clock.tick(510);
+})
+
+```
+
 ### Forcer erreur
 sync
 ```javascript
