@@ -23,3 +23,9 @@ Maps
 * https://en.wikipedia.org/wiki/Constructed_language
 * https://en.wikipedia.org/wiki/Fictional_language
 
+### magie
+
+* éléments, particules (table d'éléments ?)
+* autre dimension
+* affinité avec eau, feu, froid...
+
