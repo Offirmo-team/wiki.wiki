@@ -37,6 +37,7 @@ Tools
 * https://developer.chrome.com/extensions/packaging
 
 #### spécificités FF
+navigate to `about:debugging` to load an unpacked extension.
 ```
 about:addons
 about:debugging#addons
