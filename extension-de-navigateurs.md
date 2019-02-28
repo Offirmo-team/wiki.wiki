@@ -33,7 +33,8 @@ Tools
 
 
 #### spécificités Chrome
-https://developer.chrome.com/extensions/packaging
+* https://medium.freecodecamp.org/how-to-create-and-publish-a-chrome-extension-in-20-minutes-6dc8395d7153
+* https://developer.chrome.com/extensions/packaging
 
 #### spécificités FF
 ```
