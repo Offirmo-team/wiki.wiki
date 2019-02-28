@@ -4,6 +4,9 @@ Voir aussi [[navigateur]], [[Chrome]], [[Firefox]], [[javascript]], [[html]]...
 ## Introduction
 Ajout de capacités. Non trivial. Se poser la question d'un [[bookmarklet]].
 
+Exemples:
+* https://github.com/gorhill/uMatrix
+
 
 ## Sécurité
 
