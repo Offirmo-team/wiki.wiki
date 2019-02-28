@@ -28,4 +28,8 @@ Maps
 * éléments, particules (table d'éléments ?)
 * autre dimension
 * affinité avec eau, feu, froid...
+* https://worldbuilding.stackexchange.com/questions/140159/how-to-make-ice-magic-work-from-a-scientific-point-of-view
+* https://worldbuilding.stackexchange.com/questions/140272/what-are-the-exceptions-to-natural-selection
+* animaux fantastiques
+  * http://blogs.getty.edu/iris/series/book-of-beasts/
 
