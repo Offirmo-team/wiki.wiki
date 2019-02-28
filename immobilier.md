@@ -1,5 +1,8 @@
 https://www.domain.com.au/news/developers-failing-to-build-apartments-for-australian-families-leading-architect-claims-20171107-gzfkfi/
 
+Louer
+* https://www.realestate.com.au/lifestyle/6-signs-you-should-not-rent-that-house/
+
 Critères
 * https://www.realestate.com.au/news/drives-popular-rental-burbs-australia/
 * écoles https://bettereducation.com.au/school/Primary/nsw/map/sydney_top_primary_schools_map_ft.html
