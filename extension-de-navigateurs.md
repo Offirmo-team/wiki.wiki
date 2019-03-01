@@ -4,6 +4,9 @@ Voir aussi [[navigateur]], [[Chrome]], [[Firefox]], [[javascript]], [[html]]...
 ## Introduction
 Ajout de capacités. Non trivial. Se poser la question d'un [[bookmarklet]].
 
+Concepts
+* https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/Anatomy_of_a_WebExtension
+
 Exemples:
 * https://github.com/gorhill/uMatrix
 
