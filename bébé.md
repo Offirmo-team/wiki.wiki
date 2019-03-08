@@ -6,7 +6,9 @@
 ## ...
 
 ### due date
-* 
+* https://www.pregnancybirthbaby.org.au/due-date-calculator
+* "Length of human pregnancy and contributors to its natural variation" https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3777570/
+
 
 
 ## Équipement
