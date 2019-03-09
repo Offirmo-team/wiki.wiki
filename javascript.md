@@ -176,9 +176,14 @@ Voir aussi [[appli web]]
 </html>
 ```
 
-* séquence d'exécution :
-  * http://stackoverflow.com/questions/1795438/load-and-execution-sequence-of-a-web-page
-  * http://stackoverflow.com/questions/8996852/load-and-execute-order-of-scripts
+séquence d'exécution :
+* http://stackoverflow.com/questions/1795438/load-and-execution-sequence-of-a-web-page
+* http://stackoverflow.com/questions/8996852/load-and-execute-order-of-scripts
+
+Priorités
+* https://medium.com/reloading/preload-prefetch-and-priorities-in-chrome-776165961bbf
+* https://developers.google.com/web/fundamentals/performance/resource-prioritization
+* https://developers.google.com/web/updates/2019/02/priority-hints
 
 
 ## Conception
