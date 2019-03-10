@@ -184,6 +184,7 @@ Priorités
 * https://medium.com/reloading/preload-prefetch-and-priorities-in-chrome-776165961bbf
 * https://developers.google.com/web/fundamentals/performance/resource-prioritization
 * https://developers.google.com/web/updates/2019/02/priority-hints
+* table https://addyosmani.com/blog/script-priorities/
 
 
 ## Conception
