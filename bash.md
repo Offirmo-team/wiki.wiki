@@ -171,6 +171,7 @@ popd > /dev/null
 ```
 
 ### paramètres
+https://dev.to/rpalo/handling-arguments-in-bash-scripts-3o5m
 ```bash
 if [[ "$1" = "-h" | $# -gt 1 |]]; then # num of args > 2 or -h
    usage # will exit
