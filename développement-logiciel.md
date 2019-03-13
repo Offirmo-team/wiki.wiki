@@ -19,6 +19,7 @@ Voir page dédiée [[Sécurité]].
 ## histoire
 * https://retrocomputing.stackexchange.com/questions/8946/how-big-is-a-mainframe
 * https://en.wikipedia.org/wiki/History_of_computing_hardware
+* jargon http://catb.org/jargon/html/index.html
 
 
 ## apprendre et progresser
