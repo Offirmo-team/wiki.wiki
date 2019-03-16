@@ -8,6 +8,7 @@ officiel
 
 Quick ref:
 - official explanations about lifecycle methods https://reactjs.org/blog/2018/03/27/update-on-async-rendering.html ! + ce [schéma](https://twitter.com/dan_abramov/status/981898378115256320): ![s](https://user-images.githubusercontent.com/603503/38397822-2187f9e8-3983-11e8-9a39-52c5a74b3c72.jpg) [version interactive](http://projects.wojtekmaj.pl/react-lifecycle-methods-diagram/)
+- proptypes https://github.com/facebook/prop-types#usage
 - https://github.com/deepsweet/hocs
 - hooks https://twitter.com/threepointone/status/1056594421079261185?s=21
 
@@ -58,7 +59,7 @@ Voir aussi [[appli web#Sécurité]]
 * Autobinding
 * backing instances
 * components https://facebook.github.io/react/docs/component-specs.html
-  * props `this.props.xyz` [`.propTypes`](https://reactjs.org/docs/typechecking-with-proptypes.html) [+ext](https://github.com/airbnb/prop-types) `.defaultProps`
+  * props `this.props.xyz` [`.propTypes`](https://github.com/facebook/prop-types#usage) [+ext](https://github.com/airbnb/prop-types) `.defaultProps`
   * state
   * context (as a prop or whatever through a Consumer)
   * lifecycle https://medium.com/react-ecosystem/react-components-lifecycle-ce09239010df
