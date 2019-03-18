@@ -19,7 +19,7 @@ http://blog.broadcom.com/raspberry-pi/want-wi-fi-for-your-raspberry-pi-broadcom-
 ## Installation
 
 * Forum pour débutants http://www.raspberrypi.org/forums/viewforum.php?f=91
-*
+* 2019 instructions https://dev.to/teamxenox/make-a-linux-dev-server-for-less-than-50life--3gc7
 
 ### NOOBS
 Trivial. Mais prend de la place sur la carte...
