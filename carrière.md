@@ -14,6 +14,7 @@ Voir aussi [[développement logiciel]], [[management]], [[entretien]], [[coachin
 
 
 ## progression / par rapport aux débutants
+* https://dev.to/jamesmh/the-stages-of-your-software-development-career-2dd
 * https://dev.to/lpasqualis/7-ranks-of-coderhood-coder-programmer-computer-scientist-developer-engineer-architect-eca
 * https://dev.to/lpasqualis/the-5-problem-solving-skills-of-great-software-developers-4e6
 
