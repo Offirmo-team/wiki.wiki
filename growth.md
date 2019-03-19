@@ -1,6 +1,8 @@
 
 ## Intro
 
+* 2019 tools https://segment.com/blog/the-growth-stacks-of-2019/
+
 
 ## Concepts
 Funnel: AARRR http://startitup.co/guides/374/aarrr-startup-metrics https://www.slideshare.net/dmc500hats/startup-metrics-for-pirates-long-version
