@@ -4,7 +4,7 @@ Voir aussi [[API web]], [[appli web]], [[développement logiciel]]...
 * +++ web architecture https://engineering.videoblocks.com/web-architecture-101-a3224e126947
 * https://dev.to/jsguru_io/dos-and-donts-for-javascript-newbies--5dkl
 
-Débutants:
+### débutants
 * https://internetingishard.com/
 * https://bitsofco.de/what-exactly-is-the-dom/
 * mozilla
