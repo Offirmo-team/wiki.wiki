@@ -6,8 +6,11 @@ Voir aussi : [[développement web]], [[css]], [[appli web]], [[javascript]], [[f
 ## Introduction
 
 Références :
-* <strike>http://joshduck.com/periodic-table.html</strike> https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/HTML5/HTML5_element_list
+* HTML periodical table https://codepen.io/huijing/full/wOXzNx
+* <strike>http://joshduck.com/periodic-table.html</strike> -> https://allthetags.com/
+* https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/HTML5/HTML5_element_list
 * http://html5doctor.com/
+
 
 HTML5
 * http://www.html5rocks.com
