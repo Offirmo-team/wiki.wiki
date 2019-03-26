@@ -11,6 +11,7 @@ https://www.typescriptlang.org/
 * https://www.typescriptlang.org/docs/tutorial.html
 
 News
+* blog https://devblogs.microsoft.com/typescript/
 * +++ https://blog.mariusschulz.com/2017/12/01/typescript-2-4-weak-type-detection
 
 Advocacy
@@ -118,8 +119,11 @@ function status(params: { auth: Auth, teamId: string }): Promise<StatusResult> {
 }
 ```
 
-### module externe
-typings nécessaires + importation `/// <reference path="node_modules/@types/node/index.d.ts" />`
+### typings files
+
+base: `declare module 'murmurhash3js-revisited'`
+
+augmentation technique: http://ideasintosoftware.com/typescript-module-augmentation-vs-declaration/
 
 
 
