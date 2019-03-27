@@ -52,6 +52,7 @@ sudo /etc/init.d/postgresql restart
 * officiel https://www.pgadmin.org/
 * https://www.jetbrains.com/datagrip/
 * all https://wiki.postgresql.org/wiki/PostgreSQL_Clients
+  * https://severalnines.com/blog/top-gui-tools-postgresql
 
 ## connecteurs
 
