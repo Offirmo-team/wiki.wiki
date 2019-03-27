@@ -39,6 +39,9 @@ Misc
 * ;-) http://saijogeorge.com/css-puns/
 * https://css-tricks.com/snippets/css/
 
+Apprendre
+* https://medium.com/@devdevcharlie/things-nobody-ever-taught-me-about-css-5d16be8d5d0e
+
 
 ## Sécurité
 https://frontarm.com/james-k-nelson/how-can-i-use-css-in-js-securely/
