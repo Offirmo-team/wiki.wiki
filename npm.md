@@ -83,13 +83,17 @@ npm init
 | `sideEffects` | non-standard | `true | false` [lien](https://github.com/stereobooster/package.json#sideeffects)
 | `jsnext:main` | non-standard, deprecated? | Pointe vers code ultra-moderne. use `module` instead? (résumé),[https://shuheikagawa.com/blog/2017/01/05/main-jsnext-main-and-module/] [discussion](https://github.com/rollup/rollup/issues/969), [déprécation](https://github.com/parcel-bundler/parcel/commit/f75941c3cfeb189578e3f2f9579dc9909da1d7c0)
 
-
-
 #### peerDependencies
 Utilisé pour les dépendences inversées. Non pas "j'utilise X" mais "je suis un plugin de X"
 
 https://github.com/npm/npm/issues/5080
 
+### badges
+Voir [récent](https://www.npmjs.com/package/@offirmo/globalthis-ponyfill)
+
+* https://shields.io/
+* https://badgen.net/
+* moins bien https://badge.fury.io/for/js
 
 ### scripts
 * http://blog.keithcirkel.co.uk/how-to-use-npm-as-a-build-tool/
