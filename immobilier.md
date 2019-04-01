@@ -16,6 +16,7 @@ Critères
 
 Prix
 * https://www.domain.com.au/advice/how-to-set-the-perfect-price-guide-for-your-home-in-sydneys-real-estate-market-20180403-h0xplf/
+* https://www.abc.net.au/news/2019-03-19/house-prices-abs-december-quarter-2018/10915740
 
 
 1st home
