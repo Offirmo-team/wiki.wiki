@@ -61,6 +61,7 @@ npm outdated
 
 ### package.json
 écrire un package.json pour déclarer ses dépendances :
+* 2019 excellente référence des champs https://github.com/stereobooster/package.json
 * reférence officielle https://docs.npmjs.com/creating-a-package-json-file https://npmjs.org/doc/files/package.json.html
 * http://fredkschott.com/post/2014/02/npm-no-longer-defaults-to-tildes/
 * erreurs de conception
@@ -72,15 +73,14 @@ npm init
 ```
 
 | champ | statut | description |
-| --- | --- | --- |
+| --- | :---: | --- |
 | `name` | **obligatoire** | … |
 | `version` | **obligatoire** | [semantic versioning guidelines](https://docs.npmjs.com/about-semantic-versioning) |
 | `author` | *optionnel* | `Offirmo <offirmo.net@gmail.com> (http://example.com)`
-| `main` | *optionnel* | ... |
+| `main` | *optionnel* | supposed to expose old, CJS code |
 | `module` | non-standard | should be used to expose a ESM module version of the code. (reference)[https://github.com/rollup/rollup/wiki/pkg.module] ([also](ttps://github.com/rollup/rollup/issues/969))
-| `types` | non-standard | `"index.d.ts",`
-| `typings` | non-standard | `"index.d.ts",`
-| `sideEffects` | non-standard | `true | false`
+| `typings` or `types` | non-standard | `"index.d.ts",` [détails](https://github.com/stereobooster/package.json#types)
+| `sideEffects` | non-standard | `true | false` [lien](https://github.com/stereobooster/package.json#sideeffects)
 | `jsnext:main` | non-standard, deprecated? | Pointe vers code ultra-moderne. use `module` instead? (résumé),[https://shuheikagawa.com/blog/2017/01/05/main-jsnext-main-and-module/] [discussion](https://github.com/rollup/rollup/issues/969), [déprécation](https://github.com/parcel-bundler/parcel/commit/f75941c3cfeb189578e3f2f9579dc9909da1d7c0)
 
 
