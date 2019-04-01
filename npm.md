@@ -81,7 +81,7 @@ npm init
 | `types` | non-standard | `"index.d.ts",`
 | `typings` | non-standard | `"index.d.ts",`
 | `sideEffects` | non-standard | `true | false`
-| `jsnext:main` | deprecated | use `module` instead, https://github.com/rollup/rollup/issues/969 [also here](https://github.com/parcel-bundler/parcel/commit/f75941c3cfeb189578e3f2f9579dc9909da1d7c0)
+| `jsnext:main` | non-standard, deprecated? | Pointe vers code ultra-moderne. use `module` instead? (résumé),[https://shuheikagawa.com/blog/2017/01/05/main-jsnext-main-and-module/] [discussion](https://github.com/rollup/rollup/issues/969), [déprécation](https://github.com/parcel-bundler/parcel/commit/f75941c3cfeb189578e3f2f9579dc9909da1d7c0)
 
 
 
