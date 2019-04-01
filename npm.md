@@ -14,7 +14,10 @@ Advocacy / controversy
 
 
 ## sécurité
-* https://twitter.com/nzgb/status/892388610896429056
+
+* rogue `crossenv` https://twitter.com/nzgb/status/892388610896429056
+* leftpad
+* rogue xxx
 
 
 ## Utilisation - consommation
@@ -58,7 +61,7 @@ npm outdated
 
 ### package.json
 écrire un package.json pour déclarer ses dépendances :
-* ref https://npmjs.org/doc/files/package.json.html
+* reférence officielle https://docs.npmjs.com/creating-a-package-json-file https://npmjs.org/doc/files/package.json.html
 * http://fredkschott.com/post/2014/02/npm-no-longer-defaults-to-tildes/
 * erreurs de conception
   * Attention aux singletons déguisés. npm n'est pas pour l'injection de dépendances ! http://bites.goodeggs.com/posts/commonjs-modules-make-brittle-singletons/
@@ -67,6 +70,14 @@ npm outdated
 yarn init
 npm init
 ```
+
+| champ | statut | description |
+| --- | --- | --- |
+| `name` | **obligatoire** | … |
+| `version` | **obligatoire** | [semantic versioning guidelines](https://docs.npmjs.com/about-semantic-versioning) |
+| `author` | *optionel* | `Offirmo <offirmo.net@gmail.com> (http://example.com)`
+| `main` | *optionel* | ... |
+
 
 #### peerDependencies
 Utilisé pour les dépendences inversées. Non pas "j'utilise X" mais "je suis un plugin de X"
