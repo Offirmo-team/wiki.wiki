@@ -5,23 +5,19 @@ Site officiel https://npmjs.org/
 * https://npmjs.org/doc
 * https://npmjs.org/doc/README.html
 
-Conseils
+Conseils / meilleures pratiques
 * http://blog.ponyfoo.com/2013/12/14/9-quick-tips-about-npm
 * http://dontkry.com/posts/code/modules-the-right-way.html
 
 Advocacy / controversy
-* http://www.jongleberry.com/why-i-hate-npm.html
-
-Fondamentaux
-* http://dontkry.com/posts/code/modules-the-right-way.html
+* ...
 
 
 ## sécurité
 * https://twitter.com/nzgb/status/892388610896429056
 
 
-## Utilisation
-* Création d'un module : voir aussi [[module web]].
+## Utilisation - consommation
 * doit-on ajouter node_modules dans git ou pas ? http://www.futurealoof.com/posts/nodemodules-in-git.html
 
 ### choix d'un module / évaluation
@@ -32,6 +28,34 @@ Fondamentaux
 * http://libscore.com/#libs
 * https://stats.js.org/
 
+### installation
+```bash
+yarn add xxx
+yarn add -D xxx@...
+
+npm install   https://www.npmjs.org/doc/cli/npm-install.html
+npm update    also install missing package https://www.npmjs.org/doc/cli/npm-update.html
+npm prune     https://www.npmjs.org/doc/cli/npm-prune.html
+npm prune --production
+```
+
+Pointer directement sur github
+```bash
+"foo": "git://github.com/user/foo.git#commit-ish"
+```
+
+### maintenance
+```bash
+yarn outdated
+npm outdated
+```
+
+
+
+
+## utilisation - création
+* Création d'un module : voir aussi [[module web]].
+
 ### package.json
 écrire un package.json pour déclarer ses dépendances :
 * ref https://npmjs.org/doc/files/package.json.html
@@ -40,36 +64,15 @@ Fondamentaux
   * Attention aux singletons déguisés. npm n'est pas pour l'injection de dépendances ! http://bites.goodeggs.com/posts/commonjs-modules-make-brittle-singletons/
 
 ```bash
+yarn init
 npm init
 ```
 
-https://github.com/substack/pkginit
+#### peerDependencies
+Utilisé pour les dépendences inversées. Non pas "j'utilise X" mais "je suis un plugin de X"
 
-```bash
-~1.2.3 will match all 1.2.x versions but will miss 1.3.0
-The caret, on the other hand, is more relaxed.
-^1.2.3 will match any 1.x.x release including 1.3.0, but will hold off on 2.0.0
-npm’s semantic versioning parser clarifies the distinction:
-   ~1.2.3 := >=1.2.3-0 <1.3.0-0 “Reasonably close to 1.2.3”.
-   ^1.2.3 := >=1.2.3-0 <2.0.0-0 “Compatible with 1.2.3”.
-```
+https://github.com/npm/npm/issues/5080
 
-github
-```bash
-"foo": "git://github.com/user/foo.git#commit-ish"
-```
-
-installer
-```bash
-npm install   https://www.npmjs.org/doc/cli/npm-install.html
-npm update    also install missing package https://www.npmjs.org/doc/cli/npm-update.html
-npm prune     https://www.npmjs.org/doc/cli/npm-prune.html
-```
-
-```bash
-npm install toto --save
-npm prune --production
-```
 
 ### scripts
 * http://blog.keithcirkel.co.uk/how-to-use-npm-as-a-build-tool/
@@ -90,35 +93,32 @@ Les scripts suivants sont appelables sans "run" :
 npm run i
 ```
 
-### verrouiller les dépendances
 
-#### shrinkwrap
-npm shrinkwrap   https://www.npmjs.org/doc/cli/npm-shrinkwrap.html
-* https://npmjs.org/doc/shrinkwrap.html
+### verrouiller les dépendances
 
 #### yarn !
 yarn.lock
 
-#### autres
+
+#### autres (périmé)
+npm shrinkwrap
+* https://www.npmjs.org/doc/cli/npm-shrinkwrap.html
+* https://npmjs.org/doc/shrinkwrap.html
+
 https://github.com/JamieMason/shrinkpack
 
-### peerDependencies
-Utilisé pour les dépendences inversées. Non pas "j'utilise X" mais "je suis un plugin de X"
+### avancé
 
-https://github.com/npm/npm/issues/5080
+#### scripts avancés
+* https://github.com/mysticatea/npm-run-all
 
-### npm dedupe
-https://www.npmjs.org/doc/cli/npm-dedupe.html
+#### version avancées
+beta, next (be careful of "latest")
+* https://medium.com/@mbostock/prereleases-and-npm-e778fc5e2420
+* https://coderwall.com/p/l_7acq/publish-beta-versions-of-npm-modules
 
-### npm link
-outil d'aide https://www.npmjs.org/package/npm-workspace
-
-### distribution tags
+#### distribution tags
 https://medium.com/greenkeeper-blog/one-simple-trick-for-javascript-package-maintainers-to-avoid-breaking-their-user-s-software-and-to-6edf06dc5617
-
-### maintenir à jour
-* npm outdated
-* http://blog.js-republic.com/keep-npm-dependencies-up-to-date/
 
 
 
@@ -144,55 +144,8 @@ yarn self-update
 
 ## avancé
 
-### scripts avancés
-* https://github.com/mysticatea/npm-run-all
-
-### version avancées
-beta, next (be careful of "latest")
-* https://medium.com/@mbostock/prereleases-and-npm-e778fc5e2420
-* https://coderwall.com/p/l_7acq/publish-beta-versions-of-npm-modules
 
 ### écosystème (?)
-
-#### miroirs
-* http://stackoverflow.com/questions/7575627/can-you-host-a-private-repository-for-your-organization-to-use-with-npm
-* http://mixu.net/npm_lazy/
-* https://github.com/nolanlawson/local-npm
-* https://www.npmjs.com/package/npm-lazy-mirror
-* https://github.com/rlidwka/sinopia http://thejackalofjavascript.com/maintaining-a-private-npm-registry/
-
-Archi conseillée :
-```bash
-npm-pkgr
-   |
-  npm
-   |
-local registry = lazy_npm
-   |
-lazy_npm
-   |
-real registry https://registry.npmjs.org/
-```
-http://mixu.net/npm_lazy/
-```bash
-npm install -g npm_lazy
-npm_lazy --init > ~/npm_lazy.config.js
-npm_lazy --config ~/npm_lazy.config.js  (interactive)
-npm config set registry http://localhost:8080/
-npm cache clean
-```
-Rappel en cas de besoin :
-```bash
-npm config set registry https://registry.npmjs.org/
-```
-
-* voir aussi, quand bug corrigés, https://github.com/dominictarr/npmd
-
-#### accélération
-* Cache local des node_modules avec symlink https://github.com/vvo/npm-pkgr
-* npm-serve https://blog.plaid.com/npmserve/
-* outil alternatif http://gugel.io/ied/
-
 
 ### changer le repository
 * par défaut :
@@ -208,18 +161,9 @@ http://registry.npmjs.eu/
 ### licences
 https://www.npmjs.org/package/nlf
 
+### divers
 
-
-## modules
-
-### npm unused
-https://github.com/mirek/node-unused-deps
-```bash
-npm install -g unused-deps
-unused-deps
-```
-
-### graphe
+#### graphe
 * https://github.com/pahen/madge/
 * http://npm.broofa.com/
 
@@ -316,4 +260,52 @@ Automatisation
 ```
 
 
+## TOSORT
+### npm dedupe
+https://www.npmjs.org/doc/cli/npm-dedupe.html
+
+### npm link
+outil d'aide https://www.npmjs.org/package/npm-workspace
+
 * https://nodesource.com/blog/seven-more-npm-tricks-to-knock-your-wombat-socks-off
+
+
+#### miroirs
+* http://stackoverflow.com/questions/7575627/can-you-host-a-private-repository-for-your-organization-to-use-with-npm
+* http://mixu.net/npm_lazy/
+* https://github.com/nolanlawson/local-npm
+* https://www.npmjs.com/package/npm-lazy-mirror
+* https://github.com/rlidwka/sinopia http://thejackalofjavascript.com/maintaining-a-private-npm-registry/
+
+Archi conseillée :
+```bash
+npm-pkgr
+   |
+  npm
+   |
+local registry = lazy_npm
+   |
+lazy_npm
+   |
+real registry https://registry.npmjs.org/
+```
+http://mixu.net/npm_lazy/
+```bash
+npm install -g npm_lazy
+npm_lazy --init > ~/npm_lazy.config.js
+npm_lazy --config ~/npm_lazy.config.js  (interactive)
+npm config set registry http://localhost:8080/
+npm cache clean
+```
+Rappel en cas de besoin :
+```bash
+npm config set registry https://registry.npmjs.org/
+```
+
+* voir aussi, quand bug corrigés, https://github.com/dominictarr/npmd
+
+#### accélération
+* Cache local des node_modules avec symlink https://github.com/vvo/npm-pkgr
+* npm-serve https://blog.plaid.com/npmserve/
+* outil alternatif http://gugel.io/ied/
+
