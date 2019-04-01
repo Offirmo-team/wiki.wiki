@@ -75,8 +75,14 @@ npm init
 | --- | --- | --- |
 | `name` | **obligatoire** | … |
 | `version` | **obligatoire** | [semantic versioning guidelines](https://docs.npmjs.com/about-semantic-versioning) |
-| `author` | *optionel* | `Offirmo <offirmo.net@gmail.com> (http://example.com)`
-| `main` | *optionel* | ... |
+| `author` | *optionnel* | `Offirmo <offirmo.net@gmail.com> (http://example.com)`
+| `main` | *optionnel* | ... |
+| `module` | non-standard | should be used to expose a ESM module version of the code. (reference)[https://github.com/rollup/rollup/wiki/pkg.module] ([also](ttps://github.com/rollup/rollup/issues/969))
+| `types` | non-standard | `"index.d.ts",`
+| `typings` | non-standard | `"index.d.ts",`
+| `sideEffects` | non-standard | `true | false`
+| `jsnext:main` | deprecated | use `module` instead, https://github.com/rollup/rollup/issues/969 [also here](https://github.com/parcel-bundler/parcel/commit/f75941c3cfeb189578e3f2f9579dc9909da1d7c0)
+
 
 
 #### peerDependencies
