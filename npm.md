@@ -6,7 +6,7 @@ Site officiel https://npmjs.org/
 * https://npmjs.org/doc/README.html
 
 Conseils / meilleures pratiques
-* http://blog.ponyfoo.com/2013/12/14/9-quick-tips-about-npm
+* 2013 http://blog.ponyfoo.com/2013/12/14/9-quick-tips-about-npm
 * http://dontkry.com/posts/code/modules-the-right-way.html
 
 Advocacy / controversy
@@ -20,44 +20,16 @@ Advocacy / controversy
 * rogue xxx
 
 
-## Utilisation - consommation
-* doit-on ajouter node_modules dans git ou pas ? http://www.futurealoof.com/posts/nodemodules-in-git.html
-
-### choix d'un module / évaluation
-* http://gittrends.io/
-* http://www.packagequality.com/#?package=inversify
-* http://node-modules.com/
-* https://npms.io/
-* http://libscore.com/#libs
-* https://stats.js.org/
-
-### installation
-```bash
-yarn add xxx
-yarn add -D xxx@...
-
-npm install   https://www.npmjs.org/doc/cli/npm-install.html
-npm update    also install missing package https://www.npmjs.org/doc/cli/npm-update.html
-npm prune     https://www.npmjs.org/doc/cli/npm-prune.html
-npm prune --production
-```
-
-Pointer directement sur github
-```bash
-"foo": "git://github.com/user/foo.git#commit-ish"
-```
-
-### maintenance
-```bash
-yarn outdated
-npm outdated
-```
-
-
-
-
 ## utilisation - création
 * Création d'un module : voir aussi [[module web]].
+
+Checklist:
+* [ ] champs package.json
+* [ ] README
+* [ ] CHANGELOG
+* [ ] size-limit
+* [ ] dépendence tslib OU BIEN vérif pas besoin
+
 
 ### package.json
 écrire un package.json pour déclarer ses dépendances :
@@ -114,20 +86,6 @@ Les scripts suivants sont appelables sans "run" :
 npm run i
 ```
 
-
-### verrouiller les dépendances
-
-#### yarn !
-yarn.lock
-
-
-#### autres (périmé)
-npm shrinkwrap
-* https://www.npmjs.org/doc/cli/npm-shrinkwrap.html
-* https://npmjs.org/doc/shrinkwrap.html
-
-https://github.com/JamieMason/shrinkpack
-
 ### avancé
 
 #### scripts avancés
@@ -141,6 +99,54 @@ beta, next (be careful of "latest")
 #### distribution tags
 https://medium.com/greenkeeper-blog/one-simple-trick-for-javascript-package-maintainers-to-avoid-breaking-their-user-s-software-and-to-6edf06dc5617
 
+
+
+
+## Utilisation - consommation
+* doit-on ajouter node_modules dans git ou pas ? http://www.futurealoof.com/posts/nodemodules-in-git.html
+
+### choix d'un module / évaluation
+* http://gittrends.io/
+* http://www.packagequality.com/#?package=inversify
+* http://node-modules.com/
+* https://npms.io/
+* http://libscore.com/#libs
+* https://stats.js.org/
+
+### installation
+```bash
+yarn add xxx
+yarn add -D xxx@...
+
+npm install   https://www.npmjs.org/doc/cli/npm-install.html
+npm update    also install missing package https://www.npmjs.org/doc/cli/npm-update.html
+npm prune     https://www.npmjs.org/doc/cli/npm-prune.html
+npm prune --production
+```
+
+Pointer directement sur github
+```bash
+"foo": "git://github.com/user/foo.git#commit-ish"
+```
+
+### maintenance
+```bash
+yarn outdated
+npm outdated
+```
+
+### verrouiller les dépendences
+
+#### yarn !
+yarn.lock
+
+
+#### autres (périmé)
+npm shrinkwrap
+* https://www.npmjs.org/doc/cli/npm-shrinkwrap.html
+* https://npmjs.org/doc/shrinkwrap.html
+
+https://github.com/JamieMason/shrinkpack
 
 
 ## Alternatives
