@@ -1,8 +1,3 @@
-<h1 align="center">
-	Hello World Npm<br>
-	<img src="https://user-images.githubusercontent.com/603503/55364170-5b95a800-552b-11e9-80d7-23823f08aebc.png" alt="Offirmo’s quality seal">
-</h1>
-
 Voir aussi [[node.js]], [[module web]], [[grunt]], [[bower]]
 
 ## Introduction
