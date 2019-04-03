@@ -29,6 +29,14 @@ Checklist:
 * [ ] CHANGELOG
 * [ ] size-limit
 * [ ] dépendence tslib OU BIEN vérif pas besoin
+* [ ] badges (attention aux erreurs de copier/coller)
+* [ ] whitelist
+* [ ] test usage seul (is-npm-module-consumable)
+* [ ] 
+
+### README
+* https://coderwall.com/p/iftc1q/centered-text-and-images-in-github-markdown
+* https://ourcodeworld.com/articles/read/162/tips-and-tricks-that-you-probably-don-t-know-with-the-github-markdown-in-readme-md-files
 
 
 ### package.json
@@ -54,6 +62,11 @@ npm init
 | `typings` or `types` | non-standard | `"index.d.ts",` [détails](https://github.com/stereobooster/package.json#types)
 | `sideEffects` | non-standard | `true | false` [lien](https://github.com/stereobooster/package.json#sideeffects)
 | `jsnext:main` | non-standard, deprecated? | Pointe vers code ultra-moderne. use `module` instead? (résumé),[https://shuheikagawa.com/blog/2017/01/05/main-jsnext-main-and-module/] [discussion](https://github.com/rollup/rollup/issues/969), [déprécation](https://github.com/parcel-bundler/parcel/commit/f75941c3cfeb189578e3f2f9579dc9909da1d7c0)
+
+ATTENTION whitelist!
+* https://medium.com/@jdxcode/for-the-love-of-god-dont-use-npmignore-f93c08909d8d
+* `files: [...]` https://docs.npmjs.com/misc/developers
+
 
 #### peerDependencies
 Utilisé pour les dépendences inversées. Non pas "j'utilise X" mais "je suis un plugin de X"
