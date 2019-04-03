@@ -70,9 +70,11 @@ ATTENTION whitelist!
 
 
 #### peerDependencies
-Utilisé pour les dépendences inversées. Non pas "j'utilise X" mais "je suis un plugin de X"
+Subtil. Questions à se poser:
+* est-ce que cette dépendence doit absolument être présente en une seule version? Ex. React vs tslib
+* est-ce que l'utilisateur final doit avoir conscience de cette dépendence? Car peerDeps nécessite une install manuelle par l'utilisateur final depuis npm 3+
+* Utilisé pour les dépendences inversées. Non pas "j'utilise X" mais "je suis un plugin de X"
 
-https://github.com/npm/npm/issues/5080
 
 ### badges
 Voir [récent](https://www.npmjs.com/package/@offirmo/globalthis-ponyfill)
@@ -80,6 +82,7 @@ Voir [récent](https://www.npmjs.com/package/@offirmo/globalthis-ponyfill)
 * https://shields.io/
 * https://badgen.net/
 * moins bien https://badge.fury.io/for/js
+
 
 ### scripts
 * http://blog.keithcirkel.co.uk/how-to-use-npm-as-a-build-tool/
