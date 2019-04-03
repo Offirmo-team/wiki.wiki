@@ -21,7 +21,8 @@ Advocacy / controversy
 
 
 ## utilisation - création
-* Création d'un module : voir aussi [[module web]].
+* voir aussi [[module web]].
+* référence: https://docs.npmjs.com/packages-and-modules/contributing-packages-to-the-registry
 
 Checklist:
 * [ ] champs package.json
