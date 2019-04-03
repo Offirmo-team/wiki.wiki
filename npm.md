@@ -33,7 +33,7 @@ Checklist:
 * [ ] badges (attention aux erreurs de copier/coller)
 * [ ] whitelist
 * [ ] test usage seul (is-npm-module-consumable)
-* [ ] 
+  * [ ] check exposed items
 
 ### README
 * https://coderwall.com/p/iftc1q/centered-text-and-images-in-github-markdown
