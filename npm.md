@@ -15,6 +15,7 @@ Advocacy / controversy
 
 ## sécurité
 
+* 2018 compilation https://hackernoon.com/what-if-we-could-verify-npm-packages-c2a319cff758
 * rogue `crossenv` https://twitter.com/nzgb/status/892388610896429056
 * leftpad
 * rogue xxx
