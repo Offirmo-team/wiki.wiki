@@ -34,6 +34,7 @@ Checklist:
 * [ ] whitelist
 * [ ] test usage seul (is-npm-module-consumable)
   * [ ] check exposed items
+* [ ] **repo propre et pushé!**
 
 ### README
 * https://coderwall.com/p/iftc1q/centered-text-and-images-in-github-markdown
