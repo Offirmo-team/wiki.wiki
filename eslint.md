@@ -1,31 +1,25 @@
 Voir aussi [[javascript]], [[tslint]], [[jshint]]
 
 ## Introduction
-
-Officiel
-* https://eslint.org/
-
-Tuto
-* https://medium.com/the-node-js-collection/why-and-how-to-use-eslint-in-your-project-742d0bc61ed7
+Site officiel https://eslint.org/
 
 
 ## Utilisation
+Voir le monorepo !
 
-### options
 * getting started https://eslint.org/docs/user-guide/getting-started
-* bon départ:
-  * `yarn add -D eslint` ou `npm install eslint --save-dev`
-  * `./node_modules/.bin/eslint --init`
-* liste des options https://eslint.org/docs/rules/
-* cascade d'options
-* rules: `off` -> `warn` -> `error`
 * Good envs: `"env": { … }`: `browser`, `node`, `shared-node-browser`, `mocha` https://eslint.org/docs/user-guide/configuring#specifying-environments
-* Good rules
-  * `'no-console': 'warn',`
 
 ### rules
+Référence:
+* rules intégrées https://github.com/eslint/eslint/tree/master/docs/rules [alt](https://eslint.org/docs/rules/)
+* rules [typescript](https://github.com/typescript-eslint/typescript-eslint/tree/master/packages/eslint-plugin/docs/rules)
+* rules [promise](https://github.com/xjamundx/eslint-plugin-promise/tree/master/docs/rules)
+
+Config:
 * `Severity should be one of the following: 0 = off, 1 = warn, 2 = error`
 * alternative (plus lisible): `off`, `warn` or `error`
+* rules: `off` -> `warn` -> `error`
 * complex `'linebreak-style': ['error', 'unix'],`
 
 ### désactivations locales
@@ -35,29 +29,21 @@ Comment outrepasser (seulement quand c'est vraiment légitime !) certains messag
 * https://github.com/eslint/eslint/issues/6903
 * https://stackoverflow.com/questions/27732209/turning-off-eslint-rule-for-a-specific-line
 
-
 ```javascript
 /* global foo */
+
 /* eslint-disable */
 ...
 /* eslint-enable */
-
 ...
-
 
 var thing = new Thing(); // eslint-disable-line
 var thing = new Thing(); // eslint-disable-line no-use-before-define
-
-/* eslint-disable */
-...
-/* eslint-enable */
-
 
 /* eslint-disable no-alert, no-console */
 alert('foo');
 console.log('bar');
 /* eslint-enable no-alert, no-console */
-
 ```
 
 Pour un dossier entier:
