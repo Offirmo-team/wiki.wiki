@@ -15,6 +15,7 @@ Référence:
 * rules intégrées https://github.com/eslint/eslint/tree/master/docs/rules [alt](https://eslint.org/docs/rules/)
 * rules [typescript](https://github.com/typescript-eslint/typescript-eslint/tree/master/packages/eslint-plugin/docs/rules)
 * rules [promise](https://github.com/xjamundx/eslint-plugin-promise/tree/master/docs/rules)
+* rules [node](https://github.com/mysticatea/eslint-plugin-node/tree/master/docs/rules)
 
 Config:
 * `Severity should be one of the following: 0 = off, 1 = warn, 2 = error`
