@@ -8,24 +8,6 @@ Site officiel : https://mochajs.org/
 
 ### Général
 ```javascript
-if (typeof define !== 'function') { var define = require('amdefine')(module); }
-
-define(
-[
-	'chai',
-	'offirmo/restlink/response',
-	'mocha'
-],
-function(chai, CUT) {
-	'use strict';
-
-	var expect = chai.expect;
-	//chai.should(); beware IE
-       chai.config.includeStack = true; // turn on stack trace
-       chai.config.showDiff = true;
-```
-
-```javascript
 	describe('restlink Response', function() {
 
 		describe('instantiation', function() {
