@@ -7,6 +7,7 @@ Conseils Google
 Autres
 * http://uxdesign.cc/
 * +++ bonnes pratiques http://goodui.org/ (http://improve.goodui.org/)
+* +++ ironique https://medium.com/s/silicon-satire/how-to-design-for-the-modern-web-52eaa926bae2
 * https://developer.apple.com/library/ios/#documentation/UserExperience/Conceptual/MobileHIG/Introduction/Introduction.html
 * Crafting beautiful UX with API requests https://uxdesign.cc/crafting-beautiful-ux-with-api-requests-56e7dcc2f58e
 * close icon https://medium.com/tap-to-dismiss/tap-to-dismiss-fbc66bdf500a
