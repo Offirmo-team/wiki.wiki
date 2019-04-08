@@ -404,6 +404,8 @@ https://medium.com/curated-by-versett/dont-eject-your-create-react-app-b123c5247
 ### perfs / optimisation
 https://facebook.github.io/react/docs/advanced-performance.html
 
+* Wireframe rendering "In some cases rendering or re-rendering a lot of heavy components is necessary. Our solution to this is to use what we call Wireframes. Wireframes are non-interactive versions of heavy interactive components. For example, for a heavy Input component we might have a wireframe that is just a simple div with text in it. We can render wireframes until the Component is interacted with, or while scrolling through a large list of items."
+* "Use indexed maps instead of naive denormalization" = instead of an array, store by map id => item to avoid searches
 * https://cdb.reacttraining.com/react-inline-functions-and-performance-bdff784f5578
 * React beautiful DnD
 ** https://medium.com/@alexandereardon/performance-optimisations-for-react-applications-b453c597b191
