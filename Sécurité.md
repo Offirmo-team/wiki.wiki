@@ -71,7 +71,8 @@ http://blog.codinghorror.com/your-password-is-too-damn-short/
 
 ## Attaques
 * http://en.wikipedia.org/wiki/Session_hijacking
-*
+* underhanded https://en.wikipedia.org/wiki/Underhanded_C_Contest
+* obfuscated https://www.ioccc.org/
 
 
 ## Cas réels
