@@ -125,6 +125,8 @@ base: `declare module 'murmurhash3js-revisited'`
 
 augmentation technique: http://ideasintosoftware.com/typescript-module-augmentation-vs-declaration/
 
+### divers
+* method overloading https://medium.com/@kevinkreuzer/typescript-method-overloading-c256dd63245a
 
 
 ## écosystème
