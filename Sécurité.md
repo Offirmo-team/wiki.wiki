@@ -71,8 +71,6 @@ http://blog.codinghorror.com/your-password-is-too-damn-short/
 
 ## Attaques
 * http://en.wikipedia.org/wiki/Session_hijacking
-* underhanded https://en.wikipedia.org/wiki/Underhanded_C_Contest
-* obfuscated https://www.ioccc.org/
 
 
 ## Cas réels
@@ -94,7 +92,10 @@ Hardware
 ## Erreurs simulables
 * concours X
 * http://en.wikipedia.org/wiki/Fisher-Yates_shuffle  /  http://www.robweir.com/blog/2010/02/microsoft-random-browser-ballot.html
-* https://underhandedcrypto.com/2015/03/07/announcing-the-underhanded-champs/
+* underhanded
+  * https://underhandedcrypto.com/2015/03/07/announcing-the-underhanded-champs/
+  * https://en.wikipedia.org/wiki/Underhanded_C_Contest
+  * obfuscated https://www.ioccc.org/
 * PIN number analysis http://www.datagenetics.com/blog/september32012/index.html
 
 
