@@ -17,3 +17,6 @@ Voir aussi [[API web]], [[appli web]], [[développement logiciel]]...
   * https://blog.risingstack.com/learn-javascript-for-free/
     * https://www.w3schools.com/js/exercise_js.asp?filename=exercise_js_variables1
   * https://learnjavascript.online/app.html
+
+### outils
+* responsive http://www.responsinator.com/
