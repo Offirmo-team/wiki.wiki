@@ -312,6 +312,7 @@ Développeurs marquants (fr)
     * http://www.doolwind.com/blog/programmer-personality-test/
     * http://www.infoworld.com/d/developer-world/programming-iq-test-round-1-166
     * http://www.infoworld.com/d/adventures-in-it/programming-iq-test-round-2-224
+* microservices https://allegro.tech/2019/04/from-php-to-java-and-back-again.html
 
 Blogs
 * http://www.codinghorror.com/blog/
