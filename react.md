@@ -414,6 +414,7 @@ https://facebook.github.io/react/docs/advanced-performance.html
 ** https://medium.com/@alexandereardon/performance-optimisations-for-react-applications-round-2-2042e5c9af97
 ** https://medium.com/@alexandereardon/dragging-react-performance-forward-688b30d40a33
 * +++ https://medium.com/doctolib-engineering/improve-react-performance-with-babel-16f1becfaa25
+* 2016 https://benchling.engineering/performance-engineering-with-react-e03013e53285
 * https://github.com/jamiebuilds/babel-react-optimize
 * +++ https://github.com/jamiebuilds/react-loadable
 
