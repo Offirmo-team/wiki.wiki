@@ -22,8 +22,13 @@ TODO
   * Blood and gore
   * vulgar content.
 
+
+
 ## Utilisation
-http://www.beforeiplay.com/index.php?title=Category:Games
+
+* http://www.beforeiplay.com/index.php?title=Category:Games
+* https://keepersofavadon.com/Pages/Lynaeus.html
+
 
 ## Design
 
