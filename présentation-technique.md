@@ -4,6 +4,8 @@ Voir aussi [[développement logiciel]]
 ## Techniques
 * https://jvns.ca/blog/2017/03/20/blogging-principles/
 * https://christianheilmann.com/2018/06/28/developer-relations-revelations-presenting-at-conference-is-much-more-than-your-talk/
+* https://dev.to/helenanders26/how-to-rock-your-first-tech-talk-28pp
+* https://dev.to/andrewbrown/how-to-put-on-f-cking-stunning-tech-talk-hacks-included-1poc
 
 ## Outils
 
