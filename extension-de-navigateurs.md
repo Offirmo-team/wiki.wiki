@@ -66,7 +66,10 @@ https://developer.apple.com/library/content/documentation/Tools/Conceptual/Safar
   * ++ injection https://www.formget.com/chrome-extension-inject-javascript/
 * message passing
   * http://stackoverflow.com/questions/19197652/chrome-extension-to-send-message-from-popup-to-content-script
+  * https://developer.chrome.com/extensions/messaging
+  * postMessage() fonctionne entre contextes
 * ...
+
 
 
 ## Développement
