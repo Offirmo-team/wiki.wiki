@@ -18,6 +18,9 @@ Autres
 ## design
 http://learndesignprinciples.com/index.html
 
+Historique
+* http://toastytech.com/guis/index.html
+
 brutaliste
 * https://www.warnerbros.com/archive/spacejam/movie/jam.htm
 * avant/après https://www.arun.is/blog/10-year-challenge/
