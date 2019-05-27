@@ -38,6 +38,10 @@ Voir [[développement logiciel]]
 * récursion
 * https://en.wikipedia.org/wiki/Depth-first_search
 * Dynamic programming https://dev.to/nikolaotasevic/dynamic-programming--7-steps-to-solve-any-dp-interview-problem-3870
+* tree
+  * https://news.slashdot.org/story/19/05/15/1947245/microsoft-open-sources-a-crucial-algorithm-behind-its-bing-search-services
+  * t’as implement un red-black tree? ha! j'ai un ami qui a recemment postulé chez Google à Sydney pour un poste de Engineering Manager... les 4 ou 5 premiers entretiens se sont super bien passés (dont un avec Rob Pike!), et il a finalement été recalé tout à la fin à cause du coding test sur une question de rebalancing de binary tree :sigh: De toute facon Google c’est bien connu, manager ou developer, t’as interet a savoir balancer ton tree ou determiner si ton tree c’est le subset d’un plus grand tree :sigh: Un des tests c’était traverser un tree d’une manière particulière sans utiliser de recursion L’autre je me souviens seulement qu’il faillit utiliser union find
+
 
 
 ## javascript
