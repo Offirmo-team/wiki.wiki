@@ -1,4 +1,4 @@
-Voir aussi [[conteneur]], [[serveur]], [[appli web]], [[vagrant]]
+Voir aussi [[bash]], [[conteneur]], [[serveur]], [[appli web]], [[vagrant]]
 
 ## liens rapides
 nettoyage https://www.digitalocean.com/community/tutorials/how-to-remove-docker-images-containers-and-volumes
