@@ -5,7 +5,7 @@
 
 
 ## MVP
-http://blog.fastmonkeys.com/?utm_content=bufferc2d6e&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer
+http://blog.fastmonkeys.com/
 
 
 ## Modèles
