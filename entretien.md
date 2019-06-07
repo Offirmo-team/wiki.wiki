@@ -8,6 +8,10 @@ C'est un skill.
 ## général
 Voir [[développement logiciel]]
 
+Linkedin
+* https://dev.to/exampro/700-web-developers-asked-me-to-give-them-linkedin-profile-feedback-and-these-are-my-5-top-tips-5382
+
+
 * +++ http://blog.triplebyte.com/how-to-pass-a-programming-interview https://dev.to/triplebyte/how-to-pass-a-programming-interview-2g2k
 * ++ https://github.com/mr-mig/every-programmer-should-know
 * tech https://dev.to/anze_kop1tar/acronyms-you-should-know-when-going-to-a-job-interview-369l
