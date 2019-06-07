@@ -22,6 +22,7 @@ Pas de standard, voir cas réel:
 
 
 ## Conception
+* 2019 https://dev.to/moesif/rest-api-design-best-practices-for-parameters-and-query-string-usage-31l6
 * pragmatic REST http://www.slideshare.net/apigee/rest-design-webinar
 * expérience heroku https://github.com/interagent/http-api-design
   * gitbook https://geemus.gitbooks.io/http-api-design/content/en/
