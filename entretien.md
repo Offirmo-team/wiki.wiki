@@ -35,6 +35,7 @@ Voir [[développement logiciel]]
 
 
 ### algorithmie
+* https://dev.to/javinpaul/10-data-structure-algorithms-sql-and-java-courses-to-crack-any-programming-job-interview-11f6
 * récursion
 * https://en.wikipedia.org/wiki/Depth-first_search
 * Dynamic programming https://dev.to/nikolaotasevic/dynamic-programming--7-steps-to-solve-any-dp-interview-problem-3870
