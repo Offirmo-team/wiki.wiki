@@ -23,6 +23,8 @@ Voir page dédiée [[Sécurité]].
 
 
 ## apprendre et progresser
+* 2019 https://github.com/stephhappens/awesome-tools-for-junior-developers
+* 2019 books https://github.com/hubtee/awesome-opensource-documents
 * https://dev.to/pavlosisaris/how-to-transition-from-junior-to-mid-level-developer-part-1-4gig
 * https://dev.to/geekgalgroks/the-introverts-guide-to-professional-development-3408
 * https://dev.to/stealthmusic/the-three-stages-of-a-developer-hp4
