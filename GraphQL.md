@@ -7,6 +7,8 @@ Voir aussi [[REST]], [[API web]]
 
 
 Écosystème
+* apollo
+* client léger https://formidable.com/open-source/urql/
 * https://facebook.github.io/relay/
 * demo https://fabric.io/blog/building-fabric-mission-control-with-graphql-and-relay
 
