@@ -39,9 +39,10 @@ TODO
 * https://www.opera.com/gx
 
 
-## Design
+## Dev
+* https://www.reddit.com/r/gamedev/comments/3qa69t/when_to_stop_adding_features_to_your_game/
+* Game programming patterns http://gameprogrammingpatterns.com/contents.html
 
-Game programming patterns http://gameprogrammingpatterns.com/contents.html
 
 ### mondes ouverts
 
