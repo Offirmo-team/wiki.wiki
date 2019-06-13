@@ -11,7 +11,7 @@ Voir aussi [[RPG]], [[gamification]], [[appli web]], [[réalité virtuelle]]...
 #### PEGI
 TODO
 
-### Chine
+#### Chine
 * https://games.slashdot.org/story/18/12/11/085206/china-to-force-changes-to-20-popular-games-ban-9-including-fortnite-and-pubg -> https://www.reddit.com/r/gaming/comments/a4w3ux/chinas_ethics_board_reviews_20_popular_online/
   * Overly revealing female characters
   * rewards given based on rank
@@ -22,6 +22,12 @@ TODO
   * Blood and gore
   * vulgar content.
 
+
+## Concepts
+
+* features / depth vs. polish
+  * https://gamedevelopment.tutsplus.com/articles/should-you-polish-your-game-or-add-more-depth-and-features--cms-21155
+  * https://gamedevelopment.tutsplus.com/articles/5-important-ways-to-add-polish-to-your-game--gamedev-7642
 
 
 ## Utilisation
