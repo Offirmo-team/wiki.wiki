@@ -1,7 +1,7 @@
 Voir aussi [[développement logiciel]], [[management]], [[entretien]], [[coaching]]...
 
 ## TODO self improve
-* https://extranet.atlassian.com/pages/viewpage.action?pageId=3640921797
+...
 
 
 ## idéal
@@ -9,14 +9,17 @@ Voir aussi [[développement logiciel]], [[management]], [[entretien]], [[coachin
 * https://developers.slashdot.org/story/17/05/23/1745236/coding-is-not-fun-its-technically-and-ethically-complex
 * https://developers.slashdot.org/story/17/03/01/1643251/programmers-are-confessing-their-coding-sins-to-protest-a-broken-job-interview-process
 
+
 ## problèmes
 * https://dev.to/lpasqualis/how-i-fixed-my-carpal-tunnel-pain
+* burnout https://dev.to/exampro/linkedin-is-for-losers-think-again-from-100k-to-200k-job-opportunities-hacks-included-1a8e
 
 
 ## progression / par rapport aux débutants
 * https://dev.to/jamesmh/the-stages-of-your-software-development-career-2dd
 * https://dev.to/lpasqualis/7-ranks-of-coderhood-coder-programmer-computer-scientist-developer-engineer-architect-eca
 * https://dev.to/lpasqualis/the-5-problem-solving-skills-of-great-software-developers-4e6
+
 
 ## mesure
 * https://stackoverflow.com/company/salary/skills/web-developer?e=13&l=1
