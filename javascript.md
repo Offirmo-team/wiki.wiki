@@ -30,6 +30,7 @@ Meta
 * https://kryogenix.org/code/browser/everyonehasjs.html
 
 Base
+* JS specificity: reactor + event loop https://blog.insiderattack.net/event-loop-and-the-big-picture-nodejs-event-loop-part-1-1cb67a182810
 * 2019 https://venturebeat.com/2019/01/29/hackerrank-developer-skills-report-2019/
 * pour apprendre: https://tylermcginnis.com/javascript-visualizer/
 * 2018 some fundamentals https://www.robinwieruch.de/javascript-fundamentals-react-requirements/
