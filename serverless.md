@@ -51,8 +51,12 @@ https://medium.freecodecamp.org/the-best-ways-to-test-your-serverless-applicatio
 https://pages.nodesource.com/lambda-platform-signup-nw.html
 
 ### DB
+Aurora
 * https://aws.amazon.com/blogs/aws/in-the-works-amazon-aurora-serverless/
 * https://serverless.com/blog/serverless-aurora-future-of-data/
+* https://aws.amazon.com/blogs/aws/new-data-api-for-amazon-aurora-serverless/
+
+
 * faunadb https://fauna.com/
 
 
