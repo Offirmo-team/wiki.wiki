@@ -85,6 +85,7 @@ http://www.anychart.com/chartopedia/
 * +++ http://www.colorhunt.co/
 * ++ https://github.com/rekire/MaterialColorGenerator
 * ++ http://colorsupplyyy.com/app/
+* http://baanajarn.com/living-in-thailand/colors-in-thailand-and-why-they-matter/
 * http://colourco.de/
 * http://www.colourlovers.com/
 * http://colorbrewer2.org/
