@@ -26,7 +26,7 @@ Config:
 ### désactivations locales
 
 Comment outrepasser (seulement quand c'est vraiment légitime !) certains messages :
-* https://eslint.org/docs/user-guide/migrating-from-jscs#disabling-rules-inline
+https://eslint.org/docs/user-guide/configuring#disabling-rules-with-inline-comments
 * https://github.com/eslint/eslint/issues/6903
 * https://stackoverflow.com/questions/27732209/turning-off-eslint-rule-for-a-specific-line
 
@@ -38,8 +38,9 @@ Comment outrepasser (seulement quand c'est vraiment légitime !) certains messag
 /* eslint-enable */
 ...
 
-var thing = new Thing(); // eslint-disable-line
-var thing = new Thing(); // eslint-disable-line no-use-before-define
+// eslint-disable-next-line no-console
+console.log('bar'); // eslint-disable-line
+console.log('bar'); // eslint-disable-line no-console
 
 /* eslint-disable no-alert, no-console */
 alert('foo');
