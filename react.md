@@ -429,6 +429,7 @@ react n'est qu'un composant, il faut bâtir sa stack. Recommendations ?
 * liste https://github.com/brillout/awesome-react-components
 
 Bons:
+* https://addyosmani.com/blog/react-window/
 * https://github.com/klarna/higher-order-components
 * https://github.com/acdlite/recompose/blob/master/docs/API.md
 * util https://github.com/theKashey/react-focus-lock
@@ -436,6 +437,10 @@ Bons:
 * https://github.com/atlassian/react-beautiful-dnd
 * animation https://github.com/drcmda/react-spring
 * https://github.com/arturbien/React95
+
+
+Babel
+* https://babeljs.io/docs/en/next/babel-plugin-transform-react-jsx-source.html
 
 
 À voir:
