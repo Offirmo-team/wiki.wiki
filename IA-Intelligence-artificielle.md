@@ -13,4 +13,4 @@ fail
 * https://tech.slashdot.org/story/18/07/06/1737204/facebook-apologizes-after-flagging-declaration-of-independence-as-hate-speech
 * https://tech.slashdot.org/story/18/07/06/2227206/google-adsense-banned-a-random-webpage-about-a-32-year-old-bill-because-it-was-about-sexual-abuse
 * https://tech.slashdot.org/story/19/05/25/057215/consumer-reports-teslas-new-automatic-lane-changing-is-much-worse-than-a-human-driver
-
+* 2019 https://tech.slashdot.org/story/19/06/15/2354220/how-close-are-we-to-self-driving-cars-really
