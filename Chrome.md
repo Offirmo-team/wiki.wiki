@@ -7,6 +7,7 @@ Book https://www.google.com/googlebooks/chrome/big_00.html
 ## Install
 
 Extensions
+* https://chrome.google.com/webstore/detail/suspicious-site-reporter/jknemblkbdhdcpllfgbfekkdciegfboi
 * Suspender https://chrome.google.com/webstore/detail/the-great-suspender/klbibkeccnjlkjkiokjodocebajanakg
 * uMatrix https://chrome.google.com/webstore/detail/umatrix/ogfcmafjalglgifnmanfmnieipoejdcf
 * new Tab URL https://chrome.google.com/webstore/detail/new-tab-url/njigpponciklokfkoddampoienefegcl
