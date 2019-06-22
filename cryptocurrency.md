@@ -60,3 +60,4 @@ Tosort
 * https://ripple.com/
 * https://blog.producthunt.com/golden-kitty-awards-winners-7c2628e5f429
 * https://www.producthunt.com/newsletter/1157
+* 2019 https://tech.slashdot.org/story/19/06/18/0913239/facebook-announces-libra-cryptocurrency
