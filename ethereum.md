@@ -52,6 +52,7 @@ Dev
 
 
 ## tosort
+* https://www.coindesk.com/internet-security-provider-cloudflare-announces-an-ethereum-gateway
 * https://evancoin.com/ https://evancoin.com/how-to-get-free-evancoin/
 * https://medium.com/gitconnected/https-medium-com-zubairnahmed-react-ethereum-getting-started-with-the-minimum-toolset-required-part-1-of-4-9562efa23d18
 * http://ethdocs.org/en/latest/contracts-and-transactions/account-types-gas-and-transactions.html
