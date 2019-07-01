@@ -12,7 +12,6 @@ Quick ref:
 - https://github.com/deepsweet/hocs
 - hooks https://twitter.com/threepointone/status/1056594421079261185?s=21
 
-
 Tutoriels
 * before: https://www.robinwieruch.de/javascript-fundamentals-react-requirements/
 * Plan: https://github.com/adam-golab/react-developer-roadmap
@@ -65,6 +64,7 @@ Voir aussi [[appli web#Sécurité]]
   * lifecycle https://medium.com/react-ecosystem/react-components-lifecycle-ce09239010df
   * patterns *container* components = behaviour vs *presentational* components = display (or hybrid) http://redux.js.org/docs/basics/UsageWithReact.html
 * components vs elements https://tylermcginnis.com/react-elements-vs-react-components/
+  * elements https://reactjs.org/docs/glossary.html#elements
 * stateless functions https://facebook.github.io/react/docs/reusable-components.html#stateless-functions
 * events https://levelup.gitconnected.com/how-exactly-does-react-handles-events-71e8b5e359f2
 * HOC Higher Order Components https://www.sitepoint.com/react-higher-order-components/
@@ -397,9 +397,19 @@ Voir [[enzyme]]
 
 ## Avancé
 
+### TypeScript
+Available types:
+* `ElementType<P = any> = (some complex intrinsic stuff) | ComponentType<P>`
+  * deprecated `type ReactType<P = any> = ElementType<P>`
+  * deprecated `type ComponentType<P = {}> = ComponentClass<P> | FunctionComponent<P>`
+* `ReactElement`
+* `Component`
+* `Ref<T>`
+* `interface FunctionComponentElement<P> extends ReactElement<P, FunctionComponent<P>> { …`
+* `interface ReactComponentElement<…> extends ReactElement<P, T> { }`
+
 ### create-react-app
 https://medium.com/curated-by-versett/dont-eject-your-create-react-app-b123c5247741
-
 
 ### perfs / optimisation
 https://facebook.github.io/react/docs/advanced-performance.html
