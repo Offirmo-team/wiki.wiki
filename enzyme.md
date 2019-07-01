@@ -6,11 +6,18 @@ https://github.com/airbnb/enzyme
 
 ## Recettes
 
+### Typescript
+...
+
 ### shallow
 ```jsx
 import { shallow } from "enzyme";
 
+class ShallowWrapper<P = {}, S = {}, C = Component>
 
+export function shallow<C extends Component, P = C['props'], S = C['state']>(node: ReactElement<P>, options?: ShallowRendererProps): ShallowWrapper<P, S, C>;
+export function shallow<P>(node: ReactElement<P>, options?: ShallowRendererProps): ShallowWrapper<P, any>;
+export function shallow<P, S>(node: ReactElement<P>, options?: ShallowRendererProps): ShallowWrapper<P, S>;
 ```
 
 ### mount
@@ -18,6 +25,18 @@ import { shallow } from "enzyme";
 import { mount } from "enzyme";
 
 const wrapper = mount(<ErrorBoundary name="test">Foo</ErrorBoundary>);
+
+export function mount<C extends Component, P = C['props'], S = C['state']>(node: ReactElement<P>, options?: MountRendererProps): ReactWrapper<P, S, C>;
+export function mount<P>(node: ReactElement<P>, options?: MountRendererProps): ReactWrapper<P, any>;
+export function mount<P, S>(node: ReactElement<P>, options?: MountRendererProps): ReactWrapper<P, S>;
+```
+
+### find
+```
+find<P2>(component: ComponentClass<P2>): ShallowWrapper<P2, any>;
+find<P2>(statelessComponent: StatelessComponent<P2>): ShallowWrapper<P2, never>;
+find(props: EnzymePropSelector): ShallowWrapper<any, any>;
+find(selector: string): ShallowWrapper<HTMLAttributes, any>;
 ```
 
 ### common
