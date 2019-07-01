@@ -402,8 +402,8 @@ Available types:
 * `ElementType<P = any> = (some complex intrinsic stuff) | ComponentType<P>`
   * deprecated `type ReactType<P = any> = ElementType<P>`
   * deprecated `type ComponentType<P = {}> = ComponentClass<P> | FunctionComponent<P>`
-* `ReactElement`
-* `Component`
+* `ReactElement<P = any, T extends string | JSXElementConstructor<any> = string | JSXElementConstructor<any>> {`
+* `interface Component<P = {}, S = {}, SS = any>`
 * `Ref<T>`
 * `interface FunctionComponentElement<P> extends ReactElement<P, FunctionComponent<P>> { …`
 * `interface ReactComponentElement<…> extends ReactElement<P, T> { }`
