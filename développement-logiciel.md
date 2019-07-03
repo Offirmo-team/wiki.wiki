@@ -32,6 +32,19 @@ Voir page dédiée [[Sécurité]].
 * https://www.inc.com/jt-odonnell/what-20-somethings-need-to-know-about-complaining-to-hr.html
 * pas seulement code https://dev.to/somedood/programming-is-hard-2p87
 
+## Qualité
+[Some common lines of defense in software development include](https://medium.com/javascript-scene/why-cutting-costs-is-expensive-how-9-hour-software-engineers-cost-boeing-billions-b76dbe571957):
+* Requirements Gathering
+* Requirements Specification & Review
+* Risk Analysis
+* Test Driven Development (TDD)
+* Software Linting
+* Static Analysis
+* Software Inspection / Code Review
+* Model Simulation
+* Formal Methods
+* Acceptance Testing
+
 
 ## expériences
 
@@ -66,6 +79,7 @@ Voir page dédiée [[Sécurité]].
 * https://linux.slashdot.org/story/18/09/16/172217/the-linux-kernel-has-grown-by-225000-lines-of-code-this-year-with-contributions-from-about-3300-developers
 * https://idle.slashdot.org/story/18/09/16/0431250/research-proving-people-dont-rtfm-resent-over-featured-products-wins-ig-nobel-prize
 * big migration in python (JS is not the only hard world) https://blogs.dropbox.com/tech/2018/09/how-we-rolled-out-one-of-the-largest-python-3-migrations-ever/
+* "slow is fast" “slow is smooth and smooth is fast” "the constraints of the project management triangle." https://medium.com/javascript-scene/why-cutting-costs-is-expensive-how-9-hour-software-engineers-cost-boeing-billions-b76dbe571957
 
 
 ### tosort
