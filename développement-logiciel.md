@@ -32,7 +32,10 @@ Voir page dédiée [[Sécurité]].
 * https://www.inc.com/jt-odonnell/what-20-somethings-need-to-know-about-complaining-to-hr.html
 * pas seulement code https://dev.to/somedood/programming-is-hard-2p87
 
-## Qualité
+## Techniques
+https://tom.preston-werner.com/2010/08/23/readme-driven-development.html
+
+### Qualité
 [Some common lines of defense in software development include](https://medium.com/javascript-scene/why-cutting-costs-is-expensive-how-9-hour-software-engineers-cost-boeing-billions-b76dbe571957):
 * Requirements Gathering
 * Requirements Specification & Review
