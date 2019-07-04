@@ -13,8 +13,13 @@ Voir aussi [[entretien]], [[intégration continue]], [[design patterns]], [[conc
 * https://tech.slashdot.org/story/18/11/26/1550211/airlines-face-crack-down-on-use-of-exploitative-algorithm-that-splits-up-families-on-flights
 
 
+## Sûreté
+* https://en.wikipedia.org/wiki/The_Power_of_10:_Rules_for_Developing_Safety-Critical_Code
+
+
 ## [[Sécurité]]
 Voir page dédiée [[Sécurité]].
+
 
 ## histoire
 * https://retrocomputing.stackexchange.com/questions/8946/how-big-is-a-mainframe
