@@ -11,7 +11,8 @@ http://sinonjs.org/releases/v4.1.2/spies/
 *A test spy is a function that records arguments, return value, the value of this and exception thrown (if any) for all its calls. A test spy can be an anonymous function or it can wrap an existing function.*
 
 ```javascript
-var sinonSpy = sinon.spy();
+import sinon from 'sinon'
+const sinonSpy = sinon.spy();
 expect( sinonSpy ).to.not.have.been.called;
 
 expect( sinonSpy ).to.have.been.calledOnce;
