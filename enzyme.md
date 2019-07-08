@@ -18,7 +18,7 @@ export function shallow<P>(node: ReactElement<P>, options?: ShallowRendererProps
 export function shallow<P, S>(node: ReactElement<P>, options?: ShallowRendererProps): ShallowWrapper<P, S>;
 ```
 
-mount
+mount https://airbnb.io/enzyme/docs/api/mount.html
 ```jsx
 import { mount } from "enzyme";
 
@@ -105,6 +105,11 @@ expect(
 ````
 
 * https://github.com/jamiebuilds/react-markers
+
+### autres recettes
+window.x object:
+* https://remarkablemark.org/blog/2018/11/17/mock-window-location/
+* https://www.ryandoll.com/post/2018/3/29/jest-and-url-mocking
 
 
 ## Problèmes rencontrés
