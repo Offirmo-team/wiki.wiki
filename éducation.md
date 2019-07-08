@@ -10,3 +10,6 @@
 
 ## techniques
 * https://www.ted.com/talks/bruce_feiler_agile_programming_for_your_family/transcript?language=en
+
+## jeux
+* https://www.tuffcubbies.com.au/
