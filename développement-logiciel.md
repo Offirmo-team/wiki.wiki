@@ -28,6 +28,7 @@ Voir page dédiée [[Sécurité]].
 
 
 ## apprendre et progresser
+* 2019 Things I Learnt The Hard Way (in 30 Years of Software Development) https://blog.juliobiason.net/thoughts/things-i-learnt-the-hard-way/
 * 2019 senior prog https://m.signalvnoise.com/basecamp-is-hiring-a-senior-programmer/
 * 2019 https://github.com/stephhappens/awesome-tools-for-junior-developers
 * 2019 books https://github.com/hubtee/awesome-opensource-documents
