@@ -299,6 +299,8 @@ Exemple pragmatique : https://facebook.github.io/react/blog/2016/02/19/new-versi
 ## Culture
 * http://fr.wikipedia.org/wiki/Guru_Meditation
 * agile http://www.commitstrip.com/fr/2014/03/20/new-dev-model/
+* https://en.wikipedia.org/wiki/Hexspeak
+
 
 commitstrip
 * http://www.commitstrip.com/fr/2012/07/20/mise-en-prod/
