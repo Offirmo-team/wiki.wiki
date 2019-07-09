@@ -11,6 +11,7 @@ Voir aussi [[serveur]], [[GraphQL]], [[API web]], [[http]], [[appli web]]
 ## Sécurité
 * SSRF!
  * may want to use PUT?
+* https://blog.restcase.com/top-7-rest-api-security-threats/
 
 
 ## Utilisation
