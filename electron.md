@@ -27,3 +27,5 @@ Advocacy:
 * https://github.com/sindresorhus/electron-debug
 * optim http://blog.atom.io/2017/04/18/improving-startup-time.html
 * macOs https://kilianvalkhof.com/2019/electron/notarizing-your-electron-application/
+* https://github.com/sindresorhus/electron-boilerplate
+* 2019 https://jlongster.com/secret-of-good-electron-apps
