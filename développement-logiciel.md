@@ -139,7 +139,6 @@ Other
 ## Concepts
 * [[licences|licence]]
 * https://codepen.io/tigt/post/why-are-they-called-throttling-and-debouncing-anyway
-* https://en.wikipedia.org/wiki/Scunthorpe_problem
 * Dette technique https://engineering.riotgames.com/news/taxonomy-tech-debt
 * O notation https://rob-bell.net/2009/06/a-beginners-guide-to-big-o-notation/
 * composition
@@ -292,8 +291,11 @@ Exemple pragmatique : https://facebook.github.io/react/blog/2016/02/19/new-versi
 * https://www.dropbox.com/transparency/principles
 
 ### scunthorpe problem
+* https://en.wikipedia.org/wiki/Scunthorpe_problem
 * https://www.reddit.com/r/gaming/comments/9sl8gp/list_of_banned_words_in_red_dead_2/
 * https://tech.slashdot.org/story/18/08/29/2044221/the-scunthorpe-problem-has-never-really-been-solved
+* http://en.wikipedia.org/wiki/Seven_dirty_words
+* The Battlestar Galactica version of one of the big seven: http://en.battlestarwiki.org/Frak
 
 
 ## Culture
