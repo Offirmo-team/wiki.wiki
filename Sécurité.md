@@ -31,6 +31,9 @@ Real cases:
  * http://codingkilledthecat.wordpress.com/2012/09/04/some-best-practices-for-web-app-authentication/
 
 
+* DDos https://tech.slashdot.org/story/19/06/12/1437252/telegrams-description-of-ddos-attack-is-the-best
+
+
 **Identification** : connaître l'identité d'une entité alors que l'authentification permet de vérifier cette identité
 
 * http://en.wikipedia.org/wiki/Login
