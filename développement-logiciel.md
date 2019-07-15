@@ -95,6 +95,10 @@ https://tom.preston-werner.com/2010/08/23/readme-driven-development.html
 * https://idle.slashdot.org/story/18/09/16/0431250/research-proving-people-dont-rtfm-resent-over-featured-products-wins-ig-nobel-prize
 * big migration in python (JS is not the only hard world) https://blogs.dropbox.com/tech/2018/09/how-we-rolled-out-one-of-the-largest-python-3-migrations-ever/
 * "slow is fast" “slow is smooth and smooth is fast” "the constraints of the project management triangle." https://medium.com/javascript-scene/why-cutting-costs-is-expensive-how-9-hour-software-engineers-cost-boeing-billions-b76dbe571957
+* crashes suivant le jour de la semaine
+  * https://www.reddit.com/r/programming/comments/camvx9/webpack_not_working_if_its_monday/
+  * https://gyrovague.com/2015/07/29/crashes-only-on-wednesdays/
+  * https://bugs.launchpad.net/ubuntu/+source/file/+bug/248619
 
 
 ### tosort
