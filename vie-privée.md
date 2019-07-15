@@ -1,0 +1,3 @@
+Voir aussi [[Google]], [[facebook]]...
+
+* 2019 https://tech.slashdot.org/story/19/07/05/1728200/google-maintains-a-list-of-everything-you-ever-bought-using-gmail-even-if-you-delete-all-your-emails
