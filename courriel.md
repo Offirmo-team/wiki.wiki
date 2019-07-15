@@ -4,6 +4,11 @@ Voir aussi [[serveur]].
 Attention au SPAM !
 
 
+## Futur
+* https://tech.slashdot.org/story/19/06/21/2233229/should-slack-like-chat-clients-replace-email
+
+
+
 ## éléments
 
 ### adresse électronique
@@ -77,6 +82,7 @@ http://www.dmarc.org/
 * outil de validation
   * http://www.mail-tester.com/
   * http://www.emaillistverify.com/
+
 
 
 ## à trier
