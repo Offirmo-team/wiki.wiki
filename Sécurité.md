@@ -77,6 +77,7 @@ http://blog.codinghorror.com/your-password-is-too-damn-short/
 
 
 ## Cas réels
+* 2019 zoom https://medium.com/bugbountywriteup/zoom-zero-day-4-million-webcams-maybe-an-rce-just-get-them-to-visit-your-website-ac75c83f4ef5
 * https://www.offensive-security.com/reports/penetration-testing-sample-report-2013.pdf
 Mots de passe sur post-its :
 * http://tempsreel.nouvelobs.com/tech/20150410.OBS6850/tv5-monde-laisse-trainer-ses-mots-de-passe-devant-les-cameras.html
