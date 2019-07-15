@@ -40,3 +40,7 @@ Investissements
 * https://www.domain.com.au/advice/how-data-can-help-property-investors-identify-gentrification-before-it-happens-20180706-h12cl6-751611/
 * https://www.domain.com.au/advice/the-five-things-i-wish-i-had-known-before-becoming-a-rentvestor-20180123-h0l6ti/
 * https://www.domain.com.au/advice/five-questions-to-ask-yourself-before-selling-an-investment-property-772009/
+
+Sydney
+* https://www.news.com.au/finance/sydneys-latte-line-that-hides-citys-shameful-secret/news-story/44000bf4c9c9c58834c19dcf1b754d70
+* 2019 https://www.news.com.au/national/nsw-act/news/tenants-from-mascot-towers-insulted-by-lack-of-information-as-process-traps-them-in-lease/news-story/5c6b82909faf3a74da1c8851318e1b9b
