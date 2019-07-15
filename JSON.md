@@ -9,6 +9,7 @@ Is it a subset?
 
 Alternatives
 - relaxed versions:
+  - JSON for humans https://json5.org/
   - https://github.com/timjansen/hanson
   - http://hjson.org/ JS: https://github.com/hjson/hjson-js
   - with comments https://www.npmjs.com/package/jsonc-parser
