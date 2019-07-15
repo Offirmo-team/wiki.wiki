@@ -22,6 +22,11 @@ https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Content_Security_Polic
 ### "WebExtensions" (Chrome, FF, Edge...)
 WebExtensions : a cross-browser system for developing browser add-ons 
 
+```typescript
+// Use this!!
+import { browser } from 'webextension-polyfill-ts'
+```
+
 general doc
 * Chrome https://developer.chrome.com/extensions
 * Chrome http://stackoverflow.com/tags/google-chrome-extension/info
