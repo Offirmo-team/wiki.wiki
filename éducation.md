@@ -1,16 +1,29 @@
 
 
-## films / TV
+
+## apprentissages
+
+### comportement
+* https://www.ted.com/talks/bruce_feiler_agile_programming_for_your_family/transcript?language=en
+
+### argent
+* ...
+
+### internet
+https://www.lifehacker.com.au/2019/06/teach-your-kid-about-digital-safety-with-the-be-internet-awesome-program/
+
+
+
+## médias
+
+### films / TV
 * https://en.wikipedia.org/wiki/BFI_list_of_the_50_films_you_should_see_by_the_age_of_14
 * https://en.wikipedia.org/wiki/Born_Free
 * https://en.wikipedia.org/wiki/Logie_Award_for_Most_Outstanding_Children's_Program#Winners_and_nominees
 
-## magazines
+### magazines
 * https://www.nwf.org/magazines/
 
-## techniques
-* https://www.ted.com/talks/bruce_feiler_agile_programming_for_your_family/transcript?language=en
-
-## jeux
+### jeux
 * https://www.tuffcubbies.com.au/
 * https://www.fatherly.com/gear/best-family-video-games/
