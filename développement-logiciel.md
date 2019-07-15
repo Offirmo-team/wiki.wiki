@@ -137,6 +137,9 @@ Other
 
 
 ## Concepts
+* terminologie de specs
+  * https://www.ietf.org/rfc/rfc2821.txt
+  * fun https://tools.ietf.org/html/rfc6919
 * [[licences|licence]]
 * https://codepen.io/tigt/post/why-are-they-called-throttling-and-debouncing-anyway
 * Dette technique https://engineering.riotgames.com/news/taxonomy-tech-debt
