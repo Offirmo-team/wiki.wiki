@@ -51,6 +51,7 @@ const logger = {
 }
 export default get() => logger
 ```
+
 ```js
 import getLogger from "../../utils/logger"
 jest.mock("../../utils/logger")
@@ -59,6 +60,7 @@ expect(getLogger().error).toHave...
 ```
 
 ### recettes
+
 Attendre la fin de l'event loop:
 ```js
 function currentEventLoopEnd() {
