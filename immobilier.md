@@ -42,6 +42,7 @@ Investissements
 * https://www.domain.com.au/advice/five-questions-to-ask-yourself-before-selling-an-investment-property-772009/
 
 Sydney
+* https://www.abc.net.au/news/2019-07-10/apartment-tower-purchases-what-to-do-before-you-buy/11294910
 * https://www.ozhomevalue.com.au/
 * https://www.news.com.au/finance/sydneys-latte-line-that-hides-citys-shameful-secret/news-story/44000bf4c9c9c58834c19dcf1b754d70
 * 2019 https://www.news.com.au/national/nsw-act/news/tenants-from-mascot-towers-insulted-by-lack-of-information-as-process-traps-them-in-lease/news-story/5c6b82909faf3a74da1c8851318e1b9b
