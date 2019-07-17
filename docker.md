@@ -9,28 +9,37 @@ docker volume prune
 
 ## Introduction
 
-Termes
+Concepts
 * https://developers.redhat.com/blog/2018/02/22/container-terminology-practical-introduction/
+  * image, conteneur
+* Dockerfile https://docs.docker.com/engine/reference/builder/
+* docker-compose https://docs.docker.com/compose/
+* docker machine https://docs.docker.com/machine/overview/
+* swarm https://docs.docker.com/engine/swarm/key-concepts/
+* micro-containers
+  * http://www.iron.io/microcontainers-tiny-portable-containers/
+  * https://blog.risingstack.com/minimal-docker-containers-for-node-js/
 
-officiel
+doc officielle
 * https://www.docker.io/
 * doc https://docs.docker.com/userguide/
 * tuto http://www.docker.com/tryit/#
 * repo https://github.com/docker?page=2
+
 Autres
 * antisèche https://github.com/wsargent/docker-cheat-sheet
 * prêt pour prod ? http://sirupsen.com/production-docker/
 * bonne prz en français (juillet 2014) http://linuxfr.org/news/la-folie-docker
 * http://www.docker.io/the_whole_story/ and see "use cases"
 * http://progrium.com/blog/2013/06/19/dokku-the-smallest-paas-implementation-youve-ever-seen/
-* http://boot2docker.io/
+
 
 Advocacy / backslash
 * https://thehftguy.wordpress.com/2016/11/01/docker-in-production-an-history-of-failure/
   * https://patrobinson.github.io/2016/11/05/docker-in-production/
 
 Concurrent ?
-* https://coreos.com/blog/app-container-and-docker/
+* (passé support) https://coreos.com/blog/app-container-and-docker/
 
 
 ## Sécurité
@@ -41,16 +50,13 @@ http://container-solutions.com/docker-security-cheat-sheet/
 
 ## Installation
 
+### Mac & Win
+* desktop = hidden VM: https://www.docker.com/products/docker-desktop
+* ou bien sa machine virtuelle linux
+
 ### Ubuntu
 doc officielle https://docs.docker.com/engine/installation/linux/ubuntulinux/
 
-### Windows
-* ou bien sa machine virtuelle linux
-* ou bien boot2docker http://docs.docker.com/installation/windows/
-  * rappel : adresse par défaut de la VM : 192.168.59.103
-
-### Mac
-* +++ https://www.docker.com/docker-mac
 
 
 ## Comprendre
@@ -192,6 +198,7 @@ sudo docker rm -f nostalgic_morse
 ### nettoyage des conteneurs
 http://stackoverflow.com/questions/17236796/how-to-remove-old-docker-containers
 
+
 ## Avancé
 
 ### microservices / orchestration
@@ -199,9 +206,6 @@ http://stackoverflow.com/questions/17236796/how-to-remove-old-docker-containers
 * https://www.joyent.com/blog/container-native-discovery
 * https://github.com/ahmetalpbalkan/wagl/
 
-### micro-containers
-* http://www.iron.io/microcontainers-tiny-portable-containers/
-* https://blog.risingstack.com/minimal-docker-containers-for-node-js/
 
 ### divers
 Comment ne plus être root : il suffit, dans le dockerfile :
