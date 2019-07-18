@@ -47,10 +47,11 @@ redis-cli
 https://github.com/nicolasff/webdis
 
 ### client
-http://redisdesktop.com/download https://github.com/uglide/RedisDesktopManager
+(need to build it)
+http://docs.redisdesktop.com/en/latest/install/
 
 ```bash
-/usr/share/redis-desktop-manager/bin/rdm
+~/work/src/rdm/bin/osx/debug/rdm
 ```
 
 ## problèmes rencontrés
