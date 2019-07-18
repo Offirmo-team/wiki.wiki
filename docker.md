@@ -12,6 +12,7 @@ docker volume prune
 Concepts
 * https://developers.redhat.com/blog/2018/02/22/container-terminology-practical-introduction/
   * image, conteneur
+* exposing and publishing ports https://nickjanetakis.com/blog/docker-tip-59-difference-between-exposing-and-publishing-ports
 * Dockerfile https://docs.docker.com/engine/reference/builder/
 * docker-compose https://docs.docker.com/compose/
 * docker machine https://docs.docker.com/machine/overview/
