@@ -13,6 +13,17 @@ https://jestjs.io/docs/en/getting-started
 ### basique
 Voir antisèche https://docs.google.com/spreadsheets/d/1qaRhEWk2SelW7ORe1CL1yUjyL5Jj5w9uCtqvgS9RgDg/edit#gid=0
 
+Match objet partiel:
+```js
+expect((xyzMock as jest.Mock).mock.calls[0][0]).toMatchObject({
+  action: 'generated',
+  attributes: {
+    duration: expect.any(Number),
+  },
+});
+```
+
+
 Mocker fonctions:
 ```js
 const foo = jest.fn()
