@@ -46,7 +46,7 @@ redis-cli
 ### accès REST
 https://github.com/nicolasff/webdis
 
-### client
+### UI
 (need to build it)
 http://docs.redisdesktop.com/en/latest/install/
 
@@ -55,3 +55,4 @@ http://docs.redisdesktop.com/en/latest/install/
 ```
 
 ## problèmes rencontrés
+...
