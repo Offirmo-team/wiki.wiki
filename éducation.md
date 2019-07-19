@@ -3,6 +3,9 @@
 
 ## apprentissages
 
+### culture / biais
+* https://sports.stackexchange.com/questions/22741/are-there-any-sports-for-which-the-worlds-best-player-is-female
+
 ### école
 * "Free Schools Paperback – 1 Feb 2014 by David Gillespie" https://www.amazon.com.au/gp/product/1742612199 
 
