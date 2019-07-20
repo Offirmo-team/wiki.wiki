@@ -187,6 +187,8 @@ Priorités
 * https://developers.google.com/web/updates/2019/02/priority-hints
 * table https://addyosmani.com/blog/script-priorities/
 
+### modules
+https://michelenasti.com/2019/06/24/typescript-why-so-complicated.html
 
 ## Conception
 
