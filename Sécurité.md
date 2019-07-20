@@ -13,8 +13,9 @@ Real cases:
 
 
 ## Pages spécialisées
-* navigateurs [[navigateur#content-security-policy]]
-* JS [[javascript#Sécurité]]
+* [[appli-web#sécurité]]
+* [[navigateur#sécurité]]
+* [[javascript#Sécurité]]
 
 
 ## Concepts
