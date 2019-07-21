@@ -10,6 +10,9 @@ Concepts
 Exemples:
 * https://github.com/gorhill/uMatrix
 
+Guides / tutos
+* https://dev.to/christiankaindl/a-webextension-guide-36ag
+
 
 ## Sécurité
 
