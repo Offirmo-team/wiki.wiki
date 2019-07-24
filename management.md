@@ -12,6 +12,8 @@ managerial levels
 
 ## Projet
 * 5 project dimensions https://medium.com/swlh/rethinking-the-triple-constraint-five-project-dimensions-b3593c364b11
+![5_prj_dimensions](https://user-images.githubusercontent.com/603503/61763754-e0c60500-ae19-11e9-9c0e-06674e9b8e30.jpeg)
+
 
 
 ## culture
