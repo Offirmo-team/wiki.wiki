@@ -46,7 +46,8 @@ Voir page dédiée [[Sécurité]].
 * rewrites https://www.joelonsoftware.com/2000/04/06/things-you-should-never-do-part-i/
 
 ## Techniques
-https://tom.preston-werner.com/2010/08/23/readme-driven-development.html
+* https://tom.preston-werner.com/2010/08/23/readme-driven-development.html
+* +++ clean code https://github.com/labs42io/clean-code-typescript
 
 ### Qualité
 [Some common lines of defense in software development include](https://medium.com/javascript-scene/why-cutting-costs-is-expensive-how-9-hour-software-engineers-cost-boeing-billions-b76dbe571957):
