@@ -93,3 +93,5 @@ Général
 ## Lead
 * +++ https://node-checklist.risingstack.com/
 
+## À trier
+* https://dev.to/rosejcday/from-interviewee-to-interviewer-to-interviewee-320a
