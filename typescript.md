@@ -126,7 +126,9 @@ base: `declare module 'murmurhash3js-revisited'`
 
 augmentation technique: http://ideasintosoftware.com/typescript-module-augmentation-vs-declaration/
 
-### divers
+### Avancé
+
+* https://www.freecodecamp.org/news/typescript-curry-ramda-types-f747e99744ab/
 * method overloading https://medium.com/@kevinkreuzer/typescript-method-overloading-c256dd63245a
 
 
@@ -135,7 +137,11 @@ augmentation technique: http://ideasintosoftware.com/typescript-module-augmentat
 ### typings
 * (deprecated in typescript 2) https://github.com/typings/typings
 
-### tslint
+### outils
+* A utility built on TSLint for linting TypeScript declaration (.d.ts) files.
+ https://github.com/microsoft/dtslint
+
+#### tslint (deprecated)
 https://palantir.github.io/tslint/
 * all rules http://palantir.github.io/tslint/rules/
 * base rules https://github.com/palantir/tslint/tree/master/src/configs
@@ -165,6 +171,7 @@ export const Status = Enum("RUNNING", "STOPPED")
 export type Status = Enum<typeof Status>
 ```
 * Unionize https://github.com/pelotom/unionize
+
 
 
 ## Problèmes rencontrés
