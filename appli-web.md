@@ -63,11 +63,13 @@ Technos:
   * https://developer.mozilla.org/en-US/docs/Web/Security/Same-origin_policy
   * very primitive, defeated by JSONP!
 * CORS "Cross-Origin Resource Sharing"
-  * https://auth0.com/blog/cors-tutorial-a-guide-to-cross-origin-resource-sharing/
   * = a request + response headers
      * https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Access-Control-Allow-Origin
   * OR a property on rsrc links https://developer.mozilla.org/en-US/docs/Web/HTML/Element/script#attr-crossorigin
+  * https://auth0.com/blog/cors-tutorial-a-guide-to-cross-origin-resource-sharing/
+  * https://fosterelli.co/developers-dont-understand-cors
   * https://frontendian.co/cors
+
 * CSP "Content Security Policy"
   * https://developer.mozilla.org/en-US/docs/Web/HTTP/CSP
   * https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Security-Policy
