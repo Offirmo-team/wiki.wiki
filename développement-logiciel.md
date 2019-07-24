@@ -43,6 +43,7 @@ Voir page dédiée [[Sécurité]].
 * algorithmes http://jeffe.cs.illinois.edu/teaching/algorithms/
 * https://www.inc.com/jt-odonnell/what-20-somethings-need-to-know-about-complaining-to-hr.html
 * pas seulement code https://dev.to/somedood/programming-is-hard-2p87
+* rewrites https://www.joelonsoftware.com/2000/04/06/things-you-should-never-do-part-i/
 
 ## Techniques
 https://tom.preston-werner.com/2010/08/23/readme-driven-development.html
