@@ -29,6 +29,9 @@ Voir page dédiée [[Sécurité]].
 
 ## apprendre et progresser
 
+### veille
+https://www.thoughtworks.com/radar/techniques
+
 ### démarrage
 * https://dev.to/bosepchuk/how-to-crush-it-at-the-start-of-your-new-developer-job-2fm2
 
