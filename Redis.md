@@ -11,6 +11,9 @@ An introduction to Redis data types and abstractions http://redis.io/topics/data
 * *Redis is not a plain key-value store, actually it is a data structures server, supporting different kind of values*
 * keys : *Try to stick with a schema. For instance "object-type:id" can be a nice idea, like in "user:1000". Dots or dashes are often used for multi-words fields, like in "comment:123:reply.to"*
 
+news
+* 2019 https://redislabs.com/blog/introduction-redis-gears/
+
 
 ## Utilisation
 
