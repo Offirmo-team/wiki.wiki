@@ -50,6 +50,10 @@ sudo /etc/init.d/postgresql restart
 
 ## Utilisation
 
+### Commun
+"Connection string" `postgres://someuser:somepassword@somehost:381/somedatabase`
+
+
 ### Clients graphiques
 * officiel https://www.pgadmin.org/
 * https://www.jetbrains.com/datagrip/
@@ -59,18 +63,21 @@ sudo /etc/init.d/postgresql restart
 ## connecteurs
 
 ### [[node.js]]
-* node-postgres https://node-postgres.com/
+https://medium.com/dailyjs/postgresql-with-nodejs-d0dcedba5884
+
+* **[driver]** "de facto standard" node-postgres https://node-postgres.com/
   * https://github.com/brianc/node-postgres
 * Massive JS https://massivejs.org/
   * This is not an ORM, it's a bit more than a query tool https://github.com/robconery/massive-js
   * http://www.craigkerstiens.com/2015/12/08/massive-json/
   * http://www.craigkerstiens.com/2015/11/30/massive-node-postgres-an-overview-and-intro/
   * https://massive-js.readthedocs.io/en/v2/
+* ship hold (+ experimental) https://medium.com/dailyjs/postgresql-with-nodejs-d0dcedba5884
 * http://rob.conery.io/2015/03/13/bringing-the-power-of-postgres-to-nodejs/
   * et astuces http://rob.conery.io/category/postgres/
 * bookshelf / knex
 * rdb Object Relational Mapper for postgres https://www.npmjs.org/package/rdb
-* postgres terminal ui https://github.com/bulkan/pggy
+
 
 
 ### Schéma
