@@ -275,5 +275,5 @@ What’s the Best Source for Browser Usage Stats? http://www.impressivewebs.com/
 * conformité http://validator.w3.org/check/referer
 * https://developers.google.com/speed/libraries/devguide
 * https://developers.google.com/webmasters/state-of-the-web/2005/classes?hl=fr
-
+* HTML Includes That Work Today https://www.filamentgroup.com/lab/html-includes/
 * tool https://github.com/jstrieb/urlpages
