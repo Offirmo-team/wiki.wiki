@@ -44,6 +44,8 @@ newWindow.location.replace(url)
 
 
 ## Structure
+* https://css-tricks.com/how-to-section-your-html/
+* https://bradleytaunt.com/html-like-1999/
 
 ### Head
 https://github.com/JonKaric/head
@@ -273,3 +275,5 @@ What’s the Best Source for Browser Usage Stats? http://www.impressivewebs.com/
 * conformité http://validator.w3.org/check/referer
 * https://developers.google.com/speed/libraries/devguide
 * https://developers.google.com/webmasters/state-of-the-web/2005/classes?hl=fr
+
+* tool https://github.com/jstrieb/urlpages
