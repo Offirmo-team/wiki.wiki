@@ -58,6 +58,7 @@ Voir [[javascript]]
 
 "JavaScript is a prototype-based scripting language with dynamic typing"
 
+* 2019 https://github.com/lydiahallie/javascript-questions
 * 2019 https://dev.to/emmawedekind/breaking-down-javascript-solutions-to-common-algorithmic-questions-part-1-1228
 * https://benmccormick.org/2017/07/19/ten-things-javascript/
 * https://www.toptal.com/javascript#hiring-guide
