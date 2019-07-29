@@ -199,6 +199,7 @@ SILVER #DDDDDD
 
 ### layout
 * CSS layout cookbook https://developer.mozilla.org/en-US/docs/Web/CSS/Layout_cookbook
+* https://every-layout.dev/blog/multi-column-manipulation/
 
 
 ### border, margin, padding
