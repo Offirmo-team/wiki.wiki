@@ -398,3 +398,11 @@ Techniques :
 * https://dev.to/jhotterbeekx/my-solution-is-the-best-1pjk
 * https://dev.to/aviaryan/why-you-should-do-competitive-programming-even-if-a-little-1hf8
 * https://scotch.io/bar-talk/5-tips-to-write-better-conditionals-in-javascript
+* https://www.python.org/dev/peps/pep-0020/
+* http://www.cs.yale.edu/homes/perlis-alan/quotes.html
+* https://dev.to/conw_y/towards-zero-bugs-1bop
+* https://dev.to/antjanus/my-top-10-programming-proverbs-2a4d
+* https://dev.to/emmawedekind/101-tips-for-being-a-great-programmer-human-36nl
+* https://dev.to/taillogs/the-best-book-to-read-as-a-developer-1h4m
+* https://dev.to/jamesmh/how-to-become-a-senior-developer-3di3
+* https://blog.sapegin.me/all/avoid-conditions/
