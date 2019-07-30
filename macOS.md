@@ -6,27 +6,11 @@ https://github.com/Offirmo/open-source-dev-env
 https://github.com/drduh/macOS-Security-and-Privacy-Guide (couvre aussi l'installation)
 
 
-## Installation
-* démarrer avec pomme-R
-* install normale, journalisé sensible à la casse (filevault plus tard)
-* bootcamp
-  * besoin d'un ISO windows https://www.microsoft.com/fr-fr/software-download/windows10ISO
-  * puis install standard https://github.com/Offirmo-team/wiki/wiki/Windows
-  * instructions https://support.apple.com/fr-fr/HT201468
-* activer filevault, pour tous les utilisateurs devant pouvoir se logguer (pas forcément pour admin ?)
-* Bépo http://bepo.fr/wiki/Installation
-* App store:
-  * xcode !!!
-  * Dashlane (ou pas? tel direct si possible)
-  * Slack (ou pas, via station)
-  * aller dans le store et réinstaller
-* dropbox https://www.dropbox.com/install
-
-
 ## Réglages
 
+### Système
+
 Général
-* dark menu and dock
 * small
 * always show scrollbars
 
@@ -75,6 +59,8 @@ Time Machine
 * augmenter limite de fichiers https://gist.github.com/abernix/a7619b07b687bb97ab573b0dc30928a0
 * Désactiver Boot Chime http://osxdaily.com/2012/11/04/disable-mac-boot-chime/
 
+### finder
+
 
 
 ## Outils
@@ -87,7 +73,7 @@ brew cask install alfred
 Manuels
 * [[Chrome]]
 * [[Firefox]]
-* station getstation.com
+* station via brew (ou getstation.com)
 * Interface
   * ++ http://www.irradiatedsoftware.com/sizeup/
   * ++ Beta https://bahoom.com/hyperswitch
@@ -114,9 +100,9 @@ Manuels
 ## dev env
 https://github.com/Offirmo/open-source-dev-env
 
-* [[webstorm]]
+### [[webstorm]]
 
-iTerm2
+### iTerm2
 * https://www.iterm2.com/
 
 General
@@ -139,7 +125,7 @@ Profiles
 Keys
 * ...
 
-
+### misc
 * http://kdiff3.sourceforge.net/
 * git-cola (voir mon build)
 * https://hyper.is/
@@ -153,6 +139,23 @@ Ruby: voir [[Ruby#installation]]
 su - admin
 sudo vim /private/etc/hosts
 ```
+
+
+## Installation
+* démarrer avec pomme-R
+* install normale, journalisé sensible à la casse (filevault plus tard)
+* bootcamp
+  * besoin d'un ISO windows https://www.microsoft.com/fr-fr/software-download/windows10ISO
+  * puis install standard https://github.com/Offirmo-team/wiki/wiki/Windows
+  * instructions https://support.apple.com/fr-fr/HT201468
+* activer filevault, pour tous les utilisateurs devant pouvoir se logguer (pas forcément pour admin ?)
+* Bépo http://bepo.fr/wiki/Installation
+* App store:
+  * xcode !!!
+  * Dashlane (ou pas? tel direct si possible)
+  * Slack (ou pas, via station)
+  * aller dans le store et réinstaller
+* dropbox https://www.dropbox.com/install
 
 
 ## Problèmes rencontrés
