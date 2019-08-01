@@ -47,6 +47,7 @@ Tools
 
 
 #### spécificités Chrome
+* permissions https://blog.chromium.org/2019/07/project-strobe-updates.html
 * https://medium.freecodecamp.org/how-to-create-and-publish-a-chrome-extension-in-20-minutes-6dc8395d7153
 * https://developer.chrome.com/extensions/packaging
 
