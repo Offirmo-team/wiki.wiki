@@ -9,40 +9,62 @@ https://github.com/drduh/macOS-Security-and-Privacy-Guide (couvre aussi l'instal
 ## Réglages
 
 ### Système
+Last: 10.15 Mojave
 
+---
 Général
 * small
-* always show scrollbars
+* [x] auto hide menu bar
+* show scrollbars: always
+
+Desktop and Screen saver
+* starts after 5 mins
+
+Dock
+* Large
+* Left
+* [ ] Show recent in Dock
 
 Mission control
 * [ ] automatically rearrange spaces
 * [ ] displays have separate spaces
-* dashboard as overlay
-* remove the shortcuts
+* dashboard: Off (saves GPU)
+* shortcuts: remove them all
 
 Languages & Region
 * Australia
 * Preferred languages: add french
 
 Security & Privacy
-* show location icon when...
+* require password immediately
 * analytics: off
 * advertising
 
 Spotlight
-* libérer pomme espace pour Alfred (ou pas ?)
-* Désactiver l'indexation de zones lourdes / privée (git, disques usb): `.cache` `.npm` `.nvm` `.ssh` 
+* Privacy
+  * Désactiver l'indexation de zones lourdes / privée (git, disques usb): `.cache` `.npm` `.nvm` `.ssh` 
 
-***
+----
 
-clavier
+Energy saver
+* Turn display off...
+
+Keyboard
 * Raccourcis
     * Mission control
       * libérer F11 et F12
-trackpad
-* right click
+* Input sources
+  * add Bépo
 
-***
+
+Trackpad
+* Point & click
+  * right click
+* Scroll
+  * natural
+
+----
+
 iCloud
 * ...
 
@@ -60,14 +82,14 @@ Time Machine
 * Désactiver Boot Chime http://osxdaily.com/2012/11/04/disable-mac-boot-chime/
 
 ### finder
-
+right-click -> show view options
 
 
 ## Outils
-* http://brew.sh/ à installer en tant qu'utilisateur
+* http://brew.sh/ à installer en tant qu'utilisateur: 
 ```bash
-brew cask install iterm2 dropbox adobe-acrobat-reader station virtualbox
-brew cask install alfred
+/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+brew cask install iterm2 keepassx station dropbox adobe-acrobat-reader virtualbox steam
 ```
 
 Manuels
@@ -83,16 +105,16 @@ Manuels
 * screensave http://padbury.me/clock/
 * stretchly https://github.com/hovancik/stretchly/releases
 * https://freemacsoft.net/appcleaner/
-* https://www.virtualbox.org/wiki/Downloads
+* (or brew) https://www.virtualbox.org/wiki/Downloads
 * https://www.macbartender.com/
 * https://bjango.com/mac/istatmenus/
 * https://www.alfredapp.com/
-* https://justgetflux.com/
+* (no longer needed) https://justgetflux.com/
 * http://www.coconut-flavour.com/coconutbattery/
 * http://www.xnview.com/en/xnviewmp/#downloads
-* http://store.steampowered.com/about/
+* (or brew) http://store.steampowered.com/about/
 * https://www.playonmac.com/fr
-* https://www.keepassx.org/downloads or https://keepassxreboot.github.io/download#mac
+* (or brew) https://www.keepassx.org/downloads or https://keepassxreboot.github.io/download#mac
 * https://www.jitouch.com/
 * https://bjango.com/mac/istatmenus/
 * https://github.com/fikovnik/ShiftIt
@@ -115,7 +137,7 @@ Appearance
 
 Profiles
 * colors
-  * load from opensource-dev-env/misc solarized
+  * load from `opensource-dev-env/misc solarized`
 * text
   * Fira Code retina 13pt
 * Terminal
