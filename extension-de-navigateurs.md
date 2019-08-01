@@ -5,6 +5,7 @@ Voir aussi [[navigateur]], [[Chrome]], [[Firefox]], [[javascript]], [[html]]...
 Ajout de capacités. Non trivial. Se poser la question d'un [[bookmarklet]].
 
 Concepts
+* ++ https://dev.to/christiankaindl/a-webextension-guide-36ag
 * https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/Anatomy_of_a_WebExtension
 
 Exemples:
