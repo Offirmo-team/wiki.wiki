@@ -5,18 +5,17 @@ Voir aussi [[Windows]], [[macOs]]
 ## Personalisation
 
 ### Réglages de base
-* corriger le niveau de zoom : https://support.mozilla.org/fr/questions/963759
 * Personnaliser la barre d'outils :
   * density: compact
 * `about:preferences`
   * Restore previous session
   * Ctrl tab
+* Home page (mbo)
 * `about:config`
-  * `browser.newtab.url` --> `about:superstart`
+  * `browser.newtab.url` --> (mbo?)
   * `browser.newtabpage.enabled` --> false
-  * `browser.newtab.url` --> `about:superstart` (grrrr !)
   * `dom.event.clipboardevents.enabled` --> `false` http://digiwonk.wonderhowto.com/how-to/re-enable-copy-paste-annoying-sites-block-0155910/
-* Home page `about:superstart`
+
 
 ### Extensions
 
@@ -26,6 +25,7 @@ Voir aussi [[Windows]], [[macOs]]
 * pushbullet
 * privacy badger https://addons.mozilla.org/en-US/firefox/addon/privacy-badger17/
 * Tree Tabs https://addons.mozilla.org/en-US/firefox/addon/tree-tabs/
+  * settings...
 * RightToClick https://addons.mozilla.org/fr/firefox/addon/righttoclick/
 
 #### Seulement sur PC perso
