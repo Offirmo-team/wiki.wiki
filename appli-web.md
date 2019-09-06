@@ -33,6 +33,7 @@ Progressive web apps:
 
 ### history
 * https://worldwideweb.cern.ch/
+* https://www.gizmodo.com.au/2019/09/100-websites-that-shaped-the-internet-as-we-know-it/
 
 
 
