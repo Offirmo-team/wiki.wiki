@@ -7,3 +7,5 @@
 * https://hacks.mozilla.org/2017/05/having-fun-with-physics-and-a-frame/
 
 Bonnes fontes / UI http://niteeshyadav.com/research/
+
+https://www.smashingmagazine.com/2019/08/real-time-multiplayer-virtual-reality-game-part-1/
