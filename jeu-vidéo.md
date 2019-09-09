@@ -46,6 +46,9 @@ TODO
 
 ### resources / assets
 * https://itch.io/game-assets
+* https://www.reddit.com/r/gameassets/
+* https://gamesounds.xyz/
+
 
 
 ### mondes ouverts
