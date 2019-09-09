@@ -1,6 +1,11 @@
 
 ## Intro
 
+Listes recommendations
+* https://www.reddit.com/r/incremental_games/comments/d1f4p4/request_ill_with_lots_of_time_on_my_hands/
+
+
+
 ## Clickers
 
 ## Tools
