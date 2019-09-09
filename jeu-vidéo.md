@@ -35,8 +35,11 @@ TODO
 * http://www.beforeiplay.com/index.php?title=Category:Games
 * https://keepersofavadon.com/Pages/Lynaeus.html
 
+
+
 ## Outils
 * https://www.opera.com/gx
+
 
 
 ## Dev
@@ -53,6 +56,14 @@ TODO
 
 ### mondes ouverts
 * AC Odyssey vs. RDR2 https://www.kotaku.com.au/2018/10/red-dead-redemption-2-defiantly-bucks-open-world-trends/
+
+
+## Marketing
+
+* https://felgo.com/mobile-development-tips/how-to-soft-launch
+* https://felgo.com/mobile-development-tips/21-hacks-that-will-improve-your-user-acquisition-strategy
+* https://felgo.com/mobile-marketing/marketing-techniques-for-mobile-games
+* (generators) https://felgo.com/mobile-development-tips/cool-names-for-games-how-to-pick-the-best-title
 
 
 ## Histoire
