@@ -42,6 +42,8 @@ brutaliste
 * http://darkhorseanalytics.com/blog/data-looks-better-naked/
 * http://darkhorseanalytics.com/blog/clear-off-the-table/
 
+20 lois https://lawsofux.com/
+
 3 règles http://www.fastcodesign.com/3041374/3-rules-of-app-design-according-to-yahoos-marissa-mayer
 * The Two Tap Rule
 * The 5-Point Rule
