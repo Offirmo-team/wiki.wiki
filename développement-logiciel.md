@@ -35,6 +35,7 @@ https://www.thoughtworks.com/radar/techniques
 
 ### démarrage
 * https://dev.to/bosepchuk/how-to-crush-it-at-the-start-of-your-new-developer-job-2fm2
+* https://dev.to/ellen_dev/ten-things-i-ve-learned-in-six-months-of-being-a-junior-frontend-developer-14n0
 
 ### tosort
 * 2019 Things I Learnt The Hard Way (in 30 Years of Software Development) https://blog.juliobiason.net/thoughts/things-i-learnt-the-hard-way/
