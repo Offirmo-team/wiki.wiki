@@ -50,6 +50,9 @@ brutaliste
 ### icônes
 * pas top "The best icon is a text label" http://thomasbyttebier.be/blog/the-best-icon-is-a-text-label
 
+### tooltips
+à éviter https://adamsilver.io/articles/the-problem-with-tooltips-and-what-to-do-instead/
+
 ### responsive
 http://blog.froont.com/9-basic-principles-of-responsive-web-design/
 
