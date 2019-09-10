@@ -29,6 +29,9 @@ TODO
   * https://gamedevelopment.tutsplus.com/articles/should-you-polish-your-game-or-add-more-depth-and-features--cms-21155
   * https://gamedevelopment.tutsplus.com/articles/5-important-ways-to-add-polish-to-your-game--gamedev-7642
 
+### Théorie
+https://www.reddit.com/r/gamedev/comments/d19o33/what_is_the_most_essential_game_design_theorie/
+
 
 ## Utilisation
 
