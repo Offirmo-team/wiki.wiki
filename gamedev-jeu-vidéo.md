@@ -71,3 +71,5 @@ https://www.reddit.com/r/gamedev/comments/d19o33/what_is_the_most_essential_game
 
 ## Histoire
 * Doom https://games.slashdot.org/story/18/12/11/1513205/doom-turns-25-the-fps-that-wowed-players-gummed-up-servers-and-enraged-admins
+* https://blog.kongregate.com/mvp-like-nintendo-in-1980/
+* 
