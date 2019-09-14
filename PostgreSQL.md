@@ -67,7 +67,9 @@ https://medium.com/dailyjs/postgresql-with-nodejs-d0dcedba5884
 
 * **[driver]** "de facto standard" node-postgres https://node-postgres.com/
   * https://github.com/brianc/node-postgres
-* Massive JS https://massivejs.org/
+* **"query builder"** [knex](http://knexjs.org/)
+* **ORM** [bookshelf](https://bookshelfjs.org/)
+* **Not-an-ORM** Massive JS https://massivejs.org/
   * This is not an ORM, it's a bit more than a query tool https://github.com/robconery/massive-js
   * http://www.craigkerstiens.com/2015/12/08/massive-json/
   * http://www.craigkerstiens.com/2015/11/30/massive-node-postgres-an-overview-and-intro/
@@ -75,7 +77,6 @@ https://medium.com/dailyjs/postgresql-with-nodejs-d0dcedba5884
 * ship hold (+ experimental) https://medium.com/dailyjs/postgresql-with-nodejs-d0dcedba5884
 * http://rob.conery.io/2015/03/13/bringing-the-power-of-postgres-to-nodejs/
   * et astuces http://rob.conery.io/category/postgres/
-* bookshelf / [knex](http://knexjs.org/)
 * rdb Object Relational Mapper for postgres https://www.npmjs.org/package/rdb
 
 ### Schéma
