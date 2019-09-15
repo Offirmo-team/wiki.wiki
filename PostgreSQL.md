@@ -60,9 +60,9 @@ sudo /etc/init.d/postgresql restart
 * all https://wiki.postgresql.org/wiki/PostgreSQL_Clients
   * https://severalnines.com/blog/top-gui-tools-postgresql
 
-## connecteurs
+### connecteurs
 
-### [[node.js]]
+#### [[node.js]]
 https://medium.com/dailyjs/postgresql-with-nodejs-d0dcedba5884
 
 * **[driver]** "de facto standard" node-postgres https://node-postgres.com/
@@ -84,6 +84,7 @@ https://medium.com/dailyjs/postgresql-with-nodejs-d0dcedba5884
 
 ### requêtage
 Voir [[SQL]]
+
 
 
 ## Avancé
