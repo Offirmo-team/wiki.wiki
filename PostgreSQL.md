@@ -89,6 +89,8 @@ https://medium.com/dailyjs/postgresql-with-nodejs-d0dcedba5884
 * **[driver]** "de facto standard" node-postgres https://node-postgres.com/
   * https://github.com/brianc/node-postgres
 * **"query builder"** [knex](http://knexjs.org/)
+  * arrays: https://stackoverflow.com/questions/50118196/how-to-insert-array-data-type-using-knex-and-potsgres
+  * array append https://github.com/tgriesser/knex/issues/879
 * **ORM** [bookshelf](https://bookshelfjs.org/)
 * **Not-an-ORM** Massive JS https://massivejs.org/
   * This is not an ORM, it's a bit more than a query tool https://github.com/robconery/massive-js
