@@ -27,6 +27,12 @@ http://www.ibm.com/developerworks/library/os-postgresecurity/
 heroku addons:add heroku-postgresql:dev
 heroku pg:promote HEROKU_POSTGRESQL_CHARCOAL_URL
 ```
+* https://elements.heroku.com/addons/heroku-postgresql
+* https://devcenter.heroku.com/articles/heroku-postgresql#version-support
+* external connexion https://devcenter.heroku.com/articles/heroku-postgresql#external-connections-ingress
+
+### [[docker]]
+https://hub.docker.com/_/postgres
 
 ### [[Ubuntu]]
 ```bash
@@ -42,27 +48,42 @@ SHOW config_file;
 -> /etc/postgresql/9.3/main/pg_hba.conf
 ```
 
-### relancer
-```bash
-sudo /etc/init.d/postgresql restart
-```
 
 
 ## Utilisation
 
-### Commun
+### Commandes
+
+#### relancer
+```bash
+sudo /etc/init.d/postgresql restart
+```
+### requêtage
+Voir [[SQL]]
+
+#### Schéma
+* https://dba.stackexchange.com/questions/45589/what-are-the-valid-formats-of-a-postgresql-schema-name
+
+#### types de donnée
+* https://www.postgresql.org/docs/11/sql-createtable.html
+* https://www.postgresql.org/docs/11/datatype.html
+
+
+
+### Clients
+
+#### Commun
 "Connection string" `postgres://someuser:somepassword@somehost:381/somedatabase`
 
-
-### Clients graphiques
+#### Clients graphiques
 * officiel https://www.pgadmin.org/
 * https://www.jetbrains.com/datagrip/
 * all https://wiki.postgresql.org/wiki/PostgreSQL_Clients
   * https://severalnines.com/blog/top-gui-tools-postgresql
 
-### connecteurs
+#### connecteurs
 
-#### [[node.js]]
+##### [[node.js]]
 https://medium.com/dailyjs/postgresql-with-nodejs-d0dcedba5884
 
 * **[driver]** "de facto standard" node-postgres https://node-postgres.com/
@@ -78,12 +99,6 @@ https://medium.com/dailyjs/postgresql-with-nodejs-d0dcedba5884
 * http://rob.conery.io/2015/03/13/bringing-the-power-of-postgres-to-nodejs/
   * et astuces http://rob.conery.io/category/postgres/
 * rdb Object Relational Mapper for postgres https://www.npmjs.org/package/rdb
-
-### Schéma
-* https://dba.stackexchange.com/questions/45589/what-are-the-valid-formats-of-a-postgresql-schema-name
-
-### requêtage
-Voir [[SQL]]
 
 
 
