@@ -12,36 +12,40 @@ http://sinonjs.org/releases/v4.1.2/spies/
 
 ```javascript
 import sinon from 'sinon'
-const sinonSpy = sinon.spy();
-expect( sinonSpy ).to.not.have.been.called;
+const sinonSpy = sinon.spy()
+// spy = sinon.spy()
+// spy = sinon.spy(myFunc)
+// spy = sinon.spy(object, "method")
+// spy = sinon.spy(object, "property", types)
 
-expect( sinonSpy ).to.have.been.calledOnce;
-expect( sinonSpy ).to.have.been.calledTwice;
-expect( sinonSpy ).to.have.been.calledThrice;
+expect( sinonSpy ).to.not.have.been.called
 
-expect(spy.callCount).to.equal(3);
+expect( sinonSpy ).to.have.been.calledOnce
+expect( sinonSpy ).to.have.been.calledTwice
+expect( sinonSpy ).to.have.been.calledThrice
+
+expect(spy.callCount).to.equal(3)
 expect(spy.notCalled)
 spy.calledOnce
 spy.calledThrice
-
 ```
 
 ```javascript
-expect( sinonSpy ).to.have.been.calledWith(arg1, arg2, ...);
+expect( sinonSpy ).to.have.been.calledWith(arg1, arg2, ...)
 
-expect( sinonSpy.firstCall.args[0] ).to.equals(...);
+expect( sinonSpy.firstCall.args[0] ).to.equals(...)
 .secondCall .thirdCall .lastCall
 ```
 
 ```javascript
-sinonSpy.reset();
+sinonSpy.reset()
 ```
 
 ```javascript
-sinon.spy(jQuery, "ajax");
-jQuery.getJSON("/some/resource");
-assert(jQuery.ajax.calledOnce);
-jQuery.ajax.restore(); // Unwraps the spy
+sinon.spy(jQuery, "ajax")
+jQuery.getJSON("/some/resource")
+assert(jQuery.ajax.calledOnce)
+jQuery.ajax.restore() // Unwraps the spy
 ```
 
 
@@ -51,12 +55,12 @@ http://sinonjs.org/releases/v4.1.2/stubs/
 *Test stubs are functions (spies) with pre-programmed behavior. They support the full test spy API in addition to methods which can be used to alter the stub’s behavior. As spies, stubs can be either anonymous, or wrap existing functions.*
 
 ```javascript
-stub = sinon.stub().yields();
-sinon.stub($.fn, 'show').callsFake(function () { return this; });
-sinon.stub().returns($q.when({ id: 3, type: 'image' })),
-sinon.stub(config, 'get').withArgs('foo:bar').returns(42);
-stub = sinon.stub(Foo.prototype, 'save').yields(null, { objets: [ { id: 42 } ]});
-Foo.prototype.save.restore();
+stub = sinon.stub().yields()
+sinon.stub($.fn, 'show').callsFake(function () { return this; })
+sinon.stub().returns($q.when({ id: 3, type: 'image' }))
+sinon.stub(config, 'get').withArgs('foo:bar').returns(42)
+stub = sinon.stub(Foo.prototype, 'save').yields(null, { objets: [ { id: 42 } ]})
+Foo.prototype.save.restore()
 ```
 
 Ex. LocalStorage
@@ -71,28 +75,26 @@ http://sinonjs.org/docs/#mocks
 https://sinonjs.org/releases/v7.1.1/fake-timers/
 ```javascript
 beforeEach(function () {
-  this.clock = sinon.useFakeTimers({}); // needed to have a reproducible timestamp
-});
+  this.clock = sinon.useFakeTimers({}) // needed to have a reproducible timestamp
+})
 
-this.clock.tick(ms);
+this.clock.tick(ms)
 
 afterEach(function () {
-  this.clock.restore();
-});
+  this.clock.restore()
+})
 ```
 
 
 ## sandbox
 
 ```js
-  let sandbox;
-  beforeEach(() => { sandbox = sinon.createSandbox(); });
-  afterEach(() => sandbox.restore());
+let sandbox
+beforeEach(() => { sandbox = sinon.createSandbox(); })
+afterEach(() => sandbox.restore())
 
-  sandbox.stub(tenantContext, 'fetchCurrentUser').resolves(userAdminResponse);
+sandbox.stub(tenantContext, 'fetchCurrentUser').resolves(userAdminResponse);
 ```
-
-
 
 
 ## Problèmes rencontrés
