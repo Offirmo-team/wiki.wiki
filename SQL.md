@@ -4,6 +4,19 @@ Voir aussi [[MySQL]], [[PostgreSQL]], [[SQLite]]...
 * https://dev.to/helenanders26/sql-series-from-a-to-z-2pk9
 
 
+## Introduction
+
+
+
+## Concepts
+* upsert
+* transaction / rollback
+* connection pool
+* migrations
+
+
+
+## Commandes
 
 #### SELECT
 ```bash
