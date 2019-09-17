@@ -26,6 +26,9 @@ Voir page dédiée [[Sécurité]].
 * https://en.wikipedia.org/wiki/History_of_computing_hardware
 * jargon http://catb.org/jargon/html/index.html
 * https://github.com/chrislgarry/Apollo-11
+* https://developers.slashdot.org/story/18/11/15/160240/the-internet-has-a-huge-cc-problem-and-developers-dont-want-to-deal-with-it
+* https://developers.slashdot.org/story/19/07/22/0426201/is-object-oriented-programming-a-trillion-dollar-disaster
+
 
 
 ## apprendre et progresser
@@ -106,6 +109,7 @@ https://www.thoughtworks.com/radar/techniques
   * https://www.reddit.com/r/programming/comments/camvx9/webpack_not_working_if_its_monday/
   * https://gyrovague.com/2015/07/29/crashes-only-on-wednesdays/
   * https://bugs.launchpad.net/ubuntu/+source/file/+bug/248619
+* 2019 https://news.slashdot.org/story/19/09/17/1750247/firefox-moving-to-a-faster-4-week-release-cycle
 
 
 ### tosort
