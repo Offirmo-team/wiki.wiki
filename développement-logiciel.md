@@ -29,6 +29,9 @@ Voir page dédiée [[Sécurité]].
 * https://developers.slashdot.org/story/18/11/15/160240/the-internet-has-a-huge-cc-problem-and-developers-dont-want-to-deal-with-it
 * https://developers.slashdot.org/story/19/07/22/0426201/is-object-oriented-programming-a-trillion-dollar-disaster
 
+### pop
+* https://science.slashdot.org/story/19/09/11/2139228/two-mathematicians-solve-old-math-riddle-possibly-the-meaning-of-life
+
 
 
 ## apprendre et progresser
