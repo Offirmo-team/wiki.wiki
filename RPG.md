@@ -43,6 +43,9 @@ TODO
 * https://en.wikipedia.org/wiki/Bartle_taxonomy_of_player_types
 * https://en.wikipedia.org/wiki/GNS_theory
 
+### Anti-genre
+* https://www.kotaku.com.au/2019/09/22-years-later-a-major-milestone-for-rpgs-is-finally-coming-west/
+
 ### classes
 * 2019 https://www.statista.com/statistics/276318/distribution-of-world-of-warcraft-characters-by-class/
 
