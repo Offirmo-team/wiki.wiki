@@ -40,6 +40,8 @@ Voir page dédiée [[Sécurité]].
 https://www.thoughtworks.com/radar/techniques
 
 ### démarrage
+* 2019 https://stackoverflow.blog/2019/08/07/what-every-developer-should-learn-early-on/
+* 2019 https://stackoverflow.blog/2019/09/05/they-didnt-teach-us-this-a-crash-course-for-your-first-job-in-software/
 * https://dev.to/bosepchuk/how-to-crush-it-at-the-start-of-your-new-developer-job-2fm2
 * https://dev.to/ellen_dev/ten-things-i-ve-learned-in-six-months-of-being-a-junior-frontend-developer-14n0
 
