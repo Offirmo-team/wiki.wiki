@@ -449,3 +449,6 @@ Pour node :
 Grr ! http://stackoverflow.com/questions/21056748/seriously-debugging-node-js-cannot-find-module-xyz-abcd
 ```javascript
  export NODE_DEBUG=module
+
+### performance
+* 2019 - 3 techniques de profilage https://samsaccone.com/posts/why-is-my-webpack-build-slow.html
