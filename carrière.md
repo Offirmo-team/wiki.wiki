@@ -59,6 +59,7 @@ Some:
 
 
 ## Futur et tendances
+* 2019 https://ia.acs.org.au/article/2019/the-tech-talent-shortage-is-real.html
 * http://www.zdnet.com/article/which-programming-languages-are-most-popular-and-what-does-that-even-mean/
 * http://www.lemonde.fr/campus/article/2016/09/19/les-developpeurs-rois-du-marche-de-l-emploi-en-france_4999772_4401467.html
 
