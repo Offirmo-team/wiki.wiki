@@ -83,6 +83,8 @@ Page spécialement préparée : mocha.html
 
 ### débogage
 
+bail option: `--bail`
+
 ```javascript
 describe('a suite of tests', function(){
  this.timeout(500000);
