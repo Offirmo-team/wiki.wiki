@@ -9,6 +9,7 @@ https://hynek.me/articles/hardening-your-web-servers-ssl-ciphers/
 
 
 ## Conception / system design
+* +++++ https://lethain.com/distributed-systems-vocabulary/
 * 2019 https://stackoverflow.blog/2019/08/06/how-stack-overflow-caches-apps-for-a-multi-tenant-architecture/
 * 2019 https://msrc-blog.microsoft.com/2019/07/18/we-need-a-safer-systems-programming-language/
 * server-less http://hecodes.com/2016/09/building-serverless-mesh-processing-microservice-node-js/
