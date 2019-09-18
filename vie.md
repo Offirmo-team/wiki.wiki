@@ -13,3 +13,5 @@ Advices
 Regrets
 * https://fr.aleteia.org/2018/07/04/les-regrets-les-plus-souvent-entendus-sur-un-lit-de-mort/
 
+Relation
+* https://www.gottman.com/blog/
