@@ -12,6 +12,10 @@ Profil LinkedIn: https://dev.to/exampro/linkedin-is-for-losers-think-again-from-
 ## général
 Voir [[développement logiciel]]
 
+### Concepts
+* positions https://www.levels.fyi/?compare=Atlassian,Google,Facebook,Microsoft&track=Software%20Engineer
+
+### tosort
 Linkedin
 * https://dev.to/exampro/700-web-developers-asked-me-to-give-them-linkedin-profile-feedback-and-these-are-my-5-top-tips-5382
 
