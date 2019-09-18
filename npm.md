@@ -118,7 +118,8 @@ beta, next (be careful of "latest")
 #### distribution tags
 https://medium.com/greenkeeper-blog/one-simple-trick-for-javascript-package-maintainers-to-avoid-breaking-their-user-s-software-and-to-6edf06dc5617
 
-
+#### hack
+https://github.com/ds300/patch-package
 
 
 ## Utilisation - consommation
