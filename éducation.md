@@ -36,3 +36,7 @@
 ### jeux
 * https://www.tuffcubbies.com.au/
 * https://www.fatherly.com/gear/best-family-video-games/
+* papier / origami
+  * https://www.easypeasyandfun.com/shark-cootie-catcher/
+  * http://www.foldifyapp.com/
+
