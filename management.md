@@ -105,6 +105,15 @@ managerial levels
 ```
 
 
+## techniques
+* time management grid https://www.advantageengagement.com/p_content_detail.php?id_division=d00&id_module=m000&id_element=001&id_cr=1118684
+  * Quadrant I: Urgent & Important - is for the immediate and important deadlines
+  * Quadrant II: Not Urgent & Important - is for long-term strategising and development
+  * Quadrant III: Urgent & Not Important -  is for time-pressurised distractions. They are not really important, but someone wants action now
+  * Quadrant IV: Not Urgent & Not Important - is for those activities that yield little if any value. These are activities that are often used for taking a break from time-pressurised and important activities
+
+
+
 ## technical
 * "engine room"
 
