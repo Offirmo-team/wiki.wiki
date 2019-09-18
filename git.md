@@ -145,6 +145,7 @@ git checkout -b v0.5_dev_YEJ
 ```
 
 ## Utilisation locale
+
 ### Mettre à jour le local depuis un distant
 ```bash
 git pull
@@ -365,6 +366,9 @@ car celui-là efface les fichiers non gérés en conf.
 
 ### gitattributes
 * http://davidlaing.com/2012/09/19/customise-your-gitattributes-to-become-a-git-ninja/
+
+### bisect
+http://webchick.net/node/99
 
 ### outils
 http://www.producthunt.com/anujadhiya/collections/all-things-github
