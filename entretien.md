@@ -24,6 +24,8 @@ Linkedin
 * ++ https://github.com/mr-mig/every-programmer-should-know
 * tech https://dev.to/anze_kop1tar/acronyms-you-should-know-when-going-to-a-job-interview-369l
 * https://it.slashdot.org/story/19/05/25/0214208/how-i-cheated-on-my-microsoft-job-interview
+* https://dev.to/awwsmm/what-i-learned-from-bombing-an-amazon-coding-assessment-4aom
+
 
 > Qui sont ces personnalités de l'Internet : Sergey Brin/Larry Page, David Filo/Jerry Yang, Rasmus Lerdorf, Linus Torvalds, Richard Stallman, Tim Berners-Lee. Citez-en d’autres.
 
