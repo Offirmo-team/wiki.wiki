@@ -24,6 +24,9 @@ SELECT * FROM users;
 
 SELECT roles FROM users
 WHERE id = 1
+
+SELECT * FROM "users__netlify"
+WHERE own_id = 'abcd'
 ```
 
 ```bash
