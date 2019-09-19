@@ -21,6 +21,9 @@ Voir aussi [[MySQL]], [[PostgreSQL]], [[SQLite]]...
 #### SELECT
 ```bash
 SELECT * FROM users;
+
+SELECT roles FROM users
+WHERE id = 1
 ```
 
 ```bash
