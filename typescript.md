@@ -4,6 +4,7 @@ https://www.typescriptlang.org/
 * Doc https://www.typescriptlang.org/docs/handbook/basic-types.html
 
 ## Introduction
+* https://github.com/alexreardon/sink/blob/master/docs/learning-typescript.md
 * ++ TypeScript Progression Ladder http://www.techladder.io/?tech=typescript
 * https://github.com/rmolinamir/typescript-cheatsheet
 * https://toddmotto.com/typescript-the-missing-introduction
@@ -25,6 +26,9 @@ Advocacy
 * https://eng.lyft.com/typescript-at-lyft-64f0702346ea
 * https://blog.acolyer.org/2017/09/19/to-type-or-not-to-type-quantifying-detectable-bugs-in-javascript/
 * used by Slack https://slack.engineering/growing-pains-migrating-slacks-desktop-app-to-browserview-2759690d9c7b
+
+Bonnes pratiques
+* https://github.com/labs42io/clean-code-typescript
 
 
 
