@@ -13,6 +13,9 @@ Bases
 * Page Lifecycle API (with graph) https://developers.google.com/web/updates/2018/07/page-lifecycle-api
 * ReportingObserver https://developers.google.com/web/updates/2018/07/reportingobserver
 * Navigator (beacon) https://developer.mozilla.org/en-US/docs/Web/API/Navigator/sendBeacon
+* web components
+  * https://dev.to/ionic/apple-just-shipped-web-components-to-production-and-you-probably-missed-it-57pf
+
 
 Communication
 * WebRTC https://deepstreamhub.com/tutorials/protocols/webrtc-intro/
