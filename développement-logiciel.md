@@ -6,6 +6,8 @@ Voir aussi [[sécurité]], [[programmation fonctionelle]], [[intégration contin
 
 
 ## Éthique
+* 2019 Boeing
+  * https://tech.slashdot.org/story/19/09/21/2157226/as-criticism-grows-after-crashes-boeing-committee-may-recommend-organizational-changes
 * http://virtues-and-tenets.com/
 * https://medium.freecodecamp.com/dark-genius-how-programmers-at-uber-volkswagen-and-zenefits-helped-their-employers-break-the-law-b7a7939c6591
 * https://www.acm.org/about-acm/acm-code-of-ethics-and-professional-conduct
