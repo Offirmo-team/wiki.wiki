@@ -6,6 +6,7 @@ Voir aussi [[sécurité]], [[programmation fonctionelle]], [[intégration contin
 
 
 ## Éthique
+* 2019 respect https://news.slashdot.org/story/19/09/21/0253227/gnus-former-kernel-maintainer-shares-a-reflection-on-the-departure-of-richard-stallman
 * 2019 Boeing
   * https://tech.slashdot.org/story/19/09/21/2157226/as-criticism-grows-after-crashes-boeing-committee-may-recommend-organizational-changes
 * http://virtues-and-tenets.com/
