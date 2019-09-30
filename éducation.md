@@ -39,4 +39,5 @@
 * papier / origami
   * https://www.easypeasyandfun.com/shark-cootie-catcher/
   * http://www.foldifyapp.com/
+* rétro consoles https://hothardware.com/news/lakka-23-adds-support-for-raspberry-pi-4-and-lots-of-new-cores
 
