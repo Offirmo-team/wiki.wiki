@@ -9,6 +9,7 @@ Voir aussi [[MySQL]], [[PostgreSQL]], [[SQLite]]...
 
 
 ## Concepts
+* joins https://devhints.io/sql-join
 * upsert
 * transaction / rollback
 * connection pool
