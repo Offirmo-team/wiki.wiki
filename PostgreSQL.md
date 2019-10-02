@@ -89,6 +89,8 @@ https://medium.com/dailyjs/postgresql-with-nodejs-d0dcedba5884
 * **[driver]** "de facto standard" node-postgres https://node-postgres.com/
   * https://github.com/brianc/node-postgres
 * **"query builder"** [knex](http://knexjs.org/)
+  * +++ cheatsheet https://devhints.io/knex
+  * 
   * arrays: https://stackoverflow.com/questions/50118196/how-to-insert-array-data-type-using-knex-and-potsgres
   * array append https://github.com/tgriesser/knex/issues/879
   * full text search https://github.com/tgriesser/knex/wiki/Recipes#adding-a-full-text-index-for-postgresql
