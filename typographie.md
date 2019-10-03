@@ -30,6 +30,7 @@ Classiques
   * https://fonts.google.com/specimen/Roboto+Slab
   * https://fonts.google.com/specimen/Roboto+Condensed
   * https://fonts.google.com/specimen/Roboto+Mono
+* nouvelle 2019 https://rsms.me/inter/
 * Ubuntu http://font.ubuntu.com/
   * https://fonts.google.com/specimen/Ubuntu
   * https://fonts.google.com/specimen/Ubuntu+Condensed
