@@ -41,7 +41,7 @@ redis-cli
 
 ### node
 * https://github.com/luin/ioredis
-* https://github.com/mranney/node_redis
+  * https://www.npmtrends.com/ioredis-vs-node-redis
 
 
 ## outils
