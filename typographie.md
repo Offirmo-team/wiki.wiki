@@ -49,3 +49,6 @@ non-standard mais bien lisibles et vastes en support UTF-8 :
 * dyslexie https://www.dyslexia-reading-well.com/dyslexia-font.html
   * https://www.opendyslexic.org/
   * Dyslexie https://www.dyslexiefont.com/en/typeface/
+* mono / dev
+  * Fira code
+  * https://github.com/microsoft/cascadia-code
