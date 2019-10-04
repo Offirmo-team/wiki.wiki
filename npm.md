@@ -222,7 +222,7 @@ https://www.npmjs.org/package/nlf
 
 1. Effacer la cache npm : https://www.npmjs.org/doc/cli/npm-cache.html
 ```bash
-npm cache clean
+npm cache clean --force
 rm -rf ~/.npm
 ```
 
@@ -245,6 +245,8 @@ yarn cache clean
 rm -rf ~/.yarn-cache
 rm -rf ~/.npm-pkgr/
 rm -rf ~/.npm_lazy
+npm cache clean --force
+rm -rf ~/.npm
 ```
 
 Réinstaller les modules généraux
