@@ -58,14 +58,7 @@ Bonne liste http://www.creativebloq.com/productivity/free-alternative-adobes-cre
 * http://www.adobe.com/fr/downloads/cs2_downloads/index.html
 
 ### Jeux
-* Dofus
-* Steam
-* Lego
-* AION
-* Aura Kingdoms
-* WoW
-* Guild Wars 2
-* ...
+Voir [[jeux vidéos]]
 
 
 ## chocolatey !
