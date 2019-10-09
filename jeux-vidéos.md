@@ -26,7 +26,7 @@ Jeux
 * Daybreak legends? (Goog Offirmo)
 * Dungeon & Heroes (Goog Offirmo)
 * Goddess primal chaos? (compte)
-* Raid / Shadow Legends? 
+* Raid / Shadow Legends? (plarium ID)
 * Ulala (apple)
 * Dark 3
 * The Wolf
