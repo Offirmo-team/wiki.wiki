@@ -19,13 +19,14 @@ Jeux
 
 ## Mobile
 
-* Sdorica
+* Sdorica (account)
 * Revenge of the Immortals
-* Pixel Starships
+* Pixel Starships (compte)
 * EZPZ
-* Daybreak legends?
-* Dungeon & Heroes?
-* Goddess primal chaos?
+* Daybreak legends? (Goog Offirmo)
+* Dungeon & Heroes (Goog Offirmo)
+* Goddess primal chaos? (compte)
+* Raid / Shadow Legends? 
 * Ulala (apple)
 * Dark 3
 * The Wolf
