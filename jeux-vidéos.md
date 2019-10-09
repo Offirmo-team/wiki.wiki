@@ -25,4 +25,8 @@ Jeux
 * EZPZ
 * Daybreak legends?
 * Dungeon & Heroes?
-* 
+* Goddess primal chaos?
+* Ulala (apple)
+* Dark 3
+* The Wolf
+* DugeonSurvivor2
