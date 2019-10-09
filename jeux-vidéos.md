@@ -1,6 +1,10 @@
 
 ## Desktop
 
+* Arcanum (incremental)
+* Cookie Clicker
+* Paper clip
+* 
 
 
 ## Mobile
