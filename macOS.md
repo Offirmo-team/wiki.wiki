@@ -113,11 +113,11 @@ Manuels
 * http://www.coconut-flavour.com/coconutbattery/
 * http://www.xnview.com/en/xnviewmp/#downloads
 * (or brew) http://store.steampowered.com/about/
-* https://www.playonmac.com/fr
 * (or brew) https://www.keepassx.org/downloads or https://keepassxreboot.github.io/download#mac
 * https://www.jitouch.com/
 * https://bjango.com/mac/istatmenus/
 * https://github.com/fikovnik/ShiftIt
+* [[jeux vidéos]]
 
 ## dev env
 https://github.com/Offirmo/open-source-dev-env
