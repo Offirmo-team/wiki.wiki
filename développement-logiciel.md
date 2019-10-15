@@ -6,7 +6,7 @@ Voir aussi [[sécurité]], [[programmation fonctionelle]], [[intégration contin
 
 
 ## Éthique
-* 2019 semver et assumer ses erreurs https://github.com/parcel-bundler/parcel/issues/3377
+* 2019 semver et assumer ses erreurs https://github.com/yarnpkg/yarn/issues/7584
 * 2019 respect https://news.slashdot.org/story/19/09/21/0253227/gnus-former-kernel-maintainer-shares-a-reflection-on-the-departure-of-richard-stallman
 * 2019 Boeing
   * https://tech.slashdot.org/story/19/09/21/2157226/as-criticism-grows-after-crashes-boeing-committee-may-recommend-organizational-changes
