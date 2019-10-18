@@ -13,6 +13,7 @@ Voir aussi [[développement logiciel]], [[management]], [[entretien]], [[coachin
 ## problèmes
 * https://dev.to/lpasqualis/how-i-fixed-my-carpal-tunnel-pain
 * burnout https://dev.to/exampro/linkedin-is-for-losers-think-again-from-100k-to-200k-job-opportunities-hacks-included-1a8e
+* âge / trop d'expérience https://ia.acs.org.au/article/2019/what-skills-shortage-.html
 
 
 ## progression / par rapport aux débutants
