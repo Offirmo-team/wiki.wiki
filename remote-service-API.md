@@ -41,3 +41,4 @@ Voir [[swagger]]
 
 ## à trier
 * https://medium.com/@scbarrus/graphql-is-the-king-long-live-the-king-r-i-p-rest-cf04ce38f6c
+* https://konghq.com/ kong API proxy
