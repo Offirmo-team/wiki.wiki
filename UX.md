@@ -4,6 +4,9 @@ Conseils Google
 * https://developers.google.com/web/fundamentals/design-and-ui/
 * https://developers.google.com/web/fundamentals/design-and-ui/ux-basics/
 
+Références
+* tailles d'écran https://www.screensizemap.com/
+
 Autres
 * http://uxdesign.cc/
 * +++ bonnes pratiques http://goodui.org/ (http://improve.goodui.org/)
