@@ -55,3 +55,7 @@ Sydney
 Meubles
 * https://www.ikea.com/au/en/catalog/categories/series/14213/
 * https://www.ikea.com/au/en/catalog/categories/departments/cooking/20647/
+
+divers
+* https://www.news.com.au/finance/real-estate/buying/company-behind-opal-tower-fiasco-caught-up-in-new-building-defect-row/news-story/b356707b79f507a377b339a71a5b2f22
+* 
