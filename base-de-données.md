@@ -2,11 +2,14 @@ Techno en pleine évolution.
 
 Voir aussi [[base de données orientée graphe]], [[SQL]], [[NoSQL]], [[ORM]], [[ActiveRecord]]...
 
-Classements : http://db-engines.com/en/ranking
+* Classements : http://db-engines.com/en/ranking
 
 ## Introduction
 
-Classification: https://www.allthingsdistributed.com/2018/06/purpose-built-databases-in-aws.html ![databases](https://user-images.githubusercontent.com/603503/43380721-7d0557a6-9415-11e8-87ed-f4851136482f.png)
+Classification:
+* https://www.allthingsdistributed.com/2018/06/purpose-built-databases-in-aws.html ![databases](https://user-images.githubusercontent.com/603503/43380721-7d0557a6-9415-11e8-87ed-f4851136482f.png)
+* https://www.prisma.io/blog/comparison-of-database-models-1iz9u29nwn37
+
 
 Concepts
 * creation, retrieval, update, and deletion (CRUD)
