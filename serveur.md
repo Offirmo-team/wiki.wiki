@@ -7,6 +7,9 @@ Technos serveur. Voir aussi [[serverless]], [[log]], [[API web]], [[REST]], [[Gr
 ## [[Sécurité]]
 https://hynek.me/articles/hardening-your-web-servers-ssl-ciphers/
 
+## robustesse
+* +++ SRE https://landing.google.com/sre/sre-book/chapters/introduction/
+
 
 ## Conception / system design
 * +++++ https://lethain.com/distributed-systems-vocabulary/
