@@ -1,4 +1,4 @@
-
+Voir aussi [[vie]]
 
 
 ## apprentissages
