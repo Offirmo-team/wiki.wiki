@@ -9,3 +9,5 @@
 Bonnes fontes / UI http://niteeshyadav.com/research/
 
 https://www.smashingmagazine.com/2019/08/real-time-multiplayer-virtual-reality-game-part-1/
+
+* 2019 https://tech.slashdot.org/story/18/10/28/2038249/its-becoming-increasingly-unlikely-that-well-see-a-major-shift-to-virtual-reality-any-time-soon
