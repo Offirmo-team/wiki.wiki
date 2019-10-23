@@ -6,6 +6,7 @@ Voir aussi [[sécurité]], [[programmation fonctionelle]], [[intégration contin
 
 
 ## Éthique
+* 2019 news filtering https://tech.slashdot.org/story/19/10/06/002241/gizmodos-disappearing-story-explains-why-no-one-trusts-facebook
 * 2019 tech addiction https://news.slashdot.org/story/19/10/06/2139203/consumer-expert-argues-tech-addiction-is-the-users-responsibility
 * 2019 traffic lights https://science.slashdot.org/story/19/10/21/1849215/traffic-lights-worldwide-set-to-change
   * https://reason.com/2019/01/02/judge-confirms-that-oregon-engineer-has/
