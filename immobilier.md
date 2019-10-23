@@ -1,5 +1,8 @@
 https://www.domain.com.au/news/developers-failing-to-build-apartments-for-australian-families-leading-architect-claims-20171107-gzfkfi/
 
+https://www.smh.com.au/politics/victoria/owners-trying-to-get-off-secret-cladding-list-in-a-terrible-catch-22-20191023-p533cq.html
+
+
 Louer
 * https://www.realestate.com.au/lifestyle/6-signs-you-should-not-rent-that-house/
 
