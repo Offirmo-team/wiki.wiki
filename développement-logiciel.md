@@ -8,6 +8,7 @@ Voir aussi [[sécurité]], [[programmation fonctionelle]], [[intégration contin
 ## Éthique
 * 2019 traffic lights https://science.slashdot.org/story/19/10/21/1849215/traffic-lights-worldwide-set-to-change
   * https://reason.com/2019/01/02/judge-confirms-that-oregon-engineer-has/
+* 2019 moral resp for companies https://politics.slashdot.org/story/19/10/16/2225242/gitlab-wont-exclude-customers-on-moral-grounds-says-that-employees-should-not-discuss-politics-at-work
 * 2019 semver et assumer ses erreurs https://github.com/yarnpkg/yarn/issues/7584
 * 2019 respect https://news.slashdot.org/story/19/09/21/0253227/gnus-former-kernel-maintainer-shares-a-reflection-on-the-departure-of-richard-stallman
 * 2019 Boeing
