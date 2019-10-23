@@ -1,4 +1,8 @@
 
+## machine learning
+* +++ https://cloud.google.com/products/ai/ml-comic-1/
+
+
 ## analyse de texte
 https://research.googleblog.com/2016/05/announcing-syntaxnet-worlds-most.html
 
