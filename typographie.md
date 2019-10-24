@@ -50,5 +50,5 @@ non-standard mais bien lisibles et vastes en support UTF-8 :
   * https://www.opendyslexic.org/
   * Dyslexie https://www.dyslexiefont.com/en/typeface/
 * mono / dev
-  * Fira code
+  * Fira code https://github.com/tonsky/FiraCode
   * https://github.com/microsoft/cascadia-code
