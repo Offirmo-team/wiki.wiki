@@ -12,7 +12,7 @@ Voir aussi [[UX]]
 
 ## Utilisation
 
-Voir [[css#Typographie]] pour la technique.
+Voir [[css#Typographie]] pour la technique. Aussi dans npm: https://github.com/KyleAMathews/typefaces/tree/master/packages
 
 * http://typographisme.net/post/Les-espaces-typographiques-et-le-web
 * Typographie sur le web http://edu.ca.edu/typo/
@@ -52,3 +52,4 @@ non-standard mais bien lisibles et vastes en support UTF-8 :
 * mono / dev
   * Fira code https://github.com/tonsky/FiraCode
   * https://github.com/microsoft/cascadia-code
+  * Roboto mono (see above)
