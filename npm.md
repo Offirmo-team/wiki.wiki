@@ -1,5 +1,16 @@
 Voir aussi [[node.js]], [[module web]], [[grunt]], [[bower]]
 
+### Commandes rapides
+```bash
+## wherever
+npm deprecate <package-name> "<message>"
+
+## in current module's dir
+npm publish --access public
+npm publish
+```
+
+
 ## Introduction
 Site officiel https://npmjs.org/
 * https://npmjs.org/doc
