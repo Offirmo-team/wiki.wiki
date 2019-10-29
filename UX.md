@@ -24,6 +24,8 @@ http://learndesignprinciples.com/index.html
 Historique
 * http://toastytech.com/guis/index.html
 
+Avancé
+* 2019 + concepts https://jenson.org/games/ "How Video Games Inspire Great UX"
 brutaliste
 * https://www.warnerbros.com/archive/spacejam/movie/jam.htm
 * avant/après https://www.arun.is/blog/10-year-challenge/
