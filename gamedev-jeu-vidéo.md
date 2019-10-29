@@ -30,6 +30,7 @@ TODO
   * https://gamedevelopment.tutsplus.com/articles/5-important-ways-to-add-polish-to-your-game--gamedev-7642
 
 ### Théorie
+* +++ a theory of fun for game design https://www.theoryoffun.com/
 * https://www.reddit.com/r/gamedev/comments/d19o33/what_is_the_most_essential_game_design_theorie/
 * https://www.theoryoffun.com/
 
