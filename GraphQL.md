@@ -10,7 +10,9 @@ Voir aussi [[REST]], [[API web]]
 * apollo
 * client léger https://formidable.com/open-source/urql/
 * https://facebook.github.io/relay/
-* demo https://fabric.io/blog/building-fabric-mission-control-with-graphql-and-relay
+  * demo https://fabric.io/blog/building-fabric-mission-control-with-graphql-and-relay
+* https://babel-blade.netlify.com/docs/index.html babel-blade is a babel plugin (or macro) that helps to generate graphql query strings inline and solves the double declaration problem in clientside GraphQL.
+* gqless https://gqless.netlify.com/docs/intro/features/
 
 
 ## tosort
