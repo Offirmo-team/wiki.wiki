@@ -30,6 +30,7 @@ managerial levels
 
 
 ## À faire et ne pas faire
+* 2019 https://marker.medium.com/the-art-of-delegating-great-people-55cf1b4b752f
 * +++ https://shift.newco.co/how-a-single-conversation-with-my-boss-changed-my-view-on-delegation-and-failure-ae5376451c8d
 * https://ask.slashdot.org/story/17/04/03/2116252/ask-slashdot-how-do-you-deal-with-a-terrible-tech-manager
 * https://www.reddit.com/r/startups/comments/74pms1/my_manager_who_i_loved_recently_left_my_company_i/
