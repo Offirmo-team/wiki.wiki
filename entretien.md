@@ -168,6 +168,7 @@ Written Communication
     How have you persuaded people through a document you prepared?
 ```
 
+* questions difficiles https://ia.acs.org.au/article/2019/the-interview-questions-you-can-t-answer.html
 
 ## Tech
 
