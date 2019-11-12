@@ -6,6 +6,7 @@ Voir aussi [[sécurité]], [[programmation fonctionelle]], [[intégration contin
 
 
 ## Éthique
+* 2019 «I was accused of "creating confusion."» https://tech.slashdot.org/story/19/11/04/1720227/i-worked-on-political-ads-at-facebook-they-profit-by-manipulating-us
 * https://en.wikipedia.org/wiki/List_of_nuclear_whistleblowers
 * 2019 news filtering https://tech.slashdot.org/story/19/10/06/002241/gizmodos-disappearing-story-explains-why-no-one-trusts-facebook
 * 2019 tech addiction https://news.slashdot.org/story/19/10/06/2139203/consumer-expert-argues-tech-addiction-is-the-users-responsibility
