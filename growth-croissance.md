@@ -11,6 +11,7 @@ Funnel: AARRR http://startitup.co/guides/374/aarrr-startup-metrics https://www.s
 * retention
 * revenue
 * referral
+* hypothesis https://growthhackers.com/questions/what-are-the-best-practices-for-writing-a-hypothesis-for-a-growth-experiment
 
 aquisition
 * https://brianbalfour.com/essays/customer-acquisition
@@ -62,3 +63,4 @@ Retention
 * https://brianbalfour.com/essays/why-focus-wins
 * https://brianbalfour.com/essays/growth-is-optional
 * https://brianbalfour.com/essays/growth-process-first-tactics-second
+* https://growth.design/blog/
