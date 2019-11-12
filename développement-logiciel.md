@@ -10,7 +10,7 @@ Voir aussi [[sécurité]], [[programmation fonctionelle]], [[intégration contin
 Ne pas être complice:
 * tracabilité
 * terrorisme, pornographie https://yro.slashdot.org/story/19/11/10/0245220/tech-sites-including-microsofts-bing-criticized-over-child-pornography-policies
-* 
+* désinformation https://yro.slashdot.org/story/19/11/04/2232249/undercover-reporter-reveals-life-in-a-polish-troll-farm
 
 
 Stories
