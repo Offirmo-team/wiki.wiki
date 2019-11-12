@@ -19,6 +19,11 @@ http://redux.js.org/
 1. redux cursors
 
 
+Advocacy
+* 2019 https://www.reddit.com/r/reactjs/comments/dsfio6/dan_abramov_doesnt_like_redux_anymore/
+* 2016 https://staltz.com/some-problems-with-react-redux.html [copie](https://docs.google.com/document/d/1nNExwHpcnDKamL9cVTy3iQd0bClNaqHCtlfQSnMX_bw/edit)
+
+
 Intéressants :
 * do we need it? https://medium.com/@dan_abramov/you-might-not-need-redux-be46360cf367
 * rationale http://stackoverflow.com/questions/32461229/why-use-redux-over-facebook-flux/32920459#32920459
