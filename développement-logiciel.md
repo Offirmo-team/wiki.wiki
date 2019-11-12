@@ -9,7 +9,8 @@ Voir aussi [[sécurité]], [[programmation fonctionelle]], [[intégration contin
 
 Ne pas être complice:
 * tracabilité
-* https://yro.slashdot.org/story/19/11/10/0245220/tech-sites-including-microsofts-bing-criticized-over-child-pornography-policies
+* terrorisme, pornographie https://yro.slashdot.org/story/19/11/10/0245220/tech-sites-including-microsofts-bing-criticized-over-child-pornography-policies
+* 
 
 
 Stories
