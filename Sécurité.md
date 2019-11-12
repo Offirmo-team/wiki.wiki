@@ -71,8 +71,8 @@ https://en.wikipedia.org/wiki/STRIDE_(security)
 * https://github.com/drduh/OS-X-Yosemite-Security-and-Privacy-Guide
 
 ### Mots de passe
-http://blog.codinghorror.com/your-password-is-too-damn-short/
-
+* http://blog.codinghorror.com/your-password-is-too-damn-short/
+* https://thehackernews.com/2019/10/unix-bsd-password-cracked.html
 
 ## Attaques
 * http://en.wikipedia.org/wiki/Session_hijacking
