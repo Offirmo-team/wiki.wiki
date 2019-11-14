@@ -17,6 +17,11 @@ Critères
 * social https://www.smh.com.au/national/nsw/80-homes-in-frenchs-forest-pockets-of-sydney-s-social-advantage-revealed-20190306-p5128i.html
 * suburbs https://www.instagram.com/p/B2ca0jdhOUQ/
 * https://www.smh.com.au/national/nsw/sydney-councils-push-to-protect-suburbs-from-high-rise-apartments-20190909-p52pha.html
+* montée des eaux
+  * https://science.slashdot.org/story/19/11/08/0018236/sea-levels-will-rise-for-centuries-even-if-greenhouse-gas-emissions-goals-are-met
+* prédictions
+  * population https://www.smh.com.au/interactive/2019/sydney2030/population/
+  * métro https://www.news.com.au/finance/economy/australian-economy/map-revels-massive-expansion-of-sydney-metro-network-with-39-new-stations/news-story/7c8344b9c3f42b8ca9dbcc19f0e96108
 
 
 Prix
@@ -62,3 +67,7 @@ Meubles
 divers
 * https://www.news.com.au/finance/real-estate/buying/company-behind-opal-tower-fiasco-caught-up-in-new-building-defect-row/news-story/b356707b79f507a377b339a71a5b2f22
 * 
+
+Inspection
+* https://inspectitfirst.com.au/
+* http://inspect4u.com.au/
