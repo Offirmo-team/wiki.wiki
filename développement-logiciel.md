@@ -13,6 +13,7 @@ Ne pas être complice:
 * désinformation
   * https://yro.slashdot.org/story/19/11/04/2232249/undercover-reporter-reveals-life-in-a-polish-troll-farm
   * https://yro.slashdot.org/story/19/11/11/0534250/thousands-of-bots-are-retweeting-claims-of-voter-fraud-in-kentucky
+* vie privée https://yro.slashdot.org/story/19/11/05/1930219/little-known-companies-are-amassing-your-data-and-selling-the-analysis-to-clients
 
 
 Stories
