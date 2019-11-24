@@ -1,6 +1,26 @@
+
+
+## Achat
+
+### Emplacement
+* coastal risk http://coastalrisk.com.au/viewer
+* écoles https://bettereducation.com.au/school/Primary/nsw/map/sydney_top_primary_schools_map_ft.html
+* transports
+  * métro https://www.news.com.au/finance/economy/australian-economy/map-revels-massive-expansion-of-sydney-metro-network-with-39-new-stations/news-story/7c8344b9c3f42b8ca9dbcc19f0e96108
+
+
+### Mauvaise construction
+* flammable cladding
+  * https://www.smh.com.au/politics/victoria/owners-trying-to-get-off-secret-cladding-list-in-a-terrible-catch-22-20191023-p533cq.html
+* mauvais promoteurs:
+
+
+
+## TOSORT
+
 https://www.domain.com.au/news/developers-failing-to-build-apartments-for-australian-families-leading-architect-claims-20171107-gzfkfi/
 
-https://www.smh.com.au/politics/victoria/owners-trying-to-get-off-secret-cladding-list-in-a-terrible-catch-22-20191023-p533cq.html
+
 
 
 Louer
@@ -8,7 +28,7 @@ Louer
 
 Critères
 * https://www.realestate.com.au/news/drives-popular-rental-burbs-australia/
-* écoles https://bettereducation.com.au/school/Primary/nsw/map/sydney_top_primary_schools_map_ft.html
+
 * http://www.abs.gov.au/ausstats/abs@.nsf/mf/6524.0.55.002
 * https://thenewdaily.com.au/money/property/2019/01/28/what-homebuyers-should-know-about-the-nbn/
 * transports
@@ -21,7 +41,7 @@ Critères
   * https://science.slashdot.org/story/19/11/08/0018236/sea-levels-will-rise-for-centuries-even-if-greenhouse-gas-emissions-goals-are-met
 * prédictions
   * population https://www.smh.com.au/interactive/2019/sydney2030/population/
-  * métro https://www.news.com.au/finance/economy/australian-economy/map-revels-massive-expansion-of-sydney-metro-network-with-39-new-stations/news-story/7c8344b9c3f42b8ca9dbcc19f0e96108
+
 
 
 Prix
