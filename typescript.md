@@ -197,4 +197,5 @@ add tslib...
 
 
 ## TOSORT
-https://toddmotto.com/typescript-setters-getter
+* https://toddmotto.com/typescript-setters-getter
+* importing JSON https://mariusschulz.com/blog/importing-json-modules-in-typescript
