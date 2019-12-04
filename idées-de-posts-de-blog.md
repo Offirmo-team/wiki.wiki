@@ -1,5 +1,8 @@
 Pour http://offirmo.net/
 
+## édition
+https://mtlynch.io/editor/
+
 ## à faire
 * reset d'env pour test cron
 * couleurs en shell
