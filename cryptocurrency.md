@@ -6,6 +6,7 @@ Voir [[blockchain]]
 Advocacy
 * -- https://ia.acs.org.au/article/2019/crypto-ceo-dies--263-million-lost.html
 * -- https://yro.slashdot.org/story/19/07/29/2124221/us-files-lawsuit-against-bitcoin-exchange-that-helped-launder-ransomware-profits
+* -- 2019/11 https://news.slashdot.org/story/19/11/29/1855253/manhattan-attorney-announces-arrest-of-united-states-citizen-who-works-for-ethereum-for-assisting-north-korea-in-evading-sanctions
 
 À tester:
 * https://www.producthunt.com/posts/cryptokitties
