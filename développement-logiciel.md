@@ -17,6 +17,8 @@ Ne pas être complice:
 
 
 Stories
+* 2019 https://tech.slashdot.org/story/19/11/16/042255/how-google-interferes-with-its-search-algorithms-and-changes-your-results
+* 2019 https://www.bloomberg.com/news/articles/2019-06-28/boeing-s-737-max-software-outsourced-to-9-an-hour-engineers
 * 2019 «I was accused of "creating confusion."» https://tech.slashdot.org/story/19/11/04/1720227/i-worked-on-political-ads-at-facebook-they-profit-by-manipulating-us
 * https://en.wikipedia.org/wiki/List_of_nuclear_whistleblowers
 * 2019 news filtering https://tech.slashdot.org/story/19/10/06/002241/gizmodos-disappearing-story-explains-why-no-one-trusts-facebook
