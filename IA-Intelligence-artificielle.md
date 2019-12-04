@@ -13,6 +13,7 @@ Unclean
 * 2019 https://news.slashdot.org/story/19/11/10/027230/the-dangers-of-black-box-ai
 
 fail
+* 2019 https://news.slashdot.org/story/19/11/30/1842258/can-ai-predict-the-stock-market-no-but-the-attempt-was-interesting
 * 2019 https://apple.slashdot.org/story/19/11/10/1914225/viral-tweets-from-steve-wozniak-and-ruby-on-rails-creator-spur-investigation-into-apple-credit-card
 * http://www.breitbart.com/tech/2017/12/01/google-translate-criticized-for-sexist-algorithms/
 * http://www.breitbart.com/tech/2017/11/24/google-called-distasteful-survey-child-sex-abuse-article/
