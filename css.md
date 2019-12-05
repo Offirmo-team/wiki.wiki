@@ -48,6 +48,7 @@ https://frontarm.com/james-k-nelson/how-can-i-use-css-in-js-securely/
 
 
 ## Architecture
+2019 https://www.madebymike.com.au/writing/css-architecture-for-modern-web-applications/
 
 ### resets
 CSS reset: https://bitsofco.de/a-look-at-css-resets-in-2018/
