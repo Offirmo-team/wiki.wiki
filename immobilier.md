@@ -4,6 +4,10 @@ Page https://docs.google.com/spreadsheets/d/1nKhAmnf6Yw67Q5EsYGCgEPWyD4FyeCnPSRO
 
 * https://www.ikea.com/au/en/catalog/categories/departments/cooking/20647/
 
+### financement
+* https://www.athena.com.au/
+* fractional? https://www.domain.com.au/news/another-fractional-property-investment-platform-emerges-in-australian-market-20180121-h0ksvx/
+
 
 ## Acheter
 
@@ -11,8 +15,16 @@ Page https://docs.google.com/spreadsheets/d/1nKhAmnf6Yw67Q5EsYGCgEPWyD4FyeCnPSRO
 
 #### Procédure
 1. borrowing pre-auth
+   * Getting one, from approval to appraisal to securing the actual money, can take weeks or even months
+   * Credit unions often offer much better rates than big banks or traditional lending companies
+1. figure out the budget
+   * house poor
+   * water
+   * council rates
 1. notre inspection
-1. get infos: date built, by whom
+1. get infos
+   * date built, by whom
+   * strata
 1. check the city council
    * local environment plans (LEPs) (updated every five years)
 1. price
@@ -29,6 +41,8 @@ Page https://docs.google.com/spreadsheets/d/1nKhAmnf6Yw67Q5EsYGCgEPWyD4FyeCnPSRO
    * pest inspection
    * asbestos inspection
 1. auction
+1. offer
+   * with no mortgage contingency!
 1. cool off
 1. conveyancing (by a lawyer)
 1. ...
