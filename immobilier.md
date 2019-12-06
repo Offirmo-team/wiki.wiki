@@ -11,11 +11,21 @@ Page https://docs.google.com/spreadsheets/d/1nKhAmnf6Yw67Q5EsYGCgEPWyD4FyeCnPSRO
 
 #### Procédure
 1. borrowing pre-auth
-1. inspection
+1. notre inspection
+1. get infos: date built, by whom
 1. check the city council
    * local environment plans (LEPs) (updated every five years)
 1. price
    * https://www.domain.com.au/advice/how-to-set-the-perfect-price-guide-for-your-home-in-sydneys-real-estate-market-20180403-h0xplf/
+   * damp: $300 per metre. A terrace house with significant rising damp issues throughout can cost up to $10,000 to repair
+   * Treatment to eradicate termites starts at about $3000, which includes baiting to destroy the nest. ermite damage to structural timber is the biggest cost, which can easily run into the tens of thousands of dollars.
+   * Termite monitors can be installed in gardens to alert pest controllers before termites enter the building, at a cost of about $1000 per year.
+   * 
+1. pro inspection
+   * building inspection
+     * "it’s a good idea to have a chat with the inspector who did it"
+   * pest inspection
+   * asbestos inspection
 1. auction
 1. cool off
 1. ...
