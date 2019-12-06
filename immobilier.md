@@ -7,6 +7,7 @@ Page https://docs.google.com/spreadsheets/d/1nKhAmnf6Yw67Q5EsYGCgEPWyD4FyeCnPSRO
 ### financement
 * https://www.athena.com.au/
 * fractional? https://www.domain.com.au/news/another-fractional-property-investment-platform-emerges-in-australian-market-20180121-h0ksvx/
+* https://domacom.com.au/the-domacom-fund/
 
 
 ## Acheter
@@ -17,6 +18,7 @@ Page https://docs.google.com/spreadsheets/d/1nKhAmnf6Yw67Q5EsYGCgEPWyD4FyeCnPSRO
 1. borrowing pre-auth
    * Getting one, from approval to appraisal to securing the actual money, can take weeks or even months
    * Credit unions often offer much better rates than big banks or traditional lending companies
+   * Should I do fixed or floating or both? How long should I fix for?
 1. figure out the budget
    * house poor
    * water
@@ -71,7 +73,11 @@ Page https://docs.google.com/spreadsheets/d/1nKhAmnf6Yw67Q5EsYGCgEPWyD4FyeCnPSRO
 #### habiter
 
 #### investir
+* https://www.domain.com.au/news/why-yanchep-and-alkimos-are-fast-becoming-some-of-perths-most-popular-spots-20180409-h0yjea/
 
+* https://www.domain.com.au/advice/why-rentvesting-is-more-affordable-than-buying-a-home-to-live-in-and-why-it8217s-not-for-everyone-20180724-h12fiv-753826/
+* https://www.domain.com.au/advice/the-five-things-i-wish-i-had-known-before-becoming-a-rentvestor-20180123-h0l6ti/
+* https://www.domain.com.au/advice/five-questions-to-ask-yourself-before-selling-an-investment-property-772009/
 
 
 
