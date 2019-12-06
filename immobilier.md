@@ -1,33 +1,43 @@
+Page https://docs.google.com/spreadsheets/d/1nKhAmnf6Yw67Q5EsYGCgEPWyD4FyeCnPSROIOC3vZfE/edit?usp=sharing
+
+## Commun
+
+* https://www.ikea.com/au/en/catalog/categories/departments/cooking/20647/
 
 
-## Achat
+## Acheter
 
-### Emplacement
+### Commun
+
+#### Critères de lieu
 * coastal risk http://coastalrisk.com.au/viewer
 * écoles https://bettereducation.com.au/school/Primary/nsw/map/sydney_top_primary_schools_map_ft.html
 * transports
   * métro https://www.news.com.au/finance/economy/australian-economy/map-revels-massive-expansion-of-sydney-metro-network-with-39-new-stations/news-story/7c8344b9c3f42b8ca9dbcc19f0e96108
-
-
-### Mauvaise construction
-* flammable cladding
-  * https://www.smh.com.au/politics/victoria/owners-trying-to-get-off-secret-cladding-list-in-a-terrible-catch-22-20191023-p533cq.html
-* mauvais promoteurs:
-
-
-
-## TOSORT
-
-https://www.domain.com.au/news/developers-failing-to-build-apartments-for-australian-families-leading-architect-claims-20171107-gzfkfi/
-
-
-
-
-Louer
-* https://www.realestate.com.au/lifestyle/6-signs-you-should-not-rent-that-house/
-
-Critères
 * https://www.realestate.com.au/news/drives-popular-rental-burbs-australia/
+
+### (par type de bien)
+
+#### Appartement
+* Choix de vie https://www.domain.com.au/news/developers-failing-to-build-apartments-for-australian-families-leading-architect-claims-20171107-gzfkfi/
+
+##### Mauvais constructeurs
+
+
+#### Maison
+
+
+### (par type d'investissement)
+
+#### habiter
+
+#### investir
+
+
+
+
+# tosort
+
 
 * http://www.abs.gov.au/ausstats/abs@.nsf/mf/6524.0.55.002
 * https://thenewdaily.com.au/money/property/2019/01/28/what-homebuyers-should-know-about-the-nbn/
