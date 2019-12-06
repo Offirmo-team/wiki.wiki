@@ -12,6 +12,8 @@ Page https://docs.google.com/spreadsheets/d/1nKhAmnf6Yw67Q5EsYGCgEPWyD4FyeCnPSRO
 #### Procédure
 1. borrowing pre-auth
 1. visite
+1. check the city council
+  * local environment plans (LEPs) (updated every five years)
 1. inspection
 1. auction
 1. cool off
