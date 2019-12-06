@@ -9,6 +9,14 @@ Page https://docs.google.com/spreadsheets/d/1nKhAmnf6Yw67Q5EsYGCgEPWyD4FyeCnPSRO
 
 ### Commun
 
+#### Procédure
+1. borrowing pre-auth
+1. visite
+1. inspection
+1. auction
+1. cool off
+1. ...
+
 #### Critères de lieu
 * coastal risk http://coastalrisk.com.au/viewer
 * écoles https://bettereducation.com.au/school/Primary/nsw/map/sydney_top_primary_schools_map_ft.html
