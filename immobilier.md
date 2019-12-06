@@ -16,10 +16,12 @@ Page https://docs.google.com/spreadsheets/d/1nKhAmnf6Yw67Q5EsYGCgEPWyD4FyeCnPSRO
 1. check the city council
    * local environment plans (LEPs) (updated every five years)
 1. price
+   * common mistake: blow the budget
    * https://www.domain.com.au/advice/how-to-set-the-perfect-price-guide-for-your-home-in-sydneys-real-estate-market-20180403-h0xplf/
-   * damp: $300 per metre. A terrace house with significant rising damp issues throughout can cost up to $10,000 to repair
-   * Treatment to eradicate termites starts at about $3000, which includes baiting to destroy the nest. ermite damage to structural timber is the biggest cost, which can easily run into the tens of thousands of dollars.
-   * Termite monitors can be installed in gardens to alert pest controllers before termites enter the building, at a cost of about $1000 per year.
+   * danp, termites, asbestos https://www.domain.com.au/advice/termites-rising-damp-and-asbestos-the-three-worst-problems-home-buyers-dread-20171206-gzwu1d/
+     * damp: $300 per metre. A terrace house with significant rising damp issues throughout can cost up to $10,000 to repair
+     * Treatment to eradicate termites starts at about $3000, which includes baiting to destroy the nest. ermite damage to structural timber is the biggest cost, which can easily run into the tens of thousands of dollars.
+     * Termite monitors can be installed in gardens to alert pest controllers before termites enter the building, at a cost of about $1000 per year.
    * 
 1. pro inspection
    * building inspection
@@ -28,6 +30,7 @@ Page https://docs.google.com/spreadsheets/d/1nKhAmnf6Yw67Q5EsYGCgEPWyD4FyeCnPSRO
    * asbestos inspection
 1. auction
 1. cool off
+1. conveyancing (by a lawyer)
 1. ...
 
 #### Critères de lieu
@@ -46,6 +49,7 @@ Page https://docs.google.com/spreadsheets/d/1nKhAmnf6Yw67Q5EsYGCgEPWyD4FyeCnPSRO
 
 
 #### Maison
+* house types https://www.domain.com.au/advice/house-types-explained-whats-the-difference-between-a-house-townhouse-terrace-semi-duplex-and-villa-908772/
 
 
 ### (par type d'investissement)
