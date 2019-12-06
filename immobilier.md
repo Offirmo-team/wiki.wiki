@@ -24,20 +24,28 @@ Page https://docs.google.com/spreadsheets/d/1nKhAmnf6Yw67Q5EsYGCgEPWyD4FyeCnPSRO
    * water
    * council rates
 1. notre inspection
-1. get infos
+1. get infos https://www.abc.net.au/news/2019-07-10/apartment-tower-purchases-what-to-do-before-you-buy/11294910
    * date built, by whom
-   * strata
+   * engaging a conveyancing solicitor
+   * looking at the strata report
+     * Look for a sinking-fund forecast in the strata report, plus any planned or completed remedial works
+     * For existing apartment complexes, conduct a body corporate records search. The search should outline recent annual meetings and information on the sinking fund and any planned and completed capital works projects
+   * Find the builders' previous projects and go and inspect them in person
+   * Don't buy an apartment in a complex more than three-floors high
 1. check the city council
    * local environment plans (LEPs) (updated every five years)
 1. price
    * common mistake: blow the budget
+   * estimateurs
+     * https://www.ozhomevalue.com.au/#/
+     * domain
    * https://www.domain.com.au/advice/how-to-set-the-perfect-price-guide-for-your-home-in-sydneys-real-estate-market-20180403-h0xplf/
    * danp, termites, asbestos https://www.domain.com.au/advice/termites-rising-damp-and-asbestos-the-three-worst-problems-home-buyers-dread-20171206-gzwu1d/
      * damp: $300 per metre. A terrace house with significant rising damp issues throughout can cost up to $10,000 to repair
      * Treatment to eradicate termites starts at about $3000, which includes baiting to destroy the nest. ermite damage to structural timber is the biggest cost, which can easily run into the tens of thousands of dollars.
      * Termite monitors can be installed in gardens to alert pest controllers before termites enter the building, at a cost of about $1000 per year.
    * 
-1. pro inspection
+1. pro/independent inspection
    * building inspection
      * "it’s a good idea to have a chat with the inspector who did it"
    * pest inspection
