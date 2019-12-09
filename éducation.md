@@ -3,12 +3,18 @@ Voir aussi [[vie]]
 
 ## apprentissages
 
+https://raisingchildren.net.au/guides/baby-karaoke
+
+
 ### culture / biais
 * https://sports.stackexchange.com/questions/22741/are-there-any-sports-for-which-the-worlds-best-player-is-female
 
 ### école
 * "Free Schools Paperback – 1 Feb 2014 by David Gillespie" https://www.amazon.com.au/gp/product/1742612199 
 * https://www.instagram.com/schoollunchbox/
+* http://www.condorcet.com.au/about-our-school
+* https://www.abc.net.au/news/2019-08-14/australia-must-fix-school-inequity-for-top-education-system/11412438
+
 
 ### comportement
 * https://www.ted.com/talks/bruce_feiler_agile_programming_for_your_family/transcript?language=en
