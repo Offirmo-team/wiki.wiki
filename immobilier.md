@@ -3,6 +3,8 @@ Page https://docs.google.com/spreadsheets/d/1nKhAmnf6Yw67Q5EsYGCgEPWyD4FyeCnPSRO
 ## Commun
 
 * https://www.ikea.com/au/en/catalog/categories/departments/cooking/20647/
+* wood furniture https://www.ikea.com/au/en/catalog/categories/series/14213/
+
 
 ### financement
 * https://www.athena.com.au/
@@ -30,12 +32,14 @@ Page https://docs.google.com/spreadsheets/d/1nKhAmnf6Yw67Q5EsYGCgEPWyD4FyeCnPSRO
    * looking at the strata report
      * Look for a sinking-fund forecast in the strata report, plus any planned or completed remedial works
      * For existing apartment complexes, conduct a body corporate records search. The search should outline recent annual meetings and information on the sinking fund and any planned and completed capital works projects
+     * copy of all the maintenance work that has been carried out on the structure as well as any that it is proposed in the future.
    * Find the builders' previous projects and go and inspect them in person
    * Don't buy an apartment in a complex more than three-floors high
 1. check the city council
    * local environment plans (LEPs) (updated every five years)
 1. price
    * common mistake: blow the budget
+   * supply in the area
    * estimateurs
      * https://www.ozhomevalue.com.au/#/
      * domain
@@ -46,15 +50,20 @@ Page https://docs.google.com/spreadsheets/d/1nKhAmnf6Yw67Q5EsYGCgEPWyD4FyeCnPSRO
      * Termite monitors can be installed in gardens to alert pest controllers before termites enter the building, at a cost of about $1000 per year.
    * 
 1. pro/independent inspection
+   * explanations https://inspectitfirst.com.au/difference-between-house-inspection-and-strata-inspection/
+   * strata inspection
    * building inspection
      * "it’s a good idea to have a chat with the inspector who did it"
    * pest inspection
    * asbestos inspection
+   * Owners Corporation inspection
+   * available dilapidation inspection?
 1. auction
 1. offer
    * with no mortgage contingency!
 1. cool off
 1. conveyancing (by a lawyer)
+1. handover inspection https://inspectitfirst.com.au/professional-handover-inspection/
 1. ...
 
 #### Critères de lieu
