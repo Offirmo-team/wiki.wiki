@@ -34,6 +34,8 @@ TODO
 * https://www.reddit.com/r/gamedev/comments/d19o33/what_is_the_most_essential_game_design_theorie/
 * https://www.theoryoffun.com/
 
+Incremental
+* https://www.reddit.com/r/incremental_games/comments/dw4k47/an_analysis_of_antimatter_dimensionss_mechanics/ https://docs.google.com/document/d/17s8v0emjeVjEOzbWRn6BM-gv3CCNimjMzY4vKRGcUWM/edit
 
 ## Utilisation
 
