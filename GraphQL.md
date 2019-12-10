@@ -4,6 +4,7 @@ Voir aussi [[REST]], [[API web]]
 * https://graphql.guide/
 * https://www.howtographql.com/
 * ++ Intro + advocacy + demo https://www.compose.com/articles/use-all-the-databases-part-1/
+* 2019 https://dev.to/hexrcs/graphql-crash-course-in-10-pics-3b04
 
 
 Écosystème
