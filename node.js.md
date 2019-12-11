@@ -22,10 +22,6 @@ blogs
 * http://blog.nodejs.org/
 * ...
 
-
-
-
-
 intéressant
 * https://engineering.gosquared.com/10-vital-aspects-of-building-a-node-js-application
 * 2018 best practices https://serverless.com/blog/common-node8-mistakes-in-lambda/
@@ -58,6 +54,7 @@ intéressant
 ## Sécurité
 
 ### général
+* 2019 best practices https://github.com/goldbergyoni/nodebestpractices/blob/master/README.md
 * https://nodesecurity.io/
 * http://nodesecurity.io/resources
 * http://stackabuse.com/securing-your-node-js-app/
