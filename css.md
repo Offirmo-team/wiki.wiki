@@ -41,6 +41,7 @@ Misc
 
 Apprendre
 * https://medium.com/@devdevcharlie/things-nobody-ever-taught-me-about-css-5d16be8d5d0e
+* 2019 https://frontend30.com/css-selectors-cheatsheet/
 
 
 ## Sécurité
