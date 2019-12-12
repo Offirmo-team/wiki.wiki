@@ -23,6 +23,8 @@ http://learndesignprinciples.com/index.html
 
 Historique
 * http://toastytech.com/guis/index.html
+* old school moderne https://www.lingscars.com/
+
 
 Avancé
 * 2019 "alarm fatigue" https://science.slashdot.org/story/19/12/07/0222250/hospitals-new-issue-a-glut-of-machines-making-alarm-sounds
