@@ -25,6 +25,7 @@ Historique
 * http://toastytech.com/guis/index.html
 
 Avancé
+* 2019 "alarm fatigue" https://science.slashdot.org/story/19/12/07/0222250/hospitals-new-issue-a-glut-of-machines-making-alarm-sounds
 * 2019 + concepts https://jenson.org/games/ "How Video Games Inspire Great UX"
 brutaliste
 * https://www.warnerbros.com/archive/spacejam/movie/jam.htm
