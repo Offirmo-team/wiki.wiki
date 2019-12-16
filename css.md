@@ -487,7 +487,11 @@ https://css-tricks.com/snippets/css/css-diagnostics/
 * http://www.alsacreations.com/actu/lire/111-display-vous-connaissez.html
 * ...
 
-#### flex / flexbox / grid
+#### layout flex / flexbox / grid
+* layout patterns https://csslayout.io/
+* grid
+  * subgrid https://bryanlrobinson.com/blog/use-css-subgrid-laying-out-full-width-article-stripes/
+  * grid track https://gedd.ski/post/grid-track-options/
 * 2019 https://css-irl.info/to-grid-or-to-flex/
 * https://flexbox.ninja/
   * "holy grail" pattern
