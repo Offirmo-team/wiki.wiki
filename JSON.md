@@ -67,8 +67,8 @@ Store
 * http://schemastore.org/json/
   * GitHub https://github.com/SchemaStore/schemastore
 
-
 misc
+* generation depuis TypeScript https://github.com/marionebl/ts-transform-json-schema
 * http://swagger.io/specification/#schemaObject
 * https://tools.ietf.org/html/draft-zyp-json-schema-03
 
