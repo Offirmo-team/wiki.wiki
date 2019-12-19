@@ -17,3 +17,6 @@ Regrets
 
 Relation
 * https://www.gottman.com/blog/
+
+Voyage
+* https://www.numbeo.com/cost-of-living/
