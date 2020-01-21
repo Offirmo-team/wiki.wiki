@@ -2,6 +2,7 @@ Voir aussi [[REST]], [[API web]]
 
 ## Intro
 * https://graphql.guide/
+* https://www.graphql.de/blog/scalars-in-depth/
 * https://www.howtographql.com/
 * ++ Intro + advocacy + demo https://www.compose.com/articles/use-all-the-databases-part-1/
 * 2019 https://dev.to/hexrcs/graphql-crash-course-in-10-pics-3b04
