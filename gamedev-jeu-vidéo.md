@@ -52,6 +52,7 @@ Incremental
 ## Dev
 * https://www.reddit.com/r/gamedev/comments/3qa69t/when_to_stop_adding_features_to_your_game/
 * Game programming patterns http://gameprogrammingpatterns.com/contents.html
+* entity component http://cowboyprogramming.com/2007/01/05/evolve-your-heirachy/
 
 
 ### resources / assets
