@@ -5,6 +5,13 @@ Voir aussi [[création de monde]], [[RPG]]
 
 ## Généralités
 
+### Théorie
+* https://www.slideshare.net/CatherineDale1/heros-journey-and-short-script-structure
+  * https://writersblog.co/tag/structure/
+  * http://www.learning2grow.org/2014/10/23/plot-structure-joseph-campbell-vs-chistopher-vogler/
+* snowflake 
+
+
 ### Conseils
 Regles de Pixar https://nofilmschool.com/2012/06/22-rules-storytelling-pixar
 1. You admire a character for trying more than for their successes.
@@ -47,7 +54,6 @@ commented https://static1.squarespace.com/static/52675998e4b07faca3f636a5/t/527f
 ## seminal works
 * https://en.wikipedia.org/wiki/She:_A_History_of_Adventure
 * https://en.wikipedia.org/wiki/The_Princess_and_the_Goblin
-
 
 ## Outils et resources
 * https://writing.stackexchange.com/
