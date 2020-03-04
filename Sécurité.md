@@ -6,6 +6,7 @@ Voir aussi [[développement logiciel]] et résumé [[Solutions de sécurité ful
 * vulgarisation https://www.mozilla.org/fr/teach/smarton/security/
 
 Real cases:
+* 2020 https://news.slashdot.org/story/20/02/11/1444218/the-cia-secretly-bought-a-company-that-sold-encryption-devices-across-the-world-then-its-spies-read-everything
 * 2019 https://macbidouille.com/news/2019/10/26/17-applications-contenant-un-cheval-de-troie-ont-ete-supprimees-de-lapp-store
 * *cry* https://www.troyhunt.com/reckon-youve-seen-some-stupid-security-things-here-hold-my-beer/
 * Chrome https://www.chromium.org/Home/chromium-security
