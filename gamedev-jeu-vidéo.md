@@ -25,6 +25,12 @@ TODO
 
 ## Concepts
 
+Vocabulaire:
+* soundscape
+
+
+
+
 * features / depth vs. polish
   * https://gamedevelopment.tutsplus.com/articles/should-you-polish-your-game-or-add-more-depth-and-features--cms-21155
   * https://gamedevelopment.tutsplus.com/articles/5-important-ways-to-add-polish-to-your-game--gamedev-7642
