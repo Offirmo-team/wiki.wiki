@@ -8,6 +8,10 @@ C'est un skill.
 Profil LinkedIn: https://dev.to/exampro/linkedin-is-for-losers-think-again-from-100k-to-200k-job-opportunities-hacks-included-1a8e
 
 
+## CV
+https://www.seek.com.au/career-advice/article/cut-these-words-from-your-resume-immediately
+
+
 ## values / behavior
 * https://www.bluefinresources.com.au/page/candidates/interview-techniques/
   * Why are you looking to move on from your current employer?
