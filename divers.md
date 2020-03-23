@@ -30,6 +30,14 @@ Liens shopping
 * Jin
 * ...
 
+
+## Light novels
+* https://www.wuxiaworld.com/novel/coiling-dragon-preview/cdp-chapter-1
+* https://www.wuxiaworld.com/novel/i-shall-seal-the-heavens
+* https://www.wuxiaworld.com/novel/renegade-immortal
+* https://www.wuxiaworld.com/novel/a-will-eternal
+
+
 ## Matériel
 * [[WRT1900AC]]
 * [[WRT54GL]]
