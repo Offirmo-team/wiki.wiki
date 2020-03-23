@@ -1,4 +1,11 @@
-Voir aussi [[éducation]], [[investissement]], [[immobilier]]
+Voir aussi:
+* [[éducation]], [[bébé]]
+* [[investissement]], [[immobilier]]
+* [[carrière]], [[coaching]], [[nomadisme]]
+* [[matériel]]
+* [[films]], [[jeux vidéos]], [[RPG]], [[DnD]], [[divers]]
+* [[cadeaux]]
+
 
 Actions
 * Offset your carbon emissions with our reforestation program | Greenfleet Australia https://greenfleet.com.au/Individuals/Offset-Emissions
