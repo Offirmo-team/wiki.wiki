@@ -10,6 +10,8 @@ Voir aussi [[divers]], [[mangas]], [[webcomics]]...
   * https://www.youtube.com/watch?v=ZoHWcpz5oZM
   * https://www.youtube.com/watch?v=IPW_jYHZ45Y
 * https://www.cnet.com/pictures/11-great-movies-you-can-watch-for-free-on-youtube/
+* 2020 https://news.slashdot.org/story/20/03/21/203226/what-are-the-best-free-streaming-services
+* 2020 https://www.lexpress.fr/tendances/produit-high-tech/y-a-pas-que-netflix-dans-la-vie-9-plateformes-pour-regarder-films-et-series-legalement_2121561.html
 
 ## ordres
 * https://www.cnet.com/how-to/marvel-cinematic-universe-timeline-avengers/
