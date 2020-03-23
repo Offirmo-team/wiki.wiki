@@ -3,7 +3,7 @@ Voir aussi:
 * [[investissement]], [[immobilier]]
 * [[carrière]], [[coaching]], [[nomadisme]]
 * [[matériel]]
-* [[films]], [[jeux vidéos]], [[RPG]], [[DnD]], [[divers]]
+* [[films]], [[jeux vidéos]] -> [[RPG]], [[DnD]], [[divers]]
 * [[cadeaux]]
 
 
