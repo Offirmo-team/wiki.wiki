@@ -34,6 +34,9 @@ https://raisingchildren.net.au/guides/baby-karaoke
 
 ## médias
 
+### comptines
+* https://www.chansons-net.com/index.php?page=1&limitbot=0&limittop=30&requete=classique&param1=resultat.php&entete=A01-classique.php
+
 ### films / TV
 Voir aussi [[films]]
 * https://en.wikipedia.org/wiki/BFI_list_of_the_50_films_you_should_see_by_the_age_of_14
