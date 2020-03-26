@@ -15,6 +15,7 @@ Voir aussi [[divers]], [[mangas]], [[webcomics]]...
 * https://yro.slashdot.org/story/20/03/17/201223/popcorn-time-the-netflix-for-piracy-is-back-online
 * https://www.thewrap.com/video-game-movies-ranked-worst-best-resident-evil-pokemon-sonic-the-hedgehog/
 * https://screenrant.com/best-sci-fi-fantasy-movies-all-time-according-rotten-tomatoes-mad-max-black-panther/
+* https://screenrant.com/the-best-80s-fantasy-films-according-to-imdb/
 
 
 ## ordres
