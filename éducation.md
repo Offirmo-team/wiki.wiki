@@ -5,9 +5,11 @@ Voir aussi [[vie]]
 
 https://raisingchildren.net.au/guides/baby-karaoke
 
-
 ### culture / biais
 * https://sports.stackexchange.com/questions/22741/are-there-any-sports-for-which-the-worlds-best-player-is-female
+
+### Garde
+https://www.care.com/en-au/
 
 ### école
 * "Free Schools Paperback – 1 Feb 2014 by David Gillespie" https://www.amazon.com.au/gp/product/1742612199 
@@ -56,3 +58,11 @@ Voir aussi [[films]]
   * http://www.foldifyapp.com/
 * rétro consoles https://hothardware.com/news/lakka-23-adds-support-for-raspberry-pi-4-and-lots-of-new-cores
 
+
+## Matériel
+
+https://www.childcarseats.com.au/
+
+### Aides
+
+* https://www.education.gov.au/childcare-FAQ
