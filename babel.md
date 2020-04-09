@@ -22,7 +22,7 @@ neded ?
 * http://kangax.github.io/compat-table/es6/#ff-shorthand-methods-note
 
 ### utiliser
-* write a babelrc: https://babeljs.io/docs/en/babelrc.html
+* write config https://babeljs.io/docs/en/configuration#babelconfigjs ([monorepos](https://babeljs.io/docs/en/config-files#monorepos))
 * call babel https://babeljs.io/docs/en/babel-cli
 ```json
 "scripts": {
