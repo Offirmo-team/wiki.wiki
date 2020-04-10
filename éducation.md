@@ -3,6 +3,8 @@ Voir aussi [[vie]]
 
 ## apprentissages
 
+étiquettes https://papapositive.fr/comment-remplacer-les-etiquettes-par-les-besoins-pour-mieux-accompagner-les-enfants/
+
 https://raisingchildren.net.au/guides/baby-karaoke
 
 ### culture / biais
