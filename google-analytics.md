@@ -8,6 +8,8 @@ https://developers.google.com/analytics/
 * https://developers.google.com/analytics/devguides/collection/analyticsjs/
 * https://css-tricks.com/learning-use-google-analytics-effectively-codepen/
 * http://googledevelopers.blogspot.fr/2016/02/introducing-autotrack-for-analyticsjs.html
+* 2016 robust usage https://hacks.mozilla.org/2016/01/google-analytics-privacy-and-event-tracking/
+
 
 ### Initialisation (create)
 * https://developers.google.com/analytics/devguides/collection/analyticsjs/field-reference
