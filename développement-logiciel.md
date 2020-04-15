@@ -33,6 +33,7 @@ Stories
 * 2019 semver et assumer ses erreurs https://github.com/yarnpkg/yarn/issues/7584
 * 2019 respect https://news.slashdot.org/story/19/09/21/0253227/gnus-former-kernel-maintainer-shares-a-reflection-on-the-departure-of-richard-stallman
 * 2019 Boeing
+  * 2020 https://tech.slashdot.org/story/20/02/22/0812248/after-inspecting-50-airplanes-boeing-found-foreign-object-debris-in-35-fuel-tanks
   * https://tech.slashdot.org/story/19/09/21/2157226/as-criticism-grows-after-crashes-boeing-committee-may-recommend-organizational-changes
   * https://tech.slashdot.org/story/19/10/03/2128241/boeing-rejected-737-max-safety-upgrades-before-fatal-crashes-whistleblower-says
 * http://virtues-and-tenets.com/
