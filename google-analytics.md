@@ -77,4 +77,6 @@ ga('set', 'nonInteraction', true); ??
 
 
 ## Problèmes rencontrés
-...
+
+### tracking protection
+https://developer.mozilla.org/en-US/docs/Mozilla/Firefox/Privacy/Tracking_Protection
