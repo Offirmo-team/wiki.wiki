@@ -73,7 +73,11 @@ ga('set', 'nonInteraction', true); ??
 
 
 ## Avancé
-...
+
+### beacon
+* https://developers.google.com/beacons/get-started
+* https://www.wordstream.com/blog/ws/2018/10/04/beacon-technology
+* https://developer.mozilla.org/en-US/docs/Web/API/Beacon_API
 
 
 ## Problèmes rencontrés
