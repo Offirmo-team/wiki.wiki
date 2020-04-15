@@ -11,6 +11,9 @@ Voir aussi [[RPG]], [[incremental games]], [[scénario]], [[création de monde]]
 #### PEGI
 TODO
 
+#### FTC (US)
+https://www.ftc.gov/tips-advice/business-center/privacy-and-security/children's-privacy
+
 #### Chine
 * https://games.slashdot.org/story/18/12/11/085206/china-to-force-changes-to-20-popular-games-ban-9-including-fortnite-and-pubg -> https://www.reddit.com/r/gaming/comments/a4w3ux/chinas_ethics_board_reviews_20_popular_online/
   * Overly revealing female characters
@@ -21,6 +24,7 @@ TODO
   * Game visuals promote incorrect values
   * Blood and gore
   * vulgar content.
+
 
 
 ## Concepts
