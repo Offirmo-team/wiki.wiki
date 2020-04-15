@@ -4,6 +4,10 @@ Voir aussi [[analytics]], [[appli web]], [[google]]...
 https://developers.google.com/analytics/
 
 
+## Security & privacy
+* 2014 https://gu.illau.me/posts/privacy-and-google-analytics/
+
+
 ## Utilisation
 * https://developers.google.com/analytics/devguides/collection/analyticsjs/
 * https://css-tricks.com/learning-use-google-analytics-effectively-codepen/
@@ -28,6 +32,7 @@ https://developers.google.com/analytics/
 	});
 	ga('require', 'autotrack'); // https://github.com/googleanalytics/autotrack
 	ga('send', 'pageview');
+	ga('set', 'anonymizeIp', true);
 </script>
 <!-- End Google Analytics -->
 ```
