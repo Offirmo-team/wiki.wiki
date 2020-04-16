@@ -8,7 +8,8 @@ Voir aussi [[RPG]], [[incremental games]], [[scénario]], [[création de monde]]
 
 ### conformité
 
-#### ESRB
+#### ESRB Entertainment Software Rating Board
+the organization that rates the content of video games
 * https://games.slashdot.org/story/20/04/14/217252/esrb-introduces-a-new-label-to-indicate-that-a-game-has-loot-boxes
 
 #### PEGI
