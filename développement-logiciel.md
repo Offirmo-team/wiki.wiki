@@ -156,6 +156,7 @@ https://www.thoughtworks.com/radar/techniques
 * https://christianheilmann.com/2018/06/25/developer-relations-revelations-not-all-is-glamour-and-fun/
 * https://mxstbr.com/thoughts/tech-choice-regrets-at-spectrum/
 * https://blog.kentcdodds.com/write-tests-not-too-many-mostly-integration-5e8c7fff591c
+* ++ https://www.kalzumeus.com/2010/06/17/falsehoods-programmers-believe-about-names/
 
 
 * coding skills
