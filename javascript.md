@@ -8,6 +8,7 @@ Voir aussi [[navigateur]], [[typescript]], [[appli web]], [[node.js]], [[express
 Changements récents
 * liste officielle https://www.ecma-international.org/publications/standards/Ecma-262-arch.htm
 * NEXT https://github.com/tc39/proposals/blob/master/finished-proposals.md
+* 2020 https://2ality.com/2019/12/ecmascript-2020.html
 * 2019 http://2ality.com/2018/02/ecmascript-2019.html
 * finally https://frontarm.com/james-k-nelson/will-finally-run-quiz/
 
