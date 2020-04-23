@@ -316,6 +316,7 @@ Texte monoligne avec ellipse si dépassement
 ### Typographie
 
 #### police
+* 2018 https://equinusocio.dev/blog/web-fonts-in-2018
 * https://developer.mozilla.org/fr/docs/Web/CSS/font-family
 * `serif, sans-serif, cursive, fantasy, monospace`
 * https://developer.mozilla.org/fr/docs/Web/CSS/font
