@@ -9,6 +9,9 @@ managerial levels
 * Mid-Level Manager (runs major departments or divisions, but not part of executive team)
 * Executive/C-Level Leader (Highest level leaders; CEO/President and the C-suite executives who report to CEO)
 
+Thought provoking:
+* https://www.ribbonfarm.com/the-gervais-principle/
+
 
 ## Projet
 * 5 project dimensions https://medium.com/swlh/rethinking-the-triple-constraint-five-project-dimensions-b3593c364b11
