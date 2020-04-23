@@ -49,7 +49,8 @@ https://frontarm.com/james-k-nelson/how-can-i-use-css-in-js-securely/
 
 
 ## Architecture
-2019 https://www.madebymike.com.au/writing/css-architecture-for-modern-web-applications/
+* 2019 https://www.madebymike.com.au/writing/css-architecture-for-modern-web-applications/
+* 2020 https://mxstbr.com/thoughts/margin "margins considered harmful"
 
 ### resets
 CSS reset: https://bitsofco.de/a-look-at-css-resets-in-2018/
