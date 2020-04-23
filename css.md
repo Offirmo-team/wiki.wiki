@@ -431,6 +431,7 @@ http://www.commentcamarche.net/faq/9119-changer-l-aspect-du-curseur-en-css
 ```
 
 ### images
+* 2020 https://joshwcomeau.com/performance/embracing-modern-image-formats/
 * 2020 https://www.smashingmagazine.com/2020/03/setting-height-width-images-important-again/
 * http://dev.opera.com/articles/responsive-images/
 * http://www.alsacreations.com/astuce/lire/1662-conserver-ratio-16-9-images-videos.html
