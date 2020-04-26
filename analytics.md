@@ -12,9 +12,17 @@ https://philipwalton.com/articles/how-we-track-pageviews-is-all-wrong/
 
 ### 
 
-https://wilderness.good.do/TriggerMER/RFAs/?utm_source=email&utm_medium=breaking-news&utm_campaign=newlaws&utm_content=do-button1
+* `ref`
+* Urchin Tracking Module (UTM) parameters https://en.wikipedia.org/wiki/UTM_parameters  https://support.google.com/analytics/answer/1033863?hl=en
+  * `utm_source` Identifies which site sent the traffic, and is a required parameter.  = `google  email  facebook`
+  * `utm_medium` Identifies what type of link was used, such as cost per click or email  = `cpc  breaking-news social`
+  * `utm_campaign` Identifies a specific product promotion or strategic campaign = `spring_sale  bear_prospecting  newlaws`
+  * `utm_content` Identifies what specifically was clicked to bring the user to the site, such as a banner ad or a text link. It is often used for A/B testing and content-targeted ads = `independent_power  do-button1`
+  * `utm_term` 
 
-https://www.reampedenergy.com.au/go/re-bp/?utm_source=facebook&utm_medium=social&utm_content=independent_power&utm_campaign=bear_prospecting
+`https://wilderness.good.do/TriggerMER/RFAs/?utm_source=email&utm_medium=breaking-news&utm_campaign=newlaws&utm_content=do-button1`
+
+`https://www.reampedenergy.com.au/go/re-bp/?utm_source=facebook&utm_medium=social&utm_content=independent_power&utm_campaign=bear_prospecting`
  
 ### in app
 * An object is the fundamental unit of a product.  For Jira, it is an issue. For Confluence, it's a page. For Stride, it's a message. also: A specific type of content which has actions that can be performed on it. Objects live inside (and inherit their permissions from) a container.
