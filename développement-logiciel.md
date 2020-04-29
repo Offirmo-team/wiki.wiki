@@ -68,6 +68,7 @@ Voir page dédiée [[Sécurité]].
 
 ### veille
 https://www.thoughtworks.com/radar/techniques
+* 2019 https://tech.slashdot.org/story/19/12/11/1514247/learning-at-work-is-work-and-we-must-make-space-for-it
 
 ### démarrage
 * 2019 https://stackoverflow.blog/2019/08/07/what-every-developer-should-learn-early-on/
