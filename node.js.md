@@ -65,6 +65,17 @@ intéressant
 ### express
 Pour express, voir la page dédiée [[express.js]]
 
+### CLI
+* https://stackoverflow.com/questions/6398196/detect-if-called-through-require-or-directly-by-command-line
+
+### I/O
+Read a file
+```
+const contents = fs.readFileSync('file path', 'utf8')
+console.log(contents)
+```
+
+
 ### outils
 * list https://github.com/lirantal/awesome-nodejs-security
 * https://www.npmjs.com/package/nsp
