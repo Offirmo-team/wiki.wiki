@@ -8,11 +8,14 @@ Voir aussi [[navigateur]], [[typescript]], [[appli web]], [[node.js]], [[express
 Changements récents
 * liste officielle https://www.ecma-international.org/publications/standards/Ecma-262-arch.htm
 * NEXT https://github.com/tc39/proposals/blob/master/finished-proposals.md
+
 * 2020 https://2ality.com/2019/12/ecmascript-2020.html
+* ES2019 https://illustrated.dev/es2019
 * 2019 http://2ality.com/2018/02/ecmascript-2019.html
 * finally https://frontarm.com/james-k-nelson/will-finally-run-quiz/
 
 Divers
+* 2020 https://www.zdnet.com/google-amp/article/another-one-line-npm-package-breaks-the-javascript-ecosystem/
 * "What you wish you'd known before getting into JavaScript?" https://news.ycombinator.com/item?id=17466391 
 * https://medium.freecodecamp.org/whats-the-difference-between-javascript-and-ecmascript-cba48c73a2b5
 * complet http://superherojs.com/
