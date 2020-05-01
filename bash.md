@@ -531,6 +531,9 @@ mkdir -p toto/{2012..2018}/{10..12}/{10..31}
 ### bad array subscript
 Vu avec présence de >*, que sh n'a pas l'air d'aimer...
 
+## where does this command comes from?
+`type` or `which` https://unix.stackexchange.com/questions/85249/why-not-use-which-what-to-use-then
+
 
 ## à lire / à trier
 * http://spencertipping.com/posts/2013.0814.bash-is-irrecoverably-broken.html
