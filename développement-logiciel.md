@@ -2,7 +2,9 @@ Voir aussi [[sécurité]], [[programmation fonctionelle]], [[intégration contin
 
 ## Introduction
 * https://blog.usejournal.com/10-signs-you-will-suck-at-programming-5497a6a52c5c
-...
+
+### Motivation
+* 2020 https://www.inverse.com/science/nasa-brings-voyager-2-fully-back-online-11.5-billion-miles-from-earth
 
 
 ## Éthique
