@@ -67,6 +67,8 @@ Pour express, voir la page dédiée [[express.js]]
 
 ### CLI
 * https://stackoverflow.com/questions/6398196/detect-if-called-through-require-or-directly-by-command-line
+* command line executable: voir [[npm#packagejson]] https://github.com/stereobooster/package.json#bin
+
 
 ### I/O
 Read a file
