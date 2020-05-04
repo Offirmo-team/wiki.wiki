@@ -17,6 +17,7 @@ https://help.github.com/articles/github-flavored-markdown/
 ## à trier
 * https://scotch.io/bar-talk/a-guide-to-markdown-for-simpler-web-writing
 * https://daringfireball.net/projects/markdown/basics https://help.github.com/articles/markdown-basics
+* https://github.com/mdx-js/mdx
 
 éditeur markdown https://github.com/pandao/editor.md
 
