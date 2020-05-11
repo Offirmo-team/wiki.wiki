@@ -120,6 +120,8 @@ document.getElementsByTagName('head')[0].appendChild(link);
 - https://css-tricks.com/theming-with-variables-globals-and-locals/
 - test support https://twitter.com/ireaderinokun/status/976817789481734144
 
+### fonctions
+* https://css-tricks.com/complete-guide-to-css-functions/
 
 ### Organisation
 * http://maintainablecss.com/
