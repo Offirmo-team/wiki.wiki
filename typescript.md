@@ -201,3 +201,4 @@ add tslib...
 ## TOSORT
 * https://toddmotto.com/typescript-setters-getter
 * importing JSON https://mariusschulz.com/blog/importing-json-modules-in-typescript
+* https://spin.atomicobject.com/2019/01/11/typescript-higher-order-functions/
