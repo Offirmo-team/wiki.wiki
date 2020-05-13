@@ -1,5 +1,9 @@
 Voir aussi [[API web]], [[appli web]], [[développement logiciel]]...
 
+## Sécurité
+...
+
+
 ## Apprendre
 * +++ web architecture https://engineering.videoblocks.com/web-architecture-101-a3224e126947
 * https://dev.to/jsguru_io/dos-and-donts-for-javascript-newbies--5dkl
@@ -18,5 +22,9 @@ Voir aussi [[API web]], [[appli web]], [[développement logiciel]]...
     * https://www.w3schools.com/js/exercise_js.asp?filename=exercise_js_variables1
   * https://learnjavascript.online/app.html
 
-### outils
+
+## Performance
+* 2020 https://blog.chromium.org/2020/05/introducing-web-vitals-essential-metrics.html
+
+## outils
 * responsive http://www.responsinator.com/
