@@ -26,5 +26,12 @@ Voir aussi [[API web]], [[appli web]], [[développement logiciel]]...
 ## Performance
 * 2020 https://blog.chromium.org/2020/05/introducing-web-vitals-essential-metrics.html
 
+
+## PWA
+* https://web.dev/progressive-web-apps/
+  * https://web.dev/workbox-share-targets/
+  * https://developers.google.com/web/android/trusted-web-activity
+
+
 ## outils
 * responsive http://www.responsinator.com/
