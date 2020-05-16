@@ -8,6 +8,9 @@ https://research.googleblog.com/2016/05/announcing-syntaxnet-worlds-most.html
 
 ## fails
 
+Wins
+* 2020 https://hardware.slashdot.org/story/20/05/10/2340253/ai-drives-innovators-to-build-entirely-new-semiconductors
+
 Unclean
 * https://slashdot.org/story/18/09/24/1949250/machine-learning-confronts-the-elephant-in-the-room
 * 2019 https://news.slashdot.org/story/19/11/10/027230/the-dangers-of-black-box-ai
