@@ -19,6 +19,7 @@ See [[swagger]]
 * rpc
   * https://www.jsonrpc.org/specification
   * gRPC
+* ++ outil https://insomnia.rest/products/designer/
 
 ### Mime Types
 http://tools.ietf.org/html/rfc6838
