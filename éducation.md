@@ -52,7 +52,6 @@ Voir aussi [[films]]
 * https://en.wikipedia.org/wiki/Logie_Award_for_Most_Outstanding_Children's_Program#Winners_and_nominees
 * https://screenrant.com/best-dog-movies/
 * https://www.puppyleaks.com/90s-dog-movies/
-* https://fr.wikipedia.org/wiki/Interstella_5555:_The_Story_of_the_Secret_Star_System
 
 ### magazines
 * https://www.nwf.org/magazines/
