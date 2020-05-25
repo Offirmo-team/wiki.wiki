@@ -16,6 +16,9 @@ Voir aussi [[divers]], [[mangas]], [[webcomics]]...
 * https://www.thewrap.com/video-game-movies-ranked-worst-best-resident-evil-pokemon-sonic-the-hedgehog/
 * https://screenrant.com/best-sci-fi-fantasy-movies-all-time-according-rotten-tomatoes-mad-max-black-panther/
 * https://screenrant.com/the-best-80s-fantasy-films-according-to-imdb/
+* Interstella 5555 https://fr.wikipedia.org/wiki/Interstella_5555:_The_Story_of_the_Secret_Star_System
+  * https://www.dailymotion.com/video/x3pj0fa
+  * https://www.youtube.com/watch?v=3Qxe-QOp_-s
 
 
 ## ordres
