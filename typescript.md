@@ -29,6 +29,7 @@ Advocacy
 
 Bonnes pratiques
 * https://github.com/labs42io/clean-code-typescript
+* https://blog.logrocket.com/when-to-use-never-and-unknown-in-typescript-5e4d6c5799ad/
 
 Ecosystème
 * https://github.com/madou/awesome-typescript-ecosystem
