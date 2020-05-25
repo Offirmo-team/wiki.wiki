@@ -15,8 +15,9 @@ Unclean
 * https://slashdot.org/story/18/09/24/1949250/machine-learning-confronts-the-elephant-in-the-room
 * 2019 https://news.slashdot.org/story/19/11/10/027230/the-dangers-of-black-box-ai
 
-fail
+fails
 * 2020 https://tech.slashdot.org/story/20/05/15/1937245/this-was-supposed-to-be-the-year-driverless-cars-went-mainstream
+* 2019 https://www.wired.com/story/facebooks-ai-says-field-hit-wall/
 * 2019 https://news.slashdot.org/story/19/11/30/1842258/can-ai-predict-the-stock-market-no-but-the-attempt-was-interesting
 * 2019 https://apple.slashdot.org/story/19/11/10/1914225/viral-tweets-from-steve-wozniak-and-ruby-on-rails-creator-spur-investigation-into-apple-credit-card
 * http://www.breitbart.com/tech/2017/12/01/google-translate-criticized-for-sexist-algorithms/
