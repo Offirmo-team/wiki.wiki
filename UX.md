@@ -9,6 +9,7 @@ Voir aussi [[typographie]], [[design]]...
 * https://uxdesign.cc/text-fields-forms-design-ui-components-series-2b32b2beebd0
 * https://uxplanet.org/10-rules-for-better-dashboard-design-ef68189d734c
 * https://uxplanet.org/how-to-simplify-your-design-69d97fde11b9
+* https://medium.com/@taras.bakusevych/data-tables-design-3c705b106a64
 
 
 ## Bonnes pratiques
