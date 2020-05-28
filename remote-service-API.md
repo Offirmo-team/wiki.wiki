@@ -14,6 +14,7 @@ Voir -> [[REST]], [[GraphQL]]
 
 
 ## Interface
+url: .example, .invalid, .localhost, .test  https://en.wikipedia.org/wiki/.test
 See [[swagger]]
 * Versionnage: https://stripe.com/blog/api-versioning
 * rpc
