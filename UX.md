@@ -1,5 +1,17 @@
 Voir aussi [[typographie]], [[design]]...
 
+
+## Introduction
+
+
+## Bases
+* https://uxdesign.cc/button-design-user-interface-components-series-85243b6736c7
+* https://uxdesign.cc/text-fields-forms-design-ui-components-series-2b32b2beebd0
+* https://uxplanet.org/10-rules-for-better-dashboard-design-ef68189d734c
+* https://uxplanet.org/how-to-simplify-your-design-69d97fde11b9
+
+
+## Bonnes pratiques
 Conseils Google
 * https://developers.google.com/web/fundamentals/design-and-ui/
 * https://developers.google.com/web/fundamentals/design-and-ui/ux-basics/
