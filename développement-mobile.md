@@ -1,4 +1,5 @@
-Voir aussi [[appli web]], [[javascript]], [[serveur]], [[API web]], [[css]], [[html]], [[yeoman]], [[webstorm]], [[bower]], [[bootstrap]], [[node.js]], [[AngularJS]], [[require.js]], [[express]], [[mocha]], [[chai]], [[backbone]], [[jquery]], [[module web]]...
+Voir aussi [[Adobe PhoneGap]], [[Apache Cordova]], [[electron]], [[appli web]], [[serveur]], [[API web]]...
+
 
 ## Introduction
 Bon récap des bonnes pratiques https://www.smashingmagazine.com/2018/04/increasing-mobile-checkout-conversions/
