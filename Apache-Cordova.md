@@ -22,11 +22,11 @@ npm install -g cordova
 cordova platform add browser
 cordova platform add android
 cordova platform add ios
+cordova platform add electron
 cordova requirements
 
 npm i -g ios-deploy
 gem install cocoapods
-
 
 sudo apt-get install click cmake libicu-dev pkg-config devscripts qtbase5-dev qtchooser qtdeclarative5-dev qtfeedback5-dev qtlocation5-dev qtmultimedia5-dev qtpim5-dev libqt5sensors5-dev qtsystems5-dev
 cordova platform add ubuntu
