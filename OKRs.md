@@ -6,4 +6,6 @@ Voir aussi [[management]]
 
 Tips:
 * OKRs must ladder up
-* 
+* 👎 ship X 👍 unlock/deliver capability X
+* move metric X (implies) have capability X + uses it
+* don't confuse with KTLO
