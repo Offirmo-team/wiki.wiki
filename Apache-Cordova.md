@@ -8,6 +8,8 @@ https://cordova.apache.org/
 * Anatomy of a Cordova Application http://www.informit.com/articles/article.aspx?p=2338355
 
 * ++ http://www.agingcoder.com/programming/2015/02/21/lessons-learned-from-5-years-of-phonegapcordova-development/
+* https://www.addthis.com/blog/2014/10/27/7-things-to-consider-when-making-ios-and-android-apps-with-cordova-or-phonegap/
+
 
 
 ## Installation
