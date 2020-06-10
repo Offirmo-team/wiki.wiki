@@ -59,8 +59,8 @@ browserconfig.xml
 
 
 ## Cordova / PhoneGapp
-* https://www.addthis.com/blog/2014/10/27/7-things-to-consider-when-making-ios-and-android-apps-with-cordova-or-phonegap/#.VfgvW7POcr4
-* http://www.agingcoder.com/programming/2015/02/21/lessons-learned-from-5-years-of-phonegapcordova-development/
+Voir [[Adobe PhoneGap]], [[Apache Cordova]]
+
 
 
 ## autres outils
