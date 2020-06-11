@@ -1,6 +1,7 @@
 Voir aussi [[carrière]], [[organisation]], [[gestion de projet]]
 
-http://randsinrepose.com/archives/the-rands-test/
+* http://randsinrepose.com/archives/the-rands-test/
+* Aggrégation d'articles https://cobeats.com/folder/ryfTgPr9H
 
 ## Introduction
 managerial levels
