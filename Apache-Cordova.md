@@ -20,7 +20,10 @@ https://cordova.apache.org/
 
 ## Utilisation
 ```bash
-npm install -g cordova 
+npm install -g cordova
+cordova create <path>
+cd <path>
+
 cordova platform add browser
 cordova platform add android
 cordova platform add ios
