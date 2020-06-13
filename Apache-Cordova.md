@@ -44,6 +44,10 @@ cordova platform add ubuntu
 ```
 `cordova run browser`
 
+### iOs
+remote debug needs Safari tech preview https://stackoverflow.com/questions/50972680/missing-web-inspector-settings-in-simulator
+
+
 ## plugins
 * +++ curated list of verified plugins http://plugins.telerik.com/cordova
 
