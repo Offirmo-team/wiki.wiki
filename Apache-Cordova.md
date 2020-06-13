@@ -4,6 +4,7 @@ Voir aussi [[Adobe PhoneGap]], [[développement mobile]], [[Android]], [[iOs]]..
 
 ## Introduction
 https://cordova.apache.org/
+* doc officielle https://cordova.apache.org/docs/en/latest/ + https://cordova.apache.org/docs/en/latest/guide/next/index.html
 * Introduction to Apache Cordova http://www.informit.com/articles/article.aspx?p=2235541
 * Anatomy of a Cordova Application http://www.informit.com/articles/article.aspx?p=2338355
 
