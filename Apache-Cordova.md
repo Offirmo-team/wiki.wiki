@@ -10,6 +10,12 @@ https://cordova.apache.org/
 * ++ http://www.agingcoder.com/programming/2015/02/21/lessons-learned-from-5-years-of-phonegapcordova-development/
 * https://www.addthis.com/blog/2014/10/27/7-things-to-consider-when-making-ios-and-android-apps-with-cordova-or-phonegap/
 
+Concepts
+* events
+* hooks
+* upgrades https://cordova.apache.org/docs/en/latest/guide/next/index.html#handling-upgrades
+* debugging https://cordova.apache.org/docs/en/latest/guide/next/index.html#debugging-cordova-apps
+* config.xml https://cordova.apache.org/docs/en/latest/config_ref/index.html
 
 
 ## Installation
