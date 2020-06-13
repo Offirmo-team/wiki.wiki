@@ -39,7 +39,7 @@ https://www.ftc.gov/tips-advice/business-center/privacy-and-security/children's-
 
 Vocabulaire:
 * soundscape
-
+* foley https://en.wikipedia.org/wiki/Foley_(filmmaking)
 
 
 
