@@ -31,6 +31,7 @@ Voir aussi [[API web]], [[appli web]], [[développement logiciel]]...
 * https://web.dev/progressive-web-apps/
   * https://web.dev/workbox-share-targets/
   * https://developers.google.com/web/android/trusted-web-activity
+* Safari https://developer.apple.com/library/archive/documentation/AppleApplications/Reference/SafariWebContent/Introduction/Introduction.html
 
 
 ## outils
