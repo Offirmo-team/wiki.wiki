@@ -32,7 +32,7 @@ Voir aussi [[API web]], [[appli web]], [[développement logiciel]]...
   * https://web.dev/workbox-share-targets/
   * https://developers.google.com/web/android/trusted-web-activity
 * Safari https://developer.apple.com/library/archive/documentation/AppleApplications/Reference/SafariWebContent/Introduction/Introduction.html
-
+ * https://medium.com/@firt/iphone-11-ipados-and-ios-13-for-pwas-and-web-development-5d5d9071cc49
 
 ## outils
 * responsive http://www.responsinator.com/
