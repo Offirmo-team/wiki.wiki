@@ -46,7 +46,9 @@ cordova platform add ubuntu
 `cordova run browser`
 
 ### iOs
-remote debug needs Safari tech preview https://stackoverflow.com/questions/50972680/missing-web-inspector-settings-in-simulator
+remote debug needs Safari tech preview
+* https://stackoverflow.com/questions/50972680/missing-web-inspector-settings-in-simulator
+* https://www.wikihow.com/Enable-Developer-Mode-on-an-iPhone
 
 
 ## plugins
