@@ -24,6 +24,9 @@ Real cases:
 ## Concepts
 ![pyramide-auth](https://cloud.githubusercontent.com/assets/603503/11169495/fdef1210-8bb9-11e5-9c22-7e75036ad939.png)
 
++++ discourse trust levels https://blog.discourse.org/2018/06/understanding-discourse-trust-levels/
+
+
 **Authentification** : vérifier l'identité d'une personne ou d'un ordinateur afin d'autoriser l'accès de cette entité à des ressources (systèmes, réseaux, applications...)
 * facteur d'authentification
 * authentification simple / forte (2+ facteurs) https://fr.wikipedia.org/wiki/Authentification_forte
