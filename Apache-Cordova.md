@@ -50,6 +50,7 @@ remote debug needs Safari tech preview
 * https://stackoverflow.com/questions/50972680/missing-web-inspector-settings-in-simulator
 * https://www.wikihow.com/Enable-Developer-Mode-on-an-iPhone
 
+Attention aux règles App Store https://techcrunch.com/2020/06/18/interview-apples-schiller-says-position-on-hey-app-is-unchanged-and-no-rules-changes-are-imminent/
 
 ## plugins
 * +++ curated list of verified plugins http://plugins.telerik.com/cordova
