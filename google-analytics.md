@@ -17,12 +17,26 @@ https://developers.google.com/analytics/
 ```html
 <!-- Google Analytics -->
 <script>
+// https://developers.google.com/analytics/devguides/collection/analyticsjs/#alternative_async_tag
 window.ga=window.ga||function(){(ga.q=ga.q||[]).push(arguments)};ga.l=+new Date;
 ga('create', 'UA-XXXXX-Y', 'auto');
 ga('send', 'pageview');
 </script>
 <script async src='https://www.google-analytics.com/analytics.js'></script>
 <!-- End Google Analytics -->
+
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script>
+// https://developers.google.com/analytics/devguides/collection/gtagjs#install_the_global_site_tag
+window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'GA_MEASUREMENT_ID');
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=GA_MEASUREMENT_ID"></script>
+<!-- End Google Analytics -->
+
 ```
 
 ```js
