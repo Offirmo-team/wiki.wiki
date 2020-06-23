@@ -12,6 +12,7 @@ https://developers.google.com/analytics/
 * https://developers.google.com/analytics/devguides/collection/analyticsjs/
   * https://developers.google.com/analytics/devguides/collection/analyticsjs/sending-hits
   * https://developers.google.com/analytics/devguides/collection/analyticsjs/command-queue-reference
+  * https://developers.google.com/analytics/devguides/collection/analyticsjs/field-reference
   
 ```html
 <!-- Google Analytics -->
@@ -27,27 +28,58 @@ ga('send', 'pageview');
 ```js
 [trackerName.][pluginName:]methodName
 
+ga('create', 'UA-XXXXX-Y', 'auto')
+ga('set', 'dataSource', 'web/app/crm')
+ga('set', 'userId', 'as8eknlll')
+ga('set', 'appName', 'My App');
+ga('set', 'appId', 'com.company.app');
+ga('set', 'appVersion', '1.2');
+
 ga(function(tracker) {
   console.log('ga loaded!', tracker.get('clientId'))
 })
-ga('send', 'pageview', ...)
-ga('send', 'event', ...)
-ga('send', 'social', ...)
-ga('send', 'timing', ...)
+
+ga('send', 'pageview', page) 
+ga('send', 'event', { eventCategory, eventAction, eventLabel, eventValue })
+ga('send', 'social', { socialNetwork, socialAction, socialTarget })
+ga('send', 'timing', { timingCategory, timingVar, timingValue, timingLabel })
+
+
+ga('send', 'pageview')
+ga('send', 'event', 'click', 'download-me', {transport: 'beacon'})
+ga('send', 'event', {
+  'eventCategory': 'Category',
+  'eventAction': 'Action',
+  'eventValue': 55,
+  'eventLabel': 'Label'
+})
+ga('send', 'social', {
+  'socialNetwork': 'facebook',
+  'socialAction': 'like',
+  'socialTarget': 'http://foo.com'
+})
+ga('send', 'timing', {
+  'timingCategory': 'category',
+  'timingVar': 'lookup',
+  'timingValue': 123
+})
+ga('send', 'exception', {
+  'exDescription': 'DatabaseError'
+})
+ga('send', 'exception', {
+  'exFatal': true
+})
+
+ga('set', 'dimension14', 'Sports');
+ga('set', 'metric7', 47);
+
 
 // Sends an event hit for the tracker named "myTracker" with the
 // following category, action, and label, and sets the nonInteraction
 // field value to true.
 ga('send', 'event', 'link', 'click', 'http://example.com', {
   nonInteraction: true
-});
-
-
- 	page
- 	eventCategory, eventAction, eventLabel, eventValue
- 	socialNetwork, socialAction, socialTarget
- 	timingCategory, timingVar, timingValue, timingLabel
-
+})
 ```
 
 * https://css-tricks.com/learning-use-google-analytics-effectively-codepen/
