@@ -10,6 +10,46 @@ https://developers.google.com/analytics/
 
 ## Utilisation
 * https://developers.google.com/analytics/devguides/collection/analyticsjs/
+  * https://developers.google.com/analytics/devguides/collection/analyticsjs/sending-hits
+  * https://developers.google.com/analytics/devguides/collection/analyticsjs/command-queue-reference
+  
+```html
+<!-- Google Analytics -->
+<script>
+window.ga=window.ga||function(){(ga.q=ga.q||[]).push(arguments)};ga.l=+new Date;
+ga('create', 'UA-XXXXX-Y', 'auto');
+ga('send', 'pageview');
+</script>
+<script async src='https://www.google-analytics.com/analytics.js'></script>
+<!-- End Google Analytics -->
+```
+
+```js
+[trackerName.][pluginName:]methodName
+
+ga(function(tracker) {
+  console.log('ga loaded!', tracker.get('clientId'))
+})
+ga('send', 'pageview', ...)
+ga('send', 'event', ...)
+ga('send', 'social', ...)
+ga('send', 'timing', ...)
+
+// Sends an event hit for the tracker named "myTracker" with the
+// following category, action, and label, and sets the nonInteraction
+// field value to true.
+ga('send', 'event', 'link', 'click', 'http://example.com', {
+  nonInteraction: true
+});
+
+
+ 	page
+ 	eventCategory, eventAction, eventLabel, eventValue
+ 	socialNetwork, socialAction, socialTarget
+ 	timingCategory, timingVar, timingValue, timingLabel
+
+```
+
 * https://css-tricks.com/learning-use-google-analytics-effectively-codepen/
 * http://googledevelopers.blogspot.fr/2016/02/introducing-autotrack-for-analyticsjs.html
 * 2016 robust usage https://hacks.mozilla.org/2016/01/google-analytics-privacy-and-event-tracking/
