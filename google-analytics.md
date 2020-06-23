@@ -46,6 +46,8 @@ ga('send', 'timing', { timingCategory, timingVar, timingValue, timingLabel })
 
 
 ga('send', 'pageview')
+
+// https://developers.google.com/analytics/devguides/collection/analyticsjs/sending-hits
 ga('send', 'event', 'click', 'download-me', {transport: 'beacon'})
 ga('send', 'event', {
   'eventCategory': 'Category',
@@ -53,6 +55,24 @@ ga('send', 'event', {
   'eventValue': 55,
   'eventLabel': 'Label'
 })
+ga('send', {
+  hitType: 'event',
+  eventCategory: 'Video',
+  eventAction: 'play',
+  eventLabel: 'cats.mp4'
+})
+ga('send', 'event', 'Video', 'play', 'cats.mp4');
+ga(function(tracker) {
+  tracker.send('event', 'Video', 'play', 'cats.mp4');
+})
+ga('send', 'event', 'Signup Form', 'submit', {
+    hitCallback: function() {
+      form.submit();
+    }
+  })
+
+
+
 ga('send', 'social', {
   'socialNetwork': 'facebook',
   'socialAction': 'like',
