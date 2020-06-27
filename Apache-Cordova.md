@@ -14,6 +14,7 @@ https://cordova.apache.org/
 Concepts
 * events
 * hooks
+* plugins https://cordova.apache.org/docs/en/latest/guide/support/index.html#core-plugin-apis
 * upgrades https://cordova.apache.org/docs/en/latest/guide/next/index.html#handling-upgrades
 * debugging https://cordova.apache.org/docs/en/latest/guide/next/index.html#debugging-cordova-apps
 * config.xml https://cordova.apache.org/docs/en/latest/config_ref/index.html
@@ -28,7 +29,7 @@ Concepts
 ## Utilisation
 ```bash
 npm install -g cordova
-cordova create <path>
+cordova create <path> com.myCompany.myApp Title
 cd <path>
 
 cordova platform add browser
