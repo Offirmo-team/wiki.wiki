@@ -268,6 +268,9 @@ npm install -g npm-pkgr npm_lazy
 ###  ERR! Additional logging details can be found in
 Voir solution générale.
 
+### publish: not in the npm registry
+not logged in!
+
 
 ## à trier
 
