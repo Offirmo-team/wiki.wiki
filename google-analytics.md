@@ -10,6 +10,7 @@ https://developers.google.com/analytics/
 
 ## Utilisation
 * https://developers.google.com/analytics/devguides/collection/analyticsjs/
+  * +++ https://developers.google.com/analytics/devguides/collection/analyticsjs/debugging
   * https://developers.google.com/analytics/devguides/collection/analyticsjs/sending-hits
   * https://developers.google.com/analytics/devguides/collection/analyticsjs/command-queue-reference
   * https://developers.google.com/analytics/devguides/collection/analyticsjs/field-reference
@@ -85,8 +86,6 @@ ga('send', 'event', 'Signup Form', 'submit', {
     }
   })
 
-
-
 ga('send', 'social', {
   'socialNetwork': 'facebook',
   'socialAction': 'like',
@@ -107,7 +106,10 @@ ga('send', 'exception', {
 ga('set', 'dimension14', 'Sports');
 ga('set', 'metric7', 47);
 
-
+// special fields:
+// https://developers.google.com/analytics/devguides/collection/analyticsjs/events
+// transport: 'beacon'
+ga('send', 'event', 'click', 'download-me', {transport: 'beacon'})
 // Sends an event hit for the tracker named "myTracker" with the
 // following category, action, and label, and sets the nonInteraction
 // field value to true.
