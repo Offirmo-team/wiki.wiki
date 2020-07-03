@@ -41,6 +41,32 @@ Vocabulaire:
 * soundscape
 * foley https://en.wikipedia.org/wiki/Foley_(filmmaking)
 
+Types (from a survey)
+* Action (Brawl Stars, Dynasty Warriors, Archero, etc.)
+* Action-Adventure (Breath of the Wild, Assassin’s Creed, The Witcher, etc.)
+* Adventure (Brothers: A Tale of Two Sons, Sky, Journey, etc.)
+* Augmented Reality (Pokemon GO, Harry Potter Wizards Unite, etc.)
+* Auto Battler (Auto Chess, Teamfight Tactics, Hearthstone: Battlegrounds, etc.)
+* Battle Royale (Fortnite, PUBG, etc.)
+* CCG/TCG (Hearthstone, Clash Royale, Yu-Gi-Oh! Duel Links, Magic the Gathering, etc.)
+* Endless Runners (Temple Run 2, Minion Rush, Sonic Dash, etc.)
+* Fighting Games (Street Fighter, Super Smash Brothers, Tekken, etc.)
+* First-Person Shooters (Counter-Strike, VALORANT, Call of Duty, etc.)
+* Hero Collectors (Seven Deadly Sins: Grand Cross, DBZ Dokkan, Epic Seven, etc.)
+* Idle (AFK Arena, Idle Heroes, AdVenture Capitalist, etc.)
+* Match-3 (Candy Crush, Empires & Puzzles, Legendary, etc.)
+* MOBAs (League of Legends, DOTA 2, Arena of Valor, etc.)
+* MMORPG (World of Warcraft, Lineage 2 Revolution, Dragon Raja, etc.)
+* Puzzle (Sudoku, Flow Free, Portal, etc.)
+* Racing (Forza, Need for Speed, Mario Kart, etc.)
+* Role-playing (Final Fantasy 7, Persona 5, Tales of Vesperia, etc.)
+* RTS (StarCraft, Age of Empires, Command & Conquer, etc.)
+* Tactical RPGs (Fire Emblem, Final Fantasy: War of the Visions, Valkyria Chronicles, etc.)
+* Simulation (Animal Crossing, Cities: Skylines, Euro Truck Simulator, etc.)
+* Strategy (Game of War, Civilization V, etc.)
+* Sports (FIFA, NBA2K, Homerun Clash, Mario Tennis, etc.)
+
+
 
 
 * features / depth vs. polish
