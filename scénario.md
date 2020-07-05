@@ -41,6 +41,7 @@ commented https://static1.squarespace.com/static/52675998e4b07faca3f636a5/t/527f
 
 
 * https://www.fastcompany.com/3023275/tell-better-stories-in-2014-storytelling-insight-from-margaret-atwood-ricky-gervais-and-many
+* snowflake method https://proactivewriter.com/blog/use-the-snowflake-method-of-writing-in-10-easy-steps-how-to-start-writing-a-novel-for-beginners-updated
 
 
 ### Personages
