@@ -103,6 +103,9 @@ yarn add -D jest-environment-jsdom-global
 Utilisé avec [[Enzyme]] https://airbnb.io/enzyme/docs/guides/jest.html
 
 
+### .each
+https://itnext.io/reduce-unit-tests-boilerplate-with-jests-each-syntax-f5e48828437f?gi=e34d474b34fe
+
 
 ## Problèmes rencontrés
 
