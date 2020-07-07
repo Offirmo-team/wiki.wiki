@@ -164,6 +164,8 @@ On peut aussi donner plusieurs classes :
   * `[attr*=value]` Represents an element with an attribute name of attr and whose value contains at least one occurrence of string "value" as substring.
   * `[attr operator value i]` Adding an i (or I) before the closing bracket causes the value to be compared case-insensitively (for characters within the ASCII range). 
 * le sélecteur quantième http://www.marevueweb.com/css-html/liste-nth-child-propriete/
+  * `:first-child` https://developer.mozilla.org/en-US/docs/Web/CSS/:first-child
+  * `:last-child` https://developer.mozilla.org/en-US/docs/Web/CSS/:last-child
   * `li:nth-child(<1..n>)`
   * seulement le 5e élément `li:nth-child(5)`
   * 1er élément de la liste `li:first-child` ou tout simplement `li:nth-child(1)`
