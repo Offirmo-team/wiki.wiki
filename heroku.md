@@ -10,18 +10,16 @@ Tutoriels :
 
 ## Utilisation
 
-### installation de la « toolbelt »
-macOs
+### installation du CLI
+https://devcenter.heroku.com/articles/heroku-cli#download-and-install
+
+
 ```bash
+## macOs
 brew tap heroku/brew && brew install heroku
-```
 
-https://toolbelt.heroku.com/debian
-```bash
- wget -qO- https://toolbelt.heroku.com/install-ubuntu.sh | sh
+heroku login
 ```
-
-puis `heroku login`
 
 ### déployer
 Si nécessaire, ajouter le remote :
