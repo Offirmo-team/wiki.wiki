@@ -11,10 +11,16 @@ Tutoriels :
 ## Utilisation
 
 ### installation de la « toolbelt »
+macOs
+```bash
+brew tap heroku/brew && brew install heroku
+```
+
 https://toolbelt.heroku.com/debian
 ```bash
  wget -qO- https://toolbelt.heroku.com/install-ubuntu.sh | sh
 ```
+
 puis `heroku login`
 
 ### déployer
