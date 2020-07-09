@@ -21,6 +21,14 @@ http://www.ibm.com/developerworks/library/os-postgresecurity/
 
 ## Installation
 
+### Local
+
+#### postgresapp
+https://postgresapp.com/
+
+#### [[docker]]
+https://hub.docker.com/_/postgres
+
 ### cloud
 * [[heroku]], inline addon or:
 ```bash
@@ -31,8 +39,7 @@ heroku pg:promote HEROKU_POSTGRESQL_CHARCOAL_URL
 * https://devcenter.heroku.com/articles/heroku-postgresql#version-support
 * external connexion https://devcenter.heroku.com/articles/heroku-postgresql#external-connections-ingress
 
-### [[docker]]
-https://hub.docker.com/_/postgres
+
 
 ### [[Ubuntu]]
 ```bash
