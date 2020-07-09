@@ -388,6 +388,8 @@ text-transform:uppercase
 ```css
 text-rendering: optimizeLegibility;
 ```
+* https://www.ishadeed.com/article/uncommon-css/
+* https://web.dev/one-line-layouts/
 
 #### à trier
 ```css
