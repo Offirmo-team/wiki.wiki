@@ -15,10 +15,19 @@ https://devcenter.heroku.com/articles/heroku-cli#download-and-install
 
 
 ```bash
+## npm
+npm install -g heroku
+
 ## macOs
 brew tap heroku/brew && brew install heroku
 
+heroku --version
 heroku login
+
+## https://devcenter.heroku.com/articles/heroku-cli#useful-cli-plugins
+heroku plugins:install heroku-pg-extras
+
+npm upgrade -g heroku
 ```
 
 ### déployer
@@ -44,6 +53,14 @@ https://devcenter.heroku.com/articles/getting-started-with-nodejs#introduction
 ```
 * https://devcenter.heroku.com/articles/node-cluster
 * https://discussion.heroku.com/t/recommended-use-of-nodes-cluster-module/96
+
+
+## []
+```bash
+heroku pg:info -a 
+
+```
+
 
 ## Recettes
 
