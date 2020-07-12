@@ -43,7 +43,17 @@ window.dataLayer = window.dataLayer || [];
 ```js
 [trackerName.][pluginName:]methodName
 
+// create MUST be the first called
 ga('create', 'UA-XXXXX-Y', 'auto')
+
+// then meta config
+// https://developers.google.com/analytics/devguides/collection/analyticsjs/tasks
+if (CHANNEL !== 'prod') {
+	ga('set', 'sendHitTask', null)
+	if (overrideHook('should_trace_ga', false)) window.ga_debug = { trace: true }
+}
+
+// then app config
 ga('set', 'dataSource', 'web/app/crm')
 ga('set', 'userId', 'as8eknlll')
 ga('set', 'appName', 'My App');
@@ -54,6 +64,7 @@ ga(function(tracker) {
   console.log('ga loaded!', tracker.get('clientId'))
 })
 
+// then events
 ga('send', 'pageview', page) 
 ga('send', 'event', { eventCategory, eventAction, eventLabel, eventValue })
 ga('send', 'social', { socialNetwork, socialAction, socialTarget })
