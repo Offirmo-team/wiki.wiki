@@ -79,7 +79,7 @@ ga('send', 'event', {
   // https://stackoverflow.com/a/44169396/587407
   'eventCategory': 'Category', // describe the context where the event occurs  downloads | basket | game | ops
   'eventAction': 'Action', // What the Event does, from the user's point of view. For example: "Load More posts via Ajax", "Launch User Registration", "Subscribe to Newsletter". In the example of a video player it could be : "start playback", "stop playback", "move playhead timeline"
-  'eventValue': 55,
+  'eventValue': 55, // Must be an integer
   'eventLabel': 'Label' // How the Event is formulated. Also useful if the same action can be made in different places in the same context. For instance: "Load More/ Lifestyle Posts", "Load More/ Music Posts". In the example of a video player it could be : "play", "stop", "move playhead timeline to 00:39 seconds" ...
 })
 ga('send', {
