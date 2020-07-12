@@ -8,7 +8,7 @@ Tutoriels :
 * http://www.mikeball.us/blog/deploying-an-express-app-to-heroku/
 * https://devcenter.heroku.com/articles/getting-started-with-nodejs
 
-## Utilisation
+## Installation
 
 ### installation du CLI
 https://devcenter.heroku.com/articles/heroku-cli#download-and-install
@@ -30,7 +30,22 @@ heroku plugins:install heroku-pg-extras
 npm upgrade -g heroku
 ```
 
+## Utilisation
+
+```bash
+
+## list apps
+heroku apps
+
+
+```
+
 ### déployer
+
+#### UI
+activer auto-deploy
+
+#### CL
 Si nécessaire, ajouter le remote :
 ```bash
 heroku git:remote -a html-tests
