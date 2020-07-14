@@ -13,7 +13,6 @@ Tutoriels :
 ### installation du CLI
 https://devcenter.heroku.com/articles/heroku-cli#download-and-install
 
-
 ```bash
 ## npm
 npm install -g heroku
@@ -32,11 +31,21 @@ npm upgrade -g heroku
 
 ## Utilisation
 
+### node.js
+* basique https://devcenter.heroku.com/articles/deploying-nodejs
+* détaillé https://devcenter.heroku.com/articles/nodejs-support
+
+config
+* package.json engines
+* prevent build: heroku postbuild `"heroku-run-build-script": false,` https://devcenter.heroku.com/changelog-items/1557
+* env vars
+
+
+### maintenance
 ```bash
 
 ## list apps
 heroku apps
-
 
 ```
 
