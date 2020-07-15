@@ -89,6 +89,7 @@ heroku pg:info -a
 ## Recettes
 
 Données secrètes
+* monorepo https://medium.com/inato/how-to-setup-heroku-with-yarn-workspaces-d8eac0db0256
 * http://stackoverflow.com/questions/7908667/how-to-deploy-heroku-app-with-secret-yaml-configuration-file-without-committing
   * https://devcenter.heroku.com/articles/config-vars
 Worker
