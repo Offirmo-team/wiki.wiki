@@ -19,6 +19,7 @@ Voir aussi [[divers]], [[mangas]], [[webcomics]]...
 * Interstella 5555 https://fr.wikipedia.org/wiki/Interstella_5555:_The_Story_of_the_Secret_Star_System
   * https://www.dailymotion.com/video/x3pj0fa
   * https://www.youtube.com/watch?v=3Qxe-QOp_-s
+* https://www.inverse.com/entertainment/movies-leaving-netflix-equilibrium
 
 
 ## ordres
