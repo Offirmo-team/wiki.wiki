@@ -54,6 +54,7 @@ http://container-solutions.com/docker-security-cheat-sheet/
 ### Mac & Win
 * desktop = hidden VM: https://www.docker.com/products/docker-desktop
 * ou bien sa machine virtuelle linux
+* kitematic https://github.com/docker/kitematic/releases
 
 ### Ubuntu
 doc officielle https://docs.docker.com/engine/installation/linux/ubuntulinux/
