@@ -99,8 +99,8 @@ Officiel
 Non-officiel
 * +++ Wikidata Query editor http://wdq.wmflabs.org/wdq/
 * +++ Wikidata Query API http://wdq.wmflabs.org/api_documentation.html
-* +++ Reasonator http://tools.wmflabs.org/reasonator/
-* Autolist 2 http://tools.wmflabs.org/autolist/index.php
+* +++ Reasonator https://reasonator.toolforge.org/
+* Autolist 2 https://autolist.toolforge.org/index.php
 * Wikidata query http://wdq.wmflabs.org/
 
 
