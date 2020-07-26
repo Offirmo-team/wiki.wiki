@@ -2,7 +2,12 @@
 
 ## Introduction
 
-Site officiel : https://mochajs.org/
+https://mochajs.org/
+
+
+
+## Utilisation
+
 
 ## Écriture de tests
 
@@ -68,22 +73,25 @@ https://github.com/visionmedia/mocha/wiki/Shared-Behaviours
 
 + example dans generic_store.js
 
-## Utilisation
 
-### [[node.js]]
-Si mis en [[Makefile]], juste faire :
-```javascript
-make
-```
 
-### navigateur
+
+### invocation
+
+#### terminal
+
+bail option: `--bail`
+
+
+#### navigateur
 Page spécialement préparée : mocha.html
+
+
 
 ## Avancé
 
 ### débogage
 
-bail option: `--bail`
 
 ```javascript
 describe('a suite of tests', function(){
