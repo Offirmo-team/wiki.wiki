@@ -13,7 +13,7 @@ autotools
 ```bash
 tar xzfv ...
 cd ...
-./configure --prefix=/home/yjutard/xp/zeromq-3.2.2-bin
+./configure --prefix=/home/`whoami`/xp/zeromq-3.2.2-bin
 ```
 
 + cpp bindings https://github.com/zeromq/cppzmq
