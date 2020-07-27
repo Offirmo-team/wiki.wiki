@@ -192,7 +192,7 @@ TODO
 
 gcc 4.8 RedHat 6.3 :
 ```bash
-../gcc-4.8.0/configure --prefix=/home/yjutard/bin --enable-bootstrap --enable-threads=posix --enable-__cxa_atexit --enable-languages=c,c++ --enable-version-specific-runtime-libs --enable-checking=release --with-cloog
+../gcc-4.8.0/configure --prefix=/home/`whoami`/bin --enable-bootstrap --enable-threads=posix --enable-__cxa_atexit --enable-languages=c,c++ --enable-version-specific-runtime-libs --enable-checking=release --with-cloog
 ```
 
 Etudier les options de son gcc actuel :
