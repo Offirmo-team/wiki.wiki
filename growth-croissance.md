@@ -1,6 +1,7 @@
 
 ## Intro
 
+* +++2020 great studies https://growth.design/case-studies/
 * 2019 tools https://segment.com/blog/the-growth-stacks-of-2019/
 
 
