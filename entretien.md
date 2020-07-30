@@ -185,6 +185,9 @@ Voir [[développement logiciel]]
 
 
 ### tosort
+* 2020 https://www.theregister.com/2020/07/13/ibm_kubernetes_experience_job_ad/
+
+
 Linkedin
 * https://dev.to/exampro/700-web-developers-asked-me-to-give-them-linkedin-profile-feedback-and-these-are-my-5-top-tips-5382
 
