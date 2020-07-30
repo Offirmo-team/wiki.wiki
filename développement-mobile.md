@@ -28,6 +28,8 @@ frameworks
 ### facebook
 
 ### iOS
+https://developer.apple.com/news/
+
 
 ### Android
 
