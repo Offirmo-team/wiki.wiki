@@ -26,7 +26,7 @@ Mobile first
 ## Metas
 Vérifier les pages utilitaires http://www.simpleentrepreneur.com/2007/07/10/les-pages-a-ne-pas-oublier-lorsquon-cree-un-site/
 * contact (et vérifier l'envoi de [[mails|courriel]] !)
-* erreur 404
+* erreur 404 https://iwae.com/outlet/heating-air-conditioning-outlet/not-a-real-page/
 * Shame
 * Maintenance en cours
 * Saturation ?
