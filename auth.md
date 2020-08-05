@@ -13,3 +13,4 @@ Voir aussi [[sécurité]]
 
 ## TOSORT
 * https://hacks.mozilla.org/2018/10/dweb-identity-for-the-decentralized-web-with-indieauth/
+* https://www.evernym.com/problem/
