@@ -1,4 +1,4 @@
-Voir aussi [[base de données]].
+Voir aussi [[base de données]], [[SQL]]…
 
 ## Introduction
 https://www.postgresql.org/
