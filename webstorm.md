@@ -27,19 +27,121 @@ bug ibus ? http://stackoverflow.com/questions/33651898/resolving-ibus-issue-ibus
 
 
 ### install
-1. download runtime ? https://confluence.jetbrains.com/display/IDEADEV/JetBrains+Runtime+Environment
-1. download
-1. unpack `tar xfz WebStorm-*.tar.gz`
-1. fix vmoptions
-```
--server
--Xms256m
--Xmx1024m
--Dswing.aatext=true
--Dsun.java2d.xrender=true
-```
+via Jetbrain toolbox
+
 
 ### Réglages
+
+#### 2020.2
+
+Appearance & behavior
+* Appearance
+  * (linux) Override default fonts by : InputSansCompressed 11
+  * side-by-side left and right?
+  * Widescreen tool window layout
+  * ?? Show memory indicator
+* System settings
+  * [ ] confirm before exiting
+  * [ ] save files when switching...
+  * [ ] back up files before saving
+
+Keymap
+* Mac OS X 10.5+
+* (macOS) remove "editor actions > Delete line" with pomme + backspace
+* (macOS) remove "go to definition" with altgr + space
+* (macOS) change run commands à la "Chrome"
+  * "Run > Resume program" de "alt + pomme + R" à F8
+  * "Run > step over" de "alt + pomme + R" à F10
+  * "Run > step into" de "alt + pomme + R" à F11
+
+Editor
+* General
+  * [x] change font size on ctrl+wheel
+  * [ ] move fragments with d&d
+  * [x] ensure an empty line at the end of a file on Save
+  * Appearance
+    * [x] Show whitespaces
+  * Code Folding
+    * [ ] collapse by default -> rien
+  * Editor tabs
+    * placement : left
+    * [x] use small font
+    * [x] mark modified tabs
+    * ??? [ ] show tab tooltips
+    * tab limit : 100
+* Font
+  * [change] Fira Code (retina) 12, line spacing 1.1
+    * or Source Code Pro 13
+* Color Scheme: Solarized light
+  * General
+    * Text > Whitespaces : 230/230/230 E6E6E6 OR D6D6D6 (solarized)
+  * Debugger
+    * Execution point background : 97BEFF
+* Code style
+  * unix separators
+  * margin 120
+  * [ ] wrap on typing.   NOO
+  * default indent : tabs 3/3/0
+  * JavaScript, TypeScript
+    * smart tabs size 3, [x] indent *
+    * Ponctuation: **Don't** use semicolon **always**, **single** quotes **always**, trailing comma **add when multiline**
+* Inspections
+  * Javascript
+    * Code style issues
+      * [ ] Unterminated statement
+      $ [ ] unneeded last commas (x2)
+* File encodings
+  * tout UTF8
+* Spelling
+  * add custom dics
+
+Plugins
+```
+.ignore
+Awesome Console
+BashSupport
+Bootstrap 4
+CMD support
+Color Ide  <- for interface to follow editor color
+CommonJS AutoComplete
+Css alphabetical Rearranger
+Dilbert Daily Strip
+Docker Integration
+Dust
+ESLint
+Grep Console  <-- + activer "ansi colors" http://stackoverflow.com/a/14584030/587407
+ini4Idea .ini
+Inspection-JS
+Ionic Framework ?
+Key promoter X
+Lines sorter
+gfm or Markdown support (do NOT use JetBrains Markdown support, very slow !)
+Override File Language
+Require.js plugin
+Show as...
+SnakeYAML ?
+```
+
+old
+```
+AngularJS
+Apache config .htaccess
+Vagrant
+```
+
+Version Control
+* Show directories with changed descendants
+* (add the repos)
+
+Languages & Frameworks
+* Javascript
+  * ECMA 6
+
+Réglages directement dans l'éditeur
+* open new tabs at the end
+* autoscroll from / to
+
+
 
 #### W2017
 
