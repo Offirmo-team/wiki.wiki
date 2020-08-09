@@ -22,12 +22,14 @@ http://www.ibm.com/developerworks/library/os-postgresecurity/
 ## Installation
 
 ### Local
+* [[docker]] https://hub.docker.com/_/postgres
+* postgresapp https://postgresapp.com/
+* [[Ubuntu]]
+```bash
+sudo apt-get install postgresql
+sudo apt-get install libpq-dev
+```
 
-#### postgresapp
-https://postgresapp.com/
-
-#### [[docker]]
-https://hub.docker.com/_/postgres
 
 ### cloud
 * [[heroku]], inline addon or:
@@ -40,13 +42,6 @@ heroku pg:promote HEROKU_POSTGRESQL_CHARCOAL_URL
 * external connexion https://devcenter.heroku.com/articles/heroku-postgresql#external-connections-ingress
 
 
-
-### [[Ubuntu]]
-```bash
-sudo apt-get install postgresql
-sudo apt-get install libpq-dev
-```
-
 ### config
 ```bash
 sudo -u postgres psql
@@ -58,6 +53,11 @@ SHOW config_file;
 
 
 ## Utilisation
+
+### nommage
+* valid chars in table names
+  * see [[SQL]] standard
+  * https://dba.stackexchange.com/questions/45589/what-are-the-valid-formats-of-a-postgresql-schema-name
 
 ### Commandes
 
@@ -132,4 +132,7 @@ http://blog.lostpropertyhq.com/postgres-full-text-search-is-good-enough/
 
 
 ## Problèmes rencontrés
-...
+
+### `KnexTimeoutError: Knex: Timeout acquiring a connection. The pool is probably full. Are you missing a .transacting(trx) call?`
+Combo of version problem node + pg.
+For now, use a clean node 12: `nvm use`
