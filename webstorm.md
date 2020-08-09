@@ -86,10 +86,13 @@ Editor
     * smart tabs size 3, [x] indent *
     * Ponctuation: **Don't** use semicolon **always**, **single** quotes **always**, trailing comma **add when multiline**
 * Inspections
+  * Internationalisation
+    * non ASCII characters weak warning only for identifiers
   * Javascript
     * Code style issues
       * [ ] Unterminated statement
       $ [ ] unneeded last commas (x2)
+    * Naming conventions: disable all
 * File encodings
   * tout UTF8
 * Spelling
@@ -97,36 +100,30 @@ Editor
 
 Plugins
 ```
+## Downloaded
+.env files support
 .ignore
 Awesome Console
 BashSupport
-Bootstrap 4
 CMD support
-Color Ide  <- for interface to follow editor color
-CommonJS AutoComplete
-Css alphabetical Rearranger
+?? Color Ide  <- for interface to follow editor color
+?? CommonJS AutoComplete
+?? Css alphabetical Rearranger
 Dilbert Daily Strip
-Docker Integration
-Dust
-ESLint
+??Docker Integration
+??Dust
+??ESLint
 Grep Console  <-- + activer "ansi colors" http://stackoverflow.com/a/14584030/587407
-ini4Idea .ini
-Inspection-JS
-Ionic Framework ?
+Ini
+??Inspection-JS
+??Ionic Framework ?
 Key promoter X
 Lines sorter
-gfm or Markdown support (do NOT use JetBrains Markdown support, very slow !)
 Override File Language
-Require.js plugin
+??Require.js plugin
 Show as...
-SnakeYAML ?
-```
-
-old
-```
-AngularJS
-Apache config .htaccess
-Vagrant
+??SnakeYAML ?
+Solarized Themes
 ```
 
 Version Control
@@ -136,6 +133,7 @@ Version Control
 Languages & Frameworks
 * Javascript
   * ECMA 6
+* Markdown: default layout Editor only
 
 Réglages directement dans l'éditeur
 * open new tabs at the end
