@@ -4,6 +4,7 @@ Voir aussi [[bitcoin]], [[ethereum]], [[blockchain]]...
 Voir [[blockchain]]
 
 Advocacy
+* -- 2020 https://it.slashdot.org/story/20/08/13/2057239/single-line-software-bug-causes-fledgling-yam-cryptocurrency-to-implode-just-two-days-after-launch
 * -- https://ia.acs.org.au/article/2019/crypto-ceo-dies--263-million-lost.html
 * -- https://yro.slashdot.org/story/19/07/29/2124221/us-files-lawsuit-against-bitcoin-exchange-that-helped-launder-ransomware-profits
 * -- 2019 https://ia.acs.org.au/content/ia/article/2020/-4b-laundered-through-crypto-exchanges-in-2019.html
