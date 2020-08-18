@@ -35,9 +35,15 @@ https://raisingchildren.net.au/guides/baby-karaoke
 * https://www.abc.net.au/life/netflix-sex-education-is-everything-we-did-not-learn-about-sex/11967690
 
 ### internet
+* https://foundation.mozilla.org/en/initiatives/web-literacy/
+
 * https://www.bleepingcomputer.com/news/security/cloudflare-launches-a-dns-based-parental-control-service/
 * https://news.slashdot.org/story/19/06/24/239258/googles-new-media-literacy-program-teaches-kids-how-to-spot-disinformation-fake-news https://www.lifehacker.com.au/2019/06/teach-your-kid-about-digital-safety-with-the-be-internet-awesome-program/
 * https://news.slashdot.org/story/19/06/24/239258/googles-new-media-literacy-program-teaches-kids-how-to-spot-disinformation-fake-news
+
+
+### life
+* https://www.realestate.com.au/news/eightyearold-boy-snaps-up-investment-property-at-auction-in-southwest-sydney/
 
 
 
