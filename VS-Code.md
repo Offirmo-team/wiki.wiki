@@ -1,5 +1,26 @@
 Un IDE. Voir aussi [[Webstorm]]
 
+
+## Settings
+
+* Text Editor
+  * Files
+    * Eol: unix
+    * [x] insert final newline
+    * [x] Trim final newlines
+    * [x] Trim trailing whitespaces
+* Workbench
+  * Panel location: right
+  * Startup editor: readme
+  * Editor management
+    * highlight modified tabs
+
+## Other settings
+* Color theme: solarized light
+* keyboard shortcuts: save all to X+S
+
+
+## TOSOTRT
 * 2019 https://dev.to/thegeoffstevens/vs-code-settings-you-should-customize-5e75
 * 2019 https://dev.to/vip3rousmango/vs-code-extensions-youll-actually-use-46gp
 * https://vscodecandothat.com/
