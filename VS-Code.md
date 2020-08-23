@@ -20,7 +20,13 @@ Un IDE. Voir aussi [[Webstorm]]
 * keyboard shortcuts: save all to X+S
 
 
-## TOSOTRT
+## Extensions
+* EditorConfig
+* vertical tab bar
+* npm
+
+
+## TOSORT
 * 2019 https://dev.to/thegeoffstevens/vs-code-settings-you-should-customize-5e75
 * 2019 https://dev.to/vip3rousmango/vs-code-extensions-youll-actually-use-46gp
 * https://vscodecandothat.com/
