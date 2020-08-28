@@ -1,5 +1,19 @@
 Voir aussi [[API web]], [[appli web]], [[navigateur]], [[développement logiciel]]...
 
+
+## Introduction
+
+Architecture
+* frame
+  * tab
+    * service worker
+      * edge ~ CDN ~ CDN workers
+        * server ~ API ~ functions
+          * DB
+
+* Edge https://www.cloudflare.com/en-au/products/cloudflare-workers/
+
+
 ## Sécurité
 ...
 
