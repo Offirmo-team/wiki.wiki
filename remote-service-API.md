@@ -17,8 +17,9 @@ Voir -> [[REST]], [[GraphQL]]
 url: .example, .invalid, .localhost, .test  https://en.wikipedia.org/wiki/.test
 See [[swagger]]
 * Versionnage: https://stripe.com/blog/api-versioning
+* https://github.com/redux-utilities/flux-standard-action
 * rpc
-  * https://www.jsonrpc.org/specification
+  * (--- status code redondant) https://www.jsonrpc.org/specification
   * gRPC
 * ++ outil https://insomnia.rest/products/designer/
 
