@@ -37,6 +37,14 @@ Architecture
   * https://learnjavascript.online/app.html
 
 
+## API
+
+### formats de fichiers
+* AVIF https://www.zdnet.com/article/chrome-and-firefox-are-getting-support-for-the-new-avif-image-format/
+* WEBP 
+
+
+
 ## Performance
 * 2020 https://blog.chromium.org/2020/05/introducing-web-vitals-essential-metrics.html
 
