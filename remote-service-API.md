@@ -14,7 +14,23 @@ Voir -> [[REST]], [[GraphQL]]
 
 
 ## Interface
-url: .example, .invalid, .localhost, .test  https://en.wikipedia.org/wiki/.test
+
+### Elements
+
+Requête
+* url
+  * domain .example, .invalid, .localhost, .test  https://en.wikipedia.org/wiki/.test
+* method
+  * https://benramsey.com/blog/2009/11/post-vs-put/
+* query params
+  * cache busting?
+* payload
+
+Réponse
+* status code
+  * https://benramsey.com/blog/2008/04/http-status-201-created-vs-202-accepted/
+
+
 See [[swagger]]
 * Versionnage: https://stripe.com/blog/api-versioning
 * https://github.com/redux-utilities/flux-standard-action
@@ -34,6 +50,7 @@ http://tools.ietf.org/html/rfc6838
   * http://www.iana.org/assignments/http-status-codes/http-status-codes.xhtml
   
 
+
 ## Conception
 Voir aussi [[design patterns]]
 * API first
@@ -41,6 +58,7 @@ Voir aussi [[design patterns]]
 
 ### Open API / swagger
 Voir [[swagger]]
+
 
 ## à trier
 * https://medium.com/@scbarrus/graphql-is-the-king-long-live-the-king-r-i-p-rest-cf04ce38f6c
