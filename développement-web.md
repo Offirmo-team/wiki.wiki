@@ -40,8 +40,11 @@ Architecture
 ## API
 
 ### formats de fichiers
-* AVIF https://www.zdnet.com/article/chrome-and-firefox-are-getting-support-for-the-new-avif-image-format/
-* WEBP 
+https://netflixtechblog.com/avif-for-next-generation-image-coding-b1d75675fe4
+
+* AVIF (2020) https://www.zdnet.com/article/chrome-and-firefox-are-getting-support-for-the-new-avif-image-format/
+* AV1
+* WEBP (2010, google)
 
 
 
