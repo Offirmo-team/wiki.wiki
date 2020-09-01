@@ -16,17 +16,27 @@ Voir -> [[REST]], [[GraphQL]]
 ## Interface
 
 ### Elements
+* https://jsonapi.org/
+* https://graphql.org/learn/thinking-in-graphs/
 
 Requête
 * url
   * domain .example, .invalid, .localhost, .test  https://en.wikipedia.org/wiki/.test
+  * query params
+    * cache busting?
+    * https://jsonapi.org/format/#fetching-sparse-fieldsets
 * method
   * https://benramsey.com/blog/2009/11/post-vs-put/
-* query params
-  * cache busting?
-* payload
+  * https://developer.mozilla.org/en-US/docs/Web/HTTP/Methods
+* header?
+  * media type?
+* body
 
 Réponse
+* ++ https://shazow.net/posts/how-i-design-json-api-responses/
+* ++ https://docs.microsoft.com/en-us/azure/architecture/best-practices/api-design
+* https://graphql.org/learn/serving-over-http/#response
+
 * status code
   * https://benramsey.com/blog/2008/04/http-status-201-created-vs-202-accepted/
 
