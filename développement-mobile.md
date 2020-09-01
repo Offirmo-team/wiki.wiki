@@ -26,7 +26,8 @@ frameworks
 
 
 ### iOS
-https://developer.apple.com/news/
+* https://developer.apple.com/news/
+* https://developer.apple.com/documentation/webkit/safari_tools_and_features/optimizing_your_website_for_safari
 
 
 ### Android
@@ -58,6 +59,7 @@ browserconfig.xml
 ** https://developer.mozilla.org/en-US/docs/Web/Manifest
 
 ### notches
+https://webkit.org/blog/7929/designing-websites-for-iphone-x/
 ...
 
 
