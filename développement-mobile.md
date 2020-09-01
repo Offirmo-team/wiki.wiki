@@ -9,14 +9,10 @@ Bon récap des bonnes pratiques https://www.smashingmagazine.com/2018/04/increas
 * http://macbidouille.com/news/2015/11/11/apple-retire-de-lapp-store-le-logiciel-instaagent
 
 
-## Test / ciblage
-https://www.browserstack.com/test-on-the-right-mobile-devices
-
-
 ## Environnements
-
 * http://blog.chromium.org/2015/04/reaching-and-re-engaging-users-on.html
 * http://www.chocolatechip-ui.com/#
+
 
 ### Common (webview)
 * https://github.com/driftyco/ng-cordova
@@ -25,13 +21,16 @@ frameworks
 * http://ionicframework.com/
 * http://cordova.apache.org/
 
+
 ### facebook
+
 
 ### iOS
 https://developer.apple.com/news/
 
 
 ### Android
+...
 
 ### FF OS
 * https://github.com/topliceanu/connect-b2g
@@ -58,6 +57,13 @@ browserconfig.xml
 ** https://developers.google.com/web/fundamentals/web-app-manifest/
 ** https://developer.mozilla.org/en-US/docs/Web/Manifest
 
+### notches
+...
+
+
+### dual screen
+...
+
 
 
 ## Cordova / PhoneGapp
@@ -69,3 +75,12 @@ Voir [[Adobe PhoneGap]], [[Apache Cordova]]
 * https://hockeyapp.net/
 * https://developers.google.com/web/tools/setup/remote-debugging/remote-debugging
 * http://www.browsersync.io/
+
+
+
+## Test / ciblage
+https://www.browserstack.com/test-on-the-right-mobile-devices
+
+
+## TOSORT
+
