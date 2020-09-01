@@ -10,9 +10,6 @@ Bon récap des bonnes pratiques https://www.smashingmagazine.com/2018/04/increas
 
 
 ## Environnements
-* http://blog.chromium.org/2015/04/reaching-and-re-engaging-users-on.html
-* http://www.chocolatechip-ui.com/#
-
 
 ### Common (webview)
 * https://github.com/driftyco/ng-cordova
