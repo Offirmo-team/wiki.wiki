@@ -61,6 +61,6 @@ Free Virtual Machines from IE8 to MS Edge https://developer.microsoft.com/en-us/
 ## [[Opera]]
 
 ## [[Safari]]
-
+https://developer.apple.com/documentation/webkit/safari_tools_and_features/optimizing_your_website_for_safari
 
 
