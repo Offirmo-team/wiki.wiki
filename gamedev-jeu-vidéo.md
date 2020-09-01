@@ -82,11 +82,16 @@ Incremental
 * https://www.reddit.com/r/incremental_games/comments/dw4k47/an_analysis_of_antimatter_dimensionss_mechanics/ https://docs.google.com/document/d/17s8v0emjeVjEOzbWRn6BM-gv3CCNimjMzY4vKRGcUWM/edit
 * https://www.reddit.com/r/incremental_games/comments/e7422l/how_do_you_convince_people_who_think_that_all/
 
+
+
 ## Utilisation
 
 * http://www.beforeiplay.com/index.php?title=Category:Games
 * https://keepersofavadon.com/Pages/Lynaeus.html
 
+
+### Conception
+https://interfaceingame.com/games/?genres=rpg
 
 
 ## Outils
