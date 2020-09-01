@@ -23,16 +23,16 @@ frameworks
 
 
 ### facebook
+???
 
-
-### iOS
+### iOS = Safari = webkit
 * https://webkit.org/blog/7929/designing-websites-for-iphone-x/
 * https://developer.apple.com/news/
 * https://developer.apple.com/documentation/webkit/safari_tools_and_features/optimizing_your_website_for_safari
 
 
 ### Android
-...
+* https://devblogs.microsoft.com/surface-duo/dual-screen-web-experiences-preview/
 
 ### FF OS
 * https://github.com/topliceanu/connect-b2g
@@ -43,13 +43,17 @@ http://www.sitepoint.com/getting-started-with-firefox-os/
 * https://github.com/rogerwang/node-webkit
 * https://github.com/Anonyfox/node-webkit-hipster-seed
 
-### Chrome
-http://developer.chrome.com/apps/about_apps.html
+#### Windows
+IE11 / windows
 
-### Microsoft
 browserconfig.xml
 * https://msdn.microsoft.com/library/dn320426
 * http://stackoverflow.com/questions/23043429/what-is-a-simple-minimal-browserconfig-xml-for-a-web-site
+
+
+### Chrome
+http://developer.chrome.com/apps/about_apps.html
+
 
 
 ## Pinnable web app
