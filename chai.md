@@ -6,6 +6,7 @@ Site officiel
 * http://chaijs.com/api/bdd/
 Extensions commodes :
 * https://github.com/chaijs/chai-jquery
+* https://www.chaijs.com/plugins/sinon-chai/
 
 
 ## Recettes
