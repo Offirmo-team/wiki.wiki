@@ -4,6 +4,8 @@ Voir aussi [[javascript]], [[chai]], [[mocha]]...
 ## Intro
 http://sinonjs.org/
 
+with chai: https://www.chaijs.com/plugins/sinon-chai/
+
 
 ## spy
 http://sinonjs.org/releases/v4.1.2/spies/
