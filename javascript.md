@@ -384,7 +384,20 @@ fun.apply(thisArg[, argsArray])
 * https://variadic.me/posts/2013-10-22-bind-call-and-apply-in-javascript.html
 
 #### event loop / async
-http://blog.carbonfive.com/2013/10/27/the-javascript-event-loop-explained/
+* +++ https://blog.insiderattack.net/event-loop-and-the-big-picture-nodejs-event-loop-part-1-1cb67a182810
+* http://blog.carbonfive.com/2013/10/27/the-javascript-event-loop-explained/
+* https://developer.mozilla.org/en-US/docs/Web/JavaScript/EventLoop#Event_loop
+* There are 4 main types of queues that are processed by the native libuv event loop.
+  1. Expired timers and intervals queue — consists of callbacks of expired timers added using setTimeout or interval functions added using setInterval.
+  1. IO Events Queue — Completed IO events
+  1. Immediates Queue — Callbacks added using setImmediate function
+  1. Close Handlers Queue— Any close event handlers.
+* 2 intermediate queues
+  1. Next Ticks Queue — Callbacks added using process.nextTick function
+  1. Other Microtasks Queue — Includes other microtasks such as resolved promise callbacks
+* process.nextTick()
+* setImmediate() https://devdocs.io/node/timers#timers_setimmediate_callback_args
+* window.
 
 #### à trier
 * http://tech.pro/tutorial/1453/7-javascript-basics-many-developers-aren-t-using-properly
