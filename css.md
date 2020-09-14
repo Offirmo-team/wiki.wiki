@@ -457,6 +457,10 @@ http://www.commentcamarche.net/faq/9119-changer-l-aspect-du-curseur-en-css
 
 ## Avancé
 
+### generative art
+* 2020 +++ https://generative-art-with-css.commons.host/
+
+
 ### détection d'erreur en CSS
 https://css-tricks.com/snippets/css/css-diagnostics/
 
