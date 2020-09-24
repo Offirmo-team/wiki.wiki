@@ -23,6 +23,9 @@ Voir aussi [[développement logiciel]], [[management]], [[entretien]], [[coachin
 * https://dev.to/lpasqualis/7-ranks-of-coderhood-coder-programmer-computer-scientist-developer-engineer-architect-eca
 * https://dev.to/lpasqualis/the-5-problem-solving-skills-of-great-software-developers-4e6
 
+## Promotion
+* https://mtlynch.io/why-i-quit-google/  https://news.ycombinator.com/item?id=18379050
+  * also "realize I was in a business relationship with Google"
 
 ## mesure
 * https://stackoverflow.com/company/salary/skills/web-developer?e=13&l=1
