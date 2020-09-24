@@ -2,6 +2,8 @@ Voir aussi [[html]], [[API web]], [[appli web]], [[navigateur]], [[développemen
 
 
 ## Introduction
+* ++++ Overall https://github.com/kamranahmedse/developer-roadmap
+
 
 Architecture
 * frame
@@ -12,6 +14,7 @@ Architecture
           * DB
 
 * Edge https://www.cloudflare.com/en-au/products/cloudflare-workers/
+
 
 
 ## Sécurité
