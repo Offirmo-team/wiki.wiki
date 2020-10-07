@@ -322,6 +322,10 @@ Supprimer un sous module ? Ce n'a pas l'air d'être prévu dans git submodule. I
 ![justinhileman-git-flow](https://cloud.githubusercontent.com/assets/603503/11169476/c96e7580-8bb9-11e5-8421-17dc51caf2d6.png)
 
 http://www.kernel.org/pub/software/scm/git/docs/git-branch.html
+* partir en branche
+```bash
+git branch crazy-experiment
+```
 * liste des branches locales (rappel)
 ```bash
 git branch
@@ -330,7 +334,7 @@ git branch
 ```bash
 git branch -r
 ```
-* Passer en branche
+* Passer en branche existante
 ```bash
 git checkout <branch>
 ```
