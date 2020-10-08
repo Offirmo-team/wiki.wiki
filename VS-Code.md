@@ -1,6 +1,9 @@
 Un IDE. Voir aussi [[Webstorm]]
 
 
+## to check
+* 2020 https://blogs.windows.com/msedgedev/2020/10/01/microsoft-edge-tools-vscode/
+
 ## Settings
 
 * Text Editor
