@@ -5,11 +5,30 @@ Voir aussi [[création de monde]], [[RPG]]
 
 ## Généralités
 
+### Terminologie
+https://rpgmuseum.fandom.com/wiki/Category:Terms
+
+* scenario https://rpgmuseum.fandom.com/wiki/Scenario
+* plot https://rpgmuseum.fandom.com/wiki/Plot
+  * metaplot https://rpgmuseum.fandom.com/wiki/Metaplot
+* trajectory https://rpgmuseum.fandom.com/wiki/Trajectory
+* campain https://rpgmuseum.fandom.com/wiki/Campaign
+* sandbox https://rpgmuseum.fandom.com/wiki/Sandbox
+* BBEG Big Bad Evil Guy/Girl https://rpgmuseum.fandom.com/wiki/BBEG  https://tvtropes.org/pmwiki/pmwiki.php/Main/BigBad
+* MacGuffin https://rpgmuseum.fandom.com/wiki/MacGuffin
+* Genre https://rpgmuseum.fandom.com/wiki/Genre
+  * Action-adventure https://rpgmuseum.fandom.com/wiki/Action-adventure
+* Ally NPCs who interact with the player characters and help them in some fashion https://rpgmuseum.fandom.com/wiki/Ally
+ * followers, henchmen, sidekicks are generally subordinate to the PCs. Minions, thugs or mooks are followers who are expendable
+* Mook a non-player character whose main purpose is to have violence enacted upon them by the player https://rpgmuseum.fandom.com/wiki/Mook
+
 ### Théorie
 * https://www.slideshare.net/CatherineDale1/heros-journey-and-short-script-structure
   * https://writersblog.co/tag/structure/
   * http://www.learning2grow.org/2014/10/23/plot-structure-joseph-campbell-vs-chistopher-vogler/
 * snowflake 
+* https://rpgmuseum.fandom.com/wiki/Category:Storytelling
+* big model https://rpgmuseum.fandom.com/wiki/Big_Model
 
 
 ### Conseils
