@@ -60,6 +60,7 @@ Voir page dédiée [[Sécurité]].
 * https://github.com/chrislgarry/Apollo-11
 * https://developers.slashdot.org/story/18/11/15/160240/the-internet-has-a-huge-cc-problem-and-developers-dont-want-to-deal-with-it
 * https://developers.slashdot.org/story/19/07/22/0426201/is-object-oriented-programming-a-trillion-dollar-disaster
+* 1945 https://hardware.slashdot.org/story/20/09/23/2058222/researchers-found-the-manual-for-the-worlds-oldest-surviving-computer
 
 ### pop
 * https://science.slashdot.org/story/19/09/11/2139228/two-mathematicians-solve-old-math-riddle-possibly-the-meaning-of-life
