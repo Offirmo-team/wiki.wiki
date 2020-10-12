@@ -119,9 +119,36 @@ link.setAttribute('href', 'css/my.css');
 document.getElementsByTagName('head')[0].appendChild(link);
 ```
 
-### variables
+### variables / calc
 - https://css-tricks.com/theming-with-variables-globals-and-locals/
 - test support https://twitter.com/ireaderinokun/status/976817789481734144
+
+```css
+		:root {
+			--bg: white;
+			--fg: black;
+			--font: -apple-system, BlinkMacSystemFont, "lucida grande", roboto, noto, ubuntu, sans-serif;
+			--scale: 1.5;
+		}
+
+		* {
+			background-color: var(--bg);
+			color: var(--fg);
+			font-family: var(--font);
+		}
+
+		main {
+			transform: scale(var(--scale));
+			transform-origin: 0px 0px;
+		}
+```
+```js
+	// change a CSS variable
+document.documentElement.style.setProperty(
+  '--omr⋄ui__bottom-menu--selected-reverse-index',
+  css_selected_bottom_menu_value,
+)
+```
 
 ### fonctions
 * https://css-tricks.com/complete-guide-to-css-functions/
