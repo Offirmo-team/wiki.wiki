@@ -170,10 +170,11 @@ https://realfavicongenerator.net
 * http://www.sitepoint.com/favicon-a-changing-role/
 
 ### formulaires
-* https://web.dev/sign-in-form-best-practices/
-* https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/password
-
-Voir http://getbootstrap.com/css/#forms
+* https://developer.mozilla.org/en-US/docs/Web/HTML/Element/form
+* http://getbootstrap.com/css/#forms
+* sign-in
+  * https://web.dev/sign-in-form-best-practices/
+  * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/password
 
 ```html
 <input type="email" placeholder="Enter email">
