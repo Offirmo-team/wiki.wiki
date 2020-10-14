@@ -11,29 +11,6 @@ Liens shopping
 ## [[bande dessinée]]
 
 
-## Strips
-* https://zenpencils.com/
-* http://www.comic-rocket.com/read/bunny/1
-* xkcd
-* http://sarahcandersen.com/page/108
-
-## webcomics
-* http://www.forthewicked.net
-* http://inverloch.seraph-inn.com/volume1.html
-* http://dragonsburn.tumblr.com/
-* http://www.joshuawright.net/slack-wyrm-158.html
-
-## Mangas
-* Nausicaa (fini)
-* Doraemon (fini)
-* History's strongest disciple (fini)
-* Reborn (fini)
-* space brothers
-* The Gamer
-* Jin
-* ...
-
-
 ## Light novels
 * https://www.wuxiaworld.com/novel/coiling-dragon-preview/cdp-chapter-1
 * https://www.wuxiaworld.com/novel/i-shall-seal-the-heavens
