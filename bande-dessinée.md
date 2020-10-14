@@ -52,6 +52,7 @@
 * https://www.webtoons.com/en/fantasy/your-throne/list?title_no=2009
 * https://www.webtoons.com/en/fantasy/dice/list?title_no=64
 * solo leveling
+* miracle app store
 
 
 Mangas RPG-like
@@ -60,6 +61,7 @@ Mangas RPG-like
 * Lord Grim / the king's avatar http://mangakakalot.com/chapter/quan_zhi_gao_shou/chapter_55.3
 * A Wild Last Boss Appear
 * I started as summoner in VRMMO
+* I hate getting hurt so I put all my skill points into defense
 
 Mangas other-worlder
 * unique cheat http://mangakakalot.com/chapter/konjiki_no_moji_tsukai_yuusha_yonin_ni_makikomareta_unique_cheat/chapter_37
@@ -95,6 +97,16 @@ Mangas other-worlder
 * special training in the secret dungeon
 * arifureta
 * slime reincarnation
+* cooking with wild game
+* misfit of demon king academy
+* accomplishments of the duke daughter
+* strongest inspector
+* while killing slimes for 300 years
+* the man picked up by the gods
+* ascendance of a bookworm
+* Re:zero
+* the hero is overpowered but overly cautious
+
 
 
 Mangas pseudo-RPG
@@ -110,6 +122,7 @@ Mangas pseudo-RPG
 
 Mangas cultivation
 * http://mangakakalot.com/chapter/xian_ni/chapter_67
+* I Shall seal the heavens
 * http://manganelo.com/chapter/wu_dong_qian_kun/chapter_64
 * http://mangakakalot.com/chapter/doulou_dalu_manga/chapter_197
 * http://mangakakalot.com/chapter/douluo_dalu_ii_jueshui_tangmen/chapter_209
@@ -124,6 +137,7 @@ Mangas cultivation
 * Rebirth of the urban immortal
 * Cultivation chat group
 * scholar's reincarnation
+* divine throne
 
 
 Fantasy
@@ -138,3 +152,23 @@ Other
 * attack on titan
 * the faraway paladin
 * the wrong way to use healing magic
+* applied as a swordman 9999
+* magic chef of ice and fire
+* try to pick up girls in a dugneon
+* hunter age
+* didn't I say to make my ability average?
+* space brothers
+* Death Note
+* Dawn of the Arcana
+* Oh My Goddess
+* brilliant village doctor
+* Immortal merchant
+* arakawa under the bridge
+* 1/2 prince
+* overgeared
+hunter x hunter
+* The great ruler
+* the great congueror
+* long live summons
+* sakamoto
+* vision land
