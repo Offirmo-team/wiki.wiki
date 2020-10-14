@@ -172,3 +172,4 @@ hunter x hunter
 * long live summons
 * sakamoto
 * vision land
+* I was kicked out of the hero's party
