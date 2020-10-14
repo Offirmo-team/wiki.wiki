@@ -1,7 +1,7 @@
 
 ## Sites
 * https://www.webtoons.com/
-* tapas
+* https://tapas.io/
 * tappy
 
 
@@ -20,6 +20,7 @@
 * https://www.webtoons.com/en/challenge/fatherboard/list?title_no=324754
 * http://www.joshuawright.net/slack-wyrm-250.html
 * Mousou telepathy
+* https://tapas.io/series/fangscomic
 
 
 ## webcomics
@@ -90,7 +91,7 @@ Mangas other-worlder
 * A-rank slow life
 * strongest rearguard
 * I'm a villager what about it?
-* the beginning after the end
+* the beginning after the end https://tapas.io/series/tbate-comic
 * the death mage who doesn't want a four time
 * realist hero rebuilt the kingdom
 * kuma kuma kuma bear
