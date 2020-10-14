@@ -8,6 +8,9 @@ Liens shopping
 * ...
 
 
+## [[bande dessinée]]
+
+
 ## Strips
 * https://zenpencils.com/
 * http://www.comic-rocket.com/read/bunny/1
