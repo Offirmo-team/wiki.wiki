@@ -13,7 +13,17 @@ Voir -> [[REST]], [[GraphQL]]
 * ...
 
 
-## Interface
+## Design
+* method https://www.apiopscycles.com/
+1. Business model: Use API Canvases. Find the right value proposition to your API. Define impact to business model.
+2. Lean Architecture: Follow the Minimum Viable API Architecture process
+3. Build API: Prototype, build or scale depending on what architecture phase you are on.
+4. Audit your API: Use the checklists to verify your API meets style, API management and security needs.
+5. Publish the API
+6. Mind the Developer Experience: Support and build developer community
+7. Measure business and technical KPIs to reach goals
+8. Learn from the results and improve your API and the process. Or learn the method for first time.
+
 
 ### Elements
 * https://jsonapi.org/
