@@ -43,6 +43,28 @@ Réponse
 
 See [[swagger]]
 * Versionnage: https://stripe.com/blog/api-versioning
+```
+Supporting a versioned API - Shopify
+An example of a simple form and amazing content.
+
+A long intro to a domain modelling issue at Shopify, a changed business requirement turned into an API maintenance hell
+
+Two code paths 
+
+Without supporting it Shopify’s customers (vendors) would lose business, in turn Shopify would lose
+
+Notifications in app, deprecation etc, did not work so well
+
+Trust is not true/false, it’s a gradient, like a battery. 
+
+Put in place a system for versioning. But not just a simple v1, v2, … 
+
+Quarterly releases (2020-04, 2020-07, …), supported for 12 months (creates a 9 months window to migrate)
+
+Unstable version of API available for testing
+
+Strong bidirectional communication - Live coding on Twitch, live API health dashboards, API available for testing, deprecation headers 
+```
 * https://github.com/redux-utilities/flux-standard-action
 * rpc
   * (--- status code redondant) https://www.jsonrpc.org/specification
