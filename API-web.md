@@ -1,6 +1,7 @@
 Voir aussi [[appli web]], [[développement logiciel]]
 
 ## listes
+* +++ https://permission.site/
 * https://developer.mozilla.org/en/docs/Web/API
 * https://developer.microsoft.com/en-us/microsoft-edge/platform/status/
 
