@@ -194,6 +194,9 @@ ga('set', 'nonInteraction', true); ??
 
 ## Avancé
 
+### server
+https://github.com/peaksandpies/universal-analytics
+
 ### beacon
 * https://developers.google.com/beacons/get-started
 * https://www.wordstream.com/blog/ws/2018/10/04/beacon-technology
