@@ -11,6 +11,13 @@ https://raisingchildren.net.au/guides/baby-karaoke
 * https://sports.stackexchange.com/questions/22741/are-there-any-sports-for-which-the-worlds-best-player-is-female
 * http://www.bom.gov.au/iwk/calendars/dharawal.shtml
 
+France
+* https://www.artstation.com/artwork/ZGd3Yx
+* https://www.artstation.com/artwork/zAWzN4
+* https://www.artstation.com/artwork/qAEQx2
+* https://www.artstation.com/artwork/1nZ1Kq
+
+
 ### Garde
 * https://www.care.com/en-au/
 * https://huddleapp.com.au/
