@@ -86,17 +86,11 @@ TOSORT
 * http://perfectionkills.com/javascript-quiz-es6/
 * JS specificity: reactor + event loop https://blog.insiderattack.net/event-loop-and-the-big-picture-nodejs-event-loop-part-1-1cb67a182810
 * 2019 https://venturebeat.com/2019/01/29/hackerrank-developer-skills-report-2019/
-* pour apprendre: https://tylermcginnis.com/javascript-visualizer/
-* 2018 some fundamentals https://www.robinwieruch.de/javascript-fundamentals-react-requirements/
-* 2018 fundamentals x33 https://github.com/leonardomso/33-js-concepts
-* https://github.com/bmkmanoj/js-by-examples
-* http://en.wikipedia.org/wiki/JavaScript   http://fr.wikipedia.org/wiki/JavaScript
 * JavaScript: The World's Most Misunderstood Programming Language http://www.crockford.com/javascript/javascript.html
 * intro to JS events https://www.permadi.com/tutorial/jsEventBubbling/index.html
 * https://blog.neufund.org/why-we-have-banned-default-exports-and-you-should-do-the-same-d51fdc2cf2ad
 * http://javascript.crockford.com/
 * http://code.google.com/p/jslibs/wiki/JavascriptTips
-* https://developer.mozilla.org/fr/JavaScript
 * http://www.codeproject.com/Articles/580165/JavaScript-Best-Practices
 * http://contribute.jquery.org/style-guide/js/
 * http://addyosmani.com/resources/essentialjsdesignpatterns/book/
