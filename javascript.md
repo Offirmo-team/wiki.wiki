@@ -14,22 +14,8 @@ Changements récents
 * 2019 http://2ality.com/2018/02/ecmascript-2019.html
 * finally https://frontarm.com/james-k-nelson/will-finally-run-quiz/
 
-Divers
-* "What you wish you'd known before getting into JavaScript?" https://news.ycombinator.com/item?id=17466391 
-* https://medium.freecodecamp.org/whats-the-difference-between-javascript-and-ecmascript-cba48c73a2b5
-* complet http://superherojs.com/
-* https://developer.mozilla.org/en-US/docs/Web/JavaScript/A_re-introduction_to_JavaScript
-* http://jstherightway.org/
-* https://github.com/bebraw/jswiki/wiki/Beginner%27s-Resources
-* http://www.sitepoint.com/learn-javascript-online/
-* https://davidwalsh.name/essential-javascript-functions
-* https://github.com/MostlyAdequate/mostly-adequate-guide to functional programming
-* http://es6katas.org/
-* http://perfectionkills.com/javascript-quiz-es6/
-
 Références
 * https://github.com/ericelliott/essential-javascript-links
-* https://github.com/coodict/javascript-in-one-pic
 
 Meta
 * https://kryogenix.org/code/browser/everyonehasjs.html
@@ -112,22 +98,25 @@ Avancé
 
 
 TOSORT
-Base
+* "What you wish you'd known before getting into JavaScript?" https://news.ycombinator.com/item?id=17466391 
+* https://medium.freecodecamp.org/whats-the-difference-between-javascript-and-ecmascript-cba48c73a2b5
+* complet http://superherojs.com/
+* http://jstherightway.org/
+* https://github.com/bebraw/jswiki/wiki/Beginner%27s-Resources
+* http://www.sitepoint.com/learn-javascript-online/
+* https://davidwalsh.name/essential-javascript-functions
+* https://github.com/MostlyAdequate/mostly-adequate-guide to functional programming
+* http://es6katas.org/
+* http://perfectionkills.com/javascript-quiz-es6/
 * JS specificity: reactor + event loop https://blog.insiderattack.net/event-loop-and-the-big-picture-nodejs-event-loop-part-1-1cb67a182810
 * 2019 https://venturebeat.com/2019/01/29/hackerrank-developer-skills-report-2019/
 * pour apprendre: https://tylermcginnis.com/javascript-visualizer/
 * 2018 some fundamentals https://www.robinwieruch.de/javascript-fundamentals-react-requirements/
 * 2018 fundamentals x33 https://github.com/leonardomso/33-js-concepts
 * https://github.com/bmkmanoj/js-by-examples
-* http://bonsaiden.github.com/JavaScript-Garden/
-* https://developer.mozilla.org/en/JavaScript/Guide
 * http://en.wikipedia.org/wiki/JavaScript   http://fr.wikipedia.org/wiki/JavaScript
-* https://developer.mozilla.org/fr/Une_r%C3%A9introduction_%C3%A0_JavaScript
 * JavaScript: The World's Most Misunderstood Programming Language http://www.crockford.com/javascript/javascript.html
-* https://dev.to/arnavaggarwal/10-javascript-concepts-you-need-to-know-for-interviews
 * intro to JS events https://www.permadi.com/tutorial/jsEventBubbling/index.html
-
-Avancé
 * https://blog.neufund.org/why-we-have-banned-default-exports-and-you-should-do-the-same-d51fdc2cf2ad
 * http://javascript.crockford.com/
 * http://code.google.com/p/jslibs/wiki/JavascriptTips
