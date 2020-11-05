@@ -22,6 +22,7 @@ Bonheur
 * https://www.theguardian.com/lifeandstyle/2020/sep/04/oliver-burkemans-last-column-the-eight-secrets-to-a-fairly-fulfilled-life
 * Regrets https://fr.aleteia.org/2018/07/04/les-regrets-les-plus-souvent-entendus-sur-un-lit-de-mort/
 * https://www.oliverburkeman.com/
+* https://getpocket.com/explore/item/10-simple-things-to-make-you-happier-at-home
 
 Relation
 * https://www.gottman.com/blog/
