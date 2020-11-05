@@ -5,6 +5,7 @@ Voir aussi [[navigateur]], [[typescript]], [[appli web]], [[node.js]], [[express
 * An emoji guide for your commit messages https://gitmoji.carloscuesta.me/
 
 ## Introduction
+
 Changements récents
 * liste officielle https://www.ecma-international.org/publications/standards/Ecma-262-arch.htm
 * NEXT https://github.com/tc39/proposals/blob/master/finished-proposals.md
@@ -14,7 +15,6 @@ Changements récents
 * finally https://frontarm.com/james-k-nelson/will-finally-run-quiz/
 
 Divers
-
 * "What you wish you'd known before getting into JavaScript?" https://news.ycombinator.com/item?id=17466391 
 * https://medium.freecodecamp.org/whats-the-difference-between-javascript-and-ecmascript-cba48c73a2b5
 * complet http://superherojs.com/
@@ -33,31 +33,6 @@ Références
 
 Meta
 * https://kryogenix.org/code/browser/everyonehasjs.html
-
-Base
-* JS specificity: reactor + event loop https://blog.insiderattack.net/event-loop-and-the-big-picture-nodejs-event-loop-part-1-1cb67a182810
-* 2019 https://venturebeat.com/2019/01/29/hackerrank-developer-skills-report-2019/
-* pour apprendre: https://tylermcginnis.com/javascript-visualizer/
-* 2018 some fundamentals https://www.robinwieruch.de/javascript-fundamentals-react-requirements/
-* 2018 fundamentals x33 https://github.com/leonardomso/33-js-concepts
-* https://github.com/bmkmanoj/js-by-examples
-* http://bonsaiden.github.com/JavaScript-Garden/
-* https://developer.mozilla.org/en/JavaScript/Guide
-* http://en.wikipedia.org/wiki/JavaScript   http://fr.wikipedia.org/wiki/JavaScript
-* https://developer.mozilla.org/fr/Une_r%C3%A9introduction_%C3%A0_JavaScript
-* JavaScript: The World's Most Misunderstood Programming Language http://www.crockford.com/javascript/javascript.html
-* https://dev.to/arnavaggarwal/10-javascript-concepts-you-need-to-know-for-interviews
-* intro to JS events https://www.permadi.com/tutorial/jsEventBubbling/index.html
-
-Avancé
-* https://blog.neufund.org/why-we-have-banned-default-exports-and-you-should-do-the-same-d51fdc2cf2ad
-* http://javascript.crockford.com/
-* http://code.google.com/p/jslibs/wiki/JavascriptTips
-* https://developer.mozilla.org/fr/JavaScript
-* http://www.codeproject.com/Articles/580165/JavaScript-Best-Practices
-* http://contribute.jquery.org/style-guide/js/
-* http://addyosmani.com/resources/essentialjsdesignpatterns/book/
-* http://stackoverflow.com/questions/61088/hidden-features-of-javascript
 
 Blogs
 * http://dailyjs.com/
@@ -108,6 +83,47 @@ Fun
 
 History
 * https://medium.com/dailyjs/heres-what-people-in-tech-had-to-say-about-javascript-when-it-debuted-in-1995-a4b81dc05b71
+
+### Apprendre
+
+Base
+1. A re-introduction to JavaScript (JS tutorial) https://developer.mozilla.org/en-US/docs/Web/JavaScript/A_re-introduction_to_JavaScript
+1. Dan Abramov's "Just JavaScript" 1 to 9 https://offirmo-backups.github.io/my-time-machine/Dan%20Abramov%20-%20Just%20JavaScript/01.%20Mental%20Models.html
+1. JavaScript Guide https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide
+
+Avancé
+1. The Two Pillars of JavaScript Part 1: How to Escape the 7th Circle of Hell https://medium.com/javascript-scene/the-two-pillars-of-javascript-ee6f3281e7f3
+1. The Two Pillars of JavaScript — Pt 2: Functional Programming, How to Stop Micromanaging Everything https://medium.com/javascript-scene/the-two-pillars-of-javascript-pt-2-functional-programming-a63aa53a41a4
+1. https://blog.insiderattack.net/event-loop-and-the-big-picture-nodejs-event-loop-part-1-1cb67a182810
+1. JavaScript Garden is a growing collection of documentation about the most quirky parts of the JavaScript programming language. It gives advice to avoid common mistakes and subtle bugs, as well as performance issues and bad practices, that non-expert JavaScript programmers may encounter on their endeavours into the depths of the language. JavaScript Garden does not aim to teach you JavaScript. Former knowledge of the language is strongly recommended in order to understand the topics covered in this guide. http://bonsaiden.github.io/JavaScript-Garden/
+1. JavaScript fundamentals before learning React https://www.robinwieruch.de/javascript-fundamentals-react-requirements
+
+
+TOSORT
+Base
+* JS specificity: reactor + event loop https://blog.insiderattack.net/event-loop-and-the-big-picture-nodejs-event-loop-part-1-1cb67a182810
+* 2019 https://venturebeat.com/2019/01/29/hackerrank-developer-skills-report-2019/
+* pour apprendre: https://tylermcginnis.com/javascript-visualizer/
+* 2018 some fundamentals https://www.robinwieruch.de/javascript-fundamentals-react-requirements/
+* 2018 fundamentals x33 https://github.com/leonardomso/33-js-concepts
+* https://github.com/bmkmanoj/js-by-examples
+* http://bonsaiden.github.com/JavaScript-Garden/
+* https://developer.mozilla.org/en/JavaScript/Guide
+* http://en.wikipedia.org/wiki/JavaScript   http://fr.wikipedia.org/wiki/JavaScript
+* https://developer.mozilla.org/fr/Une_r%C3%A9introduction_%C3%A0_JavaScript
+* JavaScript: The World's Most Misunderstood Programming Language http://www.crockford.com/javascript/javascript.html
+* https://dev.to/arnavaggarwal/10-javascript-concepts-you-need-to-know-for-interviews
+* intro to JS events https://www.permadi.com/tutorial/jsEventBubbling/index.html
+
+Avancé
+* https://blog.neufund.org/why-we-have-banned-default-exports-and-you-should-do-the-same-d51fdc2cf2ad
+* http://javascript.crockford.com/
+* http://code.google.com/p/jslibs/wiki/JavascriptTips
+* https://developer.mozilla.org/fr/JavaScript
+* http://www.codeproject.com/Articles/580165/JavaScript-Best-Practices
+* http://contribute.jquery.org/style-guide/js/
+* http://addyosmani.com/resources/essentialjsdesignpatterns/book/
+* http://stackoverflow.com/questions/61088/hidden-features-of-javascript
 
 
 ### Références
