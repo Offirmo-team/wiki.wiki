@@ -8,14 +8,13 @@ Voir aussi [[navigateur]], [[typescript]], [[appli web]], [[node.js]], [[express
 Changements récents
 * liste officielle https://www.ecma-international.org/publications/standards/Ecma-262-arch.htm
 * NEXT https://github.com/tc39/proposals/blob/master/finished-proposals.md
-
 * 2020 https://2ality.com/2019/12/ecmascript-2020.html
 * ES2019 https://illustrated.dev/es2019
 * 2019 http://2ality.com/2018/02/ecmascript-2019.html
 * finally https://frontarm.com/james-k-nelson/will-finally-run-quiz/
 
 Divers
-* 2020 https://www.zdnet.com/google-amp/article/another-one-line-npm-package-breaks-the-javascript-ecosystem/
+
 * "What you wish you'd known before getting into JavaScript?" https://news.ycombinator.com/item?id=17466391 
 * https://medium.freecodecamp.org/whats-the-difference-between-javascript-and-ecmascript-cba48c73a2b5
 * complet http://superherojs.com/
@@ -70,6 +69,9 @@ Tests
 * http://toys.usvsth3m.com/javascript-under-pressure/
 
 Advocacy
+* 2020 https://developers.slashdot.org/story/20/10/25/0239229/does-python-need-to-change
+* 2020 https://developers.slashdot.org/story/20/10/25/190257/java-geeks-discuss-the-war-for-the-browser-and-the-state-of-java-modularization
+* -- 2020 https://www.zdnet.com/google-amp/article/another-one-line-npm-package-breaks-the-javascript-ecosystem/
 * 2018 competition: dart 2 https://medium.com/dartlang/dart-2-stable-and-the-dart-web-platform-3775d5f8eac7
 * ++ 2018https://twitter.com/TheLarkInn/status/1006746626617008128
 * +++ "Retiring Python as a Teaching Language" -> in favor of JavaScript http://prog21.dadgum.com/203.html 
