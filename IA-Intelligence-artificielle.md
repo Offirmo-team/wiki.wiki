@@ -1,6 +1,7 @@
 
 ## machine learning
 * +++ https://cloud.google.com/products/ai/ml-comic-1/
+* +++ 2020 https://github.com/AMAI-GmbH/AI-Expert-Roadmap
 
 
 ## analyse de texte
