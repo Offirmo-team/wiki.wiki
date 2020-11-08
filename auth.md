@@ -14,3 +14,4 @@ Voir aussi [[sécurité]]
 ## TOSORT
 * https://hacks.mozilla.org/2018/10/dweb-identity-for-the-decentralized-web-with-indieauth/
 * https://www.evernym.com/problem/
+* pwd strength https://dropbox.tech/security/zxcvbn-realistic-password-strength-estimation
