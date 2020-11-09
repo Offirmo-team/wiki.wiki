@@ -1,7 +1,7 @@
 Voir aussi [[développement logiciel]], [[management]], [[entretien]], [[coaching]]...
 
-## TODO self improve
-...
+## Introduction
+* +++ https://simplicable.com/new/career-direction
 
 
 ## idéal
