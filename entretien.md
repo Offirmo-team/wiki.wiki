@@ -274,3 +274,4 @@ Général
 
 ## À trier
 * https://dev.to/rosejcday/from-interviewee-to-interviewer-to-interviewee-320a
+* https://www.philosophicalhacker.com/post/data-point-for-job-seeking-devs/
