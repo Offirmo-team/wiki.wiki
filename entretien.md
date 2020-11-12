@@ -203,7 +203,7 @@ Linkedin
 
 ### concepts
 * data structures https://dev.to/fahimulhaq/top-8-data-structures-for-coding-interviews-and-practice-interview-questions-2pb
-* O notation, Big-O analysis https://rob-bell.net/2009/06/a-beginners-guide-to-big-o-notation/
+* O notation, Big-O analysis https://rob-bell.net/2009/06/a-beginners-guide-to-big-o-notation/ https://roadmap.sh/guides/asymptotic-notation
 * Hash tables
 * Linked lists
 * Trees
