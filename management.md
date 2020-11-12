@@ -11,7 +11,8 @@ managerial levels
 * Executive/C-Level Leader (Highest level leaders; CEO/President and the C-suite executives who report to CEO)
 
 Thought provoking:
-* https://www.ribbonfarm.com/the-gervais-principle/
+* --- https://www.ribbonfarm.com/the-gervais-principle/
+
 
 
 ## Transition
