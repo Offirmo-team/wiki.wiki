@@ -6,6 +6,7 @@ Voir aussi [[développement logiciel]] et résumé [[Solutions de sécurité ful
 * vulgarisation https://www.mozilla.org/fr/teach/smarton/security/
 
 Real cases:
+* 2020/11 https://it.slashdot.org/story/20/11/12/209201/report-swiss-government-long-in-dark-over-cia-front-company  https://en.wikipedia.org/wiki/Crypto_AG
 * 2020/07 https://www.wired.com/story/inside-twitter-hack-election-plan/  https://www.wired.com/story/twitter-hacking-musk-obama-apple-biden-kanye/
 * 2020 https://it.slashdot.org/story/20/04/17/1656226/clipboard-hijacking-malware-found-in-725-ruby-libraries
 * 2020 https://news.slashdot.org/story/20/02/11/1444218/the-cia-secretly-bought-a-company-that-sold-encryption-devices-across-the-world-then-its-spies-read-everything
@@ -49,6 +50,10 @@ Real cases:
 * http://en.wikipedia.org/wiki/Self_Service_Password_Reset
 * http://en.wikipedia.org/wiki/Dancing_pigs
 * http://en.wikipedia.org/wiki/File:Identity-concept.svg
+
+
+** Crypto**
+* https://science.slashdot.org/story/20/11/10/1922225/computer-scientists-achieve-crown-jewel-of-cryptography
 
 **RBAC** Role-based access control https://en.wikipedia.org/wiki/Role-based_access_control
 
