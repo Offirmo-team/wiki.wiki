@@ -5,8 +5,9 @@ Voir aussi [[RPG]], [[incremental games]], [[scénario]], [[création de monde]]
 
 ### Expérience
 * 2020 https://games.slashdot.org/story/20/10/10/1535254/after-six-years-of-development-amazon-kills-its-game-crucible-within-five-months
-* https://apps.apple.com/au/story/id1440669118
-
+* Stardew Valley https://apps.apple.com/au/story/id1440669118
+* 2020 https://bestreamer.com/gaming/most-played-mmorpg-2019/
+* 1993 https://games.slashdot.org/story/20/09/19/0150232/thieves-guild-a-bbs-game-with-the-best-1990s-pixel-graphics-youve-never-seen
 
 
 ## sécurité / conformité
