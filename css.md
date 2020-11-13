@@ -5,7 +5,7 @@
   * https://web.dev/one-line-layouts/
 * +++ flexbox http://jonibologna.com/flexbox-cheatsheet/ https://css-tricks.com/snippets/css/a-guide-to-flexbox/
   * https://medium.com/@js_tut/flexbox-the-animated-tutorial-8075cbe4c1b2
-* ++ grid https://css-tricks.com/snippets/css/complete-guide-grid/
+* ++ grid https://codepen.io/collection/DQvYpQ/  https://css-tricks.com/snippets/css/complete-guide-grid/
 * +++ https://csswizardry.com/2013/01/mindbemding-getting-your-head-round-bem-syntax/
   * https://css-tricks.com/combining-the-powers-of-sem-and-bio-for-improving-css/
 * +++ http://www.barelyfitz.com/screencast/html-training/css/positioning/
