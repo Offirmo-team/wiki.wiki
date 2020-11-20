@@ -10,6 +10,13 @@ Voir aussi [[Windows]], [[Ubuntu]]...
 
 
 
+## smartphone
+
+### changement
+* sauvegarder!
+* vérifier sauvegarde WhatsApp -> daily, up to date
+* transférer la carte SIM
+
 
 ## PC
 
