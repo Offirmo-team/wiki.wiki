@@ -13,9 +13,18 @@ Voir aussi [[Windows]], [[Ubuntu]]...
 ## smartphone
 
 ### changement
-* sauvegarder!
+* mises à jour des 2 côtés
+* copie des réglages généraux
+* copie de réglages particuliers
+  * photos: disable iCloud!
+  * camera: disable lives! format: most compatible!
+  * disable bg app refresh fro: 9gag, games, noisy apps, rarely used apps
+* sauvegarder! (photos etc.)
+* réinstall Dashlane
 * vérifier sauvegarde WhatsApp -> daily, up to date
 * transférer la carte SIM
+* réinstall Google Authenticator, transférer comptes
+* sauvegarder pages ouvertes dans Safari, FF si nécessaire
 
 
 ## PC
