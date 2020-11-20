@@ -2,6 +2,7 @@ Voir aussi [[développement logiciel]], [[management]], [[entretien]], [[coachin
 
 ## Introduction
 * +++ https://simplicable.com/new/career-direction
+* https://www.bu.edu/hr/lifebu/bridging-bu/career-levels-and-job-families/
 
 
 ## idéal
