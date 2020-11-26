@@ -1,4 +1,4 @@
-Voir aussi [[navigateur]], [[typescript]], [[appli web]], [[node.js]], [[express.js]], [[AngularJS]], [[primus]], [[grunt]], [[mocha]]/[[chai]], [[serveur]], [[backbone]], [[jQuery]], [[babel]], [[développement web]]...
+Voir aussi [[navigateur]], [[typescript]], [[appli web]], [[node.js]], [[express.js]], [[AngularJS]], [[primus]], [[grunt]], [[mocha]]/[[chai]], [[serveur]], [[backbone]], [[babel]], [[développement web]]...
 
 ## Liens rapides
 * +++ https://css-tricks.com/debouncing-throttling-explained-examples/ ([legacy broken](http://drupalmotion.com/article/debounce-and-throttle-visual-explanation))
@@ -92,7 +92,6 @@ TOSORT
 * http://javascript.crockford.com/
 * http://code.google.com/p/jslibs/wiki/JavascriptTips
 * http://www.codeproject.com/Articles/580165/JavaScript-Best-Practices
-* http://contribute.jquery.org/style-guide/js/
 * http://addyosmani.com/resources/essentialjsdesignpatterns/book/
 * http://stackoverflow.com/questions/61088/hidden-features-of-javascript
 
@@ -143,7 +142,7 @@ Voir aussi [[appli web]]
 * https://developers.google.com/web/fundamentals/primers/modules
 * +++ https://hackcabin.com/post/managing-async-dependencies-javascript/
 * "Deep dive into the murky waters of script loading" https://www.html5rocks.com/en/tutorials/speed/script-loading/
-* http://learn.jquery.com/javascript-101/running-code/
+
 * https://eager.io/blog/everything-I-know-about-the-script-tag/
 ```html
 <!DOCTYPE html>
@@ -151,7 +150,7 @@ Voir aussi [[appli web]]
 <head>
 	<meta charset="utf-8">
 	<title>JS base 2</title>
-	<script src="http://ajax.googleapis.com/ajax/libs/jquery/1.9.1/jquery.js"></script>
+	<script src="http://ajax.googleapis.com/ajax/libs/xyz/1.9.1/xyz.js"></script>
 </head>
 <body>
 	<p>Javascript enabled page</p>
@@ -426,12 +425,11 @@ http://www.html5rocks.com/en/tutorials/developertools/async-call-stack/
 ## DOM
 
 ### DOM Manipulation
-* http://www.leebrimelow.com/native-methods-jquery/
+* http://youmightnotneedjquery.com/
+* https://developer.mozilla.org/en/The_DOM_and_JavaScript
 
-#### javascript brut
 ```javascript
 
-```
 var para = document.getElementsByTagName('p')[0];
 para.style.display = 'none';
 
@@ -444,52 +442,7 @@ document.getElementById('mini-loader-errors').appendChild(document.createTextNod
 document.getElementById('expected-rsrc-count').innerHTML = this.expected_rsrc_count;
 
 document.getElementById('connected-rsrc-pane').style.display = 'none'; // 'block';
-```javascript
 
-```
-
-#### jQuery
-* http://learn.jquery.com/using-jquery-core/selecting-elements/
-* http://learn.jquery.com/using-jquery-core/manipulating-elements/
-```javascript
-
-```
-// Selecting elements by attribute
-$("input[name='first_name']"); // beware, this can be very slow in older browsers
-// Selecting elements by compound CSS selector
-$("#contents ul.people li");
-
-// disable input field while connecting
-$('#landing-input-server-adress').disabled = true;
-// disable the connect button too
-$('#landing-button-connect').button('loading');
-// and disable everything anyway...
-$('#landing-pane').style.display = 'none';
-
-// Setting attributes
-$("a").attr( "href", "allMyHrefsAreTheSameNow.html" );
-$("a").attr({
-title: "all titles are the same too!",
-href: "somethingNew.html"
-});
-
-rsrcpick.empty();
-var myItems = [];
-this.resources.each(function(element, index, list) {
-```javascript
- post_process_element(element);
- myItems.push( "<li><a id=\"connected-rsrc-pick-" + element.get('name') + "\" href=\"#\">" + element.get('name') + "</a></li>" );
-```
-});
-rsrcpick.append( myItems.join("") );
-```javascript
-
-```
-
-#### Direct
-https://developer.mozilla.org/en/The_DOM_and_JavaScript
-```javascript
-getElementById
 ```
 
 #### [[XPath]]
@@ -575,7 +528,7 @@ Avancé
 * perfs et choix : http://thanpol.as/javascript/promises-a-performance-hits-you-should-be-aware-of/
 * patterns : http://modernjavascript.blogspot.co.uk/2013/09/promise-patterns.html
 * http://blog.mediumequalsmessage.com/promise-deferred-objects-in-javascript-pt1-theory-and-semantics
-* jquery deferred object / promise : http://api.jquery.com/category/deferred-object/
+
 
 #### standard
 ```js
@@ -583,75 +536,10 @@ Promise.resolve(value)
 Promise.reject(new Error('Whatever'));
 ```
 
-#### minimal / no deps
-http://dailyjs.com/2014/06/16/thenable/
-
-#### jQuery
-```javascript
-var deferred = jQuery.Deferred();
-deferred.resolve(request, response); // also : reject, resolveWith, rejectWith
-return deferred.promise();
-Callbacks : always, done, fail, then, when...
-```
-
-#### when
-https://github.com/cujojs/when
-```javascript
-when.resolve(x)
-when.reject(error)
-var deferred = when.defer();
-return deferred.promise;
-deferred.resolve(promiseOrValue);
-deferred.reject(reason);
-deferred.notify(update);
-```
-
-```javascript
-promise.then(onFulfilled, onRejected, onProgress);
-promise.done(handleValue, handleError);
-promise.otherwise(onRejected);
-promise.ensure(onFulfilledOrRejected);
-originalPromise.yield(promiseOrValue);
-promise.tap(onFulfilledSideEffect);
-promise.spread(variadicOnFulfilled);
--> def.resolve( [a, b, c] ) --> promise.spread( a, b, c )
-```
-
-```javascript
-var status = promise.inspect();
-var joinedPromise = when.join(promiseOrValue1, promiseOrValue2, ...);
-var promise = when.all(array)
-var promise = when.map(array, mapFunc)
-var promise = when.reduce(array, reduceFunc [, initialValue])
-var promise = when.settle(array);
-```
-
-#### [[AngularJS]] $q
-* https://docs.angularjs.org/api/ng/service/$q
-* http://www.frangular.com/2012/12/api-promise-angularjs.html
-
-```javascript
-var deferred = $q.defer()
-return deferred.promise;
-deferred.resolve('Hello, ' + name + '!');
-deferred.reject('Greeting ' + name + ' is not allowed.');
-deferred.notify(value)
-
-promise.then(successCallback, errorCallback, notifyCallback)
-promise.catch(errorCallback)
-promise.finally(...)
-
-$q.when(valueOrPromise);
-$q.all([promises]);
-$q.reject(cause);
-```
-
-#### [[protractor|AngularJS]]
-basique. http://stackoverflow.com/a/21055627/587407
-
-
 ### Reactive
 voir [[flux#Reactive extensions]]
+
+
 
 ## Avancé
 
@@ -695,7 +583,6 @@ Mieux vaut utiliser https://github.com/visionmedia/superagent et tests avec supe
 ### JSONP
 * dangereux!! https://miki.it/blog/2014/7/8/abusing-jsonp-with-rosetta-flash/
 * https://cameronspear.com/blog/exactly-what-is-jsonp/
-* http://fcargoet.evolix.net/2009/02/jsonp-avec-jquery/
 ```javascript
   var jqxhr = $.ajax({
       url: "http://tu1.utp.boursedeparis.fr:8081",
@@ -872,7 +759,6 @@ Node
 * https://github.com/nbubna/grunt-init-vanilla
 * http://dailyjs.com/tags.html#backgoog
 * http://jcreamer898.github.io/bindr/
-* http://flippinawesome.org/2013/07/29/creating-multi-step-forms-with-jquery-and-promin/
 * http://calculist.org/blog/2011/12/14/why-coroutines-wont-work-on-the-web/
 * http://javascript.developpez.com/cours/outils-vraiment-utiles-pour-developpeurs-javascript/
 * http://net.tutsplus.com/tutorials/javascript-ajax/cargo-culting-in-javascript/
