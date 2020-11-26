@@ -6,11 +6,10 @@ Voir aussi : [[développement web]], [[css]], [[appli web]], [[javascript]], [[f
 ## Introduction
 
 Références :
+* +++ https://allthetags.com/   <strike>http://joshduck.com/periodic-table.html</strike>
 * HTML periodical table https://codepen.io/huijing/full/wOXzNx
-* <strike>http://joshduck.com/periodic-table.html</strike> -> https://allthetags.com/
 * https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/HTML5/HTML5_element_list
 * http://html5doctor.com/
-
 
 HTML5
 * http://www.html5rocks.com
@@ -21,7 +20,6 @@ HTML5
 ## Sécurité
 
 ### iframes
-always risky.
 
 Attacks:
 * https://www.evonide.com/side-channel-attacking-browsers-through-css3-features/
@@ -137,7 +135,10 @@ http://stackoverflow.com/questions/3558119/are-self-closing-tags-valid-in-html5
 ## Intégration avec d'autres technos
 
 ### [[javascript]]
-Voir page dédiée
+Voir page dédiée.
+
+#### DOM Manipulation
+http://youmightnotneedjquery.com/
 
 
 ### [[SVG]]
