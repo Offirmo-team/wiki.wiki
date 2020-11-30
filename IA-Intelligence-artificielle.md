@@ -10,6 +10,7 @@ https://research.googleblog.com/2016/05/announcing-syntaxnet-worlds-most.html
 ## fails
 
 Wins
+* 2020/11 https://tech.slashdot.org/story/20/11/03/1657204/ai-godfather-geoff-hinton-deep-learning-is-going-to-be-able-to-do-everything
 * 2020 https://hardware.slashdot.org/story/20/05/10/2340253/ai-drives-innovators-to-build-entirely-new-semiconductors
 
 Unclean
