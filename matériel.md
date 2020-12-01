@@ -25,6 +25,9 @@ Voir aussi [[Windows]], [[Ubuntu]]...
 * transférer la carte SIM
 * réinstall Google Authenticator, transférer comptes
 * sauvegarder pages ouvertes dans Safari, FF si nécessaire
+* SmartSpending
+* TransferWise: dans settings, autoriser l'appli comme trusted
+
 
 
 ## PC
