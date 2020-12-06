@@ -20,6 +20,7 @@ Voir aussi [[Windows]], [[Ubuntu]]...
   * camera: disable lives! format: most compatible!
   * disable bg app refresh fro: 9gag, games, noisy apps, rarely used apps
 * sauvegarder! (photos etc.)
+* https://support.apple.com/en-au/HT201351 What to do before you sell, give away or trade in your iPhone, iPad or iPod touch
 * réinstall Dashlane
 * vérifier sauvegarde WhatsApp -> daily, up to date
 * transférer la carte SIM
