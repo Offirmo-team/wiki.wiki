@@ -1,20 +1,17 @@
-Voir aussi [[javascript]]
-
-
+Voir aussi [[javascript]], [[web app]]…
 
 ## Introduction
+https://www.electronjs.org/
 
 Advocacy:
 * https://githubengineering.com/how-four-native-developers-wrote-an-electron-app/
-
-### écosystème
-* https://www.electronforge.io "Electron Forge is a complete tool for creating, publishing, and installing modern Electron applications."
 
 ### best practices
 * 2019 https://jlongster.com/secret-of-good-electron-apps
 
 ### alternatives
 * 2020 React native / apex.io
+* https://github.com/jiahaog/nativefier/ simpler for websites
 * 2017 https://medium.com/dailyjs/put-your-electron-app-on-a-diet-with-electrino-c7ffdf1d6297
 * (dead) https://github.com/GoogleChromeLabs/carlo
 
@@ -28,14 +25,21 @@ Advocacy:
 
 
 
+## écosystème
+* recommended https://www.electronforge.io "Electron Forge is a complete tool for creating, publishing, and installing modern Electron applications."
+* simpler but less recommended? https://www.electron.build/
+* overall https://www.electronjs.org/docs/tutorial/boilerplates-and-clis  (incl. https://github.com/sindresorhus/awesome-electron)
+
+### modules
+* https://www.electronjs.org/devtron
+
+
 ## à trier
 * toolbox https://github.com/yoshuawuyts/electron-collection
-* https://github.com/jiahaog/nativefier/
 * https://slack.engineering/building-hybrid-applications-with-electron-dc67686de5fb
 * https://stories.algolia.com/how-algolia-uses-electron-to-improve-internal-productivity-8e89efe60b59
 * https://www.smashingmagazine.com/2017/03/beyond-browser-web-desktop-apps/
 * https://github.com/sindresorhus/electron-config
 * https://github.com/sindresorhus/electron-debug
-* https://github.com/sindresorhus/electron-boilerplate
 * https://github.com/electron/spectron
 * optim http://blog.atom.io/2017/04/18/improving-startup-time.html
