@@ -1,6 +1,6 @@
 Voir aussi [[javascript]]
 
-Voir aussi semi-concurrent https://github.com/GoogleChromeLabs/carlo
+
 
 ## Introduction
 
@@ -9,15 +9,14 @@ Advocacy:
 
 ### écosystème
 * https://www.electronforge.io "Electron Forge is a complete tool for creating, publishing, and installing modern Electron applications."
-* toolbox https://github.com/yoshuawuyts/electron-collection
-* https://github.com/jiahaog/nativefier/
 
 ### best practices
 * 2019 https://jlongster.com/secret-of-good-electron-apps
 
 ### alternatives
-* React native / apex.io
-* https://medium.com/dailyjs/put-your-electron-app-on-a-diet-with-electrino-c7ffdf1d6297
+* 2020 React native / apex.io
+* 2017 https://medium.com/dailyjs/put-your-electron-app-on-a-diet-with-electrino-c7ffdf1d6297
+* (dead) https://github.com/GoogleChromeLabs/carlo
 
 
 ## Usage
@@ -30,6 +29,8 @@ Advocacy:
 
 
 ## à trier
+* toolbox https://github.com/yoshuawuyts/electron-collection
+* https://github.com/jiahaog/nativefier/
 * https://slack.engineering/building-hybrid-applications-with-electron-dc67686de5fb
 * https://stories.algolia.com/how-algolia-uses-electron-to-improve-internal-productivity-8e89efe60b59
 * https://www.smashingmagazine.com/2017/03/beyond-browser-web-desktop-apps/
