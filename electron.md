@@ -18,6 +18,9 @@ Advocacy:
 
 ## Usage
 
+### Common
+https://github.com/sindresorhus/electron-boilerplate
+
 ### macOS
 * https://kilianvalkhof.com/2019/electron/notarizing-your-electron-application/
 
