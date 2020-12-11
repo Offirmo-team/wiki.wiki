@@ -7,13 +7,21 @@ Voir aussi semi-concurrent https://github.com/GoogleChromeLabs/carlo
 Advocacy:
 * https://githubengineering.com/how-four-native-developers-wrote-an-electron-app/
 
-
-## écosystème
+### écosystème
+* https://www.electronforge.io "Electron Forge is a complete tool for creating, publishing, and installing modern Electron applications."
 * toolbox https://github.com/yoshuawuyts/electron-collection
 * https://github.com/jiahaog/nativefier/
 
-## alternatives
+### alternatives
 * https://medium.com/dailyjs/put-your-electron-app-on-a-diet-with-electrino-c7ffdf1d6297
+
+
+## Usage
+
+### macOS
+
+### Windows
+
 
 
 ## à trier
