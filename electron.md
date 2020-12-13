@@ -11,7 +11,7 @@ Advocacy:
 * 2019 https://jlongster.com/secret-of-good-electron-apps
 
 ### alternatives
-* 2020 React native / apex.io
+* 2020 React native / https://expo.io/
 * https://github.com/jiahaog/nativefier/ simpler for websites
 * 2017 https://medium.com/dailyjs/put-your-electron-app-on-a-diet-with-electrino-c7ffdf1d6297
 * (dead) https://github.com/GoogleChromeLabs/carlo
