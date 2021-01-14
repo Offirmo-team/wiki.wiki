@@ -4,6 +4,11 @@ Voir aussi [[Windows]], [[Ubuntu]]...
 ## Introduction
 
 
+## Processeurs
+* 68k, RISC, ARM, x86...
+* https://hardware.slashdot.org/story/21/01/10/2020208/rediscovering-risc-v-apple-m1-sparks-renewed-interest-in-non-x86-architecture
+
+
 ## histoires
 
 * https://mobile.slashdot.org/story/18/10/30/2329251/how-a-helium-leak-disabled-every-iphone-in-a-medical-facility
