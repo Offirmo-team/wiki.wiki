@@ -590,6 +590,7 @@ Solution : http://www.geekicon.net/thinktank/index.shtml/article/643
 * containment (optimisation) https://blogs.igalia.com/mrego/2019/01/11/an-introduction-to-css-containment/
 * https://codepen.io/tomhodgins/post/expressing-element-queries-in-valid-css-syntax
 * click through `pointer-events: none;` https://stackoverflow.com/a/4839672/587407
+* https://lea.verou.me/2012/04/background-attachment-local/ Pure CSS scrolling shadows with background-attachment: local
 
 ### !important
 http://babylon-design.com/le-hack-css-important/
