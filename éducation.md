@@ -73,6 +73,7 @@ Voir aussi [[films]]
 * https://en.wikipedia.org/wiki/Logie_Award_for_Most_Outstanding_Children's_Program#Winners_and_nominees
 * https://screenrant.com/best-dog-movies/
 * https://www.puppyleaks.com/90s-dog-movies/
+* https://www.youtube.com/watch?v=CGWpCiHZzug&list=PLQglog0OyLv0KFVTADXUV6X0nwEwEpzip Valerian Laureline fr
 
 ### magazines
 * https://www.nwf.org/magazines/
