@@ -24,7 +24,7 @@ Références
     * most common base = 1920 * 1080
     * macOs menu bar = -22px  Chrome top = -79px  -> final 1920x1001
     * windows menu bar = -40px  chrome top -68px  -> final 1920x972
-  * 
+  * notches https://www.businessinsider.com.au/best-smartphone-notches-ranked-2018-9
 
 Autres
 * http://uxdesign.cc/
