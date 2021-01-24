@@ -19,6 +19,12 @@ Conseils Google
 
 Références
 * tailles d'écran https://www.screensizemap.com/
+  * iphones https://ios-resolution.com/ https://developer.apple.com/library/archive/documentation/DeviceInformation/Reference/iOSDeviceCompatibility/Displays/Displays.html
+  * browser size
+    * most common base = 1920 * 1080
+    * macOs menu bar = -22px  Chrome top = -79px  -> final 1920x1001
+    * windows menu bar = -40px  chrome top -68px  -> final 1920x972
+  * 
 
 Autres
 * http://uxdesign.cc/
