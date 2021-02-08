@@ -1,3 +1,5 @@
+!Différent de [[remote service API]]
+
 Voir aussi [[appli web]], [[développement logiciel]]
 
 ## listes
