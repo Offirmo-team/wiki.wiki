@@ -85,7 +85,7 @@ Voir aussi [[films]]
   * https://www.easypeasyandfun.com/shark-cootie-catcher/
   * http://www.foldifyapp.com/
 * rétro consoles https://hothardware.com/news/lakka-23-adds-support-for-raspberry-pi-4-and-lots-of-new-cores
-
+* https://www.theguardian.com/lifeandstyle/2009/aug/01/how-to-build-perfect-sandcastle
 
 ## Matériel
 
