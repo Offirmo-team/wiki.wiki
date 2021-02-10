@@ -182,6 +182,8 @@ Voir [[développement logiciel]]
 ### Concepts
 * positions https://www.levels.fyi/?compare=Atlassian,Google,Facebook,Microsoft&track=Software%20Engineer
 * reverse questions https://github.com/viraptor/reverse-interview
+* +++ https://github.com/jwasham/coding-interview-university
+* +++ https://github.com/kamranahmedse/developer-roadmap
 
 
 ### tosort
