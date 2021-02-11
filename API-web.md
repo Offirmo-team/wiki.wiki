@@ -3,10 +3,9 @@
 Voir aussi [[appli web]], [[développement logiciel]]
 
 ## listes
-* official https://opencollective.com/open-web-docs/
+* official https://developer.mozilla.org/
+  * https://developer.mozilla.org/en/docs/Web/API
 * +++ https://permission.site/
-* https://developer.mozilla.org/en/docs/Web/API
-* https://developer.microsoft.com/en-us/microsoft-edge/platform/status/
 
 
 
