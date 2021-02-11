@@ -8,6 +8,8 @@ Docs générales
 * e-book "Programming JavaScript Applications" http://chimera.labs.oreilly.com/books/1234000000262/index.html
 * APIs [[API web]]
 * checklist https://frontendchecklist.io/
+* PWA
+  * https://web.dev/maskable-icon/
 
 ### Concepts
 https://docs.google.com/document/d/1DMacL7iwjSMPP0ytZfugpU4v0PWUK0BT6lhyaVEmlBQ/edit#
