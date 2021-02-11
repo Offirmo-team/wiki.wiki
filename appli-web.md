@@ -7,6 +7,7 @@ Docs générales
 * technos http://www.webplatform.org/
 * e-book "Programming JavaScript Applications" http://chimera.labs.oreilly.com/books/1234000000262/index.html
 * APIs [[API web]]
+  * https://web.dev/storage-for-the-web/
 * checklist https://frontendchecklist.io/
 * PWA
   * https://web.dev/maskable-icon/
