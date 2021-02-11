@@ -6,9 +6,11 @@ cf. talk "comme une feuille excel"
 * +++ "the intro to reactive programming you've been missing" https://gist.github.com/staltz/868e7e9bc2a7b8c1f754
 
 
+
 ## Observables (RxJS)
 
 ### intro
+* +++ 2020 https://dev.to/rxjs/observables-reactive-programming-and-regret-4jm6
 * https://toddmotto.com/rxjs-observables-observers-operators
 * +++ https://github.com/ReactiveX/rxjs/blob/master/doc/observable.md
 * ++ http://reactivex.io/rxjs/manual/overview.html
