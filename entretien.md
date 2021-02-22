@@ -274,6 +274,10 @@ Général
 ## Lead
 * +++ https://node-checklist.risingstack.com/
 
+## salaire
+* https://gitlab.com/gitlab-com/www-gitlab-com/blob/c97e528695dd5753e8c0c25a26be003d8c1e4442/data/location_factors.yml
+
+
 ## À trier
 * https://dev.to/rosejcday/from-interviewee-to-interviewer-to-interviewee-320a
 * https://www.philosophicalhacker.com/post/data-point-for-job-seeking-devs/
