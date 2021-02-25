@@ -9,6 +9,8 @@ https://developers.google.com/analytics/
 
 
 ## Utilisation
+
+### analytics.js
 * https://developers.google.com/analytics/devguides/collection/analyticsjs/
   * +++ https://developers.google.com/analytics/devguides/collection/analyticsjs/debugging
   * https://developers.google.com/analytics/devguides/collection/analyticsjs/sending-hits
@@ -25,19 +27,6 @@ ga('send', 'pageview');
 </script>
 <script async src='https://www.google-analytics.com/analytics.js'></script>
 <!-- End Google Analytics -->
-
-<!-- Global site tag (gtag.js) - Google Analytics -->
-<script>
-// https://developers.google.com/analytics/devguides/collection/gtagjs#install_the_global_site_tag
-window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'GA_MEASUREMENT_ID');
-</script>
-<script async src="https://www.googletagmanager.com/gtag/js?id=GA_MEASUREMENT_ID"></script>
-<!-- End Google Analytics -->
-
 ```
 
 ```js
@@ -158,7 +147,7 @@ ga('send', 'event', 'link', 'click', 'http://example.com', {
 ```
 Pour autotrack : https://github.com/googleanalytics/autotrack
 
-### Utilisation
+#### Utilisation
 * https://developers.google.com/analytics/devguides/collection/analyticsjs/command-queue-reference#send
 * https://developers.google.com/analytics/devguides/collection/analyticsjs/field-reference
 ```js
@@ -191,7 +180,23 @@ ga('set', 'nonInteraction', true); ??
 
 ```
 
+### gtag.js
 
+https://developers.google.com/analytics/devguides/collection/gtagjs
+
+```html
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script>
+  // https://developers.google.com/analytics/devguides/collection/gtagjs#install_the_global_site_tag
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'GA_MEASUREMENT_ID');
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=GA_MEASUREMENT_ID"></script>
+<!-- End Google Analytics -->
+```
 ## Avancé
 
 ### server
