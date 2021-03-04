@@ -1,4 +1,5 @@
 
+* 2020/02 ++ https://blog.discord.com/why-discord-is-switching-from-go-to-rust-a190bbca2b1f
 * 2020 https://fasterthanli.me/articles/a-half-hour-to-learn-rust
 * 2019 https://www.zdnet.com/article/microsofts-rust-experiments-are-going-well-but-some-features-are-missing/
 * 2019 https://hacks.mozilla.org/2019/02/rewriting-a-browser-component-in-rust/
