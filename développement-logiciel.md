@@ -6,6 +6,7 @@ Voir aussi [[sécurité]], [[open source]], [[programmation fonctionelle]], [[in
 * https://blog.usejournal.com/10-signs-you-will-suck-at-programming-5497a6a52c5c
 
 ### Motivation
+* 2020 https://gizmodo.com/a-1990s-imac-processor-powers-nasa-s-perseverance-rover-1846380844
 * 2020 https://www.inverse.com/science/nasa-brings-voyager-2-fully-back-online-11.5-billion-miles-from-earth
 * 2020 VLC https://www.protocol.com/vlc-history-open-source
 
