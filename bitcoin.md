@@ -12,6 +12,8 @@ Officiel
 
 Advocacy
 * https://news.slashdot.org/story/17/11/09/1317254/the-bitcoin-bubble
+* +++ 2021/03 https://news.slashdot.org/story/21/03/01/2122223/bitcoin-could-either-become-preferred-currency-for-international-trade-or-face-a-speculative-implosion-citi-says
+* --- 2021/03 https://news.slashdot.org/story/21/02/28/1955245/bill-gates-elon-musk-both-warn-dont-go-too-far-with-crypto-speculation
 
 History
 * 2018/01/08 https://slashdot.org/story/18/01/08/1713247/china-plans-to-kill-most-of-the-worlds-bitcoin-mining-operations
