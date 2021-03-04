@@ -1,7 +1,9 @@
 Voir aussi [[html]], [[css]]
 
 ## Introduction
-* advocacy http://sarasoueidan.com/blog/svg-vs-gif/
+* advocacy
+  * 2021 https://www.eisfunke.com/article/svg-the-good-the-bad-and-the-ugly.html
+  * http://sarasoueidan.com/blog/svg-vs-gif/
 
 
 ## Intégration
