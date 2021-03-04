@@ -7,7 +7,7 @@ Voir aussi [[sécurité]], [[open source]], [[programmation fonctionelle]], [[in
 
 ### Motivation
 * 2020 https://www.inverse.com/science/nasa-brings-voyager-2-fully-back-online-11.5-billion-miles-from-earth
-
+* 2020 VLC https://www.protocol.com/vlc-history-open-source
 
 ## Éthique
 
@@ -25,6 +25,8 @@ Stories
 * 2019
   * https://www.bloomberg.com/news/articles/2019-06-28/boeing-s-737-max-software-outsourced-to-9-an-hour-engineers
   * https://tech.slashdot.org/story/19/12/11/1837212/internal-faa-review-saw-high-risk-of-737-max-crashes
+  * https://yro.slashdot.org/story/21/01/08/0333209/boeing-to-pay-25-billion-to-settle-us-probe-of-737-max-crashes
+  * https://tech.slashdot.org/story/20/12/19/0038232/faa-and-boeing-inappropriately-coached-pilots-in-737-max-testing
 * 2019 https://tech.slashdot.org/story/19/08/05/0323200/cloudflare-terminates-8chan?sdsrc=popbyskidbtmprev
 * 2019 https://tech.slashdot.org/story/19/12/08/1549222/20-low-end-vps-providers-suddenly-shutting-down-in-a-deadpooling-scam
 * 2019 «I was accused of "creating confusion."» https://tech.slashdot.org/story/19/11/04/1720227/i-worked-on-political-ads-at-facebook-they-profit-by-manipulating-us
