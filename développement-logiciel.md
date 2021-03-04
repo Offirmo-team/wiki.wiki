@@ -4,9 +4,15 @@ Voir aussi [[sécurité]], [[open source]], [[programmation fonctionelle]], [[in
 * eng levels
   * Patreon https://levels.patreon.com/
 * https://blog.usejournal.com/10-signs-you-will-suck-at-programming-5497a6a52c5c
+* https://en.wikipedia.org/wiki/Computer_(job_description)
+* 2021 https://chriskiehl.com/article/thoughts-after-6-years
+* 2021 https://www.netmeister.org/blog/software-engineering-laws.html
+
 
 ### Motivation
-* 2020 https://gizmodo.com/a-1990s-imac-processor-powers-nasa-s-perseverance-rover-1846380844
+* 2021 https://developers.slashdot.org/story/21/01/03/1736228/study-finds-brain-activity-of-coders-isnt-like-language-or-math
+* 2020 https://www.reddit.com/r/spacex/comments/gxb7j1/we_are_the_spacex_software_team_ask_us_anything/
+* 2021 https://gizmodo.com/a-1990s-imac-processor-powers-nasa-s-perseverance-rover-1846380844
 * 2020 https://www.inverse.com/science/nasa-brings-voyager-2-fully-back-online-11.5-billion-miles-from-earth
 * 2020 VLC https://www.protocol.com/vlc-history-open-source
 
@@ -19,6 +25,9 @@ Ne pas être complice:
   * https://yro.slashdot.org/story/19/11/04/2232249/undercover-reporter-reveals-life-in-a-polish-troll-farm
   * https://yro.slashdot.org/story/19/11/11/0534250/thousands-of-bots-are-retweeting-claims-of-voter-fraud-in-kentucky
 * vie privée https://yro.slashdot.org/story/19/11/05/1930219/little-known-companies-are-amassing-your-data-and-selling-the-analysis-to-clients
+
+Dé-platforming / censorship
+* https://yro.slashdot.org/story/21/01/16/041214/eff-cory-doctorow-warn-about-the-dangers-of-de-platforming-and-censorship
 
 
 Stories
