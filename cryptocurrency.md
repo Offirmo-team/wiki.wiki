@@ -4,6 +4,7 @@ Voir aussi [[bitcoin]], [[ethereum]], [[blockchain]]...
 Voir [[blockchain]]
 
 Advocacy
+* 2021 https://news.slashdot.org/story/21/02/07/2214222/to-the-moon-dogecoin-leaps-46-in-24-hours-after-tweets-from-elon-musk-snoop-dogg
 * -- 2020/10 https://yro.slashdot.org/story/20/10/05/2230230/sec-sues-john-mcafee-over-promoting-cryptocurrency-on-twitter
 * -- 2020 https://it.slashdot.org/story/20/08/13/2057239/single-line-software-bug-causes-fledgling-yam-cryptocurrency-to-implode-just-two-days-after-launch
 * -- https://ia.acs.org.au/article/2019/crypto-ceo-dies--263-million-lost.html
