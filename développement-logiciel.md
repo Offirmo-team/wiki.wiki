@@ -29,7 +29,9 @@ Ne pas être complice:
 
 Dé-platforming / censorship
 * https://yro.slashdot.org/story/21/01/16/041214/eff-cory-doctorow-warn-about-the-dangers-of-de-platforming-and-censorship
-
+* https://tech.slashdot.org/story/21/01/16/2111224/are-tech-companies-ducking-responsibility-for-the-need-to-de-platform
+* https://tech.slashdot.org/story/21/01/17/1627256/ask-slashdot-how-should-user-generated-content-be-moderated
+* https://yro.slashdot.org/story/21/01/09/0231223/are-google-apple-facebook-and-microsoft-digital-warlords
 
 Stories
 * 2019 https://tech.slashdot.org/story/19/11/16/042255/how-google-interferes-with-its-search-algorithms-and-changes-your-results
