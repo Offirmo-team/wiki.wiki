@@ -20,7 +20,13 @@ Tools
 
 
 ## Introduction
+
+### Advocacy
+* 2021 https://www.joshwcomeau.com/css/the-importance-of-learning-css/
 * +++ Francine http://diana-adrianne.com/purecss-francine/
+
+
+
 * http://fr.wikipedia.org/wiki/Feuilles_de_style_en_cascade
 * +++ http://iamvdo.me/blog/ce-que-vous-avez-toujours-voulu-savoir-sur-css
 * ++ https://x-team.com/blog/forc-fear-of-removing-css/
@@ -45,6 +51,8 @@ Misc
 * https://css-tricks.com/snippets/css/
 
 Apprendre
+* https://smolcss.dev/
+* https://moderncss.dev/
 * https://medium.com/@devdevcharlie/things-nobody-ever-taught-me-about-css-5d16be8d5d0e
 * 2019 https://frontend30.com/css-selectors-cheatsheet/
 
