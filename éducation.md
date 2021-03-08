@@ -52,9 +52,11 @@ France
 * https://foundation.mozilla.org/en/initiatives/web-literacy/
 
 * https://www.bleepingcomputer.com/news/security/cloudflare-launches-a-dns-based-parental-control-service/
-* https://news.slashdot.org/story/19/06/24/239258/googles-new-media-literacy-program-teaches-kids-how-to-spot-disinformation-fake-news https://www.lifehacker.com.au/2019/06/teach-your-kid-about-digital-safety-with-the-be-internet-awesome-program/
+*  https://www.lifehacker.com.au/2019/06/teach-your-kid-about-digital-safety-with-the-be-internet-awesome-program/
 * https://news.slashdot.org/story/19/06/24/239258/googles-new-media-literacy-program-teaches-kids-how-to-spot-disinformation-fake-news
 
+### réseaux sociaux
+* https://tech.slashdot.org/story/21/01/27/1651253/social-media-damages-teenagers-mental-health-report-says
 
 ### life
 * https://www.realestate.com.au/news/eightyearold-boy-snaps-up-investment-property-at-auction-in-southwest-sydney/
