@@ -1,6 +1,6 @@
 **H**yper**T**ext **M**arkup **L**anguage, le [[langage de balisage]] majoritairement utilisé pour représenter une page web.
 
-Voir aussi : [[développement web]], [[css]], [[appli web]], [[javascript]], [[famo.us]], [[http]]...
+Voir aussi : [[css]], [[javascript]], [[développement web]], [[appli web]], [[http]]...
 
 
 ## Introduction
@@ -40,6 +40,19 @@ newWindow.location.replace(url)
 ```
 
 
+## bases
+
+### hyperliens
+https://developer.mozilla.org/en-US/docs/Web/HTML/Element/a
+
+```html
+
+<a href="foo.html">...</a>
+
+
+<a download href="README.md">download</a>
+
+```
 
 ## Structure
 * https://css-tricks.com/how-to-section-your-html/
