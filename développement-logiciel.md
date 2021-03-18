@@ -26,6 +26,10 @@ Ne pas être complice:
   * https://yro.slashdot.org/story/19/11/04/2232249/undercover-reporter-reveals-life-in-a-polish-troll-farm
   * https://yro.slashdot.org/story/19/11/11/0534250/thousands-of-bots-are-retweeting-claims-of-voter-fraud-in-kentucky
 * vie privée https://yro.slashdot.org/story/19/11/05/1930219/little-known-companies-are-amassing-your-data-and-selling-the-analysis-to-clients
+* banditisme https://yro.slashdot.org/story/21/03/13/0040235/encrypted-messaging-service-cracked-by-belgian-police-followed-by-dozens-of-arrests
+
+Société
+* https://yro.slashdot.org/story/21/03/10/2237235/researchers-launch-open-source-website-to-hunt-down-capitol-insurrectionists
 
 Dé-platforming / censorship
 * https://yro.slashdot.org/story/21/01/16/041214/eff-cory-doctorow-warn-about-the-dangers-of-de-platforming-and-censorship
@@ -34,6 +38,9 @@ Dé-platforming / censorship
 * https://yro.slashdot.org/story/21/01/09/0231223/are-google-apple-facebook-and-microsoft-digital-warlords
 
 Stories
+* https://en.wikipedia.org/wiki/Engineering_disasters
+* 2021 https://science.slashdot.org/story/21/03/08/0051214/remembering-allan-mcdonald-the-engineer-who-said-no-to-the-challenger-launch
+  * https://www.npr.org/2021/03/07/974534021/remembering-allan-mcdonald-he-refused-to-approve-challenger-launch-exposed-cover
 * 2019 https://tech.slashdot.org/story/19/11/16/042255/how-google-interferes-with-its-search-algorithms-and-changes-your-results
 * 2019
   * https://www.bloomberg.com/news/articles/2019-06-28/boeing-s-737-max-software-outsourced-to-9-an-hour-engineers
@@ -52,6 +59,7 @@ Stories
 * 2019 semver et assumer ses erreurs https://github.com/yarnpkg/yarn/issues/7584
 * 2019 respect https://news.slashdot.org/story/19/09/21/0253227/gnus-former-kernel-maintainer-shares-a-reflection-on-the-departure-of-richard-stallman
 * 2019 Boeing
+  * 2021 https://yro.slashdot.org/story/21/03/07/1642258/what-the-truth-is-faa-safety-engineer-slams-oversight-of-boeings-737-max
   * 2020 https://tech.slashdot.org/story/20/02/22/0812248/after-inspecting-50-airplanes-boeing-found-foreign-object-debris-in-35-fuel-tanks
   * https://tech.slashdot.org/story/19/09/21/2157226/as-criticism-grows-after-crashes-boeing-committee-may-recommend-organizational-changes
   * https://tech.slashdot.org/story/19/10/03/2128241/boeing-rejected-737-max-safety-upgrades-before-fatal-crashes-whistleblower-says
