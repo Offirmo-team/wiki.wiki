@@ -5,6 +5,11 @@ Voir aussi [[développement logiciel]] et résumé [[Solutions de sécurité ful
 * http://en.wikipedia.org/wiki/Computer_security
 * vulgarisation https://www.mozilla.org/fr/teach/smarton/security/
 
+Bases:
+* OWASP
+- 
+
+
 Real cases:
 * 2020/12 https://thehackernews.com/2020/12/google-hacker-details-zero-click.html
 * 2020/11 https://it.slashdot.org/story/20/11/12/209201/report-swiss-government-long-in-dark-over-cia-front-company  https://en.wikipedia.org/wiki/Crypto_AG  https://yro.slashdot.org/story/20/11/30/011258/report-claims-americas-cia-also-controlled-a-second-swiss-encryption-firm
@@ -29,6 +34,10 @@ Real cases:
 
 +++ discourse trust levels https://blog.discourse.org/2018/06/understanding-discourse-trust-levels/
 
+hardware attacks
+
+bit flips
+https://tech.slashdot.org/story/21/03/04/2152239/windowscom-bitsquatting-hack-can-wreak-unknown-havoc-on-pcs
 
 **Authentification** : vérifier l'identité d'une personne ou d'un ordinateur afin d'autoriser l'accès de cette entité à des ressources (systèmes, réseaux, applications...)
 * facteur d'authentification
