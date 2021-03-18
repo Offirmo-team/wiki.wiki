@@ -9,6 +9,10 @@ Attention au SPAM !
 * 2019 https://www.fastcompany.com/90260656/beyond-gmail-the-new-race-to-reinvent-your-inbox
 * 2019 https://tech.slashdot.org/story/19/06/21/2233229/should-slack-like-chat-clients-replace-email
 
+### Rétrospective
+* https://it.slashdot.org/story/21/03/02/1630253/email-is-making-us-miserable
+
+
 
 
 ## éléments
