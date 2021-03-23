@@ -20,13 +20,16 @@ Attempt at standardization
 ### Unicode
 🤗
 
-### SVG
+### PNG/SVG
 
 https://openmoji.org/ (strange design)
 
 https://twemoji.twitter.com/ (no clear doc)
 
+https://www.joypixels.com/download (paid for more than 128x)
+
 ### Custom font
+(must be heavy)
 
 OpenMoji
 * https://openmoji.org/
