@@ -11,6 +11,7 @@ Concepts
   * https://opensource.org/proliferation
   * https://en.wikipedia.org/wiki/License_proliferation
 * copyfree http://copyfree.org/
+* "crayon" license
 
 
 Selected licenses
