@@ -237,3 +237,6 @@ https://github.com/peaksandpies/universal-analytics
 
 ### tracking protection
 https://developer.mozilla.org/en-US/docs/Mozilla/Firefox/Privacy/Tracking_Protection
+
+### undefined
+https://www.simoahava.com/gtm-tips/click-variables-undefined/
