@@ -1,7 +1,18 @@
 Voir aussi [[analytics]], [[appli web]], [[google]]...
 
 ## Introduction
+
+XXX Part of a family
+* Google Analytics
+* Universal Analytics
+* Google Analytics 4
+* Google Tag Manager https://tagmanager.google.com/
+
 https://developers.google.com/analytics/
+
+Important blogs
+* https://www.analyticsmania.com/blog/
+* https://www.simoahava.com/categories/#posts-list-analytics
 
 
 ## Security & privacy
@@ -9,6 +20,20 @@ https://developers.google.com/analytics/
 
 
 ## Utilisation
+
+Test page: https://www.offirmo.net/hello-world-google-analytics-4/index.html
+
+### Concepts
+* variable `🧩(Auto-Event) -- Element Classes`
+* trigger `⚡️(Click - All Elements) -- button.btn > span`
+* tag `📡[UA]click a span in .btn`
+* event
+* account
+* property
+* workspace
+* environment
+
+
 
 ### analytics.js
 * https://developers.google.com/analytics/devguides/collection/analyticsjs/
