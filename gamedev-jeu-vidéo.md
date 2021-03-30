@@ -74,7 +74,6 @@ https://en.wikipedia.org/wiki/Bartle_taxonomy_of_player_types
   - for others, it's more about power and the ability to hurt others or the thrill of the hunt
 
 
-
 #### Game types
 (from a survey)
 
@@ -104,16 +103,17 @@ https://en.wikipedia.org/wiki/Bartle_taxonomy_of_player_types
 * Sports (FIFA, NBA2K, Homerun Clash, Mario Tennis, etc.)
 
 
+### Game elements
+* +++ https://en.wikipedia.org/wiki/Social-network_game
 
-
-* features / depth vs. polish
-  * https://gamedevelopment.tutsplus.com/articles/should-you-polish-your-game-or-add-more-depth-and-features--cms-21155
-  * https://gamedevelopment.tutsplus.com/articles/5-important-ways-to-add-polish-to-your-game--gamedev-7642
 
 ### Théorie
+
+Motivation
 * +++ a theory of fun for game design https://www.theoryoffun.com/
 * https://www.reddit.com/r/gamedev/comments/d19o33/what_is_the_most_essential_game_design_theorie/
-* https://www.theoryoffun.com/
+* https://en.wikipedia.org/wiki/Yerkes%E2%80%93Dodson_law
+* https://web.archive.org/web/20110521045620/http://radoff.com/blog/2011/05/19/game-player-motivations/
 
 Incremental
 * https://www.reddit.com/r/incremental_games/comments/dw4k47/an_analysis_of_antimatter_dimensionss_mechanics/ https://docs.google.com/document/d/17s8v0emjeVjEOzbWRn6BM-gv3CCNimjMzY4vKRGcUWM/edit
@@ -164,8 +164,15 @@ https://interfaceingame.com/games/?genres=rpg
 ## Histoire
 * Doom https://games.slashdot.org/story/18/12/11/1513205/doom-turns-25-the-fps-that-wowed-players-gummed-up-servers-and-enraged-admins
 * https://blog.kongregate.com/mvp-like-nintendo-in-1980/
-* https://bubblecow.com/blog/see-how-easily-you-can-write-a-novel-using-the-snowflake-method
-* https://www.advancedfictionwriting.com/
+* https://en.wikipedia.org/wiki/Legends_of_Future_Past
+
 
 ### modèles indie
 * VVVVVV https://distractionware.com/blog/
+
+
+## à trier
+
+* features / depth vs. polish
+  * https://gamedevelopment.tutsplus.com/articles/should-you-polish-your-game-or-add-more-depth-and-features--cms-21155
+  * https://gamedevelopment.tutsplus.com/articles/5-important-ways-to-add-polish-to-your-game--gamedev-7642
