@@ -17,6 +17,7 @@ News
 * +++ https://blog.mariusschulz.com/2017/12/01/typescript-2-4-weak-type-detection
 
 Advocacy
+* 2021 ++ https://developer.chrome.com/blog/migrating-to-typescript/
 * https://medium.com/javascript-scene/you-might-not-need-typescript-or-static-types-aa7cb670a77b
 * vs. flow https://twitter.com/housecor/status/911673327240073216
 * https://engineering.tumblr.com/post/165261504692/flow-and-typescript
