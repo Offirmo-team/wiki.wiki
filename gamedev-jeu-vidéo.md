@@ -44,6 +44,8 @@ https://www.ftc.gov/tips-advice/business-center/privacy-and-security/children's-
 ## Concepts
 
 ### Vocabulaire
+* https://unity.com/how-to/beginner/game-development-terms
+* https://en.wikipedia.org/wiki/Glossary_of_video_game_terms
 * soundscape
 * foley https://en.wikipedia.org/wiki/Foley_(filmmaking)
 
