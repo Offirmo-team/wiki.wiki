@@ -22,7 +22,7 @@ HTML5
 ### iframes
 
 Attacks:
-* https://www.evonide.com/side-channel-attacking-browsers-through-css3-features/
+* side-channel leak https://www.evonide.com/side-channel-attacking-browsers-through-css3-features/
 
 
 ### sub-windows
@@ -138,6 +138,7 @@ http://playground.html5rocks.com/#semantic_markup
 #### Conteneurs discutés
 * div
 * span
+* iframe
 * ...
 
 #### balise auto-fermantes: non !
