@@ -185,6 +185,7 @@ https://realfavicongenerator.net
 * http://www.sitepoint.com/favicon-a-changing-role/
 
 ### formulaires
+* pwd managers https://dashlane.github.io/SAWF/
 * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/form
 * http://getbootstrap.com/css/#forms
 * sign-in
