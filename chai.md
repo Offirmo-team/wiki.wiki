@@ -94,10 +94,10 @@ MIND THE `return`!
 return expect(ↆresult).to.eventually.be.rejectedWith('unhandled-rejection')
 
 return Promise.all([
-	expect(result).to.have.deep.property('data', 'All good, test of no error'),
-	expect(result).not.to.have.deep.property('error'), // none
-	expect(result).not.to.have.deep.property('meta'), // this should be removed, internal/debug use only
-	expect(result).not.to.have.deep.property('v'), // same
+	expect(ↆresult).to.have.deep.property('data', 'All good, test of no error'),
+	expect(ↆresult).not.to.have.deep.property('error'), // none
+	expect(ↆresult).not.to.have.deep.property('meta'), // this should be removed, internal/debug use only
+	expect(ↆresult).not.to.have.deep.property('v'), // same
 ])
 ```
 
