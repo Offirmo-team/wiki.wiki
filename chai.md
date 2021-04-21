@@ -31,8 +31,9 @@ function(err) {
 
 ### longueur
 (fonctionne aussi sur les strings)
+XXX TO REVIEW
 ```javascript
-expect([ 1, 2, 3]).to.have.length(3);
+expect([ 1, 2, 3]).to.have.lengthOf(3);
 
 expect([ 1, 2, 3 ]).to.have.length.above(2);
 expect([ 1, 2, 3 ]).to.have.length.of.at.least(3);
@@ -85,6 +86,19 @@ Foo.prototype.baz = function() {}
 
 expect(Foo).itself.to.respondTo('bar');
 expect(Foo).itself.not.to.respondTo('baz');
+```
+
+### promise
+MIND THE `return`!
+```typescript
+return expect(ↆresult).to.eventually.be.rejectedWith('unhandled-rejection')
+
+return Promise.all([
+	expect(result).to.have.deep.property('data', 'All good, test of no error'),
+	expect(result).not.to.have.deep.property('error'), // none
+	expect(result).not.to.have.deep.property('meta'), // this should be removed, internal/debug use only
+	expect(result).not.to.have.deep.property('v'), // same
+])
 ```
 
 ### local storage
