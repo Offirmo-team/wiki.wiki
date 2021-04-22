@@ -105,8 +105,8 @@ https://en.wikipedia.org/wiki/Bartle_taxonomy_of_player_types
 * Sports (FIFA, NBA2K, Homerun Clash, Mario Tennis, etc.)
 
 
-### Game elements
-* +++ https://en.wikipedia.org/wiki/Social-network_game
+### Game elements / features
+* +++ SOCIAL https://en.wikipedia.org/wiki/Social-network_game
 
 
 ### Théorie
