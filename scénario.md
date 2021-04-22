@@ -60,8 +60,9 @@ commented https://static1.squarespace.com/static/52675998e4b07faca3f636a5/t/527f
 
 
 * https://www.fastcompany.com/3023275/tell-better-stories-in-2014-storytelling-insight-from-margaret-atwood-ricky-gervais-and-many
-* snowflake method https://proactivewriter.com/blog/use-the-snowflake-method-of-writing-in-10-easy-steps-how-to-start-writing-a-novel-for-beginners-updated
-
+* +++ snowflake method https://proactivewriter.com/blog/use-the-snowflake-method-of-writing-in-10-easy-steps-how-to-start-writing-a-novel-for-beginners-updated
+  * https://bubblecow.com/blog/see-how-easily-you-can-write-a-novel-using-the-snowflake-method
+* https://www.advancedfictionwriting.com/
 
 ### Personages
 * best heroes and villains https://en.wikipedia.org/wiki/AFI%27s_100_Years...100_Heroes_%26_Villains
