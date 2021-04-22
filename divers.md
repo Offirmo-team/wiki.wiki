@@ -13,6 +13,7 @@ Liens shopping
 
 ## Light novels
 * +++ https://www.wuxiaworld.com/novels
+* https://www.royalroad.com/fictions/best-rated
 * https://www.wuxiaworld.com/novel/coiling-dragon-preview/cdp-chapter-1
 * https://www.wuxiaworld.com/novel/i-shall-seal-the-heavens
 * https://www.wuxiaworld.com/novel/renegade-immortal
