@@ -1,6 +1,17 @@
 Voir aussi [[divers]], [[mangas]], [[webcomics]]...
 
 ## films
+
+### sagas
+
+Starwars
+* https://www.digitalspy.com/movies/a825727/star-wars-timeline-chronology-phantom-menace-to-last-jedi/
+* machette order
+
+Marvel
+* https://www.cnet.com/how-to/marvel-cinematic-universe-timeline-avengers/
+
+### gratuits
 * Home
   * https://www.youtube.com/watch?v=NNGDj9IeAuI&feature=youtu.be&hd=1
 * Planète Océan
@@ -19,9 +30,7 @@ Voir aussi [[divers]], [[mangas]], [[webcomics]]...
 * Interstella 5555 https://fr.wikipedia.org/wiki/Interstella_5555:_The_Story_of_the_Secret_Star_System
   * https://www.dailymotion.com/video/x3pj0fa
   * https://www.youtube.com/watch?v=3Qxe-QOp_-s
+
+## misc
 * https://www.inverse.com/entertainment/movies-leaving-netflix-equilibrium
 
-
-## ordres
-* https://www.cnet.com/how-to/marvel-cinematic-universe-timeline-avengers/
-* machette order
