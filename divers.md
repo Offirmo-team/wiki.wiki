@@ -12,10 +12,12 @@ Liens shopping
 
 
 ## Light novels
+* +++ https://www.wuxiaworld.com/novels
 * https://www.wuxiaworld.com/novel/coiling-dragon-preview/cdp-chapter-1
 * https://www.wuxiaworld.com/novel/i-shall-seal-the-heavens
 * https://www.wuxiaworld.com/novel/renegade-immortal
 * https://www.wuxiaworld.com/novel/a-will-eternal
+* https://www.wuxiaworld.com/novel/the-second-coming-of-gluttony
 
 
 ## Matériel
@@ -78,6 +80,10 @@ Mangas :
   * http://www.batoto.net/
   * http://www.mangahere.com/
   * http://www.mangareader.net/
+Manwas
+  * https://vmanhua.org/manga-list
+  * https://wuxiaworld.site/tag/webcomic/?m_orderby=rating
+  * https://manhuaplus.com/
 * shonen
   * http://www.mangareader.net/93/naruto.html
   * http://www.mangareader.net/94/bleach.html
