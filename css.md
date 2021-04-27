@@ -495,9 +495,14 @@ http://www.commentcamarche.net/faq/9119-changer-l-aspect-du-curseur-en-css
 
 ## Avancé
 
+### hamburger
+https://dev.to/tongrhj/the-mistake-developers-make-when-coding-a-hamburger-menu-1deg
+
+### holy albatross
+https://heydonworks.com/article/the-flexbox-holy-albatross/
+
 ### generative art
 * 2020 +++ https://generative-art-with-css.commons.host/
-
 
 ### détection d'erreur en CSS
 https://css-tricks.com/snippets/css/css-diagnostics/
