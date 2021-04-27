@@ -1,6 +1,9 @@
 ## liens rapides
 * https://dictionary.cambridge.org/dictionary/english/dictionary
 
+## writing
+* technical writing https://developers.google.com/tech-writing/one
+
 
 ## fautes fréquentes
 Écrire son code en anglais, c'est bien. Mais encore faut-il éviter des fautes fréquentes et énervantes :
