@@ -83,6 +83,9 @@ module.exports = {
 
 ## avancé
 
+### custom
+https://adevnadia.medium.com/custom-eslint-rules-typescript-monorepo-%EF%B8%8F-1c4596721e9f
+
 ### typescript
 * https://github.com/eslint/typescript-eslint-parser
 `yarn add -D typescript-eslint-parser eslint-plugin-typescript`
