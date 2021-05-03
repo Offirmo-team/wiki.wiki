@@ -31,7 +31,7 @@ document.createElementNS('http://www.w3.org/2000/svg', 'svg')
 ** all the articles https://www.sarasoueidan.com/tags/svg/index.html
 * https://www.smashingmagazine.com/2014/03/rethinking-responsive-svg/
 * https://www.smashingmagazine.com/2014/11/styling-and-animating-svgs-with-css/
-
+* https://schepp.dev/posts/css-masking/
 
 ## Outils
 
