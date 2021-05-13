@@ -39,6 +39,7 @@ Tools
 
 Références :
 * ++ http://cssreference.io/
+* vendor prefixing https://css-tricks.com/is-vendor-prefixing-dead/
 * http://tympanus.net/codrops/css_reference/
 * http://www.cssdebutant.com/les-marges-margins-css.html
 * http://cdn.dzone.com/sites/all/files/refcardz/rc019-corecss1_online.pdf
@@ -47,6 +48,7 @@ Références :
 * specificity: https://stuffandnonsense.co.uk/archives/css_specificity_wars.html
 
 Misc
+* https://csshell.dev/
 * ;-) http://saijogeorge.com/css-puns/
 * https://css-tricks.com/snippets/css/
 
