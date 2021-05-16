@@ -17,6 +17,8 @@ France
 * https://www.artstation.com/artwork/qAEQx2
 * https://www.artstation.com/artwork/1nZ1Kq
 
+Trucs cools
+* https://ciechanow.ski/internal-combustion-engine/
 
 ### Garde
 * https://www.care.com/en-au/
