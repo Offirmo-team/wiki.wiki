@@ -29,6 +29,16 @@ Ne pas être complice:
   * https://yro.slashdot.org/story/19/11/11/0534250/thousands-of-bots-are-retweeting-claims-of-voter-fraud-in-kentucky
 * vie privée https://yro.slashdot.org/story/19/11/05/1930219/little-known-companies-are-amassing-your-data-and-selling-the-analysis-to-clients
 * banditisme https://yro.slashdot.org/story/21/03/13/0040235/encrypted-messaging-service-cracked-by-belgian-police-followed-by-dozens-of-arrests
+* Grosse boîtes: évasion fiscale, abus de position dominante, profits excessifs
+  * Amazon
+    * https://www.safetydetectives.com/blog/amazon-reviews-leak-report/
+    * https://slashdot.org/story/21/05/06/1751205/amazon-drivers-are-instructed-to-drive-recklessly-to-meet-delivery-quotas
+    * https://news.slashdot.org/story/21/05/04/146232/amazon-had-sales-income-of-53-billion-in-europe-in-2020-but-paid-no-corporation-tax
+    * https://yro.slashdot.org/story/21/04/16/0023255/amazon-tried-to-coerce-ecobee-into-collecting-private-user-data-the-wsj-reports
+    * https://slashdot.org/story/21/03/22/1639248/peak-design-says-amazon-ripped-off-its-everyday-sling-bag
+  * Google
+    * https://news.slashdot.org/story/21/04/19/1551215/google-used-double-irish-to-shift-754-billion-in-profits-out-of-ireland
+
 
 Société
 * https://yro.slashdot.org/story/21/03/10/2237235/researchers-launch-open-source-website-to-hunt-down-capitol-insurrectionists
