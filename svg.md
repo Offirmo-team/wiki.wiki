@@ -12,7 +12,7 @@ Voir aussi [[html]], [[css]]
 ### Tradeoffs
 * http://codepen.io/eltonmesquita/post/svg-a-little-about-my-experience
 
-### html
+### directly in html
 * Getting Started with Inline SVG https://speckyboy.com/inline-svg/
 
 Pb: I'm trying to dynamically insert SVGs via javascript. However they simply aren't showing up<br>
@@ -26,8 +26,9 @@ document.createElementNS('http://www.w3.org/2000/svg', 'svg')
 * into DOM https://dev.to/shubhamjain/a-better-way-to-use-svgs-1mg9
 
 
-## Avancé
 
+## Avancé
+* animation https://www.svgator.com/
 ** all the articles https://www.sarasoueidan.com/tags/svg/index.html
 * https://www.smashingmagazine.com/2014/03/rethinking-responsive-svg/
 * https://www.smashingmagazine.com/2014/11/styling-and-animating-svgs-with-css/
