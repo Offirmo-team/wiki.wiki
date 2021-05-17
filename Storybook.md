@@ -17,5 +17,6 @@ https://storybook.js.org/blog/how-to-actually-test-uis/
 ```
 
 ## Avancé
-https://github.com/maraisr/storybook-addon-grid
+* https://storybook.js.org/addons
+  * https://github.com/maraisr/storybook-addon-grid
 
