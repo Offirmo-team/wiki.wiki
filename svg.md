@@ -47,3 +47,4 @@ document.createElementNS('http://www.w3.org/2000/svg', 'svg')
 * https://frontendmasters.com/courses/svg-essentials-animation/
 * https://riccardoscalco.it/textures/ SVG patterns for Data Visualization
 * https://yoksel.github.io/svg-gradient-map/#/
+* logo animé https://svgartista.net/
