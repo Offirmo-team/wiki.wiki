@@ -63,6 +63,10 @@ Trucs cools
 ### life
 * https://www.realestate.com.au/news/eightyearold-boy-snaps-up-investment-property-at-auction-in-southwest-sydney/
 
+### pop culture
+
+#### Starwars
+https://www.digitalspy.com/movies/a825727/star-wars-timeline-chronology-phantom-menace-to-last-jedi/
 
 
 ## médias
@@ -103,5 +107,4 @@ Voir aussi [[films]]
 
 
 ## tosort
-https://ciechanow.ski/internal-combustion-engine/
-
+...
