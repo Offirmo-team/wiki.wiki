@@ -3,7 +3,12 @@ Voir aussi [[webpack]], [[babel]]...
 ## Introduction
 https://parceljs.org/
 
-## Utilisation
+## v2
+pas prêt
+
+## v1
+
+### Utilisation
 .babelrc
 ```json
 {
@@ -50,7 +55,10 @@ package.json
 	}
 ```
 
-## Problèmes rencontrés
+### Avancé
+https://yarnpkg.com/package/parcel-plugin-bundle-visualiser
+
+### Problèmes rencontrés
 
 ### "Unexpected token" on ES6 stuff in node_modules
 1) need to expose the un-transpiled source in package.json "source"
@@ -58,3 +66,4 @@ package.json
 
 ### Duplicate plugin/preset detected
 Look at plugin AND preset in all the chain (cf. above)
+
