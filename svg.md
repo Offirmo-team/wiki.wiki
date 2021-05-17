@@ -29,7 +29,7 @@ document.createElementNS('http://www.w3.org/2000/svg', 'svg')
 
 ## Avancé
 * animation https://www.svgator.com/
-** all the articles https://www.sarasoueidan.com/tags/svg/index.html
+* ++ all the articles https://www.sarasoueidan.com/tags/svg/index.html
 * https://www.smashingmagazine.com/2014/03/rethinking-responsive-svg/
 * https://www.smashingmagazine.com/2014/11/styling-and-animating-svgs-with-css/
 * https://schepp.dev/posts/css-masking/
@@ -45,3 +45,5 @@ document.createElementNS('http://www.w3.org/2000/svg', 'svg')
 * http://stackoverflow.com/questions/10973339/modifying-svg-attributes-with-javascript-has-no-effect
 * http://alistapart.com/article/practical-svg
 * https://frontendmasters.com/courses/svg-essentials-animation/
+* https://riccardoscalco.it/textures/ SVG patterns for Data Visualization
+* https://yoksel.github.io/svg-gradient-map/#/
