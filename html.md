@@ -94,10 +94,12 @@ https://developer.mozilla.org/en-US/docs/Web/HTML/Element/table
 <table style={{border: '1px solid orange'}}>
 	<caption>Colors from CSS variable</caption>
 	<thead>
-		<th>CSS variable</th>
-		<th>name</th>
-		<th>foreground</th>
-		<th>background</th>
+		<tr>
+			<th>CSS variable</th>
+			<th>name</th>
+			<th>foreground</th>
+			<th>background</th>
+		</tr>
 	</thead>
 	<tbody>
 		{COLORS_VARS_RADIX.map(radix => {
