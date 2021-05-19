@@ -87,6 +87,33 @@ https://github.com/JonKaric/head
 ### style guide
 http://www.w3schools.com/html/html5_syntax.asp
 
+### Tables
+https://developer.mozilla.org/en-US/docs/Web/HTML/Element/table
+
+```jsx
+<table style={{border: '1px solid orange'}}>
+	<caption>Colors from CSS variable</caption>
+	<thead>
+		<th>CSS variable</th>
+		<th>name</th>
+		<th>foreground</th>
+		<th>background</th>
+	</thead>
+	<tbody>
+		{COLORS_VARS_RADIX.map(radix => {
+			const css_var = `--o⋄color__` + radix
+			return (
+				<tr>
+					<td className="o⋄font⁚roboto-mono">{ css_var }</td>
+					<td>{ radix }</td>
+					<td style={{color: `var(${css_var})`}}>foreground</td>
+					<td style={{backgroundColor: `var(${css_var})`}}>background</td>
+				</tr>
+			)
+		})}
+	</tbody>
+</table>
+```
 
 
 ## Chargement d'une page
