@@ -87,7 +87,9 @@ https://github.com/JonKaric/head
 ### style guide
 http://www.w3schools.com/html/html5_syntax.asp
 
-### Tables
+### Combinations
+
+Tables
 https://developer.mozilla.org/en-US/docs/Web/HTML/Element/table
 
 ```jsx
@@ -117,6 +119,20 @@ https://developer.mozilla.org/en-US/docs/Web/HTML/Element/table
 </table>
 ```
 
+Details
+```html
+<details>
+	<summary>expand me...</summary>
+	<p>Hello, world!</p>
+</details>
+```
+
+Definition
+```html
+<dl><dt>Term</dt><dd>Definition...</dd></dl>
+```
+
+Listes: ol, ul
 
 ## Chargement d'une page
 
