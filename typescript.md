@@ -5,7 +5,7 @@ https://www.typescriptlang.org/
 
 ## Introduction
 * https://github.com/alexreardon/sink/blob/master/docs/learning-typescript.md
-* ++ TypeScript Progression Ladder http://www.techladder.io/?tech=typescript
+* ++ TypeScript Progression Ladder https://dev.to/remojansen/typescript-progression-ladder-3106 (dead http://www.techladder.io/?tech=typescript)
 * https://github.com/rmolinamir/typescript-cheatsheet
 * https://toddmotto.com/typescript-the-missing-introduction
 * https://github.com/Microsoft/TypeScript/wiki/Roadmap
