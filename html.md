@@ -10,6 +10,10 @@ Références :
 * HTML periodical table https://codepen.io/huijing/full/wOXzNx
 * https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/HTML5/HTML5_element_list
 * http://html5doctor.com/
+* Component APIs
+  * https://developers.google.com/web/fundamentals/web-components/shadowdom https://web.dev/declarative-shadow-dom/
+  * https://developer.mozilla.org/en-US/docs/Web/Web_Components/Using_templates_and_slots
+  * https://developer.mozilla.org/en-US/docs/Web/Web_Components/Using_custom_elements
 
 HTML5
 * http://www.html5rocks.com
