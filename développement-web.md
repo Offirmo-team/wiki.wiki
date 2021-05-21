@@ -26,6 +26,7 @@ Architecture
 
 ## Apprendre
 * +++ web architecture https://engineering.videoblocks.com/web-architecture-101-a3224e126947
+* https://domevents.dev/
 * https://dev.to/jsguru_io/dos-and-donts-for-javascript-newbies--5dkl
 
 ### débutants
