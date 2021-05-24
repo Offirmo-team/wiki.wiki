@@ -2,6 +2,7 @@ Voir aussi [[UX]]
 
 ## Introduction
 
+* +++ tool to analyse a font https://wakamaifondue.com/beta/
 * +++ https://noti.st/rar/mz1rIY/golden-rules-of-typography-on-the-web
 * https://robots.thoughtbot.com/typography
 * http://practicaltypography.com
@@ -53,3 +54,5 @@ non-standard mais bien lisibles et vastes en support UTF-8 :
   * Fira code https://github.com/tonsky/FiraCode
   * https://github.com/microsoft/cascadia-code
   * Roboto mono (see above)
+* Reith BBC https://www.bbc.co.uk/branding/reith-font
+  * https://www.bbc.co.uk/gel/articles/introducing-bbc-reith
