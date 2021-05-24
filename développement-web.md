@@ -18,6 +18,9 @@ Architecture
 * Edge https://www.cloudflare.com/en-au/products/cloudflare-workers/
 
 
+### news
+* 2021 https://blog.stackblitz.com/posts/introducing-webcontainers/
+
 
 
 ## Sécurité
