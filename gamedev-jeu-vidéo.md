@@ -39,6 +39,9 @@ https://www.ftc.gov/tips-advice/business-center/privacy-and-security/children's-
   * Blood and gore
   * vulgar content.
 
+#### Other
+https://en.wikipedia.org/wiki/Children%27s_Online_Privacy_Protection_Act
+
 
 
 ## Concepts
