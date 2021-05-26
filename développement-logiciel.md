@@ -424,6 +424,10 @@ commitstrip
 ## fun
 * https://hackernoon.com/dating-a-programmer-d302693d10f5
 
+## background music
+* https://coderadio.freecodecamp.org/
+* https://www.sbs.com.au/radio/chill
+* lofi hip hop radio - beats to relax/study to  https://www.youtube.com/watch?v=5qap5aO4i9A
 
 ## Divers
 Règles de codage
