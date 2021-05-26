@@ -12,6 +12,7 @@ Voir aussi [[sécurité]], [[open source]], [[programmation fonctionelle]], [[in
 ### Motivation
 * 2021 +++ https://henrikwarne.com/2012/06/02/why-i-love-coding/
 * 2021 +++ https://www.wired.com/story/healing-power-javascript-code-programming/
+* 2021 ++ https://web.eecs.utk.edu/~azh/blog/makinguselessstuff.html
 * 2021 https://blog.llvm.org/posts/2021-01-05-stack-clash-protection/
 * 2021 https://developers.slashdot.org/story/21/01/03/1736228/study-finds-brain-activity-of-coders-isnt-like-language-or-math
 * 2020 https://www.reddit.com/r/spacex/comments/gxb7j1/we_are_the_spacex_software_team_ask_us_anything/
