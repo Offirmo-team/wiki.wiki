@@ -18,6 +18,7 @@ https://www.righto.com/2021/05/teardown-of-pc-power-supply.html
 ## histoires
 
 * https://mobile.slashdot.org/story/18/10/30/2329251/how-a-helium-leak-disabled-every-iphone-in-a-medical-facility
+* https://0x07bell.net/xYxY/Cray-2_MemoriesFINAL.pdf
 
 
 
