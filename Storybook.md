@@ -17,6 +17,7 @@ https://storybook.js.org/blog/how-to-actually-test-uis/
     * controls https://github.com/storybookjs/storybook/tree/next/addons/controls
     * actions https://github.com/storybookjs/storybook/tree/master/addons/actions
     * viewport https://storybook.js.org/docs/react/essentials/viewport
+      * defaults = `mobile1` = 320x568, `mobile2` = 414x896, `tablet` = 834x1112
   * To add
     * https://github.com/maraisr/storybook-addon-grid
   * 
