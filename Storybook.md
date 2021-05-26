@@ -14,12 +14,15 @@ https://storybook.js.org/blog/how-to-actually-test-uis/
 * https://storybook.js.org/addons
   * Integrated https://github.com/storybookjs/storybook/tree/master/addons
     *  essentials and so is installed in all new Storybooks by default https://storybook.js.org/docs/react/essentials/introduction
-    * controls https://github.com/storybookjs/storybook/tree/next/addons/controls
+    * controls https://storybook.js.org/docs/react/essentials/controls
     * actions https://github.com/storybookjs/storybook/tree/master/addons/actions
     * viewport https://storybook.js.org/docs/react/essentials/viewport
       * defaults = `mobile1` = 320x568, `mobile2` = 414x896, `tablet` = 834x1112
   * To add
+    * https://storybook.js.org/addons/@storybook/addon-console
+    * https://storybook.js.org/addons/storybook-dark-mode
     * https://github.com/maraisr/storybook-addon-grid
+    * https://storybook.js.org/addons/storybook-addon-jsx
   * 
 ```
 'addons': [
