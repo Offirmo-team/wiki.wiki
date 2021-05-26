@@ -57,8 +57,8 @@ http://developer.chrome.com/apps/about_apps.html
 
 ### icônes / favicon
 * http://realfavicongenerator.net/
-** https://developers.google.com/web/fundamentals/web-app-manifest/
-** https://developer.mozilla.org/en-US/docs/Web/Manifest
+* https://developers.google.com/web/fundamentals/web-app-manifest/
+* https://developer.mozilla.org/en-US/docs/Web/Manifest
 
 ### notches
 https://webkit.org/blog/7929/designing-websites-for-iphone-x/
