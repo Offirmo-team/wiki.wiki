@@ -14,6 +14,11 @@ http://commonmark.org/
 https://help.github.com/articles/github-flavored-markdown/
 * https://githubengineering.com/a-formal-spec-for-github-markdown/
 
+## Avancé
+
+### MDX
+https://mdxjs.com/
+
 ## à trier
 * https://scotch.io/bar-talk/a-guide-to-markdown-for-simpler-web-writing
 * https://daringfireball.net/projects/markdown/basics https://help.github.com/articles/markdown-basics
