@@ -16,7 +16,7 @@
 Tools
 * gradient shape editor https://shapy.app/
 * animations https://greensock.com/
-* shadow https://brumm.af/shadows
+* shadow https://shadows.brumm.af/
 
 
 
