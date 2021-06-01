@@ -1,6 +1,8 @@
 Voir aussi [[sécurité]], [[open source]], [[programmation fonctionelle]], [[intégration continue]], [[design patterns]], [[concurrence]], [[i18n]], [[développement mobile]], [[développement web]], [[entretien]]...
 
 ## Introduction
+* https://www.zdnet.com/article/what-is-a-software-developer-everything-you-need-to-know-about-the-programmer-role-and-how-it-is-changing/
+* https://quoteinvestigator.com/2021/04/02/computer-science/ Computer Science Is Not About Computers, Any More Than Astronomy Is About Telescopes
 * eng levels
   * Patreon https://levels.patreon.com/
 * https://blog.usejournal.com/10-signs-you-will-suck-at-programming-5497a6a52c5c
@@ -10,6 +12,7 @@ Voir aussi [[sécurité]], [[open source]], [[programmation fonctionelle]], [[in
 
 
 ### Motivation
+* 2021 https://mars.nasa.gov/technology/helicopter/status/305/surviving-an-in-flight-anomaly-what-happened-on-ingenuitys-sixth-flight/
 * 2021 +++ https://henrikwarne.com/2012/06/02/why-i-love-coding/
 * 2021 +++ https://www.wired.com/story/healing-power-javascript-code-programming/
 * 2021 ++ https://web.eecs.utk.edu/~azh/blog/makinguselessstuff.html
