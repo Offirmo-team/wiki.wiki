@@ -4,6 +4,7 @@ https://www.typescriptlang.org/
 * Doc https://www.typescriptlang.org/docs/handbook/basic-types.html
 
 ## Introduction
+* ++ https://typescript-exercises.github.io/
 * https://github.com/alexreardon/sink/blob/master/docs/learning-typescript.md
 * ++ TypeScript Progression Ladder https://dev.to/remojansen/typescript-progression-ladder-3106 (dead http://www.techladder.io/?tech=typescript)
 * https://github.com/rmolinamir/typescript-cheatsheet
