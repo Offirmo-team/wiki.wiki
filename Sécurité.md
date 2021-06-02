@@ -11,6 +11,7 @@ Bases:
 
 
 Real cases:
+* 2021/05 https://it.slashdot.org/story/21/05/28/1730213/days-before-a-report-chinese-hackers-removed-malware-from-infected-networks
 * 2020/12 https://thehackernews.com/2020/12/google-hacker-details-zero-click.html
 * 2020/11 https://it.slashdot.org/story/20/11/12/209201/report-swiss-government-long-in-dark-over-cia-front-company  https://en.wikipedia.org/wiki/Crypto_AG  https://yro.slashdot.org/story/20/11/30/011258/report-claims-americas-cia-also-controlled-a-second-swiss-encryption-firm
 * 2020/07 https://www.wired.com/story/inside-twitter-hack-election-plan/  https://www.wired.com/story/twitter-hacking-musk-obama-apple-biden-kanye/
