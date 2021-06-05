@@ -4,6 +4,7 @@ Voir aussi [[bitcoin]], [[ethereum]], [[blockchain]]...
 Voir [[blockchain]]
 
 Advocacy
+* 2021/06 https://slashdot.org/story/21/06/01/2034235/can-a-cryptocurrency-break-the-buck
 * 2021/05 https://www.reuters.com/world/china/crypto-miners-halt-china-business-after-beijings-crackdown-bitcoin-dives-2021-05-24/
 * -- 2021 The Limits to Blockchain Scalability https://vitalik.ca/general/2021/05/23/scaling.html
 * -- 2021 Why Decentralised Applications Don’t Work https://ingrids.space/posts/why-distributed-systems-dont-work/
