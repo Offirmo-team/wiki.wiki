@@ -18,6 +18,7 @@ Unclean
 * 2019 https://news.slashdot.org/story/19/11/10/027230/the-dangers-of-black-box-ai
 
 fails
+* 2021/05 https://www.chess.com/article/view/10-positions-chess-engines-just-dont-understand
 * 2021 https://www.theverge.com/2021/3/8/22319173/openai-machine-vision-adversarial-typographic-attacka-clip-multimodal-neuron
 * 2021 https://slashdot.org/story/21/01/06/142229/court-rules-deliveroo-used-discriminatory-algorithm
 * 2020 https://tech.slashdot.org/story/20/05/29/2048201/eye-catching-advances-in-some-ai-fields-are-not-real
