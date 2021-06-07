@@ -4,6 +4,7 @@
 - Guy Kawasaki in [[The Art Of Start]]
 
 * +++ 2016 https://justinjackson.ca/want/
+* http://www.paulgraham.com/corpdev.html + other posts
 
 
 ## MVP
