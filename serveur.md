@@ -100,9 +100,9 @@ https://capnproto.org/
 
 ### Fails
 
-Joyent
+* 2012 https://netflixtechblog.com/a-closer-look-at-the-christmas-eve-outage-d7b409a529ee
 * https://www.facebook.com/notes/facebook-engineering/more-details-on-todays-outage/431441338919/
-* http://www.joyent.com/blog/postmortem-for-outage-of-us-east-1-may-27-2014
+* 2014 http://www.joyent.com/blog/postmortem-for-outage-of-us-east-1-may-27-2014
 [[AWS]]
 * https://aws.amazon.com/fr/message/680587/
 [[github]]
