@@ -167,9 +167,10 @@ https://interfaceingame.com/games/?genres=rpg
 
 
 ## Histoire
-* Doom https://games.slashdot.org/story/18/12/11/1513205/doom-turns-25-the-fps-that-wowed-players-gummed-up-servers-and-enraged-admins
-* https://blog.kongregate.com/mvp-like-nintendo-in-1980/
-* https://en.wikipedia.org/wiki/Legends_of_Future_Past
+* 1993 Doom https://games.slashdot.org/story/18/12/11/1513205/doom-turns-25-the-fps-that-wowed-players-gummed-up-servers-and-enraged-admins
+* 1992 https://en.wikipedia.org/wiki/Legends_of_Future_Past
+* 1991 ZZT https://museumofzzt.com/about-zzt
+* 1980 https://blog.kongregate.com/mvp-like-nintendo-in-1980/
 
 
 ### modèles indie
