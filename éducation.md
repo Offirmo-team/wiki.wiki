@@ -19,6 +19,7 @@ France
 
 Trucs cools
 * https://ciechanow.ski/internal-combustion-engine/
+* oversimplified https://www.youtube.com/channel/UCNIuvl7V8zACPpTmmNIqP2A
 
 ### Garde
 * https://www.care.com/en-au/
