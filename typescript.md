@@ -38,6 +38,8 @@ Ecosystème
 
 
 ## installation
+https://github.com/typescript-eslint/typescript-eslint
+
 ```bash
 yarn add -D typescript tslib
 yarn add -D tslint ts-node eslint typescript-eslint-parser prettier
