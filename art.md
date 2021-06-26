@@ -12,6 +12,7 @@
 * https://www.artsy.net/
 
 ## art digital
+* https://artblocks.io/
 * https://raredigitalartfestival.splashthat.com/
 * https://www.artsy.net/gene/geometric
 
