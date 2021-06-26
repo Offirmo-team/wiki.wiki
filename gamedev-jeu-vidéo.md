@@ -167,6 +167,7 @@ https://interfaceingame.com/games/?genres=rpg
 
 
 ## Histoire
+* 1993 https://www.kotaku.com.au/2021/06/1997-was-probably-the-best-year-for-video-games/
 * 1993 Doom https://games.slashdot.org/story/18/12/11/1513205/doom-turns-25-the-fps-that-wowed-players-gummed-up-servers-and-enraged-admins
 * 1992 https://en.wikipedia.org/wiki/Legends_of_Future_Past
 * 1991 ZZT https://museumofzzt.com/about-zzt
