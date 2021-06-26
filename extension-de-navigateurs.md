@@ -1,5 +1,6 @@
 Voir aussi [[navigateur]], [[Chrome]], [[Firefox]], [[javascript]], [[html]]...
 
+* 2021 https://tech.slashdot.org/story/21/06/04/2059244/apple-mozilla-google-microsoft-form-group-to-standardize-browser-plug-ins
 
 ## Introduction
 Ajout de capacités. Non trivial. Se poser la question d'un [[bookmarklet]].
