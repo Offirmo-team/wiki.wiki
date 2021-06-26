@@ -26,3 +26,5 @@ Selected licenses
   * downsides: https://en.wikipedia.org/wiki/One_Hour_One_Life
 
 Anti AWS: https://www.cockroachlabs.com/blog/oss-relicensing-cockroachdb/
+
+* 2021 https://michaelweinberg.org/blog/2021/06/17/licenses-and-social-norms/
