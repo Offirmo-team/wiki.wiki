@@ -76,6 +76,7 @@ https://www.righto.com/2021/05/teardown-of-pc-power-supply.html
 
 ### périphériques
 * http://www.ldlc.com/fiche/PB00092068.html
+* https://www.kickstarter.com/projects/movo-photo/movo-webmic-hd-pro-all-in-one-hd-webcam-mic-and-led-light/comments
 
 ### accessoires
 * https://www.kickstarter.com/projects/slidenjoy/slidenjoy-double-or-triple-your-screens/description http://www.slidenjoy.com/
