@@ -28,6 +28,7 @@ Voir aussi [[sécurité]], [[open source]], [[programmation fonctionelle]], [[in
 Ne pas être complice:
 * tracabilité
 * terrorisme, pornographie https://yro.slashdot.org/story/19/11/10/0245220/tech-sites-including-microsofts-bing-criticized-over-child-pornography-policies
+  * 2021 https://yro.slashdot.org/story/21/06/22/2111250/french-spyware-bosses-indicted-for-their-role-in-the-torture-of-dissidents
 * désinformation
   * https://yro.slashdot.org/story/19/11/04/2232249/undercover-reporter-reveals-life-in-a-polish-troll-farm
   * https://yro.slashdot.org/story/19/11/11/0534250/thousands-of-bots-are-retweeting-claims-of-voter-fraud-in-kentucky
