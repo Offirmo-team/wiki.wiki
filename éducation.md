@@ -26,6 +26,9 @@ Trucs cools
 * https://huddleapp.com.au/
 * https://www.facebook.com/My-Little-Friend-Nanny-Agency-Sydney-309513061007/
 
+### skills
+* https://www.fieggen.com/shoelace/grannyknot.htm
+
 ### école
 * "Free Schools Paperback – 1 Feb 2014 by David Gillespie" https://www.amazon.com.au/gp/product/1742612199 
 * https://www.instagram.com/schoollunchbox/
@@ -35,6 +38,8 @@ Trucs cools
 ### activités
 * http://www.brasseriebread.com.au/breaducation/
 * https://www.unicef.org.au/appeals-v2/paddington/
+* origami https://origami.kosmulski.org/instructions
+* 
 
 ### comportement
 * https://www.ted.com/talks/bruce_feiler_agile_programming_for_your_family/transcript?language=en
