@@ -6,6 +6,7 @@ Voir aussi:
 * [[films]], [[jeux vidéos]] -> [[RPG]], [[DnD]], [[divers]]
 * [[cadeaux]]
 
+> (père Jean-Baptiste) nos priorités devraient être dans cet ordre : « Dieu, le soin de soi, le conjoint, le travail, les amis et relations, les activités de loisirs et la vie sociale. » 
 
 Actions
 * Offset your carbon emissions with our reforestation program | Greenfleet Australia https://greenfleet.com.au/Individuals/Offset-Emissions
