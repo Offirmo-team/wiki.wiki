@@ -38,6 +38,7 @@ Thought provoking:
 
 
 ## À faire et ne pas faire
+* 2021 https://www.seattletimes.com/business/amazon/internal-amazon-documents-shed-light-on-how-company-pressures-out-6-of-office-workers/
 * 2019 https://marker.medium.com/the-art-of-delegating-great-people-55cf1b4b752f
 * +++ https://shift.newco.co/how-a-single-conversation-with-my-boss-changed-my-view-on-delegation-and-failure-ae5376451c8d
 * https://ask.slashdot.org/story/17/04/03/2116252/ask-slashdot-how-do-you-deal-with-a-terrible-tech-manager
@@ -129,3 +130,7 @@ Thought provoking:
 
 ## remote
 https://www.slideshare.net/swallez/elastic-from-50-to-270-how-to-scale-a-distributed-engineering-team
+
+
+## TOSORT
+https://www.aihr.com/blog/9-box-grid/
