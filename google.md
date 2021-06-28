@@ -5,10 +5,14 @@ Voir aussi [[gmail]], [[Chrome]], [[google apis]], [[google analytics]], [[googl
 * gstatic.com
 * "G suite" https://gsuite-developers.googleblog.com/
 * AMP
-  * 2019 https://tech.slashdot.org/story/19/10/12/0257204/google-takes-amp-to-the-openjs-foundation
-  * 2020 https://tech.slashdot.org/story/20/12/18/1654259/terence-eden-resigns-from-google-amp-advisory-committee-says-amp-is-poorly-implemented-and-hostile-to-the-interests-of-both-users-and-publishers
+
 * https://killedbygoogle.com/
 
+
+## AMP
+* 2021 https://tech.slashdot.org/story/21/06/28/1947242/google-no-longer-requires-amp-but-the-replacement-might-be-worse
+* 2020 https://tech.slashdot.org/story/20/12/18/1654259/terence-eden-resigns-from-google-amp-advisory-committee-says-amp-is-poorly-implemented-and-hostile-to-the-interests-of-both-users-and-publishers
+* 2019 https://tech.slashdot.org/story/19/10/12/0257204/google-takes-amp-to-the-openjs-foundation
 
 ## Problèmes rencontrés
 http://www.dansdeals.com/archives/98444
