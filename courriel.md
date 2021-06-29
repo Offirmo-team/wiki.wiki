@@ -13,7 +13,8 @@ Attention au SPAM !
 * https://it.slashdot.org/story/21/03/02/1630253/email-is-making-us-miserable
 * I've come to realise that unblocking others should be a fundamental developer principle. Huge boost to org productivity.
 * 2021 https://vishnugopal.com/2021/05/20/saying-goodbye-to-hey-com/
-
+* unsubscribe
+* categories
 
 
 
