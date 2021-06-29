@@ -7,6 +7,16 @@ C'est un skill.
 
 Profil LinkedIn: https://dev.to/exampro/linkedin-is-for-losers-think-again-from-100k-to-200k-job-opportunities-hacks-included-1a8e
 
+PRESENTATION DES PROJETS POUR ENTRETIEN
+1. Le client, mon rôle, la durée 
+1. Département
+1. Description fonctionnelle du projet (+ chiffres!)
+1. Mots clés (tech, fonction, métho)
+1. Equipe et interactions
+1. Mes responsabilités : « j’étais responsable de… » (+ chiffres!)
+1. Ce que j’ai réalisé
+1. Apports personnels, Problèmes rencontrés et recherche de solutions
+
 
 ## CV
 https://www.seek.com.au/career-advice/article/cut-these-words-from-your-resume-immediately
