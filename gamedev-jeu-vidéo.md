@@ -108,10 +108,6 @@ https://en.wikipedia.org/wiki/Bartle_taxonomy_of_player_types
 * Sports (FIFA, NBA2K, Homerun Clash, Mario Tennis, etc.)
 
 
-### Game elements / features
-* +++ SOCIAL https://en.wikipedia.org/wiki/Social-network_game
-
-
 ### Théorie
 
 Motivation
@@ -123,6 +119,22 @@ Motivation
 Incremental
 * https://www.reddit.com/r/incremental_games/comments/dw4k47/an_analysis_of_antimatter_dimensionss_mechanics/ https://docs.google.com/document/d/17s8v0emjeVjEOzbWRn6BM-gv3CCNimjMzY4vKRGcUWM/edit
 * https://www.reddit.com/r/incremental_games/comments/e7422l/how_do_you_convince_people_who_think_that_all/
+
+
+## Mechanics
+
+### exploration
+* fog of war
+* pathfinding https://josephprichard.github.io/Pathfinder/
+  * Dijkstra's Algorithm (weighted): The most fundamental pathfinding algorithm, it uses path costs to guarantee the shortest path. Out of these algorithms, it is the most expensive to perform and often checks the most nodes
+  * A* Search (weighted): Uses both path costs and heuristics to guarantee the shortest path while exploring less nodes than Dijkstra. Widely considered to be one of the best pathfinding algorithms.
+Best First Search (unweighted): Uses heuristics to explore nodes closer to the goal. Explores a low amount of nodes, but doesn't guarantee the shortest path.
+ * Breadth First Search (unweighted): A solid algorithm that guarantees the shortest path on unweighted grids, however it will fail to find the shortest path on weighted grids. Very cheap to perform on small grids.
+ * Depth First Search (unweighted): A poor algorithm for pathfinding that doesn't guarantee the shortest path.
+
+
+### social
+* +++ SOCIAL https://en.wikipedia.org/wiki/Social-network_game
 
 
 
