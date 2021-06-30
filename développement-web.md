@@ -50,13 +50,15 @@ Architecture
 ## API
 
 ### formats de fichiers
-https://netflixtechblog.com/avif-for-next-generation-image-coding-b1d75675fe4
 
-* AVIF (2020) https://www.zdnet.com/article/chrome-and-firefox-are-getting-support-for-the-new-avif-image-format/
-* AV1
-* WEBP (2010, google)
-
-
+* AVIF (2020)
+  * https://caniuse.com/avif Chrome only :-(
+  * https://netflixtechblog.com/avif-for-next-generation-image-coding-b1d75675fe4
+  * https://www.zdnet.com/article/chrome-and-firefox-are-getting-support-for-the-new-avif-image-format/
+* AV1 codec
+  * https://caniuse.com/av1 Safari :-(
+* WEBP https://developers.google.com/speed/webp/ (2010, google)
+  * https://caniuse.com/webp Safari :-(
 
 ## Performance
 * 2020 https://blog.chromium.org/2020/05/introducing-web-vitals-essential-metrics.html
