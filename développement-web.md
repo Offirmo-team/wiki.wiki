@@ -59,6 +59,11 @@ Architecture
   * https://caniuse.com/av1 Safari :-(
 * WEBP https://developers.google.com/speed/webp/ (2010, google)
   * https://caniuse.com/webp Safari :-(
+* JPEG 2000
+  * https://caniuse.com/jpeg2000
+* JPEG XL
+  * https://caniuse.com/jpegxl
+
 
 ## Performance
 * 2020 https://blog.chromium.org/2020/05/introducing-web-vitals-essential-metrics.html
