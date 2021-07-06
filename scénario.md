@@ -12,15 +12,15 @@ https://rpgmuseum.fandom.com/wiki/Category:Terms
 * plot https://rpgmuseum.fandom.com/wiki/Plot
   * metaplot https://rpgmuseum.fandom.com/wiki/Metaplot
 * trajectory https://rpgmuseum.fandom.com/wiki/Trajectory
-* campain https://rpgmuseum.fandom.com/wiki/Campaign
+* *campaign* https://rpgmuseum.fandom.com/wiki/Campaign
 * sandbox https://rpgmuseum.fandom.com/wiki/Sandbox
-* BBEG Big Bad Evil Guy/Girl https://rpgmuseum.fandom.com/wiki/BBEG  https://tvtropes.org/pmwiki/pmwiki.php/Main/BigBad
-* MacGuffin https://rpgmuseum.fandom.com/wiki/MacGuffin
+* *BBEG* Big Bad Evil Guy/Girl https://rpgmuseum.fandom.com/wiki/BBEG  https://tvtropes.org/pmwiki/pmwiki.php/Main/BigBad
+* *MacGuffin* https://rpgmuseum.fandom.com/wiki/MacGuffin
 * Genre https://rpgmuseum.fandom.com/wiki/Genre
   * Action-adventure https://rpgmuseum.fandom.com/wiki/Action-adventure
-* Ally NPCs who interact with the player characters and help them in some fashion https://rpgmuseum.fandom.com/wiki/Ally
+* *Ally NPCs* who interact with the player characters and help them in some fashion https://rpgmuseum.fandom.com/wiki/Ally
  * followers, henchmen, sidekicks are generally subordinate to the PCs. Minions, thugs or mooks are followers who are expendable
-* Mook a non-player character whose main purpose is to have violence enacted upon them by the player https://rpgmuseum.fandom.com/wiki/Mook
+* *Mook* a non-player character whose main purpose is to have violence enacted upon them by the player https://rpgmuseum.fandom.com/wiki/Mook
 
 ### Théorie
 * https://www.slideshare.net/CatherineDale1/heros-journey-and-short-script-structure
