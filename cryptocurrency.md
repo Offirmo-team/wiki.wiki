@@ -4,6 +4,8 @@ Voir aussi [[bitcoin]], [[ethereum]], [[blockchain]]...
 Voir [[blockchain]]
 
 Advocacy
+* -- 2021/07 https://news.slashdot.org/story/21/07/19/0153239/both-dogecoin-creators-are-now-criticizing-cryptocurrencies
+* -- 2021/07 https://news.slashdot.org/story/21/07/17/004258/ethereum-co-founder-says-safety-concern-has-him-quitting-crypto
 * 2021/06 https://slashdot.org/story/21/06/01/2034235/can-a-cryptocurrency-break-the-buck
 * 2021/05 https://www.reuters.com/world/china/crypto-miners-halt-china-business-after-beijings-crackdown-bitcoin-dives-2021-05-24/
 * -- 2021 The Limits to Blockchain Scalability https://vitalik.ca/general/2021/05/23/scaling.html
