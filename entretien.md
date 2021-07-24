@@ -3,6 +3,8 @@ Voir aussi [[développement logiciel]].
 C'est un skill.
 
 ## Introduction
++++ https://github.com/donnemartin/system-design-primer
+
 +++ https://www.toptal.com/freelance/in-search-of-the-elite-few-finding-and-hiring-the-best-developers-in-the-industry
 
 Profil LinkedIn: https://dev.to/exampro/linkedin-is-for-losers-think-again-from-100k-to-200k-job-opportunities-hacks-included-1a8e
