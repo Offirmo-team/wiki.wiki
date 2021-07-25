@@ -184,6 +184,7 @@ https://interfaceingame.com/games/?genres=rpg
 * 1992 https://en.wikipedia.org/wiki/Legends_of_Future_Past
 * 1991 ZZT https://museumofzzt.com/about-zzt
 * 1980 https://blog.kongregate.com/mvp-like-nintendo-in-1980/
+* 1971 https://www.smithsonianmag.com/innovation/how-you-wound-playing-em-oregon-trailem-computer-class-180959851/
 
 
 ### modèles indie
