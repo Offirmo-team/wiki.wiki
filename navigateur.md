@@ -35,6 +35,9 @@ Cas particuliers
 * https://blogs.windows.com/msedgedev/2017/01/10/edge-csp-2/
 * + https://ponyfoo.com/articles/content-security-policy-in-express-apps
 
+Exotiques
+* https://www.pumabrowser.com/
+
 
 
 ## features
