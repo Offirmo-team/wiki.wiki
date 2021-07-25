@@ -14,5 +14,11 @@ https://github.com/felixge/node-unicode-sanitize/blob/master/index.js
   * `str.normalize('NFC');`
 
 
+## Outils
+* http://shapecatcher.com/
+
+
 ## Divers
 http://blog.nodejs.org/2014/06/16/openssl-and-breaking-utf-8-change/
+
+
