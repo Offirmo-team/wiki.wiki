@@ -18,6 +18,9 @@ Attention au SPAM !
 
 
 
+## Sécurité
+https://therecord.media/gmail-deploys-support-bimi-security-standard/
+
 
 ## éléments
 
