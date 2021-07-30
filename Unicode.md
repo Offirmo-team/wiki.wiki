@@ -8,10 +8,15 @@ http://cldr.unicode.org/
 ### nettoyage
 https://github.com/felixge/node-unicode-sanitize/blob/master/index.js
 
+
 ### Normalisation
 * http://www.unicode.org/faq/normalization.html
-* en js (6) http://people.mozilla.org/~jorendorff/es6-draft.html#sec-string.prototype.normalize
-  * `str.normalize('NFC');`
+
+#### JS
+http://people.mozilla.org/~jorendorff/es6-draft.html#sec-string.prototype.normalize
+```
+str.normalize('NFC')
+```
 
 
 ## Outils
