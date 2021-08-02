@@ -7,6 +7,9 @@ Voir aussi [[vie]]
 
 https://raisingchildren.net.au/guides/baby-karaoke
 
+### école
+
+
 ### culture / biais
 * https://sports.stackexchange.com/questions/22741/are-there-any-sports-for-which-the-worlds-best-player-is-female
 * http://www.bom.gov.au/iwk/calendars/dharawal.shtml
@@ -42,7 +45,10 @@ Trucs cools
 * 
 
 ### comportement
-* https://www.ted.com/talks/bruce_feiler_agile_programming_for_your_family/transcript?language=en
+* https://www.ted.com/talks/bruce_feiler_agile_programming_for_your_family/transcript
+
+Alcohol
+* https://dynomight.net/alcohol/
 
 ### argent
 * https://www.greenlightcard.com/
