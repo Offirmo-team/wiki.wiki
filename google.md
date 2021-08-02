@@ -8,6 +8,8 @@ Voir aussi [[gmail]], [[Chrome]], [[google apis]], [[google analytics]], [[googl
 
 * https://killedbygoogle.com/
 
+Non officiel
+* https://goomics.net/
 
 ## AMP
 * 2021 https://tech.slashdot.org/story/21/06/28/1947242/google-no-longer-requires-amp-but-the-replacement-might-be-worse
