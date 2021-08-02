@@ -10,6 +10,7 @@ Attention au SPAM !
 * 2019 https://tech.slashdot.org/story/19/06/21/2233229/should-slack-like-chat-clients-replace-email
 
 ### Rétrospective / disruption
+* https://slashdot.org/story/21/06/30/2212236/ibms-18-month-company-wide-email-system-migration-has-been-a-disaster
 * https://it.slashdot.org/story/21/03/02/1630253/email-is-making-us-miserable
 * I've come to realise that unblocking others should be a fundamental developer principle. Huge boost to org productivity.
 * 2021 https://vishnugopal.com/2021/05/20/saying-goodbye-to-hey-com/
