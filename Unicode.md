@@ -2,6 +2,13 @@ Voir aussi [[i18n]], [[javascript]], [[emojis]]...
 
 ## Introduction
 
+Débat:
+* https://queue.acm.org/detail.cfm?id=1871406 "Why keep trying to cram an expressive syntax into the straitjacket of the 95 glyphs of ASCII when Unicode has been the new black for most of the past decade?"
+* https://devlog.hexops.com/2021/unicode-sorting-why-browsers-added-special-emoji-matching
+
+## Sécurité
+
+
 ## Utilisation
 http://cldr.unicode.org/
 
