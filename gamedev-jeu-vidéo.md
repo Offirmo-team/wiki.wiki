@@ -47,6 +47,7 @@ https://en.wikipedia.org/wiki/Children%27s_Online_Privacy_Protection_Act
 ## Concepts
 
 ### Vocabulaire
+* (+ algorithmes) https://www.redblobgames.com/
 * https://unity.com/how-to/beginner/game-development-terms
 * https://en.wikipedia.org/wiki/Glossary_of_video_game_terms
 * soundscape
