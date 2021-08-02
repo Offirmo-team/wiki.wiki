@@ -16,6 +16,7 @@ Attention au SPAM !
 * 2021 https://vishnugopal.com/2021/05/20/saying-goodbye-to-hey-com/
 * unsubscribe
 * categories
+* email management disorder https://goomics.net/26/
 
 
 
