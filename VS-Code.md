@@ -27,6 +27,7 @@ Un IDE. Voir aussi [[Webstorm]]
 * EditorConfig
 * vertical tab bar
 * npm
+* https://marketplace.visualstudio.com/items?itemName=streetsidesoftware.code-spell-checker
 
 
 ## TOSORT
