@@ -19,19 +19,36 @@ Important blogs
 * 2014 https://gu.illau.me/posts/privacy-and-google-analytics/
 
 
-## Utilisation
+## Concepts
 
-Test page: https://www.offirmo.net/hello-world-google-analytics-4/index.html
+* Analytics
+  * Universal Analytics
+* Account
+  * property (UA or GA4)
+    * property identifier: Universal Analytics property ("UA-XXXXXXXX"), Google Analytics 4 property ("G-XXXXXXXX"), Google Ads ("AW-XXXXXXXX") or Floodlight ("DC-XXXXXXXX")
+    * view
 
-### Concepts
+
 * variable `🧩(Auto-Event) -- Element Classes`
 * trigger `⚡️(Click - All Elements) -- button.btn > span`
 * tag `📡[UA]click a span in .btn`
 * event
 * account
-* property
 * workspace
 * environment
+
+
+* UA = Universal Analytics
+* GA4 = ,
+* Google Tag Manager
+  * gtm.js
+* gtag.js = "global site tag" = a lib https://support.google.com/analytics/answer/9310895
+
+
+## Utilisation
+
+Test page: https://www.offirmo.net/hello-world-google-analytics-4/index.html
+
 
 
 
