@@ -27,6 +27,7 @@ Important blogs
   * property (UA or GA4)
     * property identifier: Universal Analytics property ("UA-XXXXXXXX"), Google Analytics 4 property ("G-XXXXXXXX"), Google Ads ("AW-XXXXXXXX") or Floodlight ("DC-XXXXXXXX")
     * view
+* data layer https://developers.google.com/tag-manager/devguide#datalayer
 
 
 * variable `🧩(Auto-Event) -- Element Classes`
