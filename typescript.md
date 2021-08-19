@@ -18,6 +18,7 @@ News
 * +++ https://blog.mariusschulz.com/2017/12/01/typescript-2-4-weak-type-detection
 
 Advocacy
+* 2021 ++ https://www.artima.com/weblogs/viewpost.jsp?thread=4639 Are Dynamic Languages Going to Replace Static Languages?
 * 2021 ++ https://developer.chrome.com/blog/migrating-to-typescript/
 * https://medium.com/javascript-scene/you-might-not-need-typescript-or-static-types-aa7cb670a77b
 * vs. flow https://twitter.com/housecor/status/911673327240073216
