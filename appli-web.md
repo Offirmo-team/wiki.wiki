@@ -24,6 +24,7 @@ https://docs.google.com/document/d/1DMacL7iwjSMPP0ytZfugpU4v0PWUK0BT6lhyaVEmlBQ/
 * Multi-Client Shared State & Predictive Cache
 * Multiplayer board game
 * Multiplayer RPG
+* micro-frontends https://shahata.medium.com/taking-micro-frontends-to-the-next-level-1a1a91adc476
 
 Progressive web apps:
 * (++) bonne intro https://alistapart.com/article/yes-that-web-project-should-be-a-pwa
@@ -37,7 +38,6 @@ Progressive web apps:
 ### history
 * https://worldwideweb.cern.ch/
 * https://www.gizmodo.com.au/2019/09/100-websites-that-shaped-the-internet-as-we-know-it/
-
 
 
 ## [[Sécurité]]
