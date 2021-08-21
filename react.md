@@ -88,9 +88,10 @@ import React, { Component, Fragment } from 'react'
 import PropTypes from 'prop-types'
 
 const SomeViewM = React.memo(
-   function SomeView({children, onClick}) {
+   function SomeView({children, title, onClick}) {
       return (
          <div id="fab">
+            <h1>{title}</h1>
             <FloatingActionButton onClick={onClick}>
                {children}
             </FloatingActionButton>
