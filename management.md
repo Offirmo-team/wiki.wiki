@@ -128,6 +128,10 @@ Thought provoking:
 * "engine room"
 
 
+## growth
+* https://jvns.ca/blog/brag-documents/
+
+
 ## remote
 https://www.slideshare.net/swallez/elastic-from-50-to-270-how-to-scale-a-distributed-engineering-team
 
