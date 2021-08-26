@@ -9,7 +9,7 @@ https://github.com/drduh/macOS-Security-and-Privacy-Guide (couvre aussi l'instal
 ## Réglages
 
 ### Système
-Last: 10.15 Mojave
+Last: 10.15.7 Catalina
 
 ---
 Général
@@ -86,19 +86,17 @@ right-click -> show view options
 
 
 ## Outils
-* http://brew.sh/ à installer en tant qu'utilisateur: 
+* https://brew.sh/ à installer en tant qu'utilisateur: 
 ```bash
 /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
-brew cask install iterm2 keepassx station dropbox adobe-acrobat-reader virtualbox steam
+brew cask install iterm2 sizeup keepassx xnviewmp dropbox adobe-acrobat-reader virtualbox steam
 ```
 
 Manuels
 * [[Chrome]]
 * [[Firefox]]
-* station via brew (ou getstation.com)
 * Interface
-  * ++ http://www.irradiatedsoftware.com/sizeup/
-  * ++ Beta https://bahoom.com/hyperswitch
+  * ++ (or brew) http://www.irradiatedsoftware.com/sizeup/
   * XXX demo https://bahoom.com/hyperdock
   * http://www.irradiatedsoftware.com/cinch/
   * https://brawersoftware.com/products/ubar
@@ -111,7 +109,7 @@ Manuels
 * https://www.alfredapp.com/
 * (no longer needed) https://justgetflux.com/
 * http://www.coconut-flavour.com/coconutbattery/
-* http://www.xnview.com/en/xnviewmp/#downloads
+* (or brew) http://www.xnview.com/en/xnviewmp/#downloads
 * (or brew) http://store.steampowered.com/about/
 * (or brew) https://www.keepassx.org/downloads or https://keepassxreboot.github.io/download#mac
 * https://www.jitouch.com/
