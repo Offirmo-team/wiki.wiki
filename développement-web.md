@@ -5,6 +5,7 @@ Voir aussi [[html]], [[css]], [[API web]], [[appli web]], [[navigateur]], [[dév
 * ++++ Overall https://github.com/kamranahmedse/developer-roadmap
 * +++ https://yangshun.github.io/front-end-interview-handbook/
 * https://github.com/donnemartin/system-design-primer
+* events https://domevents.dev/
 
 
 Architecture
