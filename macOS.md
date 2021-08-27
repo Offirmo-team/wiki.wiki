@@ -103,6 +103,7 @@ Manuels
 * Interface
   * ++ (or brew) http://www.irradiatedsoftware.com/sizeup/
 * jetbrains toolbox
+* https://www.sourcetreeapp.com/
 * Dropbox https://www.dropbox.com/install
 * Skype https://www.skype.com/en/get-skype/
 * Signal https://signal.org/en/download/
