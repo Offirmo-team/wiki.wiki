@@ -142,6 +142,7 @@ augmentation technique: http://ideasintosoftware.com/typescript-module-augmentat
 * Perf/Optim https://github.com/microsoft/TypeScript/wiki/Performance
 * https://www.freecodecamp.org/news/typescript-curry-ramda-types-f747e99744ab/
 * method overloading https://medium.com/@kevinkreuzer/typescript-method-overloading-c256dd63245a
+* https://codemix.com/opaque-types-in-javascript/
 
 
 ## écosystème
