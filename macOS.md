@@ -100,25 +100,31 @@ Manuels
 * [[Firefox]]
 * Interface
   * ++ (or brew) http://www.irradiatedsoftware.com/sizeup/
-  * XXX demo https://bahoom.com/hyperdock
+* jetbrains toolbox
+* Dropbox https://www.dropbox.com/install
+* Skype https://www.skype.com/en/get-skype/
+* Signal https://signal.org/en/download/
+* (NO brew) https://www.virtualbox.org/wiki/Downloads
+* (or brew) http://www.xnview.com/en/xnviewmp/#downloads
+* (or brew) http://store.steampowered.com/about/
+* (or brew) https://www.keepassx.org/downloads or https://keepassxreboot.github.io/download#mac
+* [[jeux vidéos]]
+
+Tosort
   * http://www.irradiatedsoftware.com/cinch/
   * https://brawersoftware.com/products/ubar
 * screensave http://padbury.me/clock/
 * stretchly https://github.com/hovancik/stretchly/releases
 * https://freemacsoft.net/appcleaner/
-* (or brew) https://www.virtualbox.org/wiki/Downloads
 * https://www.macbartender.com/
 * https://bjango.com/mac/istatmenus/
 * https://www.alfredapp.com/
 * (no longer needed) https://justgetflux.com/
 * http://www.coconut-flavour.com/coconutbattery/
-* (or brew) http://www.xnview.com/en/xnviewmp/#downloads
-* (or brew) http://store.steampowered.com/about/
-* (or brew) https://www.keepassx.org/downloads or https://keepassxreboot.github.io/download#mac
 * https://www.jitouch.com/
 * https://bjango.com/mac/istatmenus/
 * https://github.com/fikovnik/ShiftIt
-* [[jeux vidéos]]
+
 
 ## dev env
 https://github.com/Offirmo/open-source-dev-env
