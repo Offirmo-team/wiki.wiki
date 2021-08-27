@@ -4,6 +4,9 @@
 
 ## Installation
 
+### [[macOs]]
+http://bepo.fr/wiki/MacOS
+
 ### [[Windows]]
 http://bepo.fr/wiki/Windows
 
