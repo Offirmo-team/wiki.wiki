@@ -9,27 +9,32 @@ https://github.com/drduh/macOS-Security-and-Privacy-Guide (couvre aussi l'instal
 ## Réglages
 
 ### Système
-Last: 10.15.7 Catalina
+Last: 11.5.2 Big Sur
 
 ---
 Général
-* small
-* [x] auto hide menu bar
+* sidebar icon size: small
 * show scrollbars: always
 
 Desktop and Screen saver
 * starts after 5 mins
 
-Dock
-* Large
-* Left
+
+Dock & menu bar
+* size: Large
+* position: Left
 * [ ] Show recent in Dock
+* [x] auto hide menu bar
 
 Mission control
 * [ ] automatically rearrange spaces
 * [ ] displays have separate spaces
 * dashboard: Off (saves GPU)
 * shortcuts: remove them all
+
+Spotlight
+* Privacy
+  * Désactiver l'indexation de zones lourdes / privée (git, disques usb): `.cache` `.npm` `.nvm` `.ssh` 
 
 Languages & Region
 * Australia
@@ -40,11 +45,10 @@ Security & Privacy
 * analytics: off
 * advertising
 
-Spotlight
-* Privacy
-  * Désactiver l'indexation de zones lourdes / privée (git, disques usb): `.cache` `.npm` `.nvm` `.ssh` 
-
 ----
+
+Bletooth
+* show in menu bar
 
 Energy saver
 * Turn display off...
@@ -54,14 +58,18 @@ Keyboard
     * Mission control
       * libérer F11 et F12
 * Input sources
-  * add Bépo
+  * add Bépo (French)
 
 
 Trackpad
 * Point & click
-  * right click
-* Scroll
+  * [ ] Look up & data
+  * [x] secondary click -> right corner
+  * [x] tap to click
+* Scroll & zoom
   * natural
+* More gestures
+ * 
 
 ----
 
@@ -86,11 +94,7 @@ right-click -> show view options
 
 
 ## Outils
-* https://brew.sh/ à installer en tant qu'utilisateur: 
-```bash
-/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
-brew cask install iterm2 sizeup keepassx xnviewmp dropbox adobe-acrobat-reader virtualbox steam
-```
+* https://brew.sh/ à installer en tant qu'utilisateur sudoer (voir ODE)
 
 Manuels
 * [[Chrome]]
