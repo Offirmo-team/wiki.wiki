@@ -23,7 +23,8 @@ Meta
 Blogs
 * http://dailyjs.com/
 
-Livres
+Livres / cours
+* https://justjavascript.com/
 * http://blog.mediumequalsmessage.com/book-of-the-day-effective-javascript
 
 Tests
