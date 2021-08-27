@@ -6,8 +6,9 @@ Voir aussi [[développement logiciel]] et résumé [[Solutions de sécurité ful
 * vulgarisation https://www.mozilla.org/fr/teach/smarton/security/
 
 Bases:
-* OWASP
-- 
+* OWASP https://owasp.org/
+  * https://cheatsheetseries.owasp.org/index.html
+
 
 
 Real cases:
