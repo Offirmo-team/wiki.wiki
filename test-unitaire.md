@@ -5,7 +5,13 @@ Voir aussi [[Intégration continue]]
 
 * The way of testivius : http://www.agitar.com/downloads/TheWayOfTestivus.pdf
 
-* Remise en cause ? https://meta.discourse.org/t/how-can-we-speed-up-our-test-suite/3531
+Remise en cause ?
+* https://dannorth.net/2021/07/26/we-need-to-talk-about-testing/
+* https://meta.discourse.org/t/how-can-we-speed-up-our-test-suite/3531
+
 
 * [[test-driven development]] ([[TDD]])
 * [[behaviour-driven development]] ([[BDD]])
+
+
+* https://testing-library.com/
