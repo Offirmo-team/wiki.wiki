@@ -1,6 +1,16 @@
 Voir aussi [[vie]]
 
 
+## Réflexion
+* 2021 https://www.economist.com/finance-and-economics/2021/08/21/the-case-for-mutual-educational-disarmament
+* 2021 https://www.overcomingbias.com/2021/08/what-is-elite-overproduction.html
+
+
+## techniques génériques
+* https://www.wired.com/2008/04/ff-wozniak/
+* https://www.sciencemag.org/news/2021/08/scientist-says-cleaning-indoor-air-could-make-us-healthier-and-smarter
+
+
 ## apprentissages
 
 étiquettes https://papapositive.fr/comment-remplacer-les-etiquettes-par-les-besoins-pour-mieux-accompagner-les-enfants/
@@ -95,6 +105,7 @@ Voir aussi [[films]]
 * https://screenrant.com/best-dog-movies/
 * https://www.puppyleaks.com/90s-dog-movies/
 * https://www.youtube.com/channel/UCTbN5fQiw9LJbLhkjGgXb2w Valerian Laureline fr
+* https://www.famillechretienne.fr/36838/article/nos-10-dessins-animes-preferes-a-regarder-en-famille
 
 ### magazines
 * https://www.nwf.org/magazines/
