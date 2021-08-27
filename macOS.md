@@ -96,8 +96,10 @@ right-click -> show view options
 * https://brew.sh/ à installer en tant qu'utilisateur sudoer (voir ODE)
 
 Manuels
-* [[Chrome]]
 * [[Firefox]]
+  * https://www.dashlane.com/fr/download
+* [[Chrome]]
+  * https://www.dashlane.com/fr/download
 * Interface
   * ++ (or brew) http://www.irradiatedsoftware.com/sizeup/
 * jetbrains toolbox
