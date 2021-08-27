@@ -55,10 +55,9 @@ Energy saver
 
 Keyboard
 * Raccourcis
-    * Mission control
-      * libérer F11 et F12
+  * tout enlever!!!
 * Input sources
-  * add Bépo (French)
+  * add Bépo (French 1+ or Other 0+)
 
 
 Trackpad
