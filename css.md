@@ -10,7 +10,10 @@
 * +++ https://csswizardry.com/2013/01/mindbemding-getting-your-head-round-bem-syntax/
   * https://css-tricks.com/combining-the-powers-of-sem-and-bio-for-improving-css/
 * +++ http://www.barelyfitz.com/screencast/html-training/css/positioning/
-* BEM https://9elements.com/bem-cheat-sheet/
+* BEM
+  * https://9elements.com/bem-cheat-sheet/
+  * http://getbem.com/ and https://en.bem.info/
+  * https://dev.to/thekashey/bem-vs-css-grid-22e8
 * https://30-seconds.github.io/30-seconds-of-css/
 
 Tools
