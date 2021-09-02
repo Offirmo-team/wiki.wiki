@@ -15,15 +15,16 @@ Last: 11.5.2 Big Sur
 Général
 * sidebar icon size: small
 * show scrollbars: always
+* [x] Ask to keep changes when closing documents
+* [ ] **important** Close windows when quittinq an app
+* 50 recent items
 
 Desktop and Screen saver
 * starts after 5 mins
 
-
 Dock & menu bar
 * size: Large
 * position: Left
-* [ ] Show recent in Dock
 * [x] auto hide menu bar
 
 Mission control
