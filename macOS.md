@@ -76,7 +76,7 @@ Trackpad
 iCloud
 * ...
 
-***
+---
 
 Users and groups
 * remove some startup apps
@@ -89,8 +89,12 @@ Time Machine
 * augmenter limite de fichiers https://gist.github.com/abernix/a7619b07b687bb97ab573b0dc30928a0
 * Désactiver Boot Chime http://osxdaily.com/2012/11/04/disable-mac-boot-chime/
 
+
 ### finder
 right-click -> show view options
+
+### Music
+- desactivate "copy files in library"
 
 
 ## Outils
