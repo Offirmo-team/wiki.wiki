@@ -32,7 +32,7 @@ via Jetbrain toolbox
 
 ### Réglages
 
-#### 2020.2
+#### 2021.2
 
 Appearance & behavior
 * Appearance
@@ -59,6 +59,9 @@ Editor
   * [x] change font size on ctrl+wheel
   * [ ] move fragments with d&d
   * [x] ensure an empty line at the end of a file on Save
+  * On save: remove trailing spaces on: *all lines*
+  * Auto Import
+    * [x] Unambiguous imports
   * Appearance
     * [x] Show whitespaces
   * Code Folding
@@ -84,7 +87,9 @@ Editor
   * default indent : tabs 3/3/0
   * JavaScript, TypeScript
     * smart tabs size 3, [x] indent *
+    * Spaces: Within / ES6 Imports
     * Ponctuation: **Don't** use semicolon **always**, **single** quotes **always**, trailing comma **add when multiline**
+    * 
 * Inspections
   * Internationalisation
     * non ASCII characters weak warning only for identifiers
