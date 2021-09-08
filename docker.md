@@ -226,6 +226,10 @@ Après ça, les commandes seront exécutées en tant que user, y compris sur con
 
 inspiré de http://www.yegor256.com/2014/08/29/docker-non-root.html
 
+### graphical UI
+https://github.com/mviereck/x11docker
+
+
 
 ## écosystème
 http://portainer.io/install.html
