@@ -1,12 +1,16 @@
 
 Links
-* Official https://en.elvenar.com/
-* https://www.elvenstats.com/player/en3/849252085
-* fellowship https://www.elvenstats.com/fellowship/en3/287
+* Official
+  * https://en.elvenar.com/
+* Community
+  * https://www.elvenstats.com/player/en3/849252085
+  * fellowship https://www.elvenstats.com/fellowship/en3/287
+  * https://elvengems.com/
+
+Tools
 * https://www.elvenarchitect.com/
   * https://www.elvenarchitect.com/city/planner/
-* https://elvengems.com/
-
+* https://jesse.byu.edu/spire-wizard/
 
 
 Helpers
