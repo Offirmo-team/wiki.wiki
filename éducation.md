@@ -17,12 +17,14 @@ Voir aussi [[vie]]
 
 https://raisingchildren.net.au/guides/baby-karaoke
 
+
 ### école
 
 
 ### culture / biais
 * https://sports.stackexchange.com/questions/22741/are-there-any-sports-for-which-the-worlds-best-player-is-female
 * http://www.bom.gov.au/iwk/calendars/dharawal.shtml
+* https://www.youtube.com/watch?v=GO5FwsblpT8 pale blue dot
 
 France
 * https://www.artstation.com/artwork/ZGd3Yx
