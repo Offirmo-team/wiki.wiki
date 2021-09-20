@@ -10,7 +10,7 @@ Links
 Tools
 * https://www.elvenarchitect.com/
   * https://www.elvenarchitect.com/city/planner/
-* https://jesse.byu.edu/spire-wizard/
+* https://dzesyi.com/spire-wizard/ (https://jesse.byu.edu/spire-wizard/)
 
 
 Helpers
