@@ -103,6 +103,7 @@ TOSORT
 * bootstrap http://twitter.github.io/bootstrap/getting-started.html
 * outils
   * http://jsonformatter.curiousconcept.com/
+* https://github.com/ryanmcdermott/clean-code-javascript
 
 
 ## Sécurité
