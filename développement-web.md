@@ -78,4 +78,4 @@ Architecture
  * https://medium.com/@firt/iphone-11-ipados-and-ios-13-for-pwas-and-web-development-5d5d9071cc49
 
 ## outils
-* responsive http://www.responsinator.com/
+* responsive https://responsively.app/ http://www.responsinator.com/
