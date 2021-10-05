@@ -234,8 +234,9 @@ https://realfavicongenerator.net
 * http://www.sitepoint.com/favicon-a-changing-role/
 
 ### formulaires
+* form https://developer.mozilla.org/en-US/docs/Web/HTML/Element/form
+* input = the building bloc https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/button
 * pwd managers https://dashlane.github.io/SAWF/
-* https://developer.mozilla.org/en-US/docs/Web/HTML/Element/form
 * http://getbootstrap.com/css/#forms
 * sign-in
   * https://web.dev/sign-in-form-best-practices/
@@ -250,7 +251,6 @@ https://realfavicongenerator.net
 all HTML5 types :
 * text
 * password
-* datetime
 * datetime-local
 * date
 * month
