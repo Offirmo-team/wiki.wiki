@@ -237,7 +237,7 @@ https://realfavicongenerator.net
 * form https://developer.mozilla.org/en-US/docs/Web/HTML/Element/form
 * input = the building bloc https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/button
 * pwd managers https://dashlane.github.io/SAWF/
-* http://getbootstrap.com/css/#forms
+* demos https://getbootstrap.com/docs/5.1/forms/overview/
 * sign-in
   * https://web.dev/sign-in-form-best-practices/
   * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/password
