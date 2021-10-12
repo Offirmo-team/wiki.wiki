@@ -6,6 +6,7 @@ Links
   * https://www.elvenstats.com/player/en3/849252085
   * fellowship https://www.elvenstats.com/fellowship/en3/287
   * https://elvengems.com/
+  * https://idavis-elvenar.github.io/buildings.html
 
 Tools
 * https://www.elvenarchitect.com/
