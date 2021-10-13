@@ -67,6 +67,7 @@ Architecture
 
 
 ## Performance
+* 2021 https://community.atlassian.com/t5/Team-managed-projects-articles/Performance-for-Jira-s-team-managed-projects-just-got-snappier/ba-p/1812056
 * 2020 https://blog.chromium.org/2020/05/introducing-web-vitals-essential-metrics.html
 
 
