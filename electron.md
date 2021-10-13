@@ -4,6 +4,7 @@ Voir aussi [[javascript]], [[web app]]…
 https://www.electronjs.org/
 
 Advocacy:
+* 2021 https://nielsleenheer.com/articles/2021/why-electron-apps-are-fine/
 * https://githubengineering.com/how-four-native-developers-wrote-an-electron-app/
 * 2017 good intro + history https://www.smashingmagazine.com/2017/03/beyond-browser-web-desktop-apps/
 
