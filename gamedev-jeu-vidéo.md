@@ -9,6 +9,9 @@ Voir aussi [[RPG]], [[incremental games]], [[scénario]], [[création de monde]]
 * 2020 https://bestreamer.com/gaming/most-played-mmorpg-2019/
 * 1993 https://games.slashdot.org/story/20/09/19/0150232/thieves-guild-a-bbs-game-with-the-best-1990s-pixel-graphics-youve-never-seen
 
+### veille
+* https://bottomfeeder.substack.com/
+
 
 ## sécurité / conformité
 
@@ -101,7 +104,7 @@ https://en.wikipedia.org/wiki/Bartle_taxonomy_of_player_types
   TMORPG https://store.steampowered.com/news/app/1152340/view/2931239083856228529 https://www.rockpapershotgun.com/i-hope-book-of-travels-turns-tiny-mmos-into-the-next-big-thing
 * Puzzle (Sudoku, Flow Free, Portal, etc.)
 * Racing (Forza, Need for Speed, Mario Kart, etc.)
-* Role-playing (Final Fantasy 7, Persona 5, Tales of Vesperia, etc.)
+* Role-playing [[RPG]] (Final Fantasy 7, Persona 5, Tales of Vesperia, etc.)
 * RTS (StarCraft, Age of Empires, Command & Conquer, etc.)
 * Tactical RPGs (Fire Emblem, Final Fantasy: War of the Visions, Valkyria Chronicles, etc.)
 * Simulation (Animal Crossing, Cities: Skylines, Euro Truck Simulator, etc.)
