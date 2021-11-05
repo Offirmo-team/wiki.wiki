@@ -15,6 +15,7 @@ Key elements of an RPG:
 * Combat
 * User interface and graphics
 * Story and setting
+* https://en.wikipedia.org/wiki/Open_world
 
 MMORPG
 * https://en.wikipedia.org/wiki/List_of_massively_multiplayer_online_role-playing_games
