@@ -18,6 +18,8 @@ LOL ;) Impossible
 
 ## ordinateur
 
+### ensemble
+https://hardware.slashdot.org/story/21/10/14/2110258/modular-framework-laptop-gets-marketplace-for-all-those-modules https://frame.work/laptop-diy-edition
 
 ### parts
 
@@ -101,6 +103,10 @@ Synology
 
 
 ## smartphone
+
+### ensemble
+https://linux.slashdot.org/story/21/10/15/2031242/pine64-announces-updated-pinephone-pro-linux-powered-cellphone -> https://wiki.pine64.org/wiki/Main_Page
+
 
 ### changement
 * mises à jour des 2 côtés
