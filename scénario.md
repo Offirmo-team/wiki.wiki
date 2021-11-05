@@ -11,6 +11,7 @@ https://rpgmuseum.fandom.com/wiki/Category:Terms
 * scenario https://rpgmuseum.fandom.com/wiki/Scenario
 * plot https://rpgmuseum.fandom.com/wiki/Plot
   * metaplot https://rpgmuseum.fandom.com/wiki/Metaplot
+* https://en.wikipedia.org/wiki/Character_arc
 * trajectory https://rpgmuseum.fandom.com/wiki/Trajectory
 * *campaign* https://rpgmuseum.fandom.com/wiki/Campaign
 * sandbox https://rpgmuseum.fandom.com/wiki/Sandbox
