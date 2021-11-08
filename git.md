@@ -27,6 +27,8 @@ git reset --hard HEAD^
 
 General sur gconf (+++) http://tom.preston-werner.com/2009/05/19/the-git-parable.html
 
+Intro graphique https://girliemac.com/blog/2017/12/26/git-purr/
+
 Cours interactif
 * http://pcottle.github.io/learnGitBranching/
 
