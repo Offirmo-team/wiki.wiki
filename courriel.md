@@ -23,7 +23,9 @@ Attention au SPAM !
 
 
 ## Sécurité
-https://therecord.media/gmail-deploys-support-bimi-security-standard/
+* https://therecord.media/gmail-deploys-support-bimi-security-standard/
+* https://www.socinvestigation.com/what-are-spf-dkim-and-dmarc-protection-against-spoofing-and-phishing/
+
 
 
 ## éléments
