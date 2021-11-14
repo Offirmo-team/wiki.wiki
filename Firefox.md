@@ -24,9 +24,15 @@ Voir aussi [[Windows]], [[macOs]]
 * Dashlane / LastPass
 * pushbullet
 * privacy badger https://addons.mozilla.org/en-US/firefox/addon/privacy-badger17/
-* Tree Tabs https://addons.mozilla.org/en-US/firefox/addon/tree-tabs/
-  * settings...
+* Tree Tabs
+  * https://addons.mozilla.org/en-US/firefox/addon/sidebery/
+    * settings...
+  * https://addons.mozilla.org/en-US/firefox/addon/tree-style-tab/
+    * settings...
+  * https://addons.mozilla.org/en-US/firefox/addon/tree-tabs/
+    * settings...
 * RightToClick https://addons.mozilla.org/fr/firefox/addon/righttoclick/
+* https://addons.mozilla.org/en-US/firefox/addon/enhancer-for-youtube/
 
 #### Seulement sur PC perso
 ...
@@ -46,7 +52,7 @@ plugins utiles :
   * soit rechercher *gfx.direct2d.disabled* et le passer à *true* (cf. http://kb.mozillazine.org/Thunderbird_5.0_-_New_Features_and_Changes#Font_rendering_and_performance_issues)
 
 
-Perime...
+Périmé...
 * [download manager tweak](https://addons.mozilla.org/en-US/firefox/addon/download-manager-tweak/)
   * "Télécharger les fichiers vers..." -> "toujours demander"
   * "gestionnaire de téléchargements" -> "Ouvrir dans un onglet"
