@@ -219,6 +219,10 @@ On peut aussi donner plusieurs classes :
     * tout sauf le dernier `:not(:last-child)`
   * l’avant-dernier élément de la liste `li:nth-last-child(2)`
 
+### pseudo-selectors
+* `:is()` `:where()` https://css-irl.info/simpler-block-styling-in-wordpress-with-is-and-where/
+
+
 
 ## intégration javascript
 http://davidwalsh.name/css-animation-callback
