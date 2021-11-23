@@ -5,6 +5,8 @@ What is a RPG ?
 * http://sinisterdesign.net/what-makes-an-rpg-an-rpg-a-universal-definition/
 * http://zelda.gamepedia.com/RPG
 * http://www.futurehousepublishing.com/5-essential-things-every-good-fantasy-book-needs/
+  *
+
 
 Key elements of an RPG:
 * Story and setting
@@ -15,11 +17,18 @@ Key elements of an RPG:
 * Combat
 * User interface and graphics
 * Story and setting
-* https://en.wikipedia.org/wiki/Open_world
+* Open world https://en.wikipedia.org/wiki/Open_world https://gamingideology.com/2021/11/04/why-do-you-say-that-the-end-of-the-rpg-track-is-far-more-than-the-big-world-in-front-of-you/
 
 MMORPG
 * https://en.wikipedia.org/wiki/List_of_massively_multiplayer_online_role-playing_games
 
+Misc
+* What Makes a Great RPG Dungeon? https://www.rpgfan.com/feature/dungeon-crawlers-1-what-makes-a-great-rpg-dungeon/
+  * Presentation and Atmosphere
+  * Memorable Moments
+  * Mind-Bending Puzzles
+  * Optional Routes, Loot, or Side-Objectives
+  * Tough-as-Nails Boss Fights
 
 ## éthique
 Classification:
