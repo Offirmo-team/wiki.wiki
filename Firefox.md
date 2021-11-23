@@ -26,7 +26,10 @@ Voir aussi [[Windows]], [[macOs]]
 * privacy badger https://addons.mozilla.org/en-US/firefox/addon/privacy-badger17/
 * Tree Tabs
   * https://addons.mozilla.org/en-US/firefox/addon/sidebery/
-    * settings...
+    * settings:
+      * Navigation bar: hide create panel button
+      * Appearance: font size XXS
+      * Styles editor: Tabs -> Tabs height = 22px, Tabs Indent 24px
   * https://addons.mozilla.org/en-US/firefox/addon/tree-style-tab/
     * settings...
   * https://addons.mozilla.org/en-US/firefox/addon/tree-tabs/
