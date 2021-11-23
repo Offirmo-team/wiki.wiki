@@ -286,9 +286,10 @@ Général
 ## Lead
 * +++ https://node-checklist.risingstack.com/
 
-## salaire
-* https://gitlab.com/gitlab-com/www-gitlab-com/blob/c97e528695dd5753e8c0c25a26be003d8c1e4442/data/location_factors.yml
+## salaire / négotiation
+* https://dev.to/fullstackcafe/5-salary-negotiation-rules-for-software-developers-get-20-on-top-of-your-market-rate-2jii
 * https://www.reddit.com/r/LifeProTips/comments/k9sd05/lpt_during_salary_negotiation_always_ask_for/
+* https://gitlab.com/gitlab-com/www-gitlab-com/blob/c97e528695dd5753e8c0c25a26be003d8c1e4442/data/location_factors.yml
 
 >  LPT: During salary negotiation, always ask for salary range. Prepare raw salary figures based on your experience and salaries listed on Glassdoor/Ambitionbox. Recruiters will always try for lower pay scale in contrast to the pay scale they actually offer to their employees
 
