@@ -20,11 +20,26 @@ https://fr.wikipedia.org/wiki/Histoire_de_Wikip%C3%A9dia
 * https://fr.wikipedia.org/wiki/Wikip%C3%A9dia:Principes_fondateurs
 * https://fr.wikipedia.org/wiki/Aide:Admissibilit%C3%A9_d%27un_article
 
+### références
+```
+<ref>[http://www.example.org Link text], additional text.</ref>
+
+<ref name=IMF>{{cite web |url=https://www.imf.org/en/Publications/WEO/weo-database/2021/October/weo-report?c=193,&s=NGDP_RPCH,NGDPD,PPPGDP,NGDPDPC,PPPPC,&sy=2019&ey=2026&ssm=0&scsm=1&scc=0&ssd=1&ssc=0&sic=0&sort=country&ds=.&br=1 |title=Report for Selected Countries and Subjects: October 2021|publisher=International Monetary Fund |date=October 2021 }}</ref>}}
+```
+
 ### bandeaux
 * https://fr.wikipedia.org/wiki/Mod%C3%A8le:R%C3%A9f%C3%A9rence_n%C3%A9cessaire
 
 ### Catégories
 
+
+### Mediawiki
+```
+=={{int:license-header}}==
+{{self|cc-by-sa-4.0}}
+```
+
+### Wikidata
 
 
 
