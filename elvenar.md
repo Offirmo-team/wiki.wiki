@@ -24,3 +24,6 @@ Chapters
 * orc portal L4 17 sept 2021
 * orc completed 6 oct 2021
 * woodelves completed 18 nov 2021
+* campus L4 completed
+* sorcerers completed
+* halflings...
