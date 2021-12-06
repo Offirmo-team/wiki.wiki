@@ -2,7 +2,8 @@
 
 ## Liens rapides
 * https://web.dev/learn/css/
-* +++ https://csslayout.io/patterns
+* +++ https://web.dev/patterns/layout/
+  * https://csslayout.io/patterns
   * https://web.dev/one-line-layouts/
 * +++ flexbox http://jonibologna.com/flexbox-cheatsheet/ https://css-tricks.com/snippets/css/a-guide-to-flexbox/
   * https://medium.com/@js_tut/flexbox-the-animated-tutorial-8075cbe4c1b2
