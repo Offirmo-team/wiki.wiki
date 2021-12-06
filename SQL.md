@@ -8,6 +8,10 @@ Voir aussi [[MySQL]], [[PostgreSQL]], [[SQLite]]...
 * The SQL murder mystery http://mystery.knightlab.com/
 
 
+## Securite
+https://bobby-tables.com/
+
+
 ## Concepts
 * joins
   * cheatsheet https://devhints.io/sql-join
