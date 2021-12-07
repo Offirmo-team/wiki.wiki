@@ -173,6 +173,7 @@ https://interfaceingame.com/games/?genres=rpg
 
 ### mondes ouverts
 * AC Odyssey vs. RDR2 https://www.kotaku.com.au/2018/10/red-dead-redemption-2-defiantly-bucks-open-world-trends/
+* 
 
 
 ## Marketing
