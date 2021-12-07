@@ -14,6 +14,7 @@ Voir aussi [[html]], [[css]]
 
 ### directly in html
 * Getting Started with Inline SVG https://speckyboy.com/inline-svg/
+* https://yuanchuan.dev/flip-invert-reverse
 
 Pb: I'm trying to dynamically insert SVGs via javascript. However they simply aren't showing up<br>
 R: Jack: This exact thing has confused me before. You need to give <svg> elements a namespace in JS for some reason. Try creating the element like:
