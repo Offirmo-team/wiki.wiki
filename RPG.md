@@ -17,7 +17,11 @@ Key elements of an RPG:
 * Combat
 * User interface and graphics
 * Story and setting
-* Open world https://en.wikipedia.org/wiki/Open_world https://gamingideology.com/2021/11/04/why-do-you-say-that-the-end-of-the-rpg-track-is-far-more-than-the-big-world-in-front-of-you/
+* Open world
+  * https://en.wikipedia.org/wiki/Open_world
+  * https://gamingideology.com/2021/11/04/why-do-you-say-that-the-end-of-the-rpg-track-is-far-more-than-the-big-world-in-front-of-you/
+  * https://www.thegamer.com/skyrim-rpg-discovery-main-quest-dragonborn/
+
 
 MMORPG
 * https://en.wikipedia.org/wiki/List_of_massively_multiplayer_online_role-playing_games
