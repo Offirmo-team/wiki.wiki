@@ -1,6 +1,7 @@
 Voir aussi [[REST]], [[API web]]
 
 ## Intro
+* https://www.taniarascia.com/introduction-to-graphql/
 * https://graphql.guide/
 * https://www.graphql.de/blog/scalars-in-depth/
 * https://www.howtographql.com/
