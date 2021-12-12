@@ -4,6 +4,7 @@ Voir aussi [[bitcoin]], [[ethereum]], [[blockchain]]...
 Voir [[blockchain]]
 
 Advocacy
+* -- 2021/12 https://tech.slashdot.org/story/21/12/06/1924254/small-group-of-insiders-reaping-most-of-the-gains-on-nfts-study-shows
 * -- 2021/07 https://yro.slashdot.org/story/21/07/26/221235/tether-executives-said-to-face-criminal-probe-into-bank-fraud
 * -- 2021/07 https://news.slashdot.org/story/21/07/19/0153239/both-dogecoin-creators-are-now-criticizing-cryptocurrencies
 * -- 2021/07 https://news.slashdot.org/story/21/07/17/004258/ethereum-co-founder-says-safety-concern-has-him-quitting-crypto
