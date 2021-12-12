@@ -3,6 +3,7 @@ Voir aussi [[html]], [[css]], [[API web]], [[appli web]], [[navigateur]], [[dév
 
 ## Introduction
 * ++++ Overall https://github.com/kamranahmedse/developer-roadmap
+* +++ overall concepts https://almanac.httparchive.org/en/2021/table-of-contents
 * +++ https://yangshun.github.io/front-end-interview-handbook/
 * https://github.com/donnemartin/system-design-primer
 * events https://domevents.dev/
