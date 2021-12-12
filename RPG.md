@@ -26,13 +26,15 @@ Key elements of an RPG:
 MMORPG
 * https://en.wikipedia.org/wiki/List_of_massively_multiplayer_online_role-playing_games
 
-Misc
+Opinions
 * What Makes a Great RPG Dungeon? https://www.rpgfan.com/feature/dungeon-crawlers-1-what-makes-a-great-rpg-dungeon/
   * Presentation and Atmosphere
   * Memorable Moments
   * Mind-Bending Puzzles
   * Optional Routes, Loot, or Side-Objectives
   * Tough-as-Nails Boss Fights
+* 2021 https://brignews.com/2021/12/07/the-witcher-3-is-a-better-rpg-experience-than-skyrim/
+
 
 ## éthique
 Classification:
