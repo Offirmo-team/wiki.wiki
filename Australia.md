@@ -8,3 +8,6 @@ Concepts
 
 History
 * https://en.wikipedia.org/wiki/Eureka_Rebellion
+
+### Utils
+https://trashnothing.com/
