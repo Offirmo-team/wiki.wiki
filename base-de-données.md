@@ -35,6 +35,7 @@ Réflexion
 
 ## Bases
 * Dgraph https://dgraph.io/
+* Spanner https://www.wired.com/2012/11/google-spanner-time/
 * [[FaunaDB]]
 * [[MySQL]]
 * [[PostgreSQL]]
