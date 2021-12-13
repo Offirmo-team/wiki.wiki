@@ -34,6 +34,7 @@ Opinions
   * Optional Routes, Loot, or Side-Objectives
   * Tough-as-Nails Boss Fights
 * 2021 https://brignews.com/2021/12/07/the-witcher-3-is-a-better-rpg-experience-than-skyrim/
+* 2021 Being A Human In RPGs Isn't Boring https://www.thegamer.com/a-love-letter-to-the-human-races-in-rpgs/
 
 
 ## éthique
