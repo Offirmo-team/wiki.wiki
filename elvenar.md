@@ -20,10 +20,22 @@ Helpers
 * XxMaxinexX
 
 Chapters
-* fairies completed 1 sept 2021
-* orc portal L4 17 sept 2021
-* orc completed 6 oct 2021
-* woodelves completed 18 nov 2021
-* campus L4 completed 3 dec 2021
-* sorcerers completed
-* halflings...
+* (7) fairies
+  * completed 1 sept 2021
+* (8) orc
+  * portal L4 17 sept 2021
+  * completed 6 oct 2021
+* (9) woodelves
+  * completed 18 nov 2021
+* (10) sorcerers
+  * campus L4 completed 3 dec 2021
+  * completed...
+* (11) halflings...
+* (12) elementals
+* (13) Amuni
+* (14) constructs
+* (15) Elvenar
+* (16) Embassies
+* (17) Unur
+* (18) Team spirit
+* (19) revenge of the exile
