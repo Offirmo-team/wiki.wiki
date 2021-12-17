@@ -4,7 +4,8 @@ Pattern de conception clarifié par facebook.
 
 ## introduction
 * https://code-cartoons.com/a-cartoon-guide-to-flux-6157355ab207
-* https://facebook.github.io/flux/docs/in-depth-overview
+* https://facebook.github.io/flux/
+  * https://facebook.github.io/flux/docs/in-depth-overview
 
 ### concepts
 * ++ https://github.com/acdlite/flux-standard-action
