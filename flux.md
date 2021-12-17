@@ -6,6 +6,7 @@ Pattern de conception clarifié par facebook.
 * https://code-cartoons.com/a-cartoon-guide-to-flux-6157355ab207
 * https://facebook.github.io/flux/
   * https://facebook.github.io/flux/docs/in-depth-overview
+* https://krasimir.gitbooks.io/react-in-patterns/content/chapter-08/
 
 ### concepts
 * ++ https://github.com/acdlite/flux-standard-action
