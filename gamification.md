@@ -12,6 +12,8 @@ Voir aussi [[jeu vidéo]]
 
 ## techniques
 
+### open standards
+https://openbadges.org/
 
 ### google play
 https://developers.google.com/games/services/common/concepts/achievements
