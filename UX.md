@@ -32,6 +32,7 @@ Références
   * notches https://www.businessinsider.com.au/best-smartphone-notches-ranked-2018-9
 
 Autres
+* empty spaces https://www.useronboard.com/onboarding-ux-patterns/empty-states/
 * http://uxdesign.cc/
 * +++ bonnes pratiques http://goodui.org/ (http://improve.goodui.org/)
 * +++ ironique https://medium.com/s/silicon-satire/how-to-design-for-the-modern-web-52eaa926bae2
