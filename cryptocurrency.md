@@ -4,6 +4,7 @@ Voir aussi [[bitcoin]], [[ethereum]], [[blockchain]]...
 Voir [[blockchain]]
 
 Advocacy
+* -- 2021/12 https://www.9news.com.au/technology/cryptocurrency-called-omicron-booms-by-more-than-900-per-cent/58992e8d-2e4b-4e69-9a8b-6f890e270bed
 * -- 2021/12 https://tech.slashdot.org/story/21/12/06/1924254/small-group-of-insiders-reaping-most-of-the-gains-on-nfts-study-shows
 * -- 2021/07 https://yro.slashdot.org/story/21/07/26/221235/tether-executives-said-to-face-criminal-probe-into-bank-fraud
 * -- 2021/07 https://news.slashdot.org/story/21/07/19/0153239/both-dogecoin-creators-are-now-criticizing-cryptocurrencies
