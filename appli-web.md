@@ -31,7 +31,6 @@ Progressive web apps:
 * https://medium.com/@slightlylate/progressive-apps-escaping-tabs-without-losing-our-soul-3b93a8561955
 * (+) roadmap https://cloudfour.com/thinks/a-progressive-roadmap-for-your-progressive-web-app/
 
-
 ### techniques
 * https://developers.google.com/web/updates/2019/02/rendering-on-the-web
 
@@ -149,7 +148,13 @@ http://security.stackexchange.com/questions/58215/are-random-urls-a-safe-way-to-
 * https://cloud.google.com/tools/security-scanner/
 
 
+
 ## Conception
+
+### UX
+* https://alistapart.com/article/breaking-out-of-the-box/
+
+### tech
 Bonnes réflexions:
 * ++ "The website obesity crisis" http://idlewords.com/talks/website_obesity.htm
 * http://www.motherfuckingwebsite.com/ & http://bettermotherfuckingwebsite.com/
