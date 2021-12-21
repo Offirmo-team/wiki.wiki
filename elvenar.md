@@ -29,7 +29,7 @@ Chapters
   * completed 18 nov 2021
 * (10) sorcerers
   * campus L4 completed 3 dec 2021
-  * completed...
+  * completed 20 Dec 2021
 * (11) halflings...
 * (12) elementals
 * (13) Amuni
