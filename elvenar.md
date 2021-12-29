@@ -31,6 +31,7 @@ Chapters
   * campus L4 completed 3 dec 2021
   * completed 20 Dec 2021
 * (11) halflings...
+  * (Christmas break)
 * (12) elementals
 * (13) Amuni
 * (14) constructs
