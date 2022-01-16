@@ -74,6 +74,8 @@ Techniques
 * http://fr.blog.doodle.com/2012/09/27/doodle-passe-au-html/
   * http://www.campaignmonitor.com/guides/coding/guidelines/
   * http://mailchimp.blogs.com/blog/2006/01/im_a_web_design.html
+* détection https://howtotarget.email/
+* dark mode (2021) https://www.litmus.com/blog/the-ultimate-guide-to-dark-mode-for-email-marketers/
 
 Outils
 * https://litmus.com
