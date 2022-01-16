@@ -132,6 +132,12 @@ function status(params: { auth: Auth, teamId: string }): Promise<StatusResult> {
 }
 ```
 
+### types avancés
+
+https://dev.to/tmlr/til-get-strongly-typed-http-headers-with-typescript-3e33
+
+
+
 ### typings files
 
 base: `declare module 'murmurhash3js-revisited'`
