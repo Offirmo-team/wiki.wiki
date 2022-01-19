@@ -1,6 +1,23 @@
 **C**ascading **S**tyle **S**heets : feuilles de style en cascade. Voir aussi [[design]], [[html]], [[javascript]], [[bootstrap css]], [[tachyons]], [[famo.us]], [[blueprint css]], [[compile to css]]...
 
-## Liens rapides
+## Introduction
+
+```css
+:root {
+   --safe-area-inset-top:    env(safe-area-inset-top,    0px);
+}
+
+[data-o-theme="dark--colorhunt212"] {
+   --o⋄dtoken⁚fg--h: 42;
+}
+```
+
+```html
+<body class="o⋄top-container" data-o-theme="dark--default">
+```
+
+
+Liens rapides
 * https://web.dev/learn/css/
 * +++ https://web.dev/patterns/layout/
   * https://csslayout.io/patterns
