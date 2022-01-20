@@ -1,0 +1,26 @@
+
+
+Config
+```
+# https://github.com/ytdl-org/youtube-dl/blob/master/README.md
+
+--format bestaudio[ext=mp3]/bestaudio[ext=m4a]/bestaudio
+
+-o ~/Documents/%(release_date)s-%(id)s-%(title)s.%(ext)s
+```
+
+Command line
+```
+
+youtube-dl https://www.youtube.com/watch?v=rcpWczW32Oo -v --list-formats
+
+youtube-dl https://www.youtube.com/watch?v=rcpWczW32Oo -v --extract-audio --embed-thumbnail
+
+## tests
+
+youtube-dl https://www.youtube.com/watch?v=rcpWczW32Oo -s -v --get-id --get-duration --get-filename --get-format --list-formats
+
+ --format mp3
+
+```
+
