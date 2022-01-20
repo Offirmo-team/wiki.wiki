@@ -4,7 +4,13 @@
 https://www.reddit.com/r/youtubedl/
 
 
+
 ## Installation
+
+Select a fork!
+* original
+* forked https://github.com/yt-dlp/yt-dlp/
+
 
 ```bash
 brew install ffmpeg youtube-dl
