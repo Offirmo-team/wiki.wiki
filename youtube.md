@@ -1,4 +1,16 @@
 
+## Introduction
+
+https://www.reddit.com/r/youtubedl/
+
+
+## Installation
+
+```bash
+brew install ffmpeg youtube-dl
+```
+
+## Utilisation
 
 Config
 ```
