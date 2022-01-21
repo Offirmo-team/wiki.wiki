@@ -13,7 +13,11 @@ Select a fork!
 
 
 ```bash
-brew install ffmpeg youtube-dl
+brew install ffmpeg
+
+## select a fork
+brew install yt-dlp/taps/yt-dlp
+brew install youtube-dl
 ```
 
 ## Utilisation
