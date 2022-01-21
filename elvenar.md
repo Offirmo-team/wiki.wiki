@@ -32,6 +32,7 @@ Chapters
   * completed 20 Dec 2021
 * (11) halflings...
   * (Christmas break)
+  * portal L4 completed 21 Jan 2022
 * (12) elementals
 * (13) Amuni
 * (14) constructs
