@@ -35,6 +35,7 @@ Opinions
   * Tough-as-Nails Boss Fights
 * 2021 https://brignews.com/2021/12/07/the-witcher-3-is-a-better-rpg-experience-than-skyrim/
 * 2021 Being A Human In RPGs Isn't Boring https://www.thegamer.com/a-love-letter-to-the-human-races-in-rpgs/
+* 2021 top PS4 PS5 RPGs https://www.pushsquare.com/features/game-of-the-year-best-ps5-ps4-rpg-of-2021
 
 
 ## éthique
