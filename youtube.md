@@ -6,7 +6,6 @@
 
 ### Installation
 
-
 Select a fork! https://www.reddit.com/r/youtubedl/
 * original 
 * forked https://github.com/yt-dlp/yt-dlp/
@@ -22,6 +21,27 @@ brew install youtube-dl
 
 ### Utilisation
 
+### yt-dlp
+
+Config `~/.config/yt-dlp/config`
+```
+# https://github.com/yt-dlp/yt-dlp/#configuration
+
+--split-chapters
+
+--format bestaudio[ext=mp3]/bestaudio[ext=m4a]/bestaudio
+
+--output ~/Documents/%(release_date)s-%(id)s-%(title)s.%(ext)s
+
+--output chapter:~/Documents/from--[%(id)s]%(title)s/%(section_title)s.%(ext)s
+
+```
+
+```bash
+yt-dlp --verbose https://www.youtube.com/watch?v=rcpWczW32Oo
+```
+
+#### youtube-dl
 Config
 ```
 # https://github.com/ytdl-org/youtube-dl/blob/master/README.md
