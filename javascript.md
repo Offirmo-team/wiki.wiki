@@ -35,6 +35,7 @@ Advocacy
 * 2020 https://developers.slashdot.org/story/20/10/25/0239229/does-python-need-to-change
 * 2020 https://developers.slashdot.org/story/20/10/25/190257/java-geeks-discuss-the-war-for-the-browser-and-the-state-of-java-modularization
 * -- 2020 https://www.zdnet.com/google-amp/article/another-one-line-npm-package-breaks-the-javascript-ecosystem/
+* ~2019 https://www.swyx.io/js-tooling Why JavaScript Tooling Sucks
 * 2018 competition: dart 2 https://medium.com/dartlang/dart-2-stable-and-the-dart-web-platform-3775d5f8eac7
 * ++ 2018https://twitter.com/TheLarkInn/status/1006746626617008128
 * +++ "Retiring Python as a Teaching Language" -> in favor of JavaScript http://prog21.dadgum.com/203.html 
