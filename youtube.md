@@ -66,3 +66,5 @@ youtube-dl https://www.youtube.com/watch?v=rcpWczW32Oo -s -v --get-id --get-dura
 
 ```
 
+#### Trivia
+* https://yro.slashdot.org/story/20/11/21/0554250/after-restoring-youtube-dl-github-revamps-its-copyright-takedown-policy
