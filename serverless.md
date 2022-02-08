@@ -9,12 +9,13 @@ Voir aussi [[serveur]], [[AWS]], [[Solutions de sécurité fullstack]], [[auth]]
 
 Spécificités: https://github.com/puresec/sas-top-10
 
-Attention aux boucles https://medium.com/@asankha/lambda-programming-errors-that-could-cost-you-thousands-of-dollars-a-day-265dfac354f
 
 
 ## Utilisation
 
 ### Architecture
+* 2022 https://medium.com/@andrewjr350/aws-general-design-principles-in-serverless-applications-a9d040428650
+* Attention aux boucles https://medium.com/@asankha/lambda-programming-errors-that-could-cost-you-thousands-of-dollars-a-day-265dfac354f
 * https://thenewstack.io/serverless-architecture-five-design-patterns/
 * websockets: Fanout https://hackernoon.com/serverless-websockets-with-aws-lambda-fanout-15384bd30354
 
