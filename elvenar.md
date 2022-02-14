@@ -41,3 +41,5 @@ Chapters
 * (17) Unur
 * (18) Team spirit
 * (19) revenge of the exile
+
+https://docs.google.com/document/d/1rYzctrGeM6YyiKpsVr7dVPdVcjoZ9yEe38FgCm22sl4/edit
