@@ -5,7 +5,9 @@ What is a RPG ?
 * http://sinisterdesign.net/what-makes-an-rpg-an-rpg-a-universal-definition/
 * http://zelda.gamepedia.com/RPG
 * http://www.futurehousepublishing.com/5-essential-things-every-good-fantasy-book-needs/
-  *
+  * map
+  * dragon
+  * ...
 
 
 Key elements of an RPG:
