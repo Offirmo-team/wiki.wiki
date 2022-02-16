@@ -8,6 +8,7 @@ What is a RPG ?
   * map
   * dragon
   * ...
+* sub-genres: Action RPG, Dungeon Crawling, MUD, MMORPG, Roguelike, Tactical RPG https://en.wikipedia.org/wiki/Role-playing_video_game
 
 
 Key elements of an RPG:
