@@ -2,9 +2,13 @@
 Links
 * Official
   * https://en.elvenar.com/
+  * Forums
+  * Wiki
+    * https://en.wiki.elvenar.com/index.php?title=Main_Events_Overview
 * Community
-  * https://www.elvenstats.com/player/en3/849252085
-  * fellowship https://www.elvenstats.com/fellowship/en3/287
+  * elvenstats
+    * https://www.elvenstats.com/player/en3/849252085
+    * fellowship https://www.elvenstats.com/fellowship/en3/287
   * https://elvengems.com/
   * https://idavis-elvenar.github.io/buildings.html
 
@@ -33,7 +37,9 @@ Chapters
 * (11) halflings...
   * (Christmas break)
   * portal L4 completed 21 Jan 2022
+  * completed ~14 Feb 2022
 * (12) elementals
+  * ...
 * (13) Amuni
 * (14) constructs
 * (15) Elvenar
