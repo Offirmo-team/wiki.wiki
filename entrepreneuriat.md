@@ -3,6 +3,7 @@
 *<The reality is that “entrepreneur” is not a job title. It is the state of mind of people who want to alter the future. (It certainly isn’t limited to Silicon Valley types seeking venture capital.)>*<br />
 - Guy Kawasaki in [[The Art Of Start]]
 
+* +++ 2022 https://onlineornot.com/what-learned-running-saas-for-year
 * +++ 2016 https://justinjackson.ca/want/
 * http://www.paulgraham.com/corpdev.html + other posts
 
