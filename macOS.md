@@ -195,6 +195,15 @@ sudo vim /private/etc/hosts
 * dropbox https://www.dropbox.com/install
 
 
+## misc
+
+### gaming
+https://github.com/iVoider/PlayCover
+
+### i devices
+https://imazing.com/
+
+
 ## Problèmes rencontrés
 
 ### inbootable: single user mode
