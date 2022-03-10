@@ -194,6 +194,7 @@ https://interfaceingame.com/games/?genres=rpg
 * 1993 Doom https://games.slashdot.org/story/18/12/11/1513205/doom-turns-25-the-fps-that-wowed-players-gummed-up-servers-and-enraged-admins
 * 1992 https://en.wikipedia.org/wiki/Legends_of_Future_Past
 * 1991 ZZT https://museumofzzt.com/about-zzt
+* 1989 SimCity "open ended with no combat" https://web.archive.org/web/19991111181743/http://gamespot.com/features/maxis/index.html
 * 1980 https://blog.kongregate.com/mvp-like-nintendo-in-1980/
 * 1971 https://www.smithsonianmag.com/innovation/how-you-wound-playing-em-oregon-trailem-computer-class-180959851/
 * "boomer shooters" https://www.youtube.com/watch?v=dXCOKpJcYZU
