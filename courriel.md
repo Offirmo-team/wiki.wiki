@@ -6,6 +6,7 @@ Attention au SPAM !
 
 ## Futur
 * Superhuman https://techcrunch.com/2019/06/27/my-six-months-with-30-month-email-service-superhuman/
+* Newton https://newtonhq.com/
 * 2019 https://www.fastcompany.com/90260656/beyond-gmail-the-new-race-to-reinvent-your-inbox
 * 2019 https://tech.slashdot.org/story/19/06/21/2233229/should-slack-like-chat-clients-replace-email
 
