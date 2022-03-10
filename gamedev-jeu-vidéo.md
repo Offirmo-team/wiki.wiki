@@ -4,6 +4,7 @@ Voir aussi [[RPG]], [[incremental games]], [[scénario]], [[création de monde]]
 ## Introduction
 
 ### Expérience
+* 2022 https://www.erichgrunewald.com/posts/what-made-world-of-warcrafts-environments-so-compelling/
 * 2020 https://games.slashdot.org/story/20/10/10/1535254/after-six-years-of-development-amazon-kills-its-game-crucible-within-five-months
 * Stardew Valley https://apps.apple.com/au/story/id1440669118
 * 2020 https://bestreamer.com/gaming/most-played-mmorpg-2019/
@@ -187,6 +188,8 @@ https://interfaceingame.com/games/?genres=rpg
 
 ## Histoire
 * 2017 https://en.wikipedia.org/wiki/PUBG:_Battlegrounds battle royale
+* 2002 https://en.wikipedia.org/wiki/Dwarf_Fortress
+* WoW ?
 * 1993 https://www.kotaku.com.au/2021/06/1997-was-probably-the-best-year-for-video-games/
 * 1993 Doom https://games.slashdot.org/story/18/12/11/1513205/doom-turns-25-the-fps-that-wowed-players-gummed-up-servers-and-enraged-admins
 * 1992 https://en.wikipedia.org/wiki/Legends_of_Future_Past
