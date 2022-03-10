@@ -4,6 +4,7 @@ Voir aussi [[bitcoin]], [[ethereum]], [[blockchain]]...
 Voir [[blockchain]]
 
 Advocacy
+* - 2022/02 https://yro.slashdot.org/story/22/02/27/0144255/bitconnect-founder-indicted-over-24-billion-cryptocurrency-ponzi-scheme
 * - 2022/02 https://slashdot.org/story/22/02/02/2248245/why-is-matt-damon-shilling-for-crypto
 * - 2022/01 https://news.slashdot.org/story/22/01/31/0318208/wikimedia-foundation-urged-to-stop-accepting-cryptocurrency-donations
 * - 2022/01 https://slashdot.org/story/22/01/28/2337241/crypto-co-founder-revealed-to-be-infamous-fraudster-investors-shaken
