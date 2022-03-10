@@ -20,7 +20,7 @@ Attention au SPAM !
 * unsubscribe
 * categories
 * email management disorder https://goomics.net/26/
-
+* https://tech.slashdot.org/story/22/02/25/1312216/uk-social-media-users-could-get-power-to-block-anonymous-accounts
 
 
 ## Sécurité
