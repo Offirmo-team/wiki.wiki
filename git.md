@@ -387,6 +387,9 @@ https://medium.com/@porteneuve/30-git-cli-options-you-should-know-about-15423e87
 
 ## Problèmes rencontrés
 
+### security
+https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository
+
 ### Résoudre tous les problèmes
 * Oh shit, git! http://ohshitgit.com/
 * http://justinhileman.info/article/git-pretty/full/
