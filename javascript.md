@@ -32,6 +32,7 @@ Tests
 
 Advocacy
 * 2021 https://developers.slashdot.org/story/20/12/04/2139202/javascript-turns-25
+* 2020 https://www.swyx.io/js-third-age/ 3rd age of JS
 * 2020 https://developers.slashdot.org/story/20/10/25/0239229/does-python-need-to-change
 * 2020 https://developers.slashdot.org/story/20/10/25/190257/java-geeks-discuss-the-war-for-the-browser-and-the-state-of-java-modularization
 * -- 2020 https://www.zdnet.com/google-amp/article/another-one-line-npm-package-breaks-the-javascript-ecosystem/
