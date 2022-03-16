@@ -1,21 +1,29 @@
 Voir aussi [[développement mobile]], [[Cordova]], [[iOs]]...
 
 
-## Appareils
+## Utilisation
+
+### Appareils
 * https://oneplus.net/
 * https://www.essential.com/
 * https://store.google.com/category/phones
 * http://www.samsung.com/sg/smartphones/finder/
 
-
-## exotique
+exotique
 * +++ http://www.jide.com/remixos
 * https://www.indiegogo.com/projects/chuwi-surbook-affordable-2-in-1-intel-pc-tablet--3#/
 
+### emulation
+* ld player
+* memuplay
 
-## Installation
 
-### Android Studio
+
+## dev
+
+### Installation
+
+Android Studio
 http://tools.android.com/download/studio/stable
 * Note : inclus Intel® Hardware Accelerated Execution Manager (Intel® HAXM)
 
