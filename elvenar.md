@@ -12,6 +12,7 @@ Links
   * https://elvengems.com/
   * https://idavis-elvenar.github.io/buildings.html
   * https://idavis-elvenar.github.io/events.html#quests
+  https://docs.google.com/document/d/19tt6Qv3c1yFD4PpgexHYVRkGQgg4xjwu7WaP457eOjs/edit
 
 Tools
 * https://www.elvenarchitect.com/
