@@ -11,6 +11,7 @@ Links
     * fellowship https://www.elvenstats.com/fellowship/en3/287
   * https://elvengems.com/
   * https://idavis-elvenar.github.io/buildings.html
+  * https://idavis-elvenar.github.io/events.html#quests
 
 Tools
 * https://www.elvenarchitect.com/
