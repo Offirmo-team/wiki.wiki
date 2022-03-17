@@ -63,7 +63,8 @@ https://developer.mozilla.org/en-US/docs/Web/HTML/Element/a
 * https://bradleytaunt.com/html-like-1999/
 
 ### Head
-https://github.com/JonKaric/head
+* https://github.com/JonKaric/head
+* https://css-tricks.com/explain-the-first-10-lines-of-twitter-source-code/
 
 ### Base template
 * http://fr.html5boilerplate.com/
