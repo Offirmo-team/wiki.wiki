@@ -5,7 +5,7 @@ Voir aussi [[html]], [[css]], [[API web]], [[appli web]], [[navigateur]], [[dév
 * ++++ Overall https://github.com/kamranahmedse/developer-roadmap
 * +++ overall concepts https://almanac.httparchive.org/en/2021/table-of-contents
 * +++ https://yangshun.github.io/front-end-interview-handbook/
-* https://css-tricks.com/explain-the-first-10-lines-of-twitter-source-code/
+
 * https://github.com/donnemartin/system-design-primer
 * events https://domevents.dev/
 
