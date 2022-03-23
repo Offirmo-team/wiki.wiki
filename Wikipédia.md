@@ -11,6 +11,7 @@ https://fr.wikipedia.org/wiki/Wikip%C3%A9dia:Accueil_principal
 
 ## Histoire
 https://fr.wikipedia.org/wiki/Histoire_de_Wikip%C3%A9dia
+* 2022/03 https://news.slashdot.org/story/22/03/21/2239228/russians-are-racing-to-download-wikipedia-before-it-gets-banned
 * 1er wiki et origine du nom http://c2.com/cgi/wiki
 * https://fr.wikipedia.org/wiki/Wikip%C3%A9dia_en_fran%C3%A7ais
 * https://fr.wikibooks.org/wiki/Wikip%C3%A9dia/D%C3%A9couvrir_Wikip%C3%A9dia/Pr%C3%A9sentation_et_contexte
