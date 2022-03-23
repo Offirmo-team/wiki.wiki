@@ -346,6 +346,7 @@ SOLID (object-oriented design) http://en.wikipedia.org/wiki/SOLID_(object-orient
 * https://dev.to/bosepchuk/a-code-review-checklist-prevents-stupid-mistakes-o6
 
 ### Nommage
+* +++ https://ruudvanasseldonk.com/2022/03/20/please-put-units-in-names
 * +++ https://v8.dev/docs/respectful-code
 * https://linux.slashdot.org/story/20/07/11/2037250/the-linux-team-approves-new-neutral-terminology
 * +++ https://hackernoon.com/software-complexity-naming-6e02e7e6c8cb
