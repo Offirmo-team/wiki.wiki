@@ -4,7 +4,7 @@ Voir aussi [[bitcoin]], [[ethereum]], [[blockchain]]...
 Voir [[blockchain]]
 
 Advocacy
-* ++ 2022/03 https://slashdot.org/story/22/03/16/2019248/ukraines-zelenskyy-signs-virtual-assets-bill-into-law-legalizing-crypto
+* ++ 2022/03 https://slashdot.org/story/22/03/16/2019248/ukraines-zelenskyy-signs-virtual-assets-bill-into-law-legalizing-crypto https://slashdot.org/story/22/03/14/2030233/russians-liquidating-crypto-in-the-uae-to-seek-safe-havens
 * - 2022/02 https://yro.slashdot.org/story/22/02/27/0144255/bitconnect-founder-indicted-over-24-billion-cryptocurrency-ponzi-scheme
 * - 2022/02 https://slashdot.org/story/22/02/02/2248245/why-is-matt-damon-shilling-for-crypto
 * - 2022/01 https://news.slashdot.org/story/22/01/31/0318208/wikimedia-foundation-urged-to-stop-accepting-cryptocurrency-donations
