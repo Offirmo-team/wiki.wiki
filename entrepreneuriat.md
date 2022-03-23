@@ -12,13 +12,24 @@
 http://blog.fastmonkeys.com/
 
 
+## marketing
+* https://www.ycombinator.com/library/20-deck
+
+
 ## Modèles
 * veille http://www.producthunt.com/
 
 * http://www.businessnewsdaily.com/4901-best-app-makers-creators.html
 
 
+## outils
+* VPN https://tailscale.com/blog/free-plan/
+* dashlane
+
+
+
 ## Légal
+Legal Concepts for Founders https://handbook.clerky.com/
 
 ### statut
 …
