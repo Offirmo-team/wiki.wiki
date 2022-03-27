@@ -5,9 +5,25 @@ Voir aussi [[html]], [[css]], [[API web]], [[appli web]], [[navigateur]], [[dév
 * ++++ Overall https://github.com/kamranahmedse/developer-roadmap
 * +++ overall concepts https://almanac.httparchive.org/en/2021/table-of-contents
 * +++ https://yangshun.github.io/front-end-interview-handbook/
-
 * https://github.com/donnemartin/system-design-primer
 * events https://domevents.dev/
+
+Concepts
+* "small tech" = Small Tech is…
+  * easy to use
+  * personal
+  * private by default
+  * share alike
+  * peer to peer
+  * interoperable
+  * zero knowledge
+  * non-commercial
+  * non-colonial
+  * inclusive
+* web0 https://web0.small-web.org/
+* "small web" https://ar.al/2020/08/07/what-is-the-small-web/
+* web3 = decentralisation + blockchain + NFTs + metaverse
+* web 2.0
 
 
 Architecture
