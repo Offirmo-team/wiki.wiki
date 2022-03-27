@@ -15,6 +15,9 @@ http://blog.fastmonkeys.com/
 ## marketing
 * https://www.ycombinator.com/library/20-deck
 
+## Funding
+https://galion.exe.vc/
+
 
 ## Modèles
 * veille http://www.producthunt.com/
