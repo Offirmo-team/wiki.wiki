@@ -8,8 +8,9 @@
 * http://www.paulgraham.com/corpdev.html + other posts
 
 
-## MVP
+## MVP / MLP
 http://blog.fastmonkeys.com/
+* MLP https://userpilot.com/blog/build-minimum-lovable-mlp-product/
 
 
 ## marketing
