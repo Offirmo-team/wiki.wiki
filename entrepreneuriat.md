@@ -8,13 +8,63 @@
 * http://www.paulgraham.com/corpdev.html + other posts
 
 
-## MVP / MLP
+## marketing
+* https://www.ycombinator.com/library/20-deck
+
+
+## delivery
+
+### MVP / MLP
 http://blog.fastmonkeys.com/
 * MLP https://userpilot.com/blog/build-minimum-lovable-mlp-product/
 
+### alpha / beta / EAP
 
-## marketing
-* https://www.ycombinator.com/library/20-deck
+> But what exactly are EAPs (Early Access Programs)? There are no guiding principles of what an EAP is.
+
+> What type of features or products necessitate an EAP; a new feature, a new function of a feature, a new product, etc?
+
+> What is the goal of an EAP?
+
+> Is feedback a necessary part of an EAP?
+
+> When do we use an EAP versus one of our other rituals (like customer interviews)? Where do EAPs fit in TAW?
+
+> Are EAPs their own process, or is it just a stage within the broader release schedule?
+
+> How do we recruit users for EAPs, and how do we focus to our target audience? Do we enable an EAP for everyone, then sort after the fact, or only turn the FF on for the target groups?
+
+> Who owns the EAP process within a project?
+
+> What does an EAP look like to users? Are there consistent factors, or should every one be unique?
+
+
+* Sometimes we use them to gather feedback or validate milestones:
+* Other times we use an EAP as a soft-launch of a new product
+* Sometimes users opt into them
+* Other times they’re turned on for everyone (with admin approval):
+* Sometimes we solicit feedback at the end of the EAPs with a survey done through a service like Qualtrics and that data is used to draw conclusions
+* Other times the EAP is basically a Beta launch that leads to GA, come hell or high water
+
+Why?
+* Validate a hypothesis and gather product feedback
+* Identify appetite for and market fit of a feature
+* Beta test features and user acceptance testing
+
+
+
+
+
+
+
+
+todo list
+* prepare comms
+* identify target audience
+
+
+
+
 
 ## Funding
 https://galion.exe.vc/
