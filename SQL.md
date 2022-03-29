@@ -15,6 +15,7 @@ https://bobby-tables.com/
 ## Concepts
 * joins
   * cheatsheet https://devhints.io/sql-join
+  * https://www.w3schools.com/sql/sql_join.asp
 * upsert
 * transaction / rollback
 * connection pool
