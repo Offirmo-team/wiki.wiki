@@ -32,6 +32,8 @@ Références
   * notches https://www.businessinsider.com.au/best-smartphone-notches-ranked-2018-9
 
 Autres
+* humour worst practices https://userinyerface.com/game.html
+* humour https://theoatmeal.com/comics/design_hell
 * empty spaces https://www.useronboard.com/onboarding-ux-patterns/empty-states/
 * http://uxdesign.cc/
 * +++ bonnes pratiques http://goodui.org/ (http://improve.goodui.org/)
