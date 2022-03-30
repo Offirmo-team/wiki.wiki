@@ -8,6 +8,7 @@ https://www.wikidata.org/
 * +++ http://fr.slideshare.net/_Emw/an-ambitious-wikidata-tutorial
 * ++ http://fr.slideshare.net/_Emw/wikidata-for-libraries-and-archives
 * ++ http://fr.slideshare.net/_Emw/wikidata-for-libraries-and-archives slides 38, 45
+* https://www.wikidata.org/wiki/Wikidata:Glossary
 * https://www.wikidata.org/wiki/Help:Contents
 * https://www.wikidata.org/wiki/Help:FAQ
 
