@@ -42,8 +42,9 @@ Chapters
   * completed ~14 Feb 2022
 * (12) elementals
   * portal L4 completed 13 Mar 2022
-  * ...
+  * completed 31 Mar 2022 (last research 2d ago)
 * (13) Amuni
+  * ...
 * (14) constructs
 * (15) Elvenar
 * (16) Embassies
