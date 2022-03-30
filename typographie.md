@@ -10,6 +10,7 @@ Voir aussi [[UX]]
   1. http://practicaltypography.com/summary-of-key-rules.html
   * http://practicaltypography.com/system-fonts.html
   * http://practicaltypography.com/helvetica-and-arial-alternatives.html
+* 2022 https://medium.engineering/typography-is-impossible-5872b0c7f891
 
 ## Utilisation
 
