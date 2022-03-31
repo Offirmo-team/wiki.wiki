@@ -20,7 +20,7 @@ Concepts
   * non-commercial
   * non-colonial
   * inclusive
-
+* humane tech https://www.humanetech.com/course
 * web0 https://web0.small-web.org/
 * "small web" https://ar.al/2020/08/07/what-is-the-small-web/
 * 2022 https://tech.slashdot.org/story/22/03/27/1757236/the-plain-text-internet-is-coming
