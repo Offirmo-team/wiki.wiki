@@ -125,7 +125,8 @@ https://linux.slashdot.org/story/21/10/15/2031242/pine64-announces-updated-pinep
 * sauvegarder pages ouvertes dans Safari, FF si nécessaire
 * SmartSpending
 * TransferWise: dans settings, autoriser l'appli comme trusted
-
+* revente:
+  * https://9to5mac.com/2022/03/18/how-to-factory-reset-iphone/
 
 
 
