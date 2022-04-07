@@ -10,13 +10,19 @@
 
 ## marketing
 * https://www.ycombinator.com/library/20-deck
+* https://www.anaspiringfounder.com/marketing-playbook-for-early-stage-founders
+
+todo list
+* prepare comms
+* identify target audience
+
 
 
 ## delivery
 
 ### MVP / MLP
 http://blog.fastmonkeys.com/
-* MLP https://userpilot.com/blog/build-minimum-lovable-mlp-product/
+* $$$ MLP https://userpilot.com/blog/build-minimum-lovable-mlp-product/
 
 ### alpha / beta / EAP
 
@@ -58,12 +64,8 @@ Why?
 
 
 
-todo list
-* prepare comms
-* identify target audience
-
-
-
+## idea / product / refine
+https://www.producthunt.com/stories/these-bootstrapping-makers-always-start-by-validating-their-ideas
 
 
 ## Funding
