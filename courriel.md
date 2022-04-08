@@ -12,6 +12,8 @@ Attention au SPAM !
 * 2019 https://tech.slashdot.org/story/19/06/21/2233229/should-slack-like-chat-clients-replace-email
 
 ### Rétrospective / disruption
+* 2022 https://www.producthunt.com/posts/inbox-shield-by-leave-me-alone
+* replace https://parcel.io/
 * 2021 modèle économique? https://www.gated.com/
 * 2021 https://slashdot.org/story/21/08/09/2121239/what-are-stores-even-thinking-with-all-these-emails
 * 2021 https://simonandrews.ca/articles/how-to-set-up-spf-dkim-dmarc https://www.alexblackie.com/articles/email-authenticity-dkim-spf-dmarc/
