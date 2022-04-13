@@ -100,12 +100,9 @@ https://capnproto.org/
 
 ### Fails
 
-* 2012 https://netflixtechblog.com/a-closer-look-at-the-christmas-eve-outage-d7b409a529ee
+
 * https://www.facebook.com/notes/facebook-engineering/more-details-on-todays-outage/431441338919/
 * 2014 http://www.joyent.com/blog/postmortem-for-outage-of-us-east-1-may-27-2014
-[[AWS]]
-* https://aws.amazon.com/fr/message/680587/
-[[github]]
 * +++ http://nowiknow.com/null-is-void/
 * https://github.com/blog/1364-downtime-last-saturday
 * https://github.com/blog/744-today-s-outage
@@ -114,13 +111,14 @@ https://capnproto.org/
 * https://github.com/blog/1759-dns-outage-post-mortem
 Twitter
 * perfs http://www.wired.com/wiredenterprise/2013/09/the-second-coming-of-java/
-Illiad
-* http://blog.fasterize.com/post/54606045182/post-mortem-suite-a-lindisponibilite-dilliad-le http://forum.online.net/index.php?/topic/3332-incident-coupure-salle-103-rapport-dincident/
-Oracle
+* 2013 Illiad https://www.fasterize.com/fr/blog/post-mortem-suite-a-lindisponibilite-dilliad-le/ http://forum.online.net/index.php?/topic/3332-incident-coupure-salle-103-rapport-dincident/
+* 2012/12/24 AWS script
+  * https://aws.amazon.com/fr/message/680587/
+  * https://netflixtechblog.com/a-closer-look-at-the-christmas-eve-outage-d7b409a529ee
 * http://www.paritynews.com/2012/10/13/432/oracle-website-down-says-hello-world/
-Azure
-* http://blog.scalyr.com/2012/03/13/the-azure-outage-time-is-a-spof-leap-day-doubly-so/
-* http://blogs.msdn.com/b/windowsazure/archive/2012/03/09/summary-of-windows-azure-service-disruption-on-feb-29th-2012.aspx
+* 2012/02/29 Azure leap day
+  * https://azure.microsoft.com/en-us/blog/summary-of-windows-azure-service-disruption-on-feb-29th-2012/
+  * http://highscalability.com/blog/2012/3/14/the-azure-outage-time-is-a-spof-leap-day-doubly-so.html
 Autres
 * http://www.browserstack.com/attack-and-downtime-on-9-November
 Le Monde attentats de Belgique
