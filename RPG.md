@@ -21,6 +21,7 @@ Key elements of an RPG:
 * User interface and graphics
 * Story and setting
 * Open world
+  * 2022 https://www.thegamer.com/elden-ring-open-world-morrowind/
   * https://en.wikipedia.org/wiki/Open_world
   * https://gamingideology.com/2021/11/04/why-do-you-say-that-the-end-of-the-rpg-track-is-far-more-than-the-big-world-in-front-of-you/
   * https://www.thegamer.com/skyrim-rpg-discovery-main-quest-dragonborn/
@@ -68,6 +69,7 @@ TODO
 * https://www.kotaku.com.au/2019/09/22-years-later-a-major-milestone-for-rpgs-is-finally-coming-west/
 
 ### classes
+* 2022 https://www.thegamer.com/elden-ring-starting-classes-tips/
 * 2019 https://www.statista.com/statistics/276318/distribution-of-world-of-warcraft-characters-by-class/
 
 ### Butin / items
