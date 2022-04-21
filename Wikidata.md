@@ -6,7 +6,6 @@ https://www.wikidata.org/
 "Wikidata is a free linked database that can be read and edited by humans and machines."
 
 * +++ http://fr.slideshare.net/_Emw/an-ambitious-wikidata-tutorial
-* ++ http://fr.slideshare.net/_Emw/wikidata-for-libraries-and-archives
 * ++ http://fr.slideshare.net/_Emw/wikidata-for-libraries-and-archives slides 38, 45
 * https://www.wikidata.org/wiki/Wikidata:Glossary
 * https://www.wikidata.org/wiki/Help:Contents
@@ -59,7 +58,11 @@ References – Source of claim; provenance – “... stated in (P248) 1860 Unit
 Voir page [[SPARQL]]
 
 
-## API
+## Utilisation
+
+https://www.wikidata.org/wiki/Wikidata:How_to_use_data_on_Wikimedia_projects
+
+### API
 https://www.wikidata.org/wiki/Wikidata:Data_access
 
 ### Mediawiki
@@ -79,15 +82,17 @@ https://www.wikidata.org/wiki/Wikidata:Data_access
 * https://www.wikidata.org/wiki/Wikidata:Database_download
 
 
+
 ## libs
+https://www.wikidata.org/wiki/Wikidata:Tools/For_programmers
 
 ### node.js
 * https://github.com/maxlath/wikidata-sdk
-* liens ici https://github.com/inventaire/inventaire#powered-by
+* liens ici https://github.com/inventaire/inventaire
+* https://github.com/cwrc/wikidata-entity-lookup
 
 ```
 npm install wikidata-sdk
-jspm install npm:wikidata-sdk
 ```
 
 ## Outils
