@@ -49,9 +49,7 @@ Exotiques
 
 
 ## [[Chrome]]
-
-
-## [[Edge]]
+see also [[google]]
 
 
 ## [[Firefox]]
@@ -60,15 +58,27 @@ Fonctionnement
 * https://mozillagfx.wordpress.com/2017/09/21/introduction-to-webrender-part-1-browsers-today/
 
 
-## [[internet explorer]]
+
+## [[Safari]]
+https://developer.apple.com/documentation/webkit/safari_tools_and_features/optimizing_your_website_for_safari
+
+
+
+## Autres
+
+* https://www.ekioh.com/flow-browser/
+
+
+### [[Opera]]
+
+
+### [[Edge]]
+
+
+### (legacy) [[internet explorer]]
 Free Virtual Machines from IE8 to MS Edge https://developer.microsoft.com/en-us/microsoft-edge/tools/vms/
 
 * manga ;) https://manganelo.com/chapter/at918385/chapter_1
 
-
-## [[Opera]]
-
-## [[Safari]]
-https://developer.apple.com/documentation/webkit/safari_tools_and_features/optimizing_your_website_for_safari
 
 
