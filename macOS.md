@@ -2,6 +2,12 @@ Voir aussi [[iDevice]], [[Windows]], [[Linux]], [[BÉPO]], [[dev env]]...
 
 https://github.com/Offirmo/open-source-dev-env
 
+online emulation
+* https://system7.app/
+* https://macos8.app/
+* https://blog.persistent.info/2022/03/blog-post.html
+
+
 ## Sécurité
 https://github.com/drduh/macOS-Security-and-Privacy-Guide (couvre aussi l'installation)
 
