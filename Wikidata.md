@@ -87,6 +87,7 @@ https://www.wikidata.org/wiki/Wikidata:Data_access
 https://www.wikidata.org/wiki/Wikidata:Tools/For_programmers
 
 ### node.js
+* https://www.npmjs.com/package/@entitree/helper
 * https://github.com/maxlath/wikidata-sdk
 * liens ici https://github.com/inventaire/inventaire
 * https://github.com/cwrc/wikidata-entity-lookup
