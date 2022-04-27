@@ -83,6 +83,7 @@ Techniques
 * dark mode (2021) https://www.litmus.com/blog/the-ultimate-guide-to-dark-mode-for-email-marketers/
 
 Outils
+* https://documentation.mjml.io/
 * https://litmus.com
 * http://mailin.io/
 * [[mandrill]]
