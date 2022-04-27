@@ -122,3 +122,7 @@ Vu lors d'une mauvaise initialisation de mocha :
 
 ### Error: Mismatched anonymous define() module
 Erreur de chemin / nom de modules dans les deps require.js : vérifiez bien !
+
+### no tests
+1. attention aux globs, doivent être entre `'quotes'` pour que node-glob s'active et pas bash
+2. y a-t-il vraiment des tests? attention à seulement `describe`
