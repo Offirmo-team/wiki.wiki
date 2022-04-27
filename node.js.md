@@ -62,6 +62,37 @@ intéressant
 * ssjs injection https://medium.com/@indepthtechio/node-js-server-side-javascript-injection-detection-exploitation-5ec2491f9535
 * https://blog.risingstack.com/node-js-security-checklist/
 
+
+## Langage
+
+### modules
+
+Ancien compatible
+```json
+	"esnext": "dist/src.es2021/index.js",
+	"module": "dist/src.es2021/index.js",
+	"main": "dist/src.es2021.cjs/index.js",
+	"typings": "dist/src.es2021.cjs/index.d.ts",
+	"source": "src/index.ts",
+	"sideEffects": false,
+```
+
+Moderne compatible
+* keep typings to show that the module is typescript compatible:
+```json
+	"type": "module",
+	"module": "dist/src.es2021/index.js",
+	"typings": "dist/src.es2021.cjs/index.d.ts",
+	"main": "dist/src.es2021.cjs/index.js",
+	"source": "src/index.ts",
+	"sideEffects": false,
+```
+
+Spec: https://nodejs.org/api/packages.html  https://www.typescriptlang.org/docs/handbook/esm-node.html
+
+
+## Utilisation
+
 ### express
 Pour express, voir la page dédiée [[express.js]]
 
