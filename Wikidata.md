@@ -5,9 +5,13 @@ https://www.wikidata.org/
 ## Introduction
 "Wikidata is a free linked database that can be read and edited by humans and machines."
 
+Demo: https://www.wikidata.org/wiki/Q42
+
 * +++ http://fr.slideshare.net/_Emw/an-ambitious-wikidata-tutorial
 * ++ http://fr.slideshare.net/_Emw/wikidata-for-libraries-and-archives slides 38, 45
+* https://www.wikidata.org/wiki/Wikidata:Introduction
 * https://www.wikidata.org/wiki/Wikidata:Glossary
+* https://www.wikidata.org/wiki/Wikidata:Contribute
 * https://www.wikidata.org/wiki/Help:Contents
 * https://www.wikidata.org/wiki/Help:FAQ
 
@@ -59,6 +63,8 @@ Voir page [[SPARQL]]
 
 
 ## Utilisation
+
+Need to get confirmed! https://www.wikidata.org/wiki/Wikidata:Protection_policy
 
 https://www.wikidata.org/wiki/Wikidata:How_to_use_data_on_Wikimedia_projects
 
