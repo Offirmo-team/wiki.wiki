@@ -5,7 +5,11 @@ https://www.wikidata.org/
 ## Introduction
 > "Wikidata is a free linked database that can be read and edited by humans and machines."
 
-> **Wikipedia** is for encyclopedia content, **Wikimedia Commons** is a repository of media files, and **Wiktionary** provides definitions and lexical information about words. In **Wikidata**, the focus is structured data. 
+> **Wikipedia** is for encyclopedia content, **Wikimedia Commons** is a repository of media files, and **Wiktionary** provides definitions and lexical information about words.
+>
+> In **Wikidata**, the focus is structured data.
+>
+> This makes it possible for humans and computers alike to use the data. Structured data also opens up a whole lot of amazing opportunities you'll learn more about at a later point. 
 
 Demo: https://www.wikidata.org/wiki/Q42
 
