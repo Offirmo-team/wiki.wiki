@@ -3,13 +3,18 @@ Un projet d' [[open data]]. Voir aussi [[Wikipédia]], [[Mediawiki]]...
 https://www.wikidata.org/
 
 ## Introduction
-"Wikidata is a free linked database that can be read and edited by humans and machines."
+> "Wikidata is a free linked database that can be read and edited by humans and machines."
+
+> **Wikipedia** is for encyclopedia content, **Wikimedia Commons** is a repository of media files, and **Wiktionary** provides definitions and lexical information about words. In **Wikidata**, the focus is structured data. 
 
 Demo: https://www.wikidata.org/wiki/Q42
 
+1. https://www.wikidata.org/wiki/Wikidata:Introduction
+1. https://www.wikidata.org/wiki/Wikidata:Tours
+
 * +++ http://fr.slideshare.net/_Emw/an-ambitious-wikidata-tutorial
 * ++ http://fr.slideshare.net/_Emw/wikidata-for-libraries-and-archives slides 38, 45
-* https://www.wikidata.org/wiki/Wikidata:Introduction
+
 * https://www.wikidata.org/wiki/Wikidata:Glossary
 * https://www.wikidata.org/wiki/Wikidata:Contribute
 * https://www.wikidata.org/wiki/Help:Contents
