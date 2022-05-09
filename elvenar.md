@@ -45,6 +45,7 @@ Chapters
   * completed 31 Mar 2022 (last research 2d ago)
 * (13) Amuni
   * portal L4 completed 17 Apr 2022 (Easter)
+  * AW completed 2022/05/10
   * completed ...
 * (14) constructs
   * ...
