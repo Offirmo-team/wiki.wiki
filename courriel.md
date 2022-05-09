@@ -1,7 +1,7 @@
 Voir aussi [[serveur]].
 
 ## Introduction
-Attention au SPAM !
+Attention au SPAM ! https://it.slashdot.org/story/22/04/18/2128252/americans-are-drowning-in-spam
 
 
 ## Futur
@@ -12,6 +12,7 @@ Attention au SPAM !
 * 2019 https://tech.slashdot.org/story/19/06/21/2233229/should-slack-like-chat-clients-replace-email
 
 ### Rétrospective / disruption
+* 2022 https://it.slashdot.org/story/22/04/18/2128252/americans-are-drowning-in-spam
 * 2022 https://www.producthunt.com/posts/inbox-shield-by-leave-me-alone
 * replace https://parcel.io/
 * 2021 modèle économique? https://www.gated.com/
