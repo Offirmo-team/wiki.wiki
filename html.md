@@ -180,7 +180,9 @@ http://playground.html5rocks.com/#semantic_markup
 * ...
 
 #### balises "techniques"
-* **img** (positionnement : http://www.htmlcodetutorial.com/images/_IMG_ALIGN.html)
+* **img**
+  * 2022 https://stackoverflow.blog/2022/03/28/picture-perfect-images-with-the-modern-element/
+  * positionnement : http://www.htmlcodetutorial.com/images/_IMG_ALIGN.html
 * **video** http://www.alsacreations.com/article/lire/1125-introduction-balise-video-html5-mp4-h264-webm-ogg-theora.html
 * **audio**
 * ...
