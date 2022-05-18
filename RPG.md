@@ -3,6 +3,7 @@ Voir aussi [[création de monde]], [[modélisation d'univers]]...
 ## Introduction
 What is a RPG ?
 * http://sinisterdesign.net/what-makes-an-rpg-an-rpg-a-universal-definition/
+* "What sets RPGs apart from other genres should be the player’s desire to get invested into the game’s world and the fact they are left to do so how they see fit." https://whatculture.com/gaming/10-worst-rpg-video-games-of-all-time
 * http://zelda.gamepedia.com/RPG
 * http://www.futurehousepublishing.com/5-essential-things-every-good-fantasy-book-needs/
   * map
