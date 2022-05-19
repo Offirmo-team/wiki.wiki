@@ -15,6 +15,7 @@ Changements récents
 * finally https://frontarm.com/james-k-nelson/will-finally-run-quiz/
 
 Références
+* 2022 modern tutorial https://javascript.info/
 * https://github.com/ericelliott/essential-javascript-links
 
 Meta
