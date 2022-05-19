@@ -15,7 +15,11 @@ Voir aussi [[outil en ligne de commande avec node]], [[shell]], [[bash]]...
 dry run
 
 
+## histoire
+https://blog.liw.fi/posts/2022/05/07/unix-cli/
+
 ## Implementation
 * CLUI: Building a Graphical Command Line https://blog.repl.it/clui
 https://no-color.org/
+
 
