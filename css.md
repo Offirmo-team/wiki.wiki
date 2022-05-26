@@ -28,10 +28,12 @@ Liens rapides
 * +++ https://csswizardry.com/2013/01/mindbemding-getting-your-head-round-bem-syntax/
   * https://css-tricks.com/combining-the-powers-of-sem-and-bio-for-improving-css/
 * +++ http://www.barelyfitz.com/screencast/html-training/css/positioning/
-* BEM
-  * https://9elements.com/bem-cheat-sheet/
-  * http://getbem.com/ and https://en.bem.info/
-  * https://dev.to/thekashey/bem-vs-css-grid-22e8
+* Methodologies:
+  * BEM
+    * https://9elements.com/bem-cheat-sheet/
+    * http://getbem.com/ and https://en.bem.info/
+    * https://dev.to/thekashey/bem-vs-css-grid-22e8
+  * CUBE https://cube.fyi/
 * https://30-seconds.github.io/30-seconds-of-css/
 
 Tools
@@ -43,27 +45,24 @@ Tools
 
 ## Introduction
 
-* http://fr.wikipedia.org/wiki/Feuilles_de_style_en_cascade
-* +++ http://iamvdo.me/blog/ce-que-vous-avez-toujours-voulu-savoir-sur-css
 * ++ https://x-team.com/blog/forc-fear-of-removing-css/
 * Réflexion http://motherfuckingwebsite.com/
   * et http://bettermotherfuckingwebsite.com/
     * https://evenbettermotherfucking.website/
       * https://bestmotherfucking.website/
         * https://thebestmotherfucking.website/
-* +++ abus ;) https://dev.to/abdelrahman3d/css-abuse-31gp
+
 
 Références :
-* ++ http://cssreference.io/
+* +++ http://cssreference.io/
 * vendor prefixing https://css-tricks.com/is-vendor-prefixing-dead/
 * http://tympanus.net/codrops/css_reference/
 * http://www.cssdebutant.com/les-marges-margins-css.html
-* http://cdn.dzone.com/sites/all/files/refcardz/rc019-corecss1_online.pdf
-* http://cdn.dzone.com/sites/all/files/refcardz/rc025-corecss2_online.pdf
-* http://cdn.dzone.com/sites/all/files/refcardz/rc034-010d-css3.pdf
+* http://cdn.dzone.com/sites/all/files/refcardz/rc019-corecss1_online.pdf  http://cdn.dzone.com/sites/all/files/refcardz/rc025-corecss2_online.pdf http://cdn.dzone.com/sites/all/files/refcardz/rc034-010d-css3.pdf
 * specificity: https://stuffandnonsense.co.uk/archives/css_specificity_wars.html
 
 Misc
+* +++ abus ;) https://dev.to/abdelrahman3d/css-abuse-31gp
 * https://csshell.dev/
 * ;-) http://saijogeorge.com/css-puns/
 * https://css-tricks.com/snippets/css/
@@ -88,7 +87,7 @@ https://frontarm.com/james-k-nelson/how-can-i-use-css-in-js-securely/
 * 2020 https://mxstbr.com/thoughts/margin "margins considered harmful"
 
 ### resets
-CSS reset: https://bitsofco.de/a-look-at-css-resets-in-2018/
+(cf le mien)
 
 ### org
 * BEM methodology
@@ -190,8 +189,22 @@ document.documentElement.style.setProperty(
 * conformité http://jigsaw.w3.org/css-validator/
 
 ### Unités
-px, %, em, **rem**
-* http://www.sitepoint.com/new-css3-relative-font-size/
+https://developer.mozilla.org/en-US/docs/Learn/CSS/Building_blocks/Values_and_units
+
+* absolutes ⚠️ au scaling via font, utiliser rem?
+  * px
+  * autres: cm, mm, Q, in, pc, pt ⚠️ non recommandé à part print
+* relatives
+  * % ⚠️ dangereux car relatif au parent et souvent besoin d'un parent avec une taille explicite
+  * em ⚠️ dangereux du au "compounding cascade conundrum", préferer rem
+  * rem bien ⚠️ se rappeler que certains utilisateurs changent la root font size pour zoomer
+  * vw, vh, vmin, vmax ⚠️ attention a Safari mobile ? https://nicolas-hoizey.com/articles/2015/02/18/viewport-height-is-taller-than-the-visible-part-of-the-document-in-some-mobile-browsers/
+    * 1vw is 1% of the viewport width 
+    * 1vh is 1% of the viewport height
+    * 1 
+  * ex x-height of the element's font.
+  * ch The advance measure (width) of the glyph "0" of the element's font.
+  * lh Line height of the element.
 
 ### Identifier les éléments
 Classes et IDs :
