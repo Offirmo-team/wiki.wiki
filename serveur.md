@@ -9,6 +9,7 @@ https://hynek.me/articles/hardening-your-web-servers-ssl-ciphers/
 
 ## robustesse
 * +++ SRE https://landing.google.com/sre/sre-book/chapters/introduction/
+* +++ service tiers https://thenewstack.io/how-service-tiers-can-help-to-avoid-microservices-disasters/
 
 
 ## Conception / system design
