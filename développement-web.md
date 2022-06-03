@@ -93,6 +93,9 @@ Architecture
 * 2020 https://blog.chromium.org/2020/05/introducing-web-vitals-essential-metrics.html
 
 
+### web components
+https://daverupert.com/2022/04/7-web-component-tricks/
+
 ## PWA
 * https://web.dev/progressive-web-apps/
   * https://web.dev/workbox-share-targets/
