@@ -95,6 +95,7 @@ Architecture
 
 ### web components
 https://daverupert.com/2022/04/7-web-component-tricks/
+https://css-tricks.com/context-aware-web-components/
 
 ## PWA
 * https://web.dev/progressive-web-apps/
