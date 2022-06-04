@@ -6,10 +6,18 @@ Technos serveur. Voir aussi [[serverless]], [[log]], [[API web]], [[REST]], [[Gr
 
 ## [[Sécurité]]
 https://hynek.me/articles/hardening-your-web-servers-ssl-ciphers/
+* levels https://www.atlassian.com/trust/security/security-severity-levels
+
 
 ## robustesse
 * +++ SRE https://landing.google.com/sre/sre-book/chapters/introduction/
-* +++ service tiers https://thenewstack.io/how-service-tiers-can-help-to-avoid-microservices-disasters/
+* concepts
+  * +++ service tiers https://thenewstack.io/how-service-tiers-can-help-to-avoid-microservices-disasters/
+  * +++ incident severity
+    * 0 major Crisis incident with maximum impact
+    * 1 major Critical incident with very high impact
+    * 2 major Major incident with significant impact
+    * 3 minor Minor incident with low impact
 
 
 ## Conception / system design
