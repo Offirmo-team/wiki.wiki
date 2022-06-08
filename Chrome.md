@@ -1,7 +1,8 @@
 See also [[google]]
 
 ## Intro
-Book https://www.google.com/googlebooks/chrome/big_00.html
+* intro Book https://www.google.com/googlebooks/chrome/big_00.html
+* 2022 chrome vs chromium https://css-tricks.com/what-is-chromium-without-chrome-on-top/
 
 
 ## Install
