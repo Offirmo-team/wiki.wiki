@@ -11,6 +11,7 @@ Voir aussi [[UX]]
   * http://practicaltypography.com/system-fonts.html
   * http://practicaltypography.com/helvetica-and-arial-alternatives.html
 * 2022 https://medium.engineering/typography-is-impossible-5872b0c7f891
+* quotes https://smartquotesforsmartpeople.com/
 
 ## Utilisation
 
