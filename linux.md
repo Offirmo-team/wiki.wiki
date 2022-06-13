@@ -1,6 +1,10 @@
 Voir aussi [[serveur]], [[administration unix]], [[unix]], [[maintenance linux]], [[debian]], [[Ubuntu]], [[Raspbian]]
 
 
+## Introduction
+* distrib https://distrowatch.com/dwres.php?resource=major
+
+
 ## Bases
 
 ### signaux
