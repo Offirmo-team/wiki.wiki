@@ -3,6 +3,7 @@ Voir aussi [[serveur]], [[administration unix]], [[unix]], [[maintenance linux]]
 
 ## Introduction
 * distrib https://distrowatch.com/dwres.php?resource=major
+  * http://staging.computerworld.in/interview/clement-lefebvre-man-behind-linux-mint
 
 
 ## Bases
