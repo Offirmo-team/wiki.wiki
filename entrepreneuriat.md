@@ -61,12 +61,9 @@ Why?
 * Beta test features and user acceptance testing
 
 ### architecture
+* ++ 2022 https://medium.com/@olgamitroshyna/software-architecture-i-wish-i-had-known-about-this-earlier-4df43eae57db
 * +++ https://arnon.dk/why-you-should-separate-your-billing-from-entitlement/
-
-
-
-
-
+* "soft delete"
 
 
 ## idea / product / refine
