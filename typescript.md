@@ -31,6 +31,7 @@ Advocacy
 * used by Slack https://slack.engineering/growing-pains-migrating-slacks-desktop-app-to-browserview-2759690d9c7b
 
 Bonnes pratiques
+* https://www.semver-ts.org/
 * https://github.com/labs42io/clean-code-typescript
 * https://blog.logrocket.com/when-to-use-never-and-unknown-in-typescript-5e4d6c5799ad/
 
