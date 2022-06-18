@@ -1,7 +1,8 @@
 Voir aussi [[UX]]
 
 ## Introduction
-
+* https://fonts.google.com/knowledge
+* Concepts https://fonts.google.com/knowledge/glossary
 * +++ tool to analyse a font https://wakamaifondue.com/beta/
 * +++ https://noti.st/rar/mz1rIY/golden-rules-of-typography-on-the-web
 * https://robots.thoughtbot.com/typography
