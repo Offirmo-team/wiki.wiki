@@ -32,6 +32,8 @@ courses
 * (pay) +++ advanced patterns https://courses.reacttraining.com/p/advanced-react (Free videos https://reacttraining.com/patterns/)
 
 Advocacy
+* 2022 -- https://typeofnan.dev/solid-js-feels-like-what-i-always-wanted-react-to-be/
+* 2022 -- https://www.jackfranklin.co.uk/blog/working-with-react-and-the-web-platform/
 * https://medium.freecodecamp.org/yes-react-is-taking-over-front-end-development-the-question-is-why-40837af8ab76
 * competitor https://eng.uber.com/fusionjs/
 
