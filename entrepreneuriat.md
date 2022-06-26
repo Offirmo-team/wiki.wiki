@@ -23,6 +23,9 @@ todo list
 
 ## delivery
 
+### personal health
+https://twitter.com/reinpk/status/1526177901644681218
+
 ### MVP / MLP
 http://blog.fastmonkeys.com/
 * $$$ MLP https://userpilot.com/blog/build-minimum-lovable-mlp-product/
