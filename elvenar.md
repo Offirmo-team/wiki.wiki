@@ -49,6 +49,7 @@ Chapters
   * completed 2022/05/10
 * (14) constructs
   * portal L4 completed ~26 May 2022 (Easter)
+  * completed 39 June 2022 (baby)
 * (15) Elvenar
   * ...
 * (16) Embassies
