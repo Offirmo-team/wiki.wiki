@@ -12,6 +12,7 @@ Bases:
 
 
 Real cases:
+* 2022 hardware attack https://arstechnica.com/gadgets/2022/11/the-long-solder-heavy-way-to-get-root-access-to-a-starlink-terminal/
 * 2021 https://it.slashdot.org/story/21/07/07/2355258/code-in-huge-ransomware-attack-written-to-avoid-computers-that-use-russian-says-new-report  https://unit42.paloaltonetworks.com/revil-threat-actors/
 * 2021/05 https://it.slashdot.org/story/21/05/28/1730213/days-before-a-report-chinese-hackers-removed-malware-from-infected-networks
 * 2020/12 https://thehackernews.com/2020/12/google-hacker-details-zero-click.html
