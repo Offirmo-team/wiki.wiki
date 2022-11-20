@@ -7,6 +7,7 @@ Voir aussi [[sécurité]], [[open source]], [[programmation fonctionelle]], [[te
   * Patreon https://levels.patreon.com/
 * https://blog.usejournal.com/10-signs-you-will-suck-at-programming-5497a6a52c5c
 * https://en.wikipedia.org/wiki/Computer_(job_description)
+* 2022 ++ https://adamj.eu/tech/2022/06/17/mike-actons-expectations-of-professional-software-engineers/
 * 2021 https://chriskiehl.com/article/thoughts-after-6-years
 * 2021 https://www.netmeister.org/blog/software-engineering-laws.html
 
