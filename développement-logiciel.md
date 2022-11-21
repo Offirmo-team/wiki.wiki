@@ -7,7 +7,6 @@ Voir aussi [[sécurité]], [[open source]], [[programmation fonctionelle]], [[te
   * Patreon https://levels.patreon.com/
 * https://blog.usejournal.com/10-signs-you-will-suck-at-programming-5497a6a52c5c
 * https://en.wikipedia.org/wiki/Computer_(job_description)
-* 2022 ++ https://adamj.eu/tech/2022/06/17/mike-actons-expectations-of-professional-software-engineers/
 * 2021 https://chriskiehl.com/article/thoughts-after-6-years
 * 2021 https://www.netmeister.org/blog/software-engineering-laws.html
 
@@ -125,6 +124,9 @@ https://www.thoughtworks.com/radar/techniques
 * https://dev.to/ellen_dev/ten-things-i-ve-learned-in-six-months-of-being-a-junior-frontend-developer-14n0
 
 ### tosort
+* 2022 ++ https://adamj.eu/tech/2022/06/17/mike-actons-expectations-of-professional-software-engineers/
+* 2022 https://github.com/kdeldycke/awesome-falsehood "A curated list of falsehoods programmers believe in"
+* 2022 https://github.com/mtdvio/every-programmer-should-know
 * 2019 Things I Learnt The Hard Way (in 30 Years of Software Development) https://blog.juliobiason.net/thoughts/things-i-learnt-the-hard-way/
 * 2019 senior prog https://m.signalvnoise.com/basecamp-is-hiring-a-senior-programmer/
 * 2019 https://github.com/stephhappens/awesome-tools-for-junior-developers
