@@ -3,6 +3,7 @@ Voir aussi [[Cplusplus]], [[Go]], [[Rust]], [[développement logiciel]]
 ## Introduction
 
 ### advocacy
+* -- 2022 https://www.zdnet.com/article/programming-languages-its-time-to-stop-using-c-and-c-for-new-projects-says-microsoft-azure-cto/
 * -- The long goodbye to C http://esr.ibiblio.org/?p=7711
 
 ## Tosort
