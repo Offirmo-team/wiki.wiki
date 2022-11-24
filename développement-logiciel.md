@@ -113,6 +113,8 @@ Voir page dédiée [[Sécurité]].
 
 ## apprendre et progresser
 
+* https://noidea.dog/staff-resources STAFF ENGINEER’S PATH RESOURCE LIST
+
 ### veille
 https://www.thoughtworks.com/radar/techniques
 * 2019 https://tech.slashdot.org/story/19/12/11/1514247/learning-at-work-is-work-and-we-must-make-space-for-it
