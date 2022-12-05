@@ -1,5 +1,9 @@
 Voir aussi [[UX]], [[typographie]]...
 
+News
+* 2022 https://medium.com/knowable/why-everything-looks-the-same-bad80133dd6e
+
+
 Bonnes pratiques
 * https://www.interaction-design.org/literature/article/dieter-rams-10-timeless-commandments-for-good-design
   1. Is innovative
