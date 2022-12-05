@@ -9,6 +9,7 @@ managerial levels
 * Frontline Manager or Supervisor (first tier manager; supervises other employees, not other managers)
 * Mid-Level Manager (runs major departments or divisions, but not part of executive team)
 * Executive/C-Level Leader (Highest level leaders; CEO/President and the C-suite executives who report to CEO)
+  * rsrc: https://github.com/kuchin/awesome-cto
 
 Thought provoking:
 * --- https://www.ribbonfarm.com/the-gervais-principle/
