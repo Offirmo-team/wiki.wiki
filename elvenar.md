@@ -51,7 +51,8 @@ Chapters
   * portal L4 completed ~26 May 2022 (Easter)
   * completed 39 June 2022 (baby)
 * (15) Elvenar
-  * ...
+  * portal L4 completed 7 dec 2022
+  * 
 * (16) Embassies
   * ...
 * (17) Unur
