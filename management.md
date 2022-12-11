@@ -14,6 +14,7 @@ managerial levels
 Thought provoking:
 * --- https://www.ribbonfarm.com/the-gervais-principle/
 
+Articles https://cobeats.com/folder/ryfTgPr9H
 
 
 ## Transition
