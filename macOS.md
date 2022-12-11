@@ -107,20 +107,8 @@ right-click -> show view options
 * https://brew.sh/ à installer en tant qu'utilisateur sudoer (voir ODE)
 
 Manuels
-* [[Firefox]]
-  * https://www.dashlane.com/fr/download
-* [[Chrome]]
-  * https://www.dashlane.com/fr/download
-* Interface
-  * ++ (or brew) http://www.irradiatedsoftware.com/sizeup/
-* jetbrains toolbox
-* https://www.sourcetreeapp.com/
-* Dropbox https://www.dropbox.com/install
-* Skype https://www.skype.com/en/get-skype/
-* Signal https://signal.org/en/download/
+* https://bit.ly/offirmo--bootstrap
 * (NO brew) https://www.virtualbox.org/wiki/Downloads
-* (or brew) http://www.xnview.com/en/xnviewmp/#downloads
-* (or brew) http://store.steampowered.com/about/
 * (or brew) https://www.keepassx.org/downloads or https://keepassxreboot.github.io/download#mac
 * [[jeux vidéos]]
 
