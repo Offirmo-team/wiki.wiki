@@ -9,6 +9,7 @@ Links
   * elvenstats
     * https://www.elvenstats.com/player/en3/849252085
     * fellowship https://www.elvenstats.com/fellowship/en3/287
+  * https://www.elvenarchitect.com/buildings/sets/
   * https://elvengems.com/
   * https://idavis-elvenar.github.io/buildings.html
   * https://idavis-elvenar.github.io/events.html#quests
