@@ -117,15 +117,21 @@ https://linux.slashdot.org/story/21/10/15/2031242/pine64-announces-updated-pinep
   * camera: disable lives! format: most compatible!
   * disable bg app refresh fro: 9gag, games, noisy apps, rarely used apps
 * sauvegarder! (photos etc.)
-* https://support.apple.com/en-au/HT201351 What to do before you sell, give away or trade in your iPhone, iPad or iPod touch
-* réinstall Dashlane
-* vérifier sauvegarde WhatsApp -> daily, up to date
+  * open browser tabs
+  * alarm clocks
+  * WhatsApp + add contacts
 * transférer la carte SIM
-* réinstall Google Authenticator, transférer comptes
-* sauvegarder pages ouvertes dans Safari, FF si nécessaire
-* SmartSpending
-* TransferWise: dans settings, autoriser l'appli comme trusted
+* réinstall:
+  * réinstall Dashlane
+  * local transfer signal
+  * vérifier sauvegarde WhatsApp -> daily, up to date
+  * réinstall Google Authenticator, transférer comptes
+  * sauvegarder pages ouvertes dans Safari, FF si nécessaire
+  * SmartSpending
+  * TransferWise: dans settings, autoriser l'appli comme trusted
 * revente:
+  * cycle de batterie
+  * https://support.apple.com/en-au/HT201351 What to do before you sell, give away or trade in your iPhone, iPad or iPod touch
   * https://9to5mac.com/2022/03/18/how-to-factory-reset-iphone/
 
 
