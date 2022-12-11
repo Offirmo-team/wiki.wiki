@@ -9,6 +9,8 @@ C'est un skill.
 
 Profil LinkedIn: https://dev.to/exampro/linkedin-is-for-losers-think-again-from-100k-to-200k-job-opportunities-hacks-included-1a8e
 
+https://www.linkedin.com/pulse/interviewing-aws-advice-tips-from-250-interviews-nick-matthews/ https://blog.dayone.careers/amazon-interview-tips/
+
 PRESENTATION DES PROJETS POUR ENTRETIEN
 1. Le client, mon rôle, la durée 
 1. Département
@@ -18,7 +20,7 @@ PRESENTATION DES PROJETS POUR ENTRETIEN
 1. Mes responsabilités : « j’étais responsable de… » (+ chiffres!)
 1. Ce que j’ai réalisé
 1. Apports personnels, Problèmes rencontrés et recherche de solutions
-
+See also https://theinterviewguys.com/star-method/ https://theinterviewguys.com/tailoring-method/
 
 ## CV
 https://www.seek.com.au/career-advice/article/cut-these-words-from-your-resume-immediately
@@ -185,6 +187,7 @@ Written Communication
 ```
 
 * questions difficiles https://ia.acs.org.au/article/2019/the-interview-questions-you-can-t-answer.html
+* questions Amazon https://theinterviewguys.com/amazon-interview-questions/
 
 ## Tech
 
