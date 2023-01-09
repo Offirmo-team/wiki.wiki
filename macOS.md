@@ -15,7 +15,7 @@ https://github.com/drduh/macOS-Security-and-Privacy-Guide (couvre aussi l'instal
 ## Réglages
 
 ### Système
-Last: 11.5.2 Big Sur
+Last: Ventura 13.1
 
 ---
 Général
@@ -109,23 +109,19 @@ right-click -> show view options
 Manuels
 * https://bit.ly/offirmo--bootstrap
 * (NO brew) https://www.virtualbox.org/wiki/Downloads
-* (or brew) https://www.keepassx.org/downloads or https://keepassxreboot.github.io/download#mac
 * [[jeux vidéos]]
 
 Tosort
   * http://www.irradiatedsoftware.com/cinch/
   * https://brawersoftware.com/products/ubar
-* screensave http://padbury.me/clock/
-* stretchly https://github.com/hovancik/stretchly/releases
+* stretchly = periodic breaks https://github.com/hovancik/stretchly/releases
 * https://freemacsoft.net/appcleaner/
-* https://www.macbartender.com/
-* https://bjango.com/mac/istatmenus/
-* https://www.alfredapp.com/
-* (no longer needed) https://justgetflux.com/
 * http://www.coconut-flavour.com/coconutbattery/
 * https://www.jitouch.com/
-* https://bjango.com/mac/istatmenus/
 * https://github.com/fikovnik/ShiftIt
+
+### SizeUp
+![Screen Shot 2023-01-08 at 14 48 13](https://user-images.githubusercontent.com/603503/211234053-4a566ff1-4e9a-4215-bbb2-12434b4639a2.png)
 
 
 ## dev env
@@ -133,13 +129,21 @@ https://github.com/Offirmo/open-source-dev-env
 
 ### [[webstorm]]
 
+
 ### iTerm2
 * https://www.iterm2.com/
 
+Settings -> General -> preferences
+1. [x] load prefs from `/Users/XXX/work/src/off/open-source-dev-env/misc/iterm2/prefs`
+1. save changes when quitting
+1. DO NOT copy when prompted
+1. relaunch iTerm 
+
 General
-* [ ] Closing: untick "confirm.." x2
-* [x] load preferences from `/Users/xxxx/work/src/off/open-source-dev-env/misc/iterm2/prefs`
-* [x] save changes when quit
+* Closing
+  * [ ] "confirm.." x2
+* Window
+  * [x] Smart window placement
 
 Appearance
 * ...
@@ -157,8 +161,8 @@ Keys
 * ...
 
 ### misc
-* http://kdiff3.sourceforge.net/
-* git-cola (voir mon build)
+* (brew) http://kdiff3.sourceforge.net/
+* (brew) git-cola
 * https://hyper.is/
 * see also https://dev.to/mrkaran/my-development-setup-on-a-macbook
 
