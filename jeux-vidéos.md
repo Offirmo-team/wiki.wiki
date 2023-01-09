@@ -2,8 +2,8 @@
 ## Desktop
 
 Stores
-* Steam
-* Origin store?
+* Steam https://store.steampowered.com/about/
+* epic games https://www.epicgames.com/
 
 Jeux
 * Arcanum (incremental)
