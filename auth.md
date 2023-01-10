@@ -3,6 +3,8 @@ Voir aussi [[sécurité]]
 ## Introduction
 
 > The authorization model of XXX products is complex: APIs may be called directly by users, or by a first or third party app on behalf of the user.
+> Service Layer Auth
+> Policy Control
 
 ## solutions
 
