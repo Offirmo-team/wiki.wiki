@@ -13,7 +13,7 @@ Links
   * https://elvengems.com/
   * https://idavis-elvenar.github.io/buildings.html
   * https://idavis-elvenar.github.io/events.html#quests
-  https://docs.google.com/document/d/19tt6Qv3c1yFD4PpgexHYVRkGQgg4xjwu7WaP457eOjs/edit
+  
 
 Tools
 * https://www.elvenarchitect.com/
@@ -62,5 +62,10 @@ Chapters
   * ...
 * (19) revenge of the exile
   * ...
+* (20) power of Music
+  * ...
 
-https://docs.google.com/document/d/1rYzctrGeM6YyiKpsVr7dVPdVcjoZ9yEe38FgCm22sl4/edit
+Events:
+* FA https://docs.google.com/spreadsheets/d/1A0Pis6ifJj4MrVYOcBozzFBNQH2OHA-vIW0paLwE_0I/edit#gid=1994626502
+* buried city https://docs.google.com/document/d/19tt6Qv3c1yFD4PpgexHYVRkGQgg4xjwu7WaP457eOjs/edit
+* Forbidden Ruins https://docs.google.com/document/d/1rYzctrGeM6YyiKpsVr7dVPdVcjoZ9yEe38FgCm22sl4/edit
