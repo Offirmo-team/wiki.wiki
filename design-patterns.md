@@ -26,6 +26,7 @@ http://www.martinfowler.com/articles/writingPatterns.html
 http://martinfowler.com/bliki/CQRS.html
 
 ### microservices
+* 2022 XXX beware of circular dependencies! (cf. Atlassian outage in 2022)
 * ++ http://martinfowler.com/microservices/
 * ++ https://en.wikipedia.org/wiki/Fallacies_of_distributed_computing
 * +++ https://www.nginx.com/blog/introduction-to-microservices/
