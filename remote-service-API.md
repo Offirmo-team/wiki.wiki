@@ -25,6 +25,8 @@ Voir -> [[REST]], [[GraphQL]]
 7. Measure business and technical KPIs to reach goals
 8. Learn from the results and improve your API and the process. Or learn the method for first time.
 
+* request naming: "endpoints receive requests for which we cannot easily track down an owner. This is problematic for understanding who and what is consuming these endpoints" -> return an error if no name
+
 
 ### Elements
 * https://jsonapi.org/
