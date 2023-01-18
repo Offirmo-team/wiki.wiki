@@ -47,11 +47,11 @@ https://tech.slashdot.org/story/21/03/04/2152239/windowscom-bitsquatting-hack-ca
 * facteur d'authentification
 * authentification simple / forte (2+ facteurs) https://fr.wikipedia.org/wiki/Authentification_forte
 * Bonnes pratiques :
- * http://stackoverflow.com/questions/549/the-definitive-guide-to-form-based-website-authentication
- * https://developer.mozilla.org/fr/Persona
- * http://fishbowl.pastiche.org/2004/01/19/persistent_login_cookie_best_practice/
- * http://www.sitepoint.com/strengthen-user-authentication-and-preserve-user-experience/
- * http://codingkilledthecat.wordpress.com/2012/09/04/some-best-practices-for-web-app-authentication/
+  * http://stackoverflow.com/questions/549/the-definitive-guide-to-form-based-website-authentication
+  * https://developer.mozilla.org/fr/Persona
+  * http://fishbowl.pastiche.org/2004/01/19/persistent_login_cookie_best_practice/
+  * http://www.sitepoint.com/strengthen-user-authentication-and-preserve-user-experience/
+  * http://codingkilledthecat.wordpress.com/2012/09/04/some-best-practices-for-web-app-authentication/
 
 
 * DDos https://tech.slashdot.org/story/19/06/12/1437252/telegrams-description-of-ddos-attack-is-the-best
@@ -66,10 +66,17 @@ https://tech.slashdot.org/story/21/03/04/2152239/windowscom-bitsquatting-hack-ca
 * http://en.wikipedia.org/wiki/File:Identity-concept.svg
 
 
-** Crypto**
+**Autorisation**
+
+* +++ https://www.openpolicyagent.org/
+**RBAC** Role-based access control https://en.wikipedia.org/wiki/Role-based_access_control
+
+
+** Crypto **
+
 * https://science.slashdot.org/story/20/11/10/1922225/computer-scientists-achieve-crown-jewel-of-cryptography
 
-**RBAC** Role-based access control https://en.wikipedia.org/wiki/Role-based_access_control
+
 
 ### DREAD Risk assessment model
 https://en.wikipedia.org/wiki/DREAD:_Risk_assessment_model
