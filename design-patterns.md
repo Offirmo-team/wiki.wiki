@@ -25,6 +25,10 @@ http://www.martinfowler.com/articles/writingPatterns.html
 ### Command Query Responsibility Segregation (CQRS)
 http://martinfowler.com/bliki/CQRS.html
 
+### Event sourcing
+* https://www.eventstore.com/blog/what-is-event-sourcing
+* https://itnext.io/event-sourcing-why-kafka-is-not-suitable-as-an-event-store-796e5d9ab63c
+
 ### microservices
 * 2022 XXX beware of circular dependencies! (cf. Atlassian outage in 2022)
 * ++ http://martinfowler.com/microservices/
