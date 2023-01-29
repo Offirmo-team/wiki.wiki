@@ -222,3 +222,10 @@ git tag -a v -m 'v'
 
 
 http://packagequality.com/#?package=restlink
+
+https://medium.com/@jdxcode/for-the-love-of-god-dont-use-npmignore-f93c08909d8d
+
+https://ourcodeworld.com/articles/read/162/tips-and-tricks-that-you-probably-don-t-know-with-the-github-markdown-in-readme-md-files
+
+https://github.com/stereobooster/package.json
+
