@@ -12,6 +12,7 @@
 
 
 ## marketing
+* "How the biggest consumer apps got their first 1,000 users" https://www.lennysnewsletter.com/p/how-the-biggest-consumer-apps-got
 * https://www.ycombinator.com/library/20-deck
 * https://www.anaspiringfounder.com/marketing-playbook-for-early-stage-founders
 
