@@ -103,6 +103,7 @@ https://en.wikipedia.org/wiki/STRIDE_(security)
 * https://github.com/drduh/OS-X-Yosemite-Security-and-Privacy-Guide
 
 ### Mots de passe
+* 2023 https://palant.info/2023/01/30/password-strength-explained/
 * http://blog.codinghorror.com/your-password-is-too-damn-short/
 * https://thehackernews.com/2019/10/unix-bsd-password-cracked.html
 
