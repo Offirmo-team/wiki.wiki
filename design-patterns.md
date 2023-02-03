@@ -55,6 +55,7 @@ SOA / business
 
 ## UX patterns
 * http://ui-patterns.com/patterns
+* +++ https://www.geeksforgeeks.org/difference-between-mvc-mvp-and-mvvm-architecture-pattern-in-android/
 
 
 ## à trier
