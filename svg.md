@@ -11,6 +11,10 @@ Voir aussi [[html]], [[css]]
 * 2016 http://codepen.io/eltonmesquita/post/svg-a-little-about-my-experience
 
 ### syntaxe
+* +++ http://alistapart.com/article/practical-svg
+* official doc https://developer.mozilla.org/en-US/docs/Web/SVG
+* viewport vs. viewbox
+* responsive SVG
 
 #### groupage
 * groupe = g
@@ -40,8 +44,12 @@ document.createElementNS('http://www.w3.org/2000/svg', 'svg')
 * https://schepp.dev/posts/css-masking/
 
 ### Animation
-* animation https://www.svgator.com/
+* libs
+  * greensock
+  * https://www.svgator.com/
+  * http://snapsvg.io/
 * https://www.smashingmagazine.com/2014/11/styling-and-animating-svgs-with-css/
+* https://frontendmasters.com/courses/svg-essentials-animation/
 
 
 ## Outils
@@ -53,9 +61,6 @@ document.createElementNS('http://www.w3.org/2000/svg', 'svg')
 ## à trier
 * http://stackoverflow.com/questions/11879836/firefox-not-anti-aliasing-scaled-background-svg
 * http://stackoverflow.com/questions/10973339/modifying-svg-attributes-with-javascript-has-no-effect
-* http://alistapart.com/article/practical-svg
-* https://frontendmasters.com/courses/svg-essentials-animation/
 * https://riccardoscalco.it/textures/ SVG patterns for Data Visualization
 * https://yoksel.github.io/svg-gradient-map/#/
 * logo animé https://svgartista.net/
-* une lib http://snapsvg.io/
