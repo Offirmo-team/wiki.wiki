@@ -18,6 +18,7 @@ Voir aussi [[html]], [[css]]
 
 #### groupage
 * groupe = g
+* nested svg https://www.sarasoueidan.com/blog/mimic-relative-positioning-in-svg/
 
 
 ### Consommation
