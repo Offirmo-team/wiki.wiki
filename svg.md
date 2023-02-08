@@ -10,7 +10,7 @@ Voir aussi [[html]], [[css]]
 ## Usage
 
 ### Tradeoffs
-* http://codepen.io/eltonmesquita/post/svg-a-little-about-my-experience
+* 2016 http://codepen.io/eltonmesquita/post/svg-a-little-about-my-experience
 
 ### directly in html
 * Getting Started with Inline SVG https://speckyboy.com/inline-svg/
