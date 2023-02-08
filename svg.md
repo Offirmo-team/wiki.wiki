@@ -8,11 +8,17 @@ Voir aussi [[html]], [[css]]
 
 
 ## Usage
-
-### Tradeoffs
 * 2016 http://codepen.io/eltonmesquita/post/svg-a-little-about-my-experience
 
-### directly in html
+### syntaxe
+
+#### groupage
+* groupe = g
+
+
+### Consommation
+
+#### directly in html
 * Getting Started with Inline SVG https://speckyboy.com/inline-svg/
 * https://yuanchuan.dev/flip-invert-reverse
 
@@ -22,18 +28,21 @@ R: Jack: This exact thing has confused me before. You need to give <svg> element
 document.createElementNS('http://www.w3.org/2000/svg', 'svg')
 ```
 
-### React
+#### React
 * into components https://react-svgr.com/docs/ecosystem/
 * into DOM https://dev.to/shubhamjain/a-better-way-to-use-svgs-1mg9
 
 
 
 ## Avancé
-* animation https://www.svgator.com/
 * ++ all the articles https://www.sarasoueidan.com/tags/svg/index.html
 * https://www.smashingmagazine.com/2014/03/rethinking-responsive-svg/
-* https://www.smashingmagazine.com/2014/11/styling-and-animating-svgs-with-css/
 * https://schepp.dev/posts/css-masking/
+
+### Animation
+* animation https://www.svgator.com/
+* https://www.smashingmagazine.com/2014/11/styling-and-animating-svgs-with-css/
+
 
 ## Outils
 
