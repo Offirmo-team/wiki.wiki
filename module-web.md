@@ -21,6 +21,7 @@ yarn add -D nodemon pre-commit
 ## Conception
 
 ### Architecture
+* pure ESM package https://gist.github.com/sindresorhus/a39789f98801d908bbc7ff3ecc99d99c
 * +++ toread http://2ality.com/2017/04/setting-up-multi-platform-packages.html
   * +++ https://github.com/rollup/rollup/wiki/pkg.module
 * https://medium.com/@Rich_Harris/small-modules-it-s-not-quite-that-simple-3ca532d65de4
