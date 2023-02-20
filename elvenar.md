@@ -50,11 +50,12 @@ Chapters
   * completed 2022/05/10
 * (14) constructs
   * portal L4 completed ~26 May 2022 (Easter)
-  * completed 39 June 2022 (baby)
+  * completed 29 June 2022 (baby)
 * (15) Elvenar
   * portal L4 completed 7 dec 2022
-  * 
+  * completed ~1 Feb
 * (16) Embassies
+  * (paused to recharge)
   * ...
 * (17) Unur
   * ...
