@@ -1,4 +1,4 @@
-Voir aussi [[serveur]].
+Voir aussi [[serveur]], [[smtp]]...
 
 ## Introduction
 Attention au SPAM ! https://it.slashdot.org/story/22/04/18/2128252/americans-are-drowning-in-spam
@@ -47,6 +47,7 @@ Du coup, normalization possible:
 
 
 ## Envoi de courriels
+* 2023 https://blog.bityard.net/articles/2023/January/various-ways-of-sending-mail-via-smtp
 * http://stackoverflow.com/questions/12709239/again-sending-mail-through-php-from-an-ec2-instance/12945781#comment17562829_12945781
 * http://mandrill.com/features/
   * en node.js http://dev-blog.cloud-spinners.com/2014/03/sending-and-receiving-email-using.html
