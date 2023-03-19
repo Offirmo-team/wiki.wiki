@@ -58,6 +58,7 @@ fichiers **.ts** ou **.tsx**
 
 ### langage
 * interfaces, types
+  * making sense of types (2023) https://blog.thoughtspile.tech/2023/01/23/typescript-sets/
 * basic types :
   * `boolean`
   * `number`
