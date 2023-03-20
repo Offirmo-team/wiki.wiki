@@ -15,6 +15,7 @@ Voir aussi [[html]], [[css]]
 * official doc https://developer.mozilla.org/en-US/docs/Web/SVG
 * viewport vs. viewbox
 * responsive SVG
+* <foreignObject> ?? https://developer.mozilla.org/en-US/docs/Web/SVG/Element/foreignObject
 
 #### groupage
 * groupe = g
