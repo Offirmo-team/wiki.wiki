@@ -135,7 +135,7 @@ function status(params: { auth: Auth, teamId: string }): Promise<StatusResult> {
 ```
 
 ### types avancés
-
+* satisfies https://twitter.com/mattpocockuk/status/1631249088795533315
 https://dev.to/tmlr/til-get-strongly-typed-http-headers-with-typescript-3e33
 
 
