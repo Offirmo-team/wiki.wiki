@@ -44,6 +44,8 @@ Requête
 * header?
   * media type?
 * body
+* request tracing id
+* caller id = which service is doing this call? important for the service provider to handle deprecations
 
 Réponse
 * ++ https://shazow.net/posts/how-i-design-json-api-responses/
