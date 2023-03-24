@@ -56,6 +56,7 @@ Réponse
   * https://benramsey.com/blog/2008/04/http-status-201-created-vs-202-accepted/
 
 
+
 See [[swagger]]
 * Versionnage: https://stripe.com/blog/api-versioning
 ```
