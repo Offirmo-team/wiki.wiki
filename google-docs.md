@@ -1,6 +1,7 @@
 
 
 ## Spreadsheet
+new features & announcements https://support.google.com/docs/threads?hl=en&thread_filter=(purpose%3Aannouncement)%20(category%3Adocs_sheets)&max_results=12
 
 Fonctions:
 * toutes https://support.google.com/docs/table/25273
