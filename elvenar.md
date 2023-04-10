@@ -67,6 +67,8 @@ Chapters
   * ...
 
 Events:
-* FA https://docs.google.com/spreadsheets/d/1A0Pis6ifJj4MrVYOcBozzFBNQH2OHA-vIW0paLwE_0I/edit#gid=1994626502
+* FA
+  * https://docs.google.com/spreadsheets/d/1A0Pis6ifJj4MrVYOcBozzFBNQH2OHA-vIW0paLwE_0I/
+  * 2023/03 https://docs.google.com/spreadsheets/d/1Yd4tsFYLed8Yu4ZD_P15RlJf22JVTOsAau6vacCjLqM/
 * buried city https://docs.google.com/document/d/19tt6Qv3c1yFD4PpgexHYVRkGQgg4xjwu7WaP457eOjs/edit
 * Forbidden Ruins https://docs.google.com/document/d/1rYzctrGeM6YyiKpsVr7dVPdVcjoZ9yEe38FgCm22sl4/edit
