@@ -12,6 +12,7 @@ Attention au SPAM ! https://it.slashdot.org/story/22/04/18/2128252/americans-are
 * 2019 https://tech.slashdot.org/story/19/06/21/2233229/should-slack-like-chat-clients-replace-email
 
 ### Rétrospective / disruption
+* 2023 https://fullystacked.net/posts/modern-html-email/
 * 2022 https://apple.slashdot.org/story/22/06/07/1511252/apple-is-finally-adding-some-of-gmails-best-features-to-its-own-email-apps
 * 2022 https://it.slashdot.org/story/22/04/18/2128252/americans-are-drowning-in-spam
 * 2022 https://www.producthunt.com/posts/inbox-shield-by-leave-me-alone
