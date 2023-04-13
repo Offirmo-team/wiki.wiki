@@ -19,18 +19,42 @@ Articles https://cobeats.com/folder/ryfTgPr9H
 
 ## Transition
 * +++ https://rework.withgoogle.com/guides/managers-develop-and-support-managers/steps/review-googles-new-manager-training/
+* Increasing the success rate of first-time leaders: Training the three key mindsets https://www.chieflearningofficer.com/2023/03/06/increasing-the-success-rate-of-first-time-leaders-training-the-three-key-mindsets/
+  * Mindset No. 1: The ‘self vs. team’ mindset
+  * Mindset No. 2: The ‘problem avoidance vs. solution engagement‘ mindset
+  * Mindset No. 3: The ‘rigid execution vs. flexible adaptive‘ mindset
 
-## Projet
+
+
+## managing up
+* Boss Test of Goal Crafting https://www.subbu.org/articles/2023/boss-test-of-goal-crafting/
+
+### Projet
 * 5 project dimensions https://medium.com/swlh/rethinking-the-triple-constraint-five-project-dimensions-b3593c364b11
 ![5_prj_dimensions](https://user-images.githubusercontent.com/603503/61763754-e0c60500-ae19-11e9-9c0e-06674e9b8e30.jpeg)
 
 
 
-## culture
+## managing down
+
+### culture
+* no assholes https://en.wikipedia.org/wiki/The_No_Asshole_Rule
+  1. Insults
+  1. Violation of personal space
+  1. Unsolicited touching
+  1. Threats
+  1. Sarcasm
+  1. Flames
+  1. Humiliation
+  1. Shaming
+  1. Interruption
+  1. Backbiting
+  1. Glaring
+  1. Snubbing
 * trust checklist https://www.inc.com/dom-price/do-your-employees-really-trust-you-10-questions-every-leader-should-ask.html
 * http://www.effectiveengineer.com/blog/what-makes-a-good-engineering-culture
 * onboarding http://www.effectiveengineer.com/blog/how-to-build-a-good-onboarding-process-for-new-hires-at-a-startup
-* https://slackhq.com/the-5-essential-slack-channels-you-didnt-know-your-team-needed-a047d0c5acb3
+* slack https://slackhq.com/the-5-essential-slack-channels-you-didnt-know-your-team-needed-a047d0c5acb3
 * erreurs https://www.linkedin.com/pulse/best-people-quit-do-trust-boss-integrity-far-most-oleg-vishnepolsky/
 * bons articles https://www.atlassian.com/blog
 
