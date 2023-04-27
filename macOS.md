@@ -15,7 +15,7 @@ https://github.com/drduh/macOS-Security-and-Privacy-Guide (couvre aussi l'instal
 ## Réglages
 
 ### Système
-Last: Ventura 13.1
+Last: Ventura 13.3
 
 ---
 Général
@@ -105,6 +105,7 @@ right-click -> show view options
 
 ## Outils
 * https://brew.sh/ à installer en tant qu'utilisateur sudoer (voir ODE)
+* https://getkap.co/ An open-source screen recorder built with web technology
 
 Manuels
 * https://bit.ly/offirmo--bootstrap
