@@ -56,6 +56,7 @@ Chapters
   * completed ~1 Feb
 * (16) Embassies
   * (paused to recharge)
+  * portal L4 completed 27 Apr 2023
   * ...
 * (17) Unur
   * ...
