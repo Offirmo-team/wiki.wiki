@@ -57,6 +57,7 @@ Réflexion
 * http://blazegraph.com/
 
 ## Choix
+* 2023 https://www.influxdata.com/blog/how-choose-right-database-2023/
 * http://howfuckedismydatabase.com/
 * Wikidata https://docs.google.com/a/lemonde.fr/spreadsheets/d/1MXikljoSUVP77w7JKf9EXN40OB-ZkMqT8Y5b2NYVKbU/edit#gid=0
 * http://www.sarahmei.com/blog/2013/11/11/why-you-should-never-use-mongodb/
