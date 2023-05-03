@@ -33,7 +33,9 @@ https://www.righto.com/2021/05/teardown-of-pc-power-supply.html
 
 #### Écran
 * HD = 1920x1080 (aka. 1080p) = 1.777 ratio
+* 4K = 
 * 34" wide = 3440x1440 (2x 1720x1440 = 1.19 ratio) https://hello.atlassian.net/wiki/spaces/~cpetchell/pages/2309326889/Craig+s+List+-+Selling
+* 32 4K 3840x2160 https://www.amazon.com.au/Samsung-U32R590-32Inch-Monitor-3840x2160/dp/B07NP1DJ1H
 * max M1 support
 
 ### Mac
