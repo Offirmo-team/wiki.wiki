@@ -33,10 +33,18 @@ https://www.righto.com/2021/05/teardown-of-pc-power-supply.html
 
 #### Écran
 * HD = 1920x1080 (aka. 1080p) = 1.777 ratio
-* 4K = 
-* 34" wide = 3440x1440 (2x 1720x1440 = 1.19 ratio) https://hello.atlassian.net/wiki/spaces/~cpetchell/pages/2309326889/Craig+s+List+-+Selling
-* 32 4K 3840x2160 https://www.amazon.com.au/Samsung-U32R590-32Inch-Monitor-3840x2160/dp/B07NP1DJ1H
-* max M1 support
+* QHD = 2560x1440? = 1.777 ratio
+  * seen wide 3440x1440 https://www.amazon.com.au/LG-34WQ75C-UltraWide-3440x1440-MaxxAudio/dp/B0B4HN33QG/ $800
+  * https://hello.atlassian.net/wiki/spaces/~cpetchell/pages/2309326889/Craig+s+List+-+Selling
+* QHD+
+  * seen wide 3840x1600 https://www.amazon.com.au/LG-38WN95C-Thunderbolt-FreeSync-Stabilizer/dp/B089QM32WW
+* 4K = 3840x2160 pixel (4K UHDTV) = exactly 4x HD
+  * https://www.amazon.com.au/dp/B08P3TBNGB/ $450
+  * available in curved
+    * https://www.amazon.com.au/Samsung-U32R590-32Inch-Monitor-3840x2160/dp/B07NP1DJ1H
+    * https://www.amazon.com.au/Philips-328E1CA-3840x2160-Adaptive-Sync-Speakers/dp/B07VLJPZDR/ $560
+  * seen 3840x2400 = 1.6 ratio
+* max M2 air support??
 
 ### Mac
 Voir aussi [[macOS]]
