@@ -105,4 +105,7 @@ https://css-tricks.com/context-aware-web-components/
  * https://medium.com/@firt/iphone-11-ipados-and-ios-13-for-pwas-and-web-development-5d5d9071cc49
 
 ## outils
-* responsive https://responsively.app/ http://www.responsinator.com/
+* responsive browsers
+  * https://responsively.app/
+  * https://www.lambdatest.com/lt-browser
+  * http://www.responsinator.com/
