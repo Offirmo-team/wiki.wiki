@@ -3,6 +3,7 @@
 *<The reality is that “entrepreneur” is not a job title. It is the state of mind of people who want to alter the future. (It certainly isn’t limited to Silicon Valley types seeking venture capital.)>*<br />
 - Guy Kawasaki in [[The Art Of Start]]
 
+* +++ 2023 [5 Reasons Your App (And Investor Pitch) Is a Horrible Idea](https://archive.md/zuIZY) https://entrepreneurshandbook.co/5-reasons-your-app-and-investor-pitch-is-a-horrible-idea-5993eb37516c
 * ++ 2022 [50th Anniversary of The Mother of All Demos](https://amasad.me/moad) "augmenting human intellect"
 * ++ 2022 "This simple habit helped me grow 3 businesses to $200M in revenue." https://twitter.com/ChristineCarril/status/1533141752412094466
 * +++ 2022 https://news.ycombinator.com/item?id=31312820 Important nonobvious startup/business lessons you've learned?
