@@ -36,6 +36,8 @@ fails
 
 
 LLM
+* 2023 https://zapier.com/blog/ai-hallucinations/
 * prompt https://github.com/dair-ai/Prompt-Engineering-Guide
+* 2023 https://zapier.com/blog/prompt-engineering/
 * +++ 2023 https://12ft.io/proxy?q=https%3A%2F%2Fmedium.com%2Fgeekculture%2Fstop-doing-this-on-chatgpt-get-ahead-99-users-ai-artificial-intelligence-productivity-prompt-engineering-4-f3441bf7a25a Stop doing this on ChatGPT and get ahead of the 99% of its users
 
