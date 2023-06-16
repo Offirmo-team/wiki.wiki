@@ -57,7 +57,8 @@ Chapters
 * (16) Embassies
   * (paused to recharge)
   * portal L4 completed 27 Apr 2023
-  * ...
+  * FA https://docs.google.com/spreadsheets/d/1b1eJPnPGTbwcFoJSowfSBtZVbRNCa3RzW8flBVBB8o0/edit#gid=1994626502
+  * completed 16 June 2023
 * (17) Unur
   * ...
 * (18) Team spirit
