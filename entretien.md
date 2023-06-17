@@ -187,6 +187,7 @@ Written Communication
 ```
 
 * questions difficiles https://ia.acs.org.au/article/2019/the-interview-questions-you-can-t-answer.html
+* google (2008) http://steve-yegge.blogspot.com/2008/03/get-that-job-at-google.html
 * questions Amazon https://theinterviewguys.com/amazon-interview-questions/
 
 ## Tech
