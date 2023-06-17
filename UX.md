@@ -20,7 +20,7 @@ Voir aussi [[typographie]], [[design]], [[VR réalité virtuelle]]...
 ## Bonnes pratiques
 Conseils Google
 * https://developers.google.com/web/fundamentals/design-and-ui/
-* https://developers.google.com/web/fundamentals/design-and-ui/ux-basics/
+* https://web.dev/ux-basics/
 
 Références
 * tailles d'écran https://www.screensizemap.com/
@@ -46,19 +46,19 @@ Autres
 * Optical Effects in User Interfaces https://medium.muz.li/optical-effects-9fca82b4cd9a
 
 
-## design
-http://learndesignprinciples.com/index.html
+## web design
 
 Historique
-* http://toastytech.com/guis/index.html
-* old school moderne https://www.lingscars.com/
-
+* http://toastytech.com/guis/index.html 
+* old school moderne
+  * https://www.lingscars.com/
+  * https://www.warnerbros.com/archive/spacejam/movie/jam.htm
+  * captain marvel
 
 Avancé
 * 2019 "alarm fatigue" https://science.slashdot.org/story/19/12/07/0222250/hospitals-new-issue-a-glut-of-machines-making-alarm-sounds
 * 2019 + concepts https://jenson.org/games/ "How Video Games Inspire Great UX"
 brutaliste
-* https://www.warnerbros.com/archive/spacejam/movie/jam.htm
 * avant/après https://www.arun.is/blog/10-year-challenge/
 
 ...
