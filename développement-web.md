@@ -6,6 +6,7 @@ Voir aussi [[html]], [[css]], [[API web]], [[appli web]], [[navigateur]], [[dév
 * +++ overall concepts https://almanac.httparchive.org/en/2021/table-of-contents
 * +++ https://yangshun.github.io/front-end-interview-handbook/
 * 2022 https://github.com/microsoft/Web-Dev-For-Beginners
+* Google https://web.dev/learn/
 * https://github.com/donnemartin/system-design-primer
 * events https://domevents.dev/
 
