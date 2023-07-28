@@ -15,8 +15,9 @@ Select a fork! https://www.reddit.com/r/youtubedl/
 brew install ffmpeg
 
 ## select a fork
-brew install yt-dlp/taps/yt-dlp
-brew install youtube-dl
+brew install yt-dlp
+# brew install yt-dlp/taps/yt-dlp
+# brew install youtube-dl
 ```
 
 ### Utilisation
@@ -31,10 +32,9 @@ Config `~/.config/yt-dlp/config`
 
 --format bestaudio[ext=mp3]/bestaudio[ext=m4a]/bestaudio
 
---output ~/Documents/%(release_date)s-%(id)s-%(title)s.%(ext)s
+--output ~/Downloads/ytdl/%(release_date)s-%(id)s-%(title)s.%(ext)s
 
---output chapter:~/Documents/from--[%(id)s]%(title)s/%(section_title)s.%(ext)s
-
+--output chapter:~/Downloads/ytdl/%(channel)s/[%(id)s]-%(title)s/%(section_title)s.%(ext)s
 ```
 
 ```bash
