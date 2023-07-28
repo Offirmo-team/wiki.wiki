@@ -1,4 +1,10 @@
-Voir aussi [[gmail]], [[Chrome]], [[google apis]], [[google analytics]], [[google docs]], [[google apps scripts]]...
+Voir aussi [[gmail]], [[Chrome]], [[youtube]]
+* [[google apis]]
+* [[google analytics]]
+* [[google docs]]
+* [[google apps scripts]]
+* ...
+
 
 * blog officiel : http://googlefrance.blogspot.co.uk/
 * curated doc https://devlibrary.withgoogle.com/ 
