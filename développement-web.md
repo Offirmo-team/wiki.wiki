@@ -80,7 +80,9 @@ Architecture
   * https://www.zdnet.com/article/chrome-and-firefox-are-getting-support-for-the-new-avif-image-format/
 * AV1 codec
   * https://caniuse.com/av1 Safari :-( last checked 2023
-* mp3 ✅
+* WebM ✅ 
+  * https://caniuse.com/webm
+* mp3 ✅ (mais préférer WebM? `ffmpeg -i sound1.wav -dash 1 sound1.webm`)
   * https://caniuse.com/mp3
 * AAC
   * https://caniuse.com/aac ok if MP4
