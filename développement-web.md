@@ -74,17 +74,21 @@ Architecture
 
 ### formats de fichiers
 
-* AVIF (2020)
-  * https://caniuse.com/avif Chrome only :-(
+* AVIF ✅ 
+  * https://caniuse.com/avif
   * https://netflixtechblog.com/avif-for-next-generation-image-coding-b1d75675fe4
   * https://www.zdnet.com/article/chrome-and-firefox-are-getting-support-for-the-new-avif-image-format/
 * AV1 codec
-  * https://caniuse.com/av1 Safari :-(
+  * https://caniuse.com/av1 Safari :-( last checked 2023
+* mp3 ✅
+  * https://caniuse.com/mp3
+* AAC
+  * https://caniuse.com/aac ok if MP4
 * WEBP https://developers.google.com/speed/webp/ (2010, google)
-  * https://caniuse.com/webp Safari :-(
-* JPEG 2000
+  * https://caniuse.com/webp Safari ✅ (mais préférer AVIF?)
+* JPEG 2000 🚫 
   * https://caniuse.com/jpeg2000
-* JPEG XL
+* JPEG XL 🚫 
   * https://caniuse.com/jpegxl
 
 
