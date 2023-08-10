@@ -4,6 +4,7 @@ Un IDE. Voir aussi [[Webstorm]]
 ## to check
 * 2020 https://blogs.windows.com/msedgedev/2020/10/01/microsoft-edge-tools-vscode/
 
+
 ## Settings
 
 * Text Editor
@@ -18,14 +19,14 @@ Un IDE. Voir aussi [[Webstorm]]
   * Editor management
     * highlight modified tabs
 
-## Other settings
+### Other settings
 * Color theme: solarized light
 * keyboard shortcuts: save all to X+S
+* vertical tab bar https://domysee.com/blogposts/vscode-vertical-tabs
 
 
 ## Extensions
 * EditorConfig
-* vertical tab bar
 * npm
 * https://marketplace.visualstudio.com/items?itemName=streetsidesoftware.code-spell-checker
 
