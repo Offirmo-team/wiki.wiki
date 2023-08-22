@@ -8,6 +8,8 @@ Voir aussi [[développement logiciel]] et résumé [[Solutions de sécurité ful
 Bases:
 * OWASP https://owasp.org/
   * https://cheatsheetseries.owasp.org/index.html
+* vulnérabilités: [CVSS = Common Vulnerability Scoring System](https://en.wikipedia.org/wiki/Common_Vulnerability_Scoring_System) and [SSVC = Stakeholder-Specific Vulnerability Categorization](TODO wiki)
+  * CVSS calculator https://www.first.org/cvss/calculator/3.1
 
 
 
