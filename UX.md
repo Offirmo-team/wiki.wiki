@@ -23,9 +23,12 @@ Conseils Google
 * https://web.dev/ux-basics/
 
 Références
-* tailles d'écran https://www.screensizemap.com/
+* tailles d'écran
+  * +++ 2022 https://viewports.fyi/
+  * https://www.screensizemap.com/
   * iphones https://ios-resolution.com/ https://developer.apple.com/library/archive/documentation/DeviceInformation/Reference/iOSDeviceCompatibility/Displays/Displays.html
     + smaller common = iPhone12 mini = 360x780
+    + ATTENTION 3 modes: safari, in-app, preview
   * browser size
     * most common base = 1920 * 1080
     * macOs menu bar = -22px  Chrome top = -79px  -> final 1920x1001
