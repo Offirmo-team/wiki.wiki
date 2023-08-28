@@ -17,48 +17,34 @@ https://github.com/drduh/macOS-Security-and-Privacy-Guide (couvre aussi l'instal
 ### Système
 Last: Ventura 13.3
 
----
 Général
+* Language & Region
+  * Australia
+  * Preferred languages: add french
+* Date & Time
+  * 24h
+
+Appearance
 * sidebar icon size: small
+* (remove fancy things to save power)
 * show scrollbars: always
-* [x] Ask to keep changes when closing documents
-* [ ] **important** Close windows when quittinq an app
-* 50 recent items
 
-Desktop and Screen saver
-* starts after 5 mins
-
-Dock & menu bar
-* size: Large
-* position: Left
-* [x] auto hide menu bar
-
-Mission control
-* [ ] automatically rearrange spaces
-* [ ] displays have separate spaces
-* dashboard: Off (saves GPU)
-* shortcuts: remove them all
-
-Spotlight
-* Privacy
-  * Désactiver l'indexation de zones lourdes / privée (git, disques usb): `.cache` `.npm` `.nvm` `.ssh` 
-
-Languages & Region
-* Australia
-* Preferred languages: add french
-
-Security & Privacy
-* require password immediately
-* analytics: off
-* advertising
-
-----
-
-Bletooth
-* show in menu bar
-
-Energy saver
-* Turn display off...
+Desktop & Dock
+* Dock
+  * size: Large
+  * position: Left
+  * [x] auto hide dock
+* Menu bar
+  * [x] auto hide menu bar
+  * 50 recent items
+* Windows & Apps
+  * [x] Ask to keep changes when closing documents
+  * [ ] **important** Close windows when quittinq an app
+* Mission control
+  * [ ] automatically rearrange spaces
+  * [ ] displays have separate spaces
+  * dashboard: Off (saves GPU)
+  * shortcuts: remove them all
 
 Keyboard
 * Raccourcis
@@ -76,6 +62,34 @@ Trackpad
   * natural
 * More gestures
  * 
+
+---
+
+
+
+Desktop and Screen saver
+* starts after 5 mins
+
+Spotlight
+* Privacy
+  * Désactiver l'indexation de zones lourdes / privée (git, disques usb): `.cache` `.npm` `.nvm` `.ssh` 
+
+
+
+Security & Privacy
+* require password immediately
+* analytics: off
+* advertising
+
+----
+
+Bluetooth
+* show in menu bar
+
+Energy saver
+* Turn display off...
+
+
 
 ----
 
