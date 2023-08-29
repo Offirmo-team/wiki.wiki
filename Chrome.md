@@ -7,6 +7,31 @@ See also [[google]]
 
 ## Install
 
+
+
+## Settings
+
+Privacy & Security
+* [x] Block third-party cookies
+* Security
+  * [x] always use https
+
+Performance
+* enable all!
+
+Appearance
+* 
+On startup
+* Continue where you left off
+
+Languages
+* add Fr
+* [ ] Google translate
+
+Downloads
+* ask each time
+
+
 Extensions
 * https://chrome.google.com/webstore/detail/suspicious-site-reporter/jknemblkbdhdcpllfgbfekkdciegfboi
 * Suspender https://chrome.google.com/webstore/detail/the-great-suspender/klbibkeccnjlkjkiokjodocebajanakg
@@ -24,18 +49,6 @@ Dev
 * JSON view https://chrome.google.com/webstore/detail/jsonview/chklaanhfefbnpoihckbnefhakgolnmc
 * GitHub tab size https://chrome.google.com/webstore/detail/tab-size-on-github/ofjbgncegkdemndciafljngjbdpfmbkn
 * GitHub Wiki Search https://chrome.google.com/webstore/detail/wiki-search-for-github/gdifdhnjmjaidbajhapmbcbnoocoeooc
-
-
-## Settings
-
-Performance
-* enable all!
-
-On startup
-* Continue where you left off
-
-Downloads
-* ask each time
 
 
 ## Hack
