@@ -20,7 +20,8 @@ Performance
 * enable all!
 
 Appearance
-* 
+* ...
+
 On startup
 * Continue where you left off
 
