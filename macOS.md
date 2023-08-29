@@ -51,6 +51,7 @@ Keyboard
   * tout enlever!!!
 * Input sources
   * add Bépo (French 1+ or Other 0+)
+  * ATTENTION ajouterun nouveau clavier ACTIVE DES RACCOURCIS POUR CHANGER, les enlever!
 
 
 Trackpad
@@ -61,7 +62,7 @@ Trackpad
 * Scroll & zoom
   * natural
 * More gestures
- * 
+ * ...
 
 ---
 
