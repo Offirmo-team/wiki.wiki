@@ -26,6 +26,18 @@ Dev
 * GitHub Wiki Search https://chrome.google.com/webstore/detail/wiki-search-for-github/gdifdhnjmjaidbajhapmbcbnoocoeooc
 
 
+## Settings
+
+Performance
+* enable all!
+
+On startup
+* Continue where you left off
+
+Downloads
+* ask each time
+
+
 ## Hack
 
 ### puppeteer
