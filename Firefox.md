@@ -2,15 +2,17 @@ Voir aussi [[Windows]], [[macOs]]
 
 ## Introduction
 
-## Personalisation
+## Réglages
 
-### Réglages de base
-* Personnaliser la barre d'outils :
-  * density: compact
-* `about:preferences`
-  * Restore previous session
-  * Ctrl tab
-* Home page (mbo)
+Général
+* Startup
+  * [x] Open previous windows and tabs
+* Tabs
+  * [x] confirm before closing / quitting
+* Files and Applications
+  * [x] Always ask
+
+
 * `about:config`
   * `browser.newtab.url` --> (mbo?)
   * `browser.newtabpage.enabled` --> false
