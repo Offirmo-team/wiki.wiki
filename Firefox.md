@@ -29,7 +29,8 @@ Général
 * Tree Tabs
   * https://addons.mozilla.org/en-US/firefox/addon/sidebery/
     * settings:
-      * Navigation bar: hide create panel button
+      * Navigation bar
+        * enabled elements: remove "create panel button"
       * Appearance: font size XXS
       * Styles editor: Tabs -> Tabs height = 22px, Tabs Indent 24px
   * https://addons.mozilla.org/en-US/firefox/addon/tree-style-tab/
