@@ -23,8 +23,9 @@ There are a large number of ways cryptographic hash functions are used in softwa
 
 
 ### password hashing
-* Argon2, Bcrypt or Scrypt
-* maybe PBKDF2
+* Argon2
+* Bcrypt or Scrypt
+* maybe PBKDF2 (only allowed algo in FedRAMP)
 
 
 ### Non-password Cryptographic Hashing
