@@ -10,7 +10,7 @@ Voir -> [[REST]], [[GraphQL]]
 ## Sécurité
 * tokens
 * DoS : rate limit ?
-* ...
+* authorization model: APIs may be called directly by users, or by a first or third party app on behalf of the user. The authentication method used in a request determines what scopes, grants, and permissions have to be checked to ensure access controls to UGC are adequately enforced.
 
 
 ## Design
