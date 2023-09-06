@@ -33,6 +33,7 @@ Real cases:
 * [[appli-web#sécurité]]
 * [[navigateur#sécurité]]
 * [[javascript#Sécurité]]
+* [[cryptographie]]
 
 
 ## Concepts
@@ -74,9 +75,6 @@ https://tech.slashdot.org/story/21/03/04/2152239/windowscom-bitsquatting-hack-ca
 **RBAC** Role-based access control https://en.wikipedia.org/wiki/Role-based_access_control
 
 
-** Crypto **
-
-* https://science.slashdot.org/story/20/11/10/1922225/computer-scientists-achieve-crown-jewel-of-cryptography
 
 
 
