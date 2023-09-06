@@ -36,3 +36,7 @@ Algos
 
 ## cryptographically secure PRNG
 ...
+
+
+## TOSORT
+* https://science.slashdot.org/story/20/11/10/1922225/computer-scientists-achieve-crown-jewel-of-cryptography
