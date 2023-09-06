@@ -14,8 +14,7 @@ Outside of the misuse of hash functions for passwords, there are several other c
 
 There are a large number of ways cryptographic hash functions are used in software, many of which were never anticipated by the designers of these functions.  Consequently, it is not always easy to say what the implications are.  At the minimum, people should understand that insecure hash functions cannot be relied upon for generating unique values simply because they are not collision resistant.
 
-Algos
-* Argon2, Bcrypt or Scrypt
+### NEVER USE
 * definitely NOT md5
   * MD5 has been [broken](https://web.archive.org/web/20090521024709/http://merlot.usc.edu/csac-f06/papers/Wang05a.pdf) since 2005.  Even when not being used for a security purpose, it causes difficulty in justifying it esp. when going for compliance.
 * not SHA1
