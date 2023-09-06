@@ -33,6 +33,8 @@ Général
         * enabled elements: remove "create panel button"
       * Appearance: font size XXS
       * Styles editor: Tabs -> Tabs height = 22px, Tabs Indent 24px
+      * Mouse
+        * Backward activation : none!
   * https://addons.mozilla.org/en-US/firefox/addon/tree-style-tab/
     * settings...
   * https://addons.mozilla.org/en-US/firefox/addon/tree-tabs/
