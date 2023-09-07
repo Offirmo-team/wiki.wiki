@@ -34,12 +34,11 @@ Notamment :
 * ...
 
 
-## Types, variables, listes...
-TODO
+## Utilisation
 
-* local
-* init / use
-* listes : création, usage
+### tests
+* ``
+
 
 ### chaînes de caractères
 * http://linuxtopia.org/online_books/advanced_bash_scripting_guide/string-manipulation.html
