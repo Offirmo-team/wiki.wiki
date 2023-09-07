@@ -4,4 +4,6 @@ Voir aussi [[Administration unix]], [[bash]], [[ksh]], [[sh]].
 
 +++ https://explainshell.com/explain
 
+Historique: sh -> bash http://www.faqs.org/faqs/unix-faq/shell/shell-differences/
+
 Un script shell est effroyablement compliqué : se concentrer directement et uniquement sur [[bash]].
