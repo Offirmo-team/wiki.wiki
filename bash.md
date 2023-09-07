@@ -37,7 +37,13 @@ Notamment :
 ## Utilisation
 
 ### tests
-* ``
+* double bracket is best https://tldp.org/LDP/abs/html/testconstructs.html#DBLBRACKETS
+
+* string `[ -z "$String" ]` https://tldp.org/LDP/abs/html/comparison-ops.html
+  * Always quote a tested string
+  * `-z` string is null, that is, has zero length
+  * `-n` string is not null
+
 
 
 ### chaînes de caractères
