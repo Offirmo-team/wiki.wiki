@@ -41,9 +41,32 @@ Notamment :
 
 * string `[ -z "$String" ]` https://tldp.org/LDP/abs/html/comparison-ops.html
   * Always quote a tested string
-  * `-z` string is null, that is, has zero length
-  * `-n` string is not null
-
+  * `-z` string is **null**, that is, has zero length
+  * `-n` string is **not null**
+* file system
+  * `-f` file is a regular file (not a directory or device file)
+  * `-s` file is not zero size
+  * `-d` file is a directory
+  * `-b` file is a block device
+  * `-c` file is a character device
+  * `-p` file is a [pipe](https://tldp.org/LDP/abs/html/special-chars.html#PIPEREF)
+  * `-h` `-L` file is a [symbolic link](https://tldp.org/LDP/abs/html/basic.html#SYMLINKREF)
+  * `-S` file is a [socket](https://tldp.org/LDP/abs/html/devref1.html#SOCKETREF)
+  * `-t` file ([descriptor](https://tldp.org/LDP/abs/html/io-redirection.html#FDREF)) is associated with a terminal device
+  * `-r` file has read permission (for the user running the test)
+  * `-w` file has write permission (for the user running the test)
+  * `-x` file has execute permission (for the user running the test)
+  * `-g` set-group-id (sgid) flag set on file or directory
+  * `-k` sticky bit set
+  * `-O` you are owner of file
+  * `-G` group-id of file same as yours
+  * `-N` file modified since it was last read
+  * `f1 -nt f2` file f1 is newer than f2
+  * `f1 -ot f2` file f1 is older than f2
+  * `f1 -ef f2` files f1 and f2 are hard links to the same file
+  * DEPRECATED
+    * `-e` file exists (deprecated and use is discouraged)
+    * `-a` file exists (deprecated and use is discouraged)
 
 
 ### chaînes de caractères
