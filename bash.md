@@ -39,11 +39,11 @@ Notamment :
 ### tests
 * double bracket is best https://tldp.org/LDP/abs/html/testconstructs.html#DBLBRACKETS
 
-* string `[ -z "$String" ]` https://tldp.org/LDP/abs/html/comparison-ops.html
+* string `[[ -z "$STRING" ]]` https://tldp.org/LDP/abs/html/comparison-ops.html
   * Always quote a tested string
   * `-z` string is **null**, that is, has zero length
   * `-n` string is **not null**
-* file system
+* file system `[[ -p /dev/fd/0 ]]` https://tldp.org/LDP/abs/html/fto.html
   * `-f` file is a regular file (not a directory or device file)
   * `-s` file is not zero size
   * `-d` file is a directory
