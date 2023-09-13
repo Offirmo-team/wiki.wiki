@@ -16,6 +16,7 @@
 <body class="o⋄top-container" data-o-theme="dark--default">
 ```
 
+terminology: rule = selector + property+value+unit
 
 Liens rapides
 * https://web.dev/learn/css/
@@ -175,11 +176,15 @@ document.getElementsByTagName('head')[0].appendChild(link);
 		}
 ```
 ```js
-	// change a CSS variable
+// change a CSS variable
 document.documentElement.style.setProperty(
   '--omr⋄ui__bottom-menu--selected-reverse-index',
   css_selected_bottom_menu_value,
 )
+
+// read a CSS variable
+getComputedStyle(document.documentElement).getPropertyValue('--my-variable-name')
+// env = not possible, use a var https://benfrain.com/how-to-get-the-value-of-phone-notches-environment-variables-env-in-javascript-from-css/
 ```
 
 ### fonctions
