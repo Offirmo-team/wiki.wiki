@@ -345,6 +345,10 @@ SOLID (object-oriented design) http://en.wikipedia.org/wiki/SOLID_(object-orient
 
 ## Bonnes pratiques
 
+Introduire les bonnes pratiques:
+* https://www.codeshiftcommunity.com/
+
+
 ### dev
 * https://dev.to/rpalo/wishful-coding-dpj
 
