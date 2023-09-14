@@ -8,6 +8,7 @@ Voir aussi [[typographie]], [[design]], [[VR réalité virtuelle]]...
 * terminology
   * https://tailwindui.com/components
   * https://docs.google.com/spreadsheets/d/1fpA90zxkI6wGX2wKVjYfEAYQ5B6ZgnYlC0fxV9IBOtM/
+* 2023 https://pencilandpaper.io/articles/ux-pattern-analysis-loading-feedback/
 * https://uxdesign.cc/button-design-user-interface-components-series-85243b6736c7
 * https://uxdesign.cc/text-fields-forms-design-ui-components-series-2b32b2beebd0
 * https://uxplanet.org/10-rules-for-better-dashboard-design-ef68189d734c
