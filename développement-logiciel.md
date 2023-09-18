@@ -347,6 +347,10 @@ SOLID (object-oriented design) http://en.wikipedia.org/wiki/SOLID_(object-orient
 
 Introduire les bonnes pratiques:
 * https://www.codeshiftcommunity.com/
+* ratcheting
+
+### bonner pratiques de gestion de projet
+https://github.com/microsoft/vscode/wiki/Development-Process
 
 
 ### dev
