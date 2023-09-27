@@ -13,26 +13,6 @@ https://jestjs.io/docs/en/getting-started
 ### basique
 Voir antisèche https://docs.google.com/spreadsheets/d/1qaRhEWk2SelW7ORe1CL1yUjyL5Jj5w9uCtqvgS9RgDg/edit#gid=0
 
-Match objet partiel:
-```js
-expect((xyzMock as jest.Mock).mock.calls[0][0]).toMatchObject({
-  action: 'generated',
-  attributes: {
-    duration: expect.any(Number),
-  },
-});
-```
-
-
-Mocker fonctions:
-```js
-const foo = jest.fn()
-const mockCallback = jest.fn(x => 42 + x)
-expect(window.parent.postMessage).toHaveBeenCalledTimes(1);
-expect(window.parent.postMessage).toHaveBeenCalledWith(...
-expect(window.addEventListener.mock.calls[0][0]).toEqual("message");
-mockCallback.mockClear() // https://jestjs.io/docs/en/mock-function-api#mockfnmockclear
-```
 
 Mocker modules:
 
@@ -71,14 +51,8 @@ expect(getLogger().error).toHave...
 ```
 
 ### recettes
+Voir Lepton / https://gist.github.com/Offirmo/eb5f3a8da5717d4a99c5bb85a7d3f459
 
-Attendre la fin de l'event loop:
-```js
-function currentEventLoopEnd() {
-  return new Promise(resolve => setImmediate(resolve));
-}
-await currentEventLoopEnd();
-```
 
 ### Configuration
 Create-react-app: `put the initialization code in src/setupTests.js. This file will be loaded automatically.`
@@ -96,11 +70,8 @@ toBeFunction
 ?
 ```bash
 yarn add -D  jest-environment-jsdom
-yarn add -D jest-environment-jsdom-global
+yarn add -D  jest-environment-jsdom-global
 ```
-
-### testing React
-Utilisé avec [[Enzyme]] https://airbnb.io/enzyme/docs/guides/jest.html
 
 
 ### .each
