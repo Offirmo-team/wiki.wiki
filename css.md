@@ -414,6 +414,8 @@ Texte monoligne avec ellipse si dépassement
 ### Typographie
 
 #### police
+* INSTALL LOCALE FORTEMENT RECOMMENDEE (même si Google fonts)
+  * utiliser npm ex. https://fontsource.org/fonts/noto-sans/install
 * 2018 https://equinusocio.dev/blog/web-fonts-in-2018
 * https://developer.mozilla.org/fr/docs/Web/CSS/font-family
 * `serif, sans-serif, cursive, fantasy, monospace`
@@ -421,7 +423,8 @@ Texte monoligne avec ellipse si dépassement
 * http://craigmod.com/journal/font-face/
 
 Bonnes combos :
-. monospaced
+* Utiliser https://www.cssfontstack.com/ et/ou https://systemfontstack.com/
+* monospaced
 ```css
 font-family: "Consolas", "Lucida console", monospace;
 ```
@@ -433,6 +436,8 @@ font-family: "Lucida Sans Unicode", "Lucida Grande", sans-serif
 ```css
 font-family: "Segoe UI", "Segoe UI Web Regular", "Segoe UI Symbol", "Helvetica Neue", "BBAlpha Sans", "S60 Sans", "Arial", sans-serif;
 ```
+
+
 
 #### taille
 ```css
@@ -468,6 +473,7 @@ text-transform:uppercase
 ```
 
 #### outils
+* le meilleur format est "woff2" (ref. https://courses.joshwcomeau.com/css-for-js/06-typography-and-media/08-web-fonts)
 * convertisseur de fontes http://www.fontsquirrel.com/tools/webfont-generator
 * custom http://www.fontsquirrel.com/fontface/generator
 
