@@ -256,6 +256,14 @@ On peut aussi donner plusieurs classes :
   * le dernier élément de la liste `li:last-child`
     * tout sauf le dernier `:not(:last-child)`
   * l’avant-dernier élément de la liste `li:nth-last-child(2)`
+  * `:only-child`
+* Alt quantième
+  * `:first-of-type` `:not(:first-of-type)`
+  * `:last-of-type`
+  * `:nth-of-type(<1..n>)`
+  * `:nth-last-of-type(<1..n>)`
+  * `:only-of-type`
+
 
 ### pseudo-selectors
 * `:is()` `:where()` https://css-irl.info/simpler-block-styling-in-wordpress-with-is-and-where/
