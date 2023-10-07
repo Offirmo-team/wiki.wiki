@@ -413,9 +413,10 @@ Texte monoligne avec ellipse si dépassement
 
 ### Typographie
 
-#### police
+#### polices / fontes
 * INSTALL LOCALE FORTEMENT RECOMMENDEE (même si Google fonts)
   * utiliser npm ex. https://fontsource.org/fonts/noto-sans/install
+  * ou aussi https://gwfh.mranftl.com/fonts/noto-sans?subsets=latin
 * 2018 https://equinusocio.dev/blog/web-fonts-in-2018
 * https://developer.mozilla.org/fr/docs/Web/CSS/font-family
 * `serif, sans-serif, cursive, fantasy, monospace`
