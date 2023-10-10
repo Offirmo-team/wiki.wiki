@@ -53,6 +53,7 @@ Tools
     * https://evenbettermotherfucking.website/
       * https://bestmotherfucking.website/
         * https://thebestmotherfucking.website/
+* 2023 https://stylex-docusaurus.vercel.app/docs/design/principles/#style-encapsulation-and-debuggability-over-power
 
 
 Références :
