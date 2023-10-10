@@ -162,6 +162,10 @@ augmentation technique: http://ideasintosoftware.com/typescript-module-augmentat
 * A utility built on TSLint for linting TypeScript declaration (.d.ts) files.
  https://github.com/microsoft/dtslint
 
+
+#### testing types
+* https://github.com/tsdjs/tsd
+
 #### tslint (deprecated)
 https://palantir.github.io/tslint/
 * all rules http://palantir.github.io/tslint/rules/
