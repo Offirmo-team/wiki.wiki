@@ -54,7 +54,9 @@ Tools
       * https://bestmotherfucking.website/
         * https://thebestmotherfucking.website/
 * 2023 https://stylex-docusaurus.vercel.app/docs/design/principles/#style-encapsulation-and-debuggability-over-power
-
+* the Chrome status report publishes the CSS property usage, JS/HTML usage of pages loaded via Google Chrome daily.
+  * https://chromestatus.com/metrics/css/popularity
+  * https://chromestatus.com/metrics/feature/popularity
 
 Références :
 * +++ http://cssreference.io/
