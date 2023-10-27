@@ -12,8 +12,10 @@ https://philipwalton.com/articles/how-we-track-pageviews-is-all-wrong/
 
 ### 
 
-* `ref`
-* Urchin Tracking Module (UTM) parameters https://en.wikipedia.org/wiki/UTM_parameters  https://support.google.com/analytics/answer/1033863?hl=en
+* `ref` = referral / referrer ~ `utm_source` but more generic
+  * https://stackoverflow.com/questions/21457548/why-put-ref-in-url 
+  * https://wip.co/posts/is-there-any-reason-to-use-ref-parameter-instead-of-utm-for-tracking-traffic-cfa96q
+* Urchin Tracking Module (UTM) parameters = Google https://en.wikipedia.org/wiki/UTM_parameters  https://support.google.com/analytics/answer/1033863?hl=en
   * `utm_source` Identifies which site sent the traffic, and is a required parameter.  = `google  email  facebook`
   * `utm_medium` Identifies what type of link was used, such as cost per click or email  = `cpc  breaking-news social`
   * `utm_campaign` Identifies a specific product promotion or strategic campaign = `spring_sale  bear_prospecting  newlaws`
