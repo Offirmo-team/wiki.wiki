@@ -207,11 +207,12 @@ https://developer.mozilla.org/en-US/docs/Learn/CSS/Building_blocks/Values_and_un
   * `%` ⚠️ dangereux car relatif au parent et souvent besoin d'un parent avec une taille explicite
   * `em` ⚠️ dangereux du au "compounding cascade conundrum", préferer rem
   * `rem` bien ⚠️ se rappeler que certains utilisateurs changent la root font size pour zoomer
-  * `vw, vh, vmin, vmax` ⚠️ attention a Safari mobile ? https://nicolas-hoizey.com/articles/2015/02/18/viewport-height-is-taller-than-the-visible-part-of-the-document-in-some-mobile-browsers/
+  * `vw, vh, vmin, vmax` ⚠️ attention mobile browsers https://nicolas-hoizey.com/articles/2015/02/18/viewport-height-is-taller-than-the-visible-part-of-the-document-in-some-mobile-browsers/
+    * il faut plutôt utiliser: dynamic(dvw, dvh), small(svw, svh), large(lvw, lvh)=(dvw, dvh)
+      * semantic = inline, block: (vi, vb), large(lvi, lvb), small(svi, svb)
+      max: dvmin, dvmax etc.
     * 1vw is 1% of the viewport width 
     * 1vh is 1% of the viewport height
-  * `svw, svh, lvw, lvh, dvw, dvh` ⚠️ not supported on Chrome
-  * `vb, vi`
   * `ex` x-height of the element's font
   * `ch` The advance measure (width) of the glyph "0" of the element's font
   * `lh, rlh` Line height of the element ⚠️ not supported
