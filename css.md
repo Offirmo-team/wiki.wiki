@@ -88,6 +88,7 @@ https://frontarm.com/james-k-nelson/how-can-i-use-css-in-js-securely/
 
 
 ## Architecture
+* 2023 nesting https://cloudfour.com/thinks/when-to-nest-css/
 * 2019 https://www.madebymike.com.au/writing/css-architecture-for-modern-web-applications/
 * 2020 https://mxstbr.com/thoughts/margin "margins considered harmful"
 
