@@ -8,6 +8,8 @@ Voir aussi [[html]], [[css]]
 
 
 ## Usage
+* 2021 https://vecta.io/blog/best-way-to-embed-svg
+  * (disagree, pro & cons with "use")
 * 2016 http://codepen.io/eltonmesquita/post/svg-a-little-about-my-experience
 
 ### syntaxe
