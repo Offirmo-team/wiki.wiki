@@ -5,6 +5,7 @@ Voir aussi [[typographie]], [[design]], [[VR réalité virtuelle]]...
 
 
 ## Bases
+* foundations, from Apple: https://developer.apple.com/design/human-interface-guidelines/foundations
 * terminology
   * https://tailwindui.com/components
   * https://docs.google.com/spreadsheets/d/1fpA90zxkI6wGX2wKVjYfEAYQ5B6ZgnYlC0fxV9IBOtM/
