@@ -8,7 +8,9 @@ Une base de données "couteau suisse". Fonctionalités:
 * no-sql-like: JSON
   * https://www.postgresql.org/docs/current/functions-json.html
   * https://www.postgresql.org/docs/current/datatype-json.html
-* http://rachbelaid.com/postgres-full-text-search-is-good-enough/
+* full text search http://rachbelaid.com/postgres-full-text-search-is-good-enough/
+* queue https://adriano.fyi/posts/2023-09-24-choose-postgres-queue-technology/
+
 
 Récent:
 * 2019 https://modern-sql.com/blog/2019-02/postgresql-11
