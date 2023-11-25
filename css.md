@@ -229,6 +229,7 @@ On peut aussi donner plusieurs classes :
 ```
 
 ### Sélecteurs
+* 2023 visual? https://fffuel.co/css-selectors/
 * http://www.sitepoint.com/getting-to-know-css3-selectors-other-pseudo-classes/
 * Les sélecteurs [doc complète](http://yoyodesign.org/doc/w3c/css2/selector.html) ou [tableau récapitulatif](http://yoyodesign.org/doc/w3c/css2/selector.html#q1)
 * Le sélecteur universel : *
