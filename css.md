@@ -10,6 +10,16 @@
 [data-o-theme="dark--colorhunt212"] {
    --o⋄dtoken⁚fg--h: 42;
 }
+
+.block {}
+.block__element {}
+.block--modifier {}
+
+.person {}
+.person__hand {}
+.person--female {}
+.person--female__hand {}
+.person__hand--left {}
 ```
 
 ```html
