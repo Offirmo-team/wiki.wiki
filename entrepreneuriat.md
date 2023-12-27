@@ -3,16 +3,10 @@
 *<The reality is that “entrepreneur” is not a job title. It is the state of mind of people who want to alter the future. (It certainly isn’t limited to Silicon Valley types seeking venture capital.)>*<br />
 - Guy Kawasaki in [[The Art Of Start]]
 
-* +++ 2023 [5 Reasons Your App (And Investor Pitch) Is a Horrible Idea](https://archive.md/zuIZY) https://entrepreneurshandbook.co/5-reasons-your-app-and-investor-pitch-is-a-horrible-idea-5993eb37516c
-* ++ 2022 [50th Anniversary of The Mother of All Demos](https://amasad.me/moad) "augmenting human intellect"
-* ++ 2022 "This simple habit helped me grow 3 businesses to $200M in revenue." https://twitter.com/ChristineCarril/status/1533141752412094466
-* +++ 2022 https://news.ycombinator.com/item?id=31312820 Important nonobvious startup/business lessons you've learned?
-* +++ 2022 https://onlineornot.com/what-learned-running-saas-for-year
-* +++ 2016 https://justinjackson.ca/want/
-* http://www.paulgraham.com/corpdev.html + other posts
+* +++ 50% marketing 50% building!! https://codingweekmarketingweek.com/
 
 
-## marketing
+## 50% marketing
 * "How the biggest consumer apps got their first 1,000 users" https://www.lennysnewsletter.com/p/how-the-biggest-consumer-apps-got
 * https://www.ycombinator.com/library/20-deck
 * https://www.anaspiringfounder.com/marketing-playbook-for-early-stage-founders
@@ -23,7 +17,7 @@ todo list
 
 
 
-## delivery
+## 50% building
 
 ### personal health
 https://twitter.com/reinpk/status/1526177901644681218
@@ -114,3 +108,15 @@ Legal Concepts for Founders https://handbook.clerky.com/
 ### landing
 * http://launchrock.co/
 *
+
+
+## À trier
+
+
+* +++ 2023 [5 Reasons Your App (And Investor Pitch) Is a Horrible Idea](https://archive.md/zuIZY) https://entrepreneurshandbook.co/5-reasons-your-app-and-investor-pitch-is-a-horrible-idea-5993eb37516c
+* ++ 2022 [50th Anniversary of The Mother of All Demos](https://amasad.me/moad) "augmenting human intellect"
+* ++ 2022 "This simple habit helped me grow 3 businesses to $200M in revenue." https://twitter.com/ChristineCarril/status/1533141752412094466
+* +++ 2022 https://news.ycombinator.com/item?id=31312820 Important nonobvious startup/business lessons you've learned?
+* +++ 2022 https://onlineornot.com/what-learned-running-saas-for-year
+* +++ 2016 https://justinjackson.ca/want/
+* http://www.paulgraham.com/corpdev.html + other posts
