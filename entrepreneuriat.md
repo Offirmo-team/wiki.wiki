@@ -4,6 +4,24 @@
 - Guy Kawasaki in [[The Art Of Start]]
 
 * +++ 50% marketing 50% building!! https://codingweekmarketingweek.com/
+  * marketing is the hardest
+  * "A common way of marketing is “building in public.” Indie hackers will share the journey of building their product. Screenshots of MRR (monthly recurring revenue) commonly bring the most engagement on social media platforms."
+
+## Most important
+
+### What is the goal?
+
+* VC scale?
+* Fortune 5M but profitable?
+* 1 person?
+  * 2023 +++ https://read.engineerscodex.com/p/10-lessons-from-software-side-ventures
+
+### What to build?
+
+* Focus on the intersection of your unfair advantages and passions
+  * distribution advantage, knowledge or credibility advantage, skill advantage [ref](https://read.engineerscodex.com/p/10-lessons-from-software-side-ventures)
+
+
 
 
 ## 50% marketing
