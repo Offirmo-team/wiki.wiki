@@ -1,6 +1,8 @@
-Voir aussi [[environnement de développement C++ avancé]], [[gcc]], [[STL]], [[C]], [[C sharp]], [[programmation]], [[valgrind]], [[make]], [[doxygen]]...
+Voir aussi [[environnement de développement C++ avancé]], [[gcc]], [[STL]], [[C]], [[C sharp]], [[programmation]], [[valgrind]], [[make]], [[doxygen]]... Autres languages: [[Javascript]], [[Java]], [[Rust]]...
 
 ## Introduction
+
+* C++ Tips of the Week https://abseil.io/tips/
 * C++ 2017 https://jfbastien.github.io/what-is-cpp17/#/
 * C++ 2011 : Voir page dédiée [[C++ 2011]].
 * C++ Core Guidelines : https://isocpp.org/blog/2015/09/bjarne-stroustrup-announces-cpp-core-guidelines
@@ -11,6 +13,11 @@ Voir aussi [[environnement de développement C++ avancé]], [[gcc]], [[STL]], [[
 
 ### Références
 * http://en.cppreference.com/w/cpp
+
+### best practices
+* HHVM Coding Conventions https://github.com/facebook/hhvm/blob/master/hphp/doc/coding-conventions.md
+* Google C++ Style Guide https://google.github.io/styleguide/cppguide.html
+* C++ Developer Guide https://abseil.io/docs/cpp/
 
 ### Livres
 * http://stackoverflow.com/questions/388242/the-definitive-c-book-guide-and-list
