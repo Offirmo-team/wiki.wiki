@@ -1,5 +1,18 @@
 
-## machine learning
+
+## Intro
+
+* 2023 Mozilla guide https://ai-guide.future.mozilla.org/
+
+
+## Concepts
+
+* machine learning
+* LLM
+* super
+*
+
+
 * +++ https://cloud.google.com/products/ai/ml-comic-1/
 * +++ 2020 https://github.com/AMAI-GmbH/AI-Expert-Roadmap
 
