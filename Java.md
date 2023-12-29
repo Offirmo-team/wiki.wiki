@@ -3,6 +3,7 @@ Voir aussi [[Ubuntu]], [[eclipse]]
 ## Introduction
 
 Advocacy
+* 2023 https://digma.ai/blog/25-reasons-java-is-still-around-in-2023/
 * 2020 https://blogs.oracle.com/javamagazine/the-top-25-greatest-java-apps-ever-written https://blogs.oracle.com/javamagazine/the-code-underpinning-the-brazilian-healthcare-system-and-other-world-changing-java-applications
 * 2018 https://allegro.tech/2018/05/From-Java-to-Kotlin-and-Back-Again.html
 * http://www.infoq.com/articles/javaone2013-roundup
