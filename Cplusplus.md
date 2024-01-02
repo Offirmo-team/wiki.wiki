@@ -2,6 +2,7 @@ Voir aussi [[environnement de développement C++ avancé]], [[gcc]], [[STL]], [[
 
 ## Introduction
 
+* +++ https://github.com/isocpp/CppCoreGuidelines
 * C++ Tips of the Week https://abseil.io/tips/
 * C++ 2017 https://jfbastien.github.io/what-is-cpp17/#/
 * C++ 2011 : Voir page dédiée [[C++ 2011]].
