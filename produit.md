@@ -26,11 +26,13 @@ Your first two questions when assessing any future product decision should alway
   * MVP vs MLP "The MVP failed because “minimum” was taken too seriously, and “viability” is often dropped from the equation.
 MLPs focus on solving problems, without sacrificing usability and viability."
   * earliest...
-    1. 
-    1. showable (testable)
+    1. feedbackable = the paper prototype 
+    1. testable = first release that customers can actually do something with
     1. usable = first release that early adopters will actually use, willingly
-    1. testable
-    1. sellable
+    1. Lovable = first release that customers will love, tell their friends about, and be willing to pay for
+    1. sellable = packaged?
+  * [RAT (Riskiest Assumption Test)](https://hackernoon.com/the-mvp-is-dead-long-live-the-rat-233d5d16ab02)
+
 
 * $$$ MLP https://userpilot.com/blog/build-minimum-lovable-mlp-product/
 
