@@ -1,8 +1,7 @@
 Un IDE. Voir aussi [[Webstorm]]
 
-
-## to check
-* 2020 https://blogs.windows.com/msedgedev/2020/10/01/microsoft-edge-tools-vscode/
+## Concepts
+* https://code.visualstudio.com/docs/editor/workspaces
 
 
 ## Settings
@@ -45,3 +44,7 @@ https://marketplace.visualstudio.com/search?target=VSCode&category=All%20categor
 
 
 See also https://open-vsx.org/ ??
+
+
+## to check
+* 2020 https://blogs.windows.com/msedgedev/2020/10/01/microsoft-edge-tools-vscode/
