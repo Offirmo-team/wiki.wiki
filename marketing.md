@@ -3,7 +3,11 @@ Voir aussi [[produit]], [[entrepreneuriat]]...
 ## Concepts
 
 * brand
-  * brand = "one's style"  https://medium.com/gaia-voice/the-most-common-branding-mistakes-4258110fd2be 
+  * https://medium.com/gaia-voice/the-most-common-branding-mistakes-4258110fd2be 
+    * Branding is about finding one’s style
+      * shouldn’t be done by studying cases and benchmarking
+      * should be done by bringing one’s (specific) viewpoints and convictions to light
+    * consistent, coherent and simple 
   * Start-Ups Need a Minimum Viable Brand https://getpocket.com/read/761664370
     * 6 what's
 
