@@ -24,13 +24,20 @@ Your first two questions when assessing any future product decision should alway
 * MVP Making sense of MVP (Minimum Viable Product) – and why I prefer Earliest Testable/Usable/Lovable https://getpocket.com/read/1173423602
   * Snowflake!!
   * MVP vs MLP "The MVP failed because “minimum” was taken too seriously, and “viability” is often dropped from the equation.
-MLPs focus on solving problems, without sacrificing usability and viability."
+MLPs focus on solving problems, without sacrificing usability and viability." https://www.forbes.com/sites/forbesbusinesscouncil/2020/09/04/minimum-lovable-product-the-evolution-of-minimum-viable-product/?sh=5f2636665344
+    1. Bring design to the table early. Rather than building your product and then handing it over to your designers to "pretty up" at the end, work with them from the start. Even if it's best working product in the world, with terrible UX design, it's doomed to fail.
+    2. Build your community. Having a loyal and enthusiastic community is a gold mine for any company. Work with your marketing team to create online spaces for your users.
+    3. Tell your story. Your "why" should be woven into the very fabric of your product. Your "why" is your North Star, and it shows people who you are.
+    4. Gather the right qualitative feedback. Lovability is subjective, but that doesn't mean it can't be data-driven. Listen to your customers when they tell you how they feel about your product. Give them what they want, as well as what they need.
+    5. Remember the 'M' in MLP. 
+  * MMP minimum marketable product = a version of the MVP or MLP product that you want to launch to the market.
   * earliest...
     1. feedbackable = the paper prototype 
     1. testable = first release that customers can actually do something with
     1. usable = first release that early adopters will actually use, willingly
     1. Lovable = first release that customers will love, tell their friends about, and be willing to pay for
-    1. sellable = packaged?
+    1. marketable = packaged?
+    1. scalable?
   * [RAT (Riskiest Assumption Test)](https://hackernoon.com/the-mvp-is-dead-long-live-the-rat-233d5d16ab02)
 
 
