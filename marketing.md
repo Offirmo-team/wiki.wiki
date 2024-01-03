@@ -10,6 +10,15 @@ Voir aussi [[produit]], [[entrepreneuriat]]...
     * consistent, coherent and simple 
   * Start-Ups Need a Minimum Viable Brand https://getpocket.com/read/761664370
     * 6 what's
+* target audience
+  * +++ "choosing the right customer" https://getpocket.com/read/555174132
+
+
+
+
+* "How the biggest consumer apps got their first 1,000 users" https://www.lennysnewsletter.com/p/how-the-biggest-consumer-apps-got
+* https://www.ycombinator.com/library/20-deck
+* https://www.anaspiringfounder.com/marketing-playbook-for-early-stage-founders
 
 
 
