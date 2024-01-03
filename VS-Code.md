@@ -38,8 +38,8 @@ https://marketplace.visualstudio.com/search?target=VSCode&category=All%20categor
 * C++ https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools
 * prettier https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode
 * rust https://marketplace.visualstudio.com/items?itemName=rust-lang.rust-analyzer
-* trailing spaces https://marketplace.visualstudio.com/items?itemName=shardulm94.trailing-spaces
-* EOfile https://marketplace.visualstudio.com/items?itemName=riccardoNovaglia.missinglineendoffile
+* trailing spaces (needed?) https://marketplace.visualstudio.com/items?itemName=shardulm94.trailing-spaces
+* EOfile (needed?) https://marketplace.visualstudio.com/items?itemName=riccardoNovaglia.missinglineendoffile
 * accessibility https://marketplace.visualstudio.com/items?itemName=deque-systems.vscode-axe-linter
 * rainbow CSV https://marketplace.visualstudio.com/items?itemName=mechatroner.rainbow-csv
 
