@@ -6,8 +6,15 @@ Voir aussi [[gestion de projet]], [[management]], [[carrière]]...
 * The role of the “shit umbrella” in product management https://roadmunk.com/blog/shit-umbrella/
 * https://roadmunk.com/blog/product-management-mistakes/
 
+Your first two questions when assessing any future product decision should always be to ask:
+* What problem are we trying to solve?
+* Why?
+
 
 ## Concepts
+* the build trap +++ https://userpilot.com/blog/product-feature-death-cycle/
+  * "Product Death Cycle" 
+  * myth of the ‘killer feature’
 * Stories
   * https://jtbd.info/5-tips-for-writing-a-job-story-7c9092911fc9
   * https://jtbd.info/replacing-the-user-story-with-the-job-story-af7cdee10c27
