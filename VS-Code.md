@@ -21,8 +21,8 @@ Un IDE. Voir aussi [[Webstorm]]
 
 ### Other settings
 * Color theme: solarized light
-* keyboard shortcuts: save all to X+S
-* vertical tab bar https://domysee.com/blogposts/vscode-vertical-tabs
+* keyboard shortcuts: save all to Ctrl+S
+* vertical tab bar ??
 
 
 ## Extensions
