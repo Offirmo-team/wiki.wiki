@@ -25,17 +25,12 @@ Voir aussi [[gestion de projet]], [[management]], [[produit]], [[marketing]]...
 * Focus on the intersection of your unfair advantages and passions
   * distribution advantage, knowledge or credibility advantage, skill advantage [ref](https://read.engineerscodex.com/p/10-lessons-from-software-side-ventures)
 
+### Marketing
+pitch
 
 
 ## 50% marketing
-* "How the biggest consumer apps got their first 1,000 users" https://www.lennysnewsletter.com/p/how-the-biggest-consumer-apps-got
-* https://www.ycombinator.com/library/20-deck
-* https://www.anaspiringfounder.com/marketing-playbook-for-early-stage-founders
-
-todo list
-* prepare comms
-* identify target audience
-
+Voir [[marketing]]
 
 
 ## 50% building
@@ -45,39 +40,18 @@ But what to build? Voir [[produit]]
 ### personal health
 https://twitter.com/reinpk/status/1526177901644681218
 
-### MVP / MLP
-* Snowflake!!
-* Making sense of MVP (Minimum Viable Product) – and why I prefer Earliest Testable/Usable/Lovable https://getpocket.com/read/1173423602
-  * MVP vs MLP "The MVP failed because “minimum” was taken too seriously, and “viability” is often dropped from the equation.
-MLPs focus on solving problems, without sacrificing usability and viability."
-  * earliest
-    1. 
-    1. showable (testable)
-    1. usable
-    1. testable
-    1. sellable
-
-* $$$ MLP https://userpilot.com/blog/build-minimum-lovable-mlp-product/
 
 ### alpha / beta / EAP
 
-> But what exactly are EAPs (Early Access Programs)? There are no guiding principles of what an EAP is.
-
-> What type of features or products necessitate an EAP; a new feature, a new function of a feature, a new product, etc?
-
-> What is the goal of an EAP?
-
-> Is feedback a necessary part of an EAP?
-
-> When do we use an EAP versus one of our other rituals (like customer interviews)? Where do EAPs fit in TAW?
-
-> Are EAPs their own process, or is it just a stage within the broader release schedule?
-
-> How do we recruit users for EAPs, and how do we focus to our target audience? Do we enable an EAP for everyone, then sort after the fact, or only turn the FF on for the target groups?
-
-> Who owns the EAP process within a project?
-
-> What does an EAP look like to users? Are there consistent factors, or should every one be unique?
+* what exactly are EAPs (Early Access Programs)? There are no guiding principles of what an EAP is.
+* What type of features or products necessitate an EAP; a new feature, a new function of a feature, a new product, etc?
+* What is the goal of an EAP?
+* Is feedback a necessary part of an EAP?
+* When do we use an EAP versus one of our other rituals (like customer interviews)? Where do EAPs fit in TAW?
+* Are EAPs their own process, or is it just a stage within the broader release schedule?
+* How do we recruit users for EAPs, and how do we focus to our target audience? Do we enable an EAP for everyone, then sort after the fact, or only turn the FF on for the target groups?
+* Who owns the EAP process within a project?
+* What does an EAP look like to users? Are there consistent factors, or should every one be unique?
 
 
 * Sometimes we use them to gather feedback or validate milestones:
