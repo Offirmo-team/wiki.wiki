@@ -23,7 +23,6 @@
 
 
 
-
 ## 50% marketing
 * "How the biggest consumer apps got their first 1,000 users" https://www.lennysnewsletter.com/p/how-the-biggest-consumer-apps-got
 * https://www.ycombinator.com/library/20-deck
@@ -36,12 +35,24 @@ todo list
 
 
 ## 50% building
+But what to build? Voir [[produit]]
+
 
 ### personal health
 https://twitter.com/reinpk/status/1526177901644681218
 
 ### MVP / MLP
-http://blog.fastmonkeys.com/
+* Snowflake!!
+* Making sense of MVP (Minimum Viable Product) – and why I prefer Earliest Testable/Usable/Lovable https://getpocket.com/read/1173423602
+  * MVP vs MLP "The MVP failed because “minimum” was taken too seriously, and “viability” is often dropped from the equation.
+MLPs focus on solving problems, without sacrificing usability and viability."
+  * earliest
+    1. 
+    1. showable (testable)
+    1. usable
+    1. testable
+    1. sellable
+
 * $$$ MLP https://userpilot.com/blog/build-minimum-lovable-mlp-product/
 
 ### alpha / beta / EAP
