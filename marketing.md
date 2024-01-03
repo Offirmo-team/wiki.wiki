@@ -1,6 +1,12 @@
+Voir aussi [[produit]], [[entrepreneuriat]]...
 
 ## Concepts
-* https://medium.com/gaia-voice/the-most-common-branding-mistakes-4258110fd2be brand = "one's style"
+
+* brand
+  * brand = "one's style"  https://medium.com/gaia-voice/the-most-common-branding-mistakes-4258110fd2be 
+  * Start-Ups Need a Minimum Viable Brand https://getpocket.com/read/761664370
+    * 6 what's
+
 
 
 ## Digital
