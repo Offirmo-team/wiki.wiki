@@ -1,7 +1,25 @@
 Voir aussi [[gestion de projet]], [[management]], [[carrière]]...
 
+## Intro
+* http://www.niemanlab.org/2015/12/product-management-is-the-new-journalism/
+* What Makes a Good Product Manager: 5 Essential Capabilities https://roadmunk.com/blog/what-makes-a-good-product-manager/
+* The role of the “shit umbrella” in product management https://roadmunk.com/blog/shit-umbrella/
+* https://roadmunk.com/blog/product-management-mistakes/
+
+
+## Concepts
+* Stories
+  * https://jtbd.info/5-tips-for-writing-a-job-story-7c9092911fc9
+  * https://jtbd.info/replacing-the-user-story-with-the-job-story-af7cdee10c27
+
+## Techniques
+* "my product roadmap, then it gets picked apart. How can I wrangle execs in the roadmapping process?" https://roadmunk.com/guides/managing-executives-in-the-roadmapping-process/
+
+
 ## outils
+* problem/solution/fit https://www.ideahackers.network/problem-solution-fit-canvas/
 * https://www.producthunt.com/@kaz/collections/apps-for-product-managers
 
 ## livres
 * https://www.intercom.com/books/product-management
+
