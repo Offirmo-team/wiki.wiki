@@ -1,4 +1,4 @@
-Voir aussi [[management]], [[gestion de produit]]
+Voir aussi [[management]], gestion de [[produit]]
 
 * Managing executives in the roadmapping process https://roadmunk.com/blog/managing-executives-roadmapping-process/
 
