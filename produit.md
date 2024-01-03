@@ -37,7 +37,7 @@ MLPs focus on solving problems, without sacrificing usability and viability." ht
     1. usable = first release that early adopters will actually use, willingly
     1. Lovable = first release that customers will love, tell their friends about, and be willing to pay for
     1. marketable = packaged?
-    1. scalable?
+    1. "pro"? scalable? (entitlements, billing, compliance...)
   * [RAT (Riskiest Assumption Test)](https://hackernoon.com/the-mvp-is-dead-long-live-the-rat-233d5d16ab02)
 
 
