@@ -26,10 +26,18 @@ Un IDE. Voir aussi [[Webstorm]]
 
 
 ## Extensions
-* EditorConfig
-* npm
-* https://marketplace.visualstudio.com/items?itemName=streetsidesoftware.code-spell-checker
+https://marketplace.visualstudio.com/search?target=VSCode&category=All%20categories&sortBy=Installs
+* EditorConfig https://marketplace.visualstudio.com/items?itemName=EditorConfig.EditorConfig
+* sort lines https://marketplace.visualstudio.com/items?itemName=Tyriar.sort-lines
+* implicit parenthesis https://marketplace.visualstudio.com/items?itemName=JordanEldredge.implicit-parentheses
+* Code Spell Checker https://marketplace.visualstudio.com/items?itemName=streetsidesoftware.code-spell-checker
+* eslint [dbaeumer.vscode-eslint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint)
+* python https://marketplace.visualstudio.com/items?itemName=ms-python.python
+* C++ https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools
+* prettier https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode
+* rust https://marketplace.visualstudio.com/items?itemName=rust-lang.rust-analyzer
 
+See also https://open-vsx.org/ ??
 
 ## TOSORT
 * 2019 https://dev.to/thegeoffstevens/vs-code-settings-you-should-customize-5e75
