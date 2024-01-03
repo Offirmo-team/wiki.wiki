@@ -11,6 +11,9 @@ Your first two questions when assessing any future product decision should alway
 * Why?
 
 
+* +++ "choosing the right customer" https://getpocket.com/read/555174132
+
+
 ## Concepts
 * the build trap +++ https://userpilot.com/blog/product-feature-death-cycle/
   * "Product Death Cycle" 
