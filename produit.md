@@ -21,6 +21,18 @@ Your first two questions when assessing any future product decision should alway
 * Stories
   * https://jtbd.info/5-tips-for-writing-a-job-story-7c9092911fc9
   * https://jtbd.info/replacing-the-user-story-with-the-job-story-af7cdee10c27
+* MVP Making sense of MVP (Minimum Viable Product) – and why I prefer Earliest Testable/Usable/Lovable https://getpocket.com/read/1173423602
+  * Snowflake!!
+  * MVP vs MLP "The MVP failed because “minimum” was taken too seriously, and “viability” is often dropped from the equation.
+MLPs focus on solving problems, without sacrificing usability and viability."
+  * earliest...
+    1. 
+    1. showable (testable)
+    1. usable = first release that early adopters will actually use, willingly
+    1. testable
+    1. sellable
+
+* $$$ MLP https://userpilot.com/blog/build-minimum-lovable-mlp-product/
 
 ## Techniques
 * "my product roadmap, then it gets picked apart. How can I wrangle execs in the roadmapping process?" https://roadmunk.com/guides/managing-executives-in-the-roadmapping-process/
