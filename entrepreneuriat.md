@@ -1,11 +1,15 @@
-## Citations inspirantes
+Voir aussi [[gestion de projet]], [[management]], [[produit]], [[marketing]]...
 
+
+## Intro
 *<The reality is that “entrepreneur” is not a job title. It is the state of mind of people who want to alter the future. (It certainly isn’t limited to Silicon Valley types seeking venture capital.)>*<br />
 - Guy Kawasaki in [[The Art Of Start]]
 
 * +++ 50% marketing 50% building!! https://codingweekmarketingweek.com/
   * marketing is the hardest
   * "A common way of marketing is “building in public.” Indie hackers will share the journey of building their product. Screenshots of MRR (monthly recurring revenue) commonly bring the most engagement on social media platforms."
+
+
 
 ## Most important
 
