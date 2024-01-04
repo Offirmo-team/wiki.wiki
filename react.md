@@ -449,13 +449,8 @@ Bons:
 * https://github.com/acdlite/recompose/blob/master/docs/API.md
 * util https://github.com/theKashey/react-focus-lock
 * util https://github.com/jossmac/react-scrolllock
-* https://github.com/atlassian/react-beautiful-dnd
 * animation https://github.com/drcmda/react-spring
 * https://github.com/arturbien/React95
-
-
-Babel
-* https://babeljs.io/docs/en/next/babel-plugin-transform-react-jsx-source.html
 
 
 À voir:
@@ -501,11 +496,14 @@ export function routes() {
 }
 ```
 
+### react-testing-library
+https://kentcdodds.com/blog/common-mistakes-with-react-testing-library
 
 
 ### react native
 * https://arielelkin.github.io/articles/why-im-not-a-react-native-developer
 * http://daily-javascript.com/articles/deco/
+
 
 
 ## Problèmes rencontrés
