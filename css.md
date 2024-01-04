@@ -2,6 +2,14 @@
 
 ## Introduction
 
+Concepts
+* rule = selector + property+value+unit
+* layers
+* nesting
+* atomic CSS https://css-tricks.com/lets-define-exactly-atomic-css/
+* BEM
+
+
 ```css
 :root {
    --safe-area-inset-top:    env(safe-area-inset-top,    0px);
@@ -26,8 +34,6 @@
 <body class="o⋄top-container" data-o-theme="dark--default">
 ```
 
-terminology: rule = selector + property+value+unit
-
 Liens rapides
 * https://web.dev/learn/css/
 * +++ https://web.dev/patterns/layout/
@@ -45,6 +51,7 @@ Liens rapides
     * http://getbem.com/ and https://en.bem.info/
     * https://dev.to/thekashey/bem-vs-css-grid-22e8
   * CUBE https://cube.fyi/
+  * Other: [RSCSS](https://ricostacruz.com/rscss/index.html)
 * https://30-seconds.github.io/30-seconds-of-css/
 
 Tools
