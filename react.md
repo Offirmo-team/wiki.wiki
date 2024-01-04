@@ -497,7 +497,8 @@ export function routes() {
 ```
 
 ### react-testing-library
-https://kentcdodds.com/blog/common-mistakes-with-react-testing-library
+* https://kentcdodds.com/blog/common-mistakes-with-react-testing-library
+* https://betterprogramming.pub/why-you-should-avoid-testing-react-components-with-test-ids-ee50d20d37d2
 
 
 ### react native
