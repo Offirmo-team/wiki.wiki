@@ -15,9 +15,6 @@ Voir aussi [[produit]], [[entrepreneuriat]]...
 
 
 
-
-
-
 ## Digital
 `?utm_source=newsletter&utm_medium=email&utm_campaign=trello-june2019_newsletter1`
 
@@ -32,5 +29,8 @@ Influenceur: https://mobile.twitter.com/tibo_maker/status/1475508036164886528
 Decks
 * "How the biggest consumer apps got their first 1,000 users" https://www.lennysnewsletter.com/p/how-the-biggest-consumer-apps-got
 * https://www.ycombinator.com/library/20-deck
+
+Checklists
+- https://draft.dev/learn/marketing-checklist
 
 
