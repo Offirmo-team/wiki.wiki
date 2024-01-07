@@ -3,13 +3,22 @@ Voir aussi [[Redux]], [[appli web]], [[AngularJS]], [[react]], [[javascript]], [
 Pattern de conception clarifié par facebook.
 
 ## introduction
-* https://code-cartoons.com/a-cartoon-guide-to-flux-6157355ab207
-* https://facebook.github.io/flux/
-  * https://facebook.github.io/flux/docs/in-depth-overview
+
+Concepts:
+* Dispatcher
+* Store
+* Action
+* View
+
+Intros
+* https://medium.com/code-cartoons/a-cartoon-guide-to-flux-6157355ab207
+* **officiel** https://facebookarchive.github.io/flux/
+  * https://facebookarchive.github.io/flux/docs/in-depth-overview/
 * https://krasimir.gitbooks.io/react-in-patterns/content/chapter-08/
 
-### concepts
+Advanced concepts
 * ++ https://github.com/acdlite/flux-standard-action
+
 
 ### flaveurs
 * https://github.com/voronianski/flux-comparison
