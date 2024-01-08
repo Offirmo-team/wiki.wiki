@@ -40,6 +40,8 @@ MLPs focus on solving problems, without sacrificing usability and viability." ht
     1. "app store"able product
     1. "pro"? scalable? (entitlements, billing, compliance...)
   * [RAT (Riskiest Assumption Test)](https://hackernoon.com/the-mvp-is-dead-long-live-the-rat-233d5d16ab02)
+* activation / onboarding / funnel
+  * very tricky +++ https://www.lennysnewsletter.com/p/lessons-from-going-freemium-a-decision
 
 
 * $$$ MLP https://userpilot.com/blog/build-minimum-lovable-mlp-product/
