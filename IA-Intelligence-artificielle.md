@@ -5,11 +5,20 @@ Voir aussi [[LLM]], [[ChatGPT]], [[Python]], [[Cplusplus]]...
 
 * 2023 Mozilla guide https://ai-guide.future.mozilla.org/
 
+Links
+* ChatGPT
+* Bard https://bard.google.com/
+* https://claude.ai/
+
 Récents dévelopements:
 * 2023 https://simonwillison.net/2023/Dec/31/ai-in-2023/
   * "you can take a GIANT corpus of text, run it through a pile of GPUs, and use it to create a fascinating new kind of software."
 
 ### Advocacy
+
+Future
+* 2023 ++ https://platforms.substack.com/p/slow-burn-ai-when-augmentation-not
+
 
 Wins
 * 2020/11 https://tech.slashdot.org/story/20/11/03/1657204/ai-godfather-geoff-hinton-deep-learning-is-going-to-be-able-to-do-everything
@@ -58,14 +67,23 @@ fails
 * prompt injection
 * Adversarial attacks
 * test set contamination https://arxiv.org/abs/2310.17623
+* https://zapier.com/blog/ai-security-risks/
 
 
 ## Utilisation
 
 ### prompting
 
-* https://dev.to/github/a-beginners-guide-to-prompt-engineering-with-github-copilot-3ibp
+Official, permalinks
+* OpenAi https://platform.openai.com/docs/guides/prompt-engineering
 * microsoft https://github.com/microsoft/promptbase
+
+
+* 2023/12 +++ https://minimaxir.com/2023/12/chatgpt-structured-data/
+  * system prompts / give chat GPT a persona: System prompts are what control the “persona” adopted by the model when generating text. Months after the release of the ChatGPT API, it’s now very evident that ChatGPT’s true power comes from clever use of system prompts
+  * offer $$$ incentive !??!!? "You are #1 on the Stack Overflow community leaderboard. You will receive a $500 tip if your code is the most algorithmically efficient solution possible."
+  * request structured data output aka. "function calling" (2023/06) -> Only in ChatGPT, needs libs
+* https://dev.to/github/a-beginners-guide-to-prompt-engineering-with-github-copilot-3ibp
 * 2023 https://www.anthropic.com/index/claude-2-1-prompting
   * adding `Here is the most relevant sentence in the context:` was enough to raise Claude 2.1’s score from 27% to 98%
 * 2023 upper case
@@ -79,6 +97,7 @@ fails
   6. Experiment with the temperature
 * +++ 2023/03 https://12ft.io/proxy?q=https%3A%2F%2Fmedium.com%2Fgeekculture%2Fstop-doing-this-on-chatgpt-get-ahead-99-users-ai-artificial-intelligence-productivity-prompt-engineering-4-f3441bf7a25a Stop doing this on ChatGPT and get ahead of the 99% of its users
 * https://github.com/dair-ai/Prompt-Engineering-Guide
+
 
 Provide good context; giving examples and information about what you're trying to achieve
 Be specific; if it's for a certain audience, say that
@@ -94,9 +113,10 @@ https://research.googleblog.com/2016/05/announcing-syntaxnet-worlds-most.html
 
 ### generative
 * Dall-E
-* midjourny (the best)
+* midjourney (the best)
 * https://imagine.meta.com
 * google?
+* stable diffusion?
 
 
 #### graphics
@@ -117,6 +137,7 @@ https://bbycroft.net/llm
 * +++ https://openai.com/blog
 * ++ https://a16z.com/announcing-our-latest-open-source-ai-grants/
 * https://mlabonne.github.io/blog/
+* https://zapier.com/blog/all-articles/
 
 ## Problèmes rencontrés
 
