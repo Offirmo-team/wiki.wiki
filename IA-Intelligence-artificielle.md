@@ -56,14 +56,28 @@ fails
 
 * training data poisoning
 * prompt injection
+* Adversarial attacks
+* test set contamination https://arxiv.org/abs/2310.17623
 
 
 ## Utilisation
 
 ### prompting
 
+* https://dev.to/github/a-beginners-guide-to-prompt-engineering-with-github-copilot-3ibp
+* microsoft https://github.com/microsoft/promptbase
+* 2023 https://www.anthropic.com/index/claude-2-1-prompting
+  * adding `Here is the most relevant sentence in the context:` was enough to raise Claude 2.1’s score from 27% to 98%
+* 2023 upper case
 * 2023 https://zapier.com/blog/prompt-engineering/
-* +++ 2023 https://12ft.io/proxy?q=https%3A%2F%2Fmedium.com%2Fgeekculture%2Fstop-doing-this-on-chatgpt-get-ahead-99-users-ai-artificial-intelligence-productivity-prompt-engineering-4-f3441bf7a25a Stop doing this on ChatGPT and get ahead of the 99% of its users
+* ++ 2023/09 https://zapier.com/blog/ai-hallucinations/
+  1. Limit the possible outcomes
+  2. Pack in relevant data and sources unique to you 
+  3. Create a data template for the model to follow
+  4. Give the AI a specific role—and tell it not to lie
+  5. Tell it what you want—and what you don't want
+  6. Experiment with the temperature
+* +++ 2023/03 https://12ft.io/proxy?q=https%3A%2F%2Fmedium.com%2Fgeekculture%2Fstop-doing-this-on-chatgpt-get-ahead-99-users-ai-artificial-intelligence-productivity-prompt-engineering-4-f3441bf7a25a Stop doing this on ChatGPT and get ahead of the 99% of its users
 * https://github.com/dair-ai/Prompt-Engineering-Guide
 
 Provide good context; giving examples and information about what you're trying to achieve
@@ -79,9 +93,30 @@ https://research.googleblog.com/2016/05/announcing-syntaxnet-worlds-most.html
 
 
 ### generative
+* Dall-E
+* midjourny (the best)
+* https://imagine.meta.com
+* google?
+
 
 #### graphics
 * 2023/12 https://9elements.com/blog/blending-ai-and-artistry-a-journey-in-digital-creation-for-a-fictional-movie-poster/
+
+
+## internals / backend
+https://bbycroft.net/llm
+
+## tool / stack
+* https://engineering.fb.com/2023/12/19/data-infrastructure/hawkeye-ai-debugging-meta/
+* new relic https://newrelic.com/platform/ai-monitoring-early-access
+* testing framework? https://github.com/Giskard-AI/giskard
+
+
+## tech watch
+* ++ TLDR AI
+* +++ https://openai.com/blog
+* ++ https://a16z.com/announcing-our-latest-open-source-ai-grants/
+* https://mlabonne.github.io/blog/
 
 ## Problèmes rencontrés
 
