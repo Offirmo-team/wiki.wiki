@@ -5,23 +5,11 @@ Voir aussi [[LLM]], [[ChatGPT]], [[Python]], [[Cplusplus]]...
 
 * 2023 Mozilla guide https://ai-guide.future.mozilla.org/
 
+Récents dévelopements:
+* 2023 https://simonwillison.net/2023/Dec/31/ai-in-2023/
+  * "you can take a GIANT corpus of text, run it through a pile of GPUs, and use it to create a fascinating new kind of software."
 
-## Concepts
-
-* machine learning
-* LLM
-* super
-*
-
-
-* +++ https://cloud.google.com/products/ai/ml-comic-1/
-* +++ 2020 https://github.com/AMAI-GmbH/AI-Expert-Roadmap
-
-
-## analyse de texte
-https://research.googleblog.com/2016/05/announcing-syntaxnet-worlds-most.html
-
-## fails
+### Advocacy
 
 Wins
 * 2020/11 https://tech.slashdot.org/story/20/11/03/1657204/ai-godfather-geoff-hinton-deep-learning-is-going-to-be-able-to-do-everything
@@ -49,9 +37,52 @@ fails
 * 2019 https://tech.slashdot.org/story/19/06/15/2354220/how-close-are-we-to-self-driving-cars-really
 
 
-LLM
-* 2023 https://zapier.com/blog/ai-hallucinations/
-* prompt https://github.com/dair-ai/Prompt-Engineering-Guide
+
+## Concepts
+
+* machine learning
+* LLM
+* alignment
+  * +++ https://www.artifact.io/iap
+*
+
+* +++ https://cloud.google.com/products/ai/ml-comic-1/
+* +++ 2020 https://github.com/AMAI-GmbH/AI-Expert-Roadmap
+
+
+## Sécurité
+
+!!! totalement insécure, prompt injection, data leaking...
+
+* training data poisoning
+* prompt injection
+
+
+## Utilisation
+
+### prompting
+
 * 2023 https://zapier.com/blog/prompt-engineering/
 * +++ 2023 https://12ft.io/proxy?q=https%3A%2F%2Fmedium.com%2Fgeekculture%2Fstop-doing-this-on-chatgpt-get-ahead-99-users-ai-artificial-intelligence-productivity-prompt-engineering-4-f3441bf7a25a Stop doing this on ChatGPT and get ahead of the 99% of its users
+* https://github.com/dair-ai/Prompt-Engineering-Guide
+
+Provide good context; giving examples and information about what you're trying to achieve
+Be specific; if it's for a certain audience, say that
+Break down the problem
+Be clear in how you ask your questions. If something comes back that doesn't sound right, clarify it
+Rephrase and refine for your prompts
+
+
+
+### analyse de texte
+https://research.googleblog.com/2016/05/announcing-syntaxnet-worlds-most.html
+
+
+### generative
+
+#### graphics
+* 2023/12 https://9elements.com/blog/blending-ai-and-artistry-a-journey-in-digital-creation-for-a-fictional-movie-poster/
+
+## Problèmes rencontrés
+
 
