@@ -14,6 +14,13 @@
 
 ### Concepts
 * IAM
+* "pay as you go"
+* "undifferentiated heavy lifting of IT"
+* Trade upfront expense for variable expense.
+* Stop guessing capacity.
+* Go global in minutes.
+* cloud computing = On-demand delivery of IT resources and applications through the internet with pay-as-you-go pricing
+
 
 ### Apprendre
 
