@@ -1,33 +1,63 @@
-Voir aussi [[cloud]], [[virtualisation]]
 
-**A**mazon **W**eb **S**ervices http://aws.amazon.com/fr/‎
+
+**A**mazon **W**eb **S**ervices Voir aussi [[cloud]], [[virtualisation]]...
+
+* http://aws.amazon.com/
+* 
 
 ## Introduction
-* +++ explication des services https://www.expeditedssl.com/aws-in-plain-english
+
+
 * +++ explanation diagrams https://www.awsgeek.com/
-* element table https://www.awsgeek.com/posts/Periodic-Table-of-Amazon-Web-Services/
- 
+  * element table https://www.awsgeek.com/posts/Periodic-Table-of-Amazon-Web-Services/
 
-## Services
 
-### DynamoDB
+### Concepts
+* IAM
 
-Utilisation
-* client https://aws.amazon.com/sdk-for-node-js/
+### Apprendre
 
-```javascript
-TODO
-```
+Sources
+* https://skillbuilder.aws/
+* https://aws.amazon.com/fr/events/builders-online-series/
 
-Mock
-* https://aws.amazon.com/blogs/aws/amazon-dynamodb-libraries-mappers-and-mock-implementations-galore/
-* https://github.com/mhart/dynalite
-* http://tglines.github.io/dynasaur/
+#### Certifications https://aws.amazon.com/blogs/training-and-certification/steps-to-start-your-aws-certification-journey/
 
-### Cognito
-* https://medium.freecodecamp.org/user-management-with-aws-cognito-1-3-initial-setup-a1a692a657b3
+1. Foundational
+  * AWS Certified Cloud Practitioner https://aws.amazon.com/certification/certified-cloud-practitioner/
+2. Associate
+  * AWS Certified Solutions Architect (SAA-C03)
+  * AWS Certified Developer
+  * AWS Certified Data Engineer
+  * AWS Certified SysOps Administrator
+3. Professional
+  * AWS Certified Solutions Architect
+  * AWS Certified DevOps Engineer
+4. Specialty
+  * AWS Certified Machine Learning
+  * AWS Certified Advanced Networking
+  * AWS Certified Data Analytics
+  * AWS Certified Security Specialty
+  * AWS Certified Database
+  * Certified SAP on AWS - Specialty 
+
+
+## Sécurité
+...
+
+* racine vs IAM
+
+
+
+## Utilisation
+
+* +++ explication des services https://expeditedsecurity.com/aws-in-plain-english/
 
 
 ## Avancé
 * performances fluctuantes : http://blog.scalyr.com/2012/10/16/a-systematic-look-at-ec2-io/
 * exécuter AMI http://serverfault.com/questions/216176/how-can-i-run-the-ubuntu-ec2-ami-images-locally
+
+
+## Problèmes rencontrés
+
