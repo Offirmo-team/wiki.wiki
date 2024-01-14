@@ -7,12 +7,11 @@
 
 ## Introduction
 
-
 * +++ explanation diagrams https://www.awsgeek.com/
   * element table https://www.awsgeek.com/posts/Periodic-Table-of-Amazon-Web-Services/
 
-
 ### Concepts
+official glossary https://docs.aws.amazon.com/glossary/latest/reference/glos-chap.html
 * IAM
 * "pay as you go"
 * "undifferentiated heavy lifting of IT"
@@ -20,15 +19,33 @@
 * Stop guessing capacity.
 * Go global in minutes.
 * cloud computing = On-demand delivery of IT resources and applications through the internet with pay-as-you-go pricing
+* CaaS "Compute as a Service"
+* EC2 = Elastic Compute Cloud
+* "high availability"
+* Trusted advisor "5 pillars"
+  * cost optimization
+  * performance
+  * security
+  * fault tolerance
+  * service limits
 
+
+### actualités
+* https://aws.amazon.com/blogs/
+
+### advocacy
+* 
 
 ### Apprendre
 
 Sources
 * https://skillbuilder.aws/
 * https://aws.amazon.com/fr/events/builders-online-series/
+* https://aws.amazon.com/registration-confirmation/
 
 #### Certifications https://aws.amazon.com/blogs/training-and-certification/steps-to-start-your-aws-certification-journey/
+
+https://www.aws.training/Certification
 
 1. Foundational
   * AWS Certified Cloud Practitioner https://aws.amazon.com/certification/certified-cloud-practitioner/
@@ -50,9 +67,31 @@ Sources
 
 
 ## Sécurité
+https://www.tripwire.com/state-of-security/introduction-aws-security
+
+* AWS Shared Responsibility Model 
+* EC2
+  * techniquement possible d'échapper à l'hyperviseur. Hyperviseur AWS est secret et non public.
+  * https://security.stackexchange.com/questions/130274/how-do-big-cloud-providers-guard-against-vm-escape-attacks
+  * https://aws.amazon.com/ec2/nitro/nitro-enclaves/
+
 ...
 
-* racine vs IAM
+* racine vs IAM "Identity and Access Management" https://aws.amazon.com/iam/
+* users / policies / groups / roles / organisations / organizational units (OU)
+  * user
+    * "root user" "AWS account root" user XXX need strong security and MFA
+    * "AIM user" = sub account (ideally mapped 1/1 with employees)
+      * no permissions at all at start
+  * policy (json) effect / action / resource = attached to one or many IAM user ~template~classe
+    * "least privilege"
+    * SCP Service Control Policies -> applies to member and OU
+  * group
+    * easier to attach policies to groups than users
+  * role = assumed for temp amount of time
+
+
+
 
 
 
