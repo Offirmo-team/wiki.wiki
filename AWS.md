@@ -1,6 +1,6 @@
 
 
-**A**mazon **W**eb **S**ervices Voir aussi [[cloud]], [[serverless]], [[virtualisation]]...
+**A**mazon **W**eb **S**ervices Voir aussi [[cloud]], [[kubernetes]], [[serverless]], [[virtualisation]]...
 
 * http://aws.amazon.com/
 * 
@@ -100,6 +100,9 @@ https://www.tripwire.com/state-of-security/introduction-aws-security
 ## Utilisation
 
 * +++ explication des services https://expeditedsecurity.com/aws-in-plain-english/
+
+* instances vs docker(ECS vs EKS) vs Fargate vs Lambda ???
+
 
 
 ## Avancé
