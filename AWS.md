@@ -1,6 +1,6 @@
 
 
-**A**mazon **W**eb **S**ervices Voir aussi [[cloud]], [[virtualisation]]...
+**A**mazon **W**eb **S**ervices Voir aussi [[cloud]], [[serverless]], [[virtualisation]]...
 
 * http://aws.amazon.com/
 * 
@@ -15,6 +15,7 @@ official glossary https://docs.aws.amazon.com/glossary/latest/reference/glos-cha
 * IAM
 * "pay as you go"
 * "undifferentiated heavy lifting of IT"
+  * vs. install, manage, update, scale, hnadle fail over and availabitity
 * Trade upfront expense for variable expense.
 * Stop guessing capacity.
 * Go global in minutes.
@@ -73,6 +74,7 @@ https://www.tripwire.com/state-of-security/introduction-aws-security
 * EC2
   * techniquement possible d'échapper à l'hyperviseur. Hyperviseur AWS est secret et non public.
   * https://security.stackexchange.com/questions/130274/how-do-big-cloud-providers-guard-against-vm-escape-attacks
+  * dedicated hosts
   * https://aws.amazon.com/ec2/nitro/nitro-enclaves/
 
 ...
