@@ -1,3 +1,5 @@
+Voir aussi [[algorithmes]]
+
 
 * [[Java]]
 * [[JavaScript]]
