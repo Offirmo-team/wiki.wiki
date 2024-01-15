@@ -8,7 +8,11 @@ According to [[AWS]]:
 > You don't pay for the resource upfront. Instead, you just provision and pay at the end of the month. 
 
 Concepts
-* private cloud
-* hybrid cloud
-* multi cloud
-* public Cloud
+* flavors
+  * private cloud
+  * hybrid cloud
+  * multi cloud
+  * public Cloud
+* cloud portability
+  * https://www.infoworld.com/article/3095894/why-cloud-workload-portability-is-a-pipe-dream.html
+  * Each public cloud has its own nuances, and those nuances make portability ... less portable
