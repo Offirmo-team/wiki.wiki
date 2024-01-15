@@ -6,9 +6,11 @@ Voir aussi [[languages de programmation]]
 ## Intro
 
 Concepts
-* PyPi Python Package Index
 * Python 3 vs 2
-
+* https://docs.python.org/3/glossary.html
+* PEP https://peps.python.org/
+* PyPi Python Package Index
+* pyenv
 
 
 ### advocacy
