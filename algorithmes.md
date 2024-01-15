@@ -1,8 +1,13 @@
-Voir aussi [[développement logiciel]]
+Voir aussi [[développement logiciel]], [[languages de programmation]]...
 
 
 
-## CRDT "Conflict-free Replicated Data Type"
+## Distributed computing
+
+### Reconciliation
+eventual consistency...
+
+### CRDT "Conflict-free Replicated Data Type"
 
 * https://en.wikipedia.org/wiki/Conflict-free_replicated_data_type
 * https://crdt.tech/
