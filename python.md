@@ -19,7 +19,7 @@ Concepts
 * https://python.plainenglish.io/killer-features-by-python-version-c84ca12dba8
 
 ### Apprendre
-https://devguide.python.org/
+https://docs.python.org/3/tutorial/introduction.html
 
 
 ## Sécurité
