@@ -10,6 +10,8 @@ Une base de données "couteau suisse". Fonctionalités:
   * https://www.postgresql.org/docs/current/datatype-json.html
 * full text search http://rachbelaid.com/postgres-full-text-search-is-good-enough/
 * queue https://adriano.fyi/posts/2023-09-24-choose-postgres-queue-technology/
+* time series https://www.timescale.com/
+
 
 
 Récent:
@@ -34,6 +36,9 @@ sudo apt-get install libpq-dev
 
 
 ### cloud
+* as a service
+  * AWS
+  * https://www.enterprisedb.com/
 * [[heroku]], inline addon or:
 ```bash
 heroku addons:add heroku-postgresql:dev
