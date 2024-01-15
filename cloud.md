@@ -11,8 +11,10 @@ Concepts
 * flavors
   * private cloud
   * hybrid cloud
-  * multi cloud
   * public Cloud
 * cloud portability
   * https://www.infoworld.com/article/3095894/why-cloud-workload-portability-is-a-pipe-dream.html
   * Each public cloud has its own nuances, and those nuances make portability ... less portable
+  * multi cloud, “accidental multicloud” vs “intentional multicloud”
+  * VM-centric to container-centric = supposed to help
+* cloud native https://thenewstack.io/cloud-native/10-key-attributes-of-cloud-native-applications/
