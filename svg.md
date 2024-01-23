@@ -21,7 +21,7 @@ Voir aussi [[html]], [[css]]
 
 #### groupage
 * groupe = g
-  * combo with transform `<g transform="translate(-44 -32)">`
+  * combo with transform `<g transform="translate(x y)">`
 * nested svg https://www.sarasoueidan.com/blog/mimic-relative-positioning-in-svg/
 
 
