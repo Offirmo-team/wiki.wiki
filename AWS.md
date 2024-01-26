@@ -11,7 +11,10 @@ http://aws.amazon.com/
   * element table https://www.awsgeek.com/Periodic-Table-of-Amazon-Web-Services/
 
 ### Concepts
-official glossary https://docs.aws.amazon.com/glossary/latest/reference/glos-chap.html
+* official glossary https://docs.aws.amazon.com/glossary/latest/reference/glos-chap.html
+* ++ "getting started guide" https://aws.amazon.com/getting-started/cloud-essentials/
+
+Words
 * IAM
 * "pay as you go"
 * "undifferentiated heavy lifting of IT"
@@ -48,7 +51,7 @@ official glossary https://docs.aws.amazon.com/glossary/latest/reference/glos-cha
     * region level
     * true FS
     * scale up automatically
-  * Database
+  * Database https://aws.amazon.com/getting-started/decision-guides/databases-on-aws-how-to-choose/
     * relational = RDS = managed DB
       * Amazon Aurora (compatible MySQL & PostgreSQL, resp 5x and 3x faster?)
       * PostgreSQL
@@ -78,7 +81,8 @@ official glossary https://docs.aws.amazon.com/glossary/latest/reference/glos-cha
 ### Apprendre
 
 Sources
-* https://skillbuilder.aws/
+* ++ https://skillbuilder.aws/
+* ++ https://docs.aws.amazon.com/wellarchitected/
 * https://aws.amazon.com/fr/events/builders-online-series/
 * https://aws.amazon.com/registration-confirmation/
 
