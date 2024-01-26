@@ -1,4 +1,8 @@
 
+## Introduction
+
+"someone else's computer"
+
 According to [[AWS]]:
 > We define cloud computing as
 > * the on-demand delivery of IT resources over the internet
@@ -18,3 +22,15 @@ Concepts
   * multi cloud, “accidental multicloud” vs “intentional multicloud”
   * VM-centric to container-centric = supposed to help
 * cloud native https://thenewstack.io/cloud-native/10-key-attributes-of-cloud-native-applications/
+
+## Sécurité
+
+
+## Architecture
+
+* event driven https://www.awsgeek.com/AWS-Summit-Online-EMEA-2020/Event-Driven-Architecture/
+  * event = "sth that happens"
+  * events tell us a fact
+  * immutable time series
+  * events vs API commands
+* flux
