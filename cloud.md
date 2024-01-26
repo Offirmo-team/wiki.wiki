@@ -3,7 +3,7 @@
 
 "someone else's computer"
 
-According to [[AWS]]:
+According to [[AWS]]: https://aws.amazon.com/what-is-cloud-computing/
 > We define cloud computing as
 > * the on-demand delivery of IT resources over the internet
 > * with pay-as-you-go pricing.
@@ -12,10 +12,15 @@ According to [[AWS]]:
 > You don't pay for the resource upfront. Instead, you just provision and pay at the end of the month. 
 
 Concepts
-* flavors
-  * private cloud
-  * hybrid cloud
-  * public Cloud
+* flavors https://aws.amazon.com/types-of-cloud-computing/
+  * models
+    * Infrastructure as a Service (IaaS)
+    * Platform as a Service (PaaS)
+    * Software as a Service (SaaS)
+  * Deployment Models
+    * private cloud
+    * hybrid cloud
+    * public Cloud
 * cloud portability
   * https://www.infoworld.com/article/3095894/why-cloud-workload-portability-is-a-pipe-dream.html
   * Each public cloud has its own nuances, and those nuances make portability ... less portable
