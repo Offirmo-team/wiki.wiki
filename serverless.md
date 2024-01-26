@@ -4,6 +4,7 @@ Voir aussi [[serveur]], [[AWS]], [[Solutions de sécurité fullstack]], [[auth]]
 ## Introduction
 * ++ advocacy, directory https://thepowerofserverless.info/
 * ++ alternate to Lambda https://blog.cloudflare.com/cloud-computing-without-containers/
+* ++ AWS archi https://www.awsgeek.com/AWS-re-Invent-2019/Serverless-SaaS-deep-dive-Building-serverless-SaaS-on-AWS/
 
 ## Sécurité
 
