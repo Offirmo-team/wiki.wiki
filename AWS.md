@@ -2,13 +2,13 @@
 
 **A**mazon **W**eb **S**ervices Voir aussi [[cloud]], [[kubernetes]], [[serverless]], [[virtualisation]]...
 
-* http://aws.amazon.com/
-* 
+http://aws.amazon.com/
 
 ## Introduction
 
+* +++ explication des services https://expeditedsecurity.com/aws-in-plain-english/
 * +++ explanation diagrams https://www.awsgeek.com/
-  * element table https://www.awsgeek.com/posts/Periodic-Table-of-Amazon-Web-Services/
+  * element table https://www.awsgeek.com/Periodic-Table-of-Amazon-Web-Services/
 
 ### Concepts
 official glossary https://docs.aws.amazon.com/glossary/latest/reference/glos-chap.html
@@ -29,6 +29,44 @@ official glossary https://docs.aws.amazon.com/glossary/latest/reference/glos-cha
   * security
   * fault tolerance
   * service limits
+* regions
+  * availability zone
+* storage "classes"
+  * depend on use case
+  * Elastic Block Storage EBS = files
+    * files = many blocks, can edit
+    * need an EC2
+    * AZ level
+    * does not scale in size
+    * "lift and shift" = ex. move DB servers to EC2 (NOT managed)
+  * Simple Storage Service (S3) = objects
+    * object = new version, no edit
+    * web enabled
+    * Glacier = vaults
+  * Elastic File System (EFS)
+    * shared file system scaled by AWS
+    * region level
+    * true FS
+    * scale up automatically
+  * Database
+    * relational = RDS = managed DB
+      * Amazon Aurora (compatible MySQL & PostgreSQL, resp 5x and 3x faster?)
+      * PostgreSQL
+      * MySQL
+      * MariaDB
+      * Oracle Database
+      * Microsoft SQL Server
+    * NON relational, NoSQL:
+      * NOT use SQL
+      * fast, scalable
+      * DynamoDB
+        * has an accelerator
+      * DocumentDb = Mongo
+    * Neptune = graph
+    * Quantum ledger (QLDB) = immutable
+    * Data Warehouse: Redshift
+    * ElastiCache caching layers
+
 
 
 ### actualités
@@ -68,8 +106,11 @@ https://www.aws.training/Certification
 
 
 ## Sécurité
-https://www.tripwire.com/state-of-security/introduction-aws-security
+Intro
+* https://www.awsgeek.com/AWS-Summit-Online-EMEA-2020/Introduction-to-AWS-Security/
+* https://www.tripwire.com/state-of-security/introduction-aws-security
 
+Concepts
 * AWS Shared Responsibility Model 
 * EC2
   * techniquement possible d'échapper à l'hyperviseur. Hyperviseur AWS est secret et non public.
@@ -95,13 +136,14 @@ https://www.tripwire.com/state-of-security/introduction-aws-security
 
 
 
-
-
 ## Utilisation
 
-* +++ explication des services https://expeditedsecurity.com/aws-in-plain-english/
-
+### choice
 * instances vs docker(ECS vs EKS) vs Fargate vs Lambda ???
+
+
+### Best practices
+* "well architected framework"
 
 
 
