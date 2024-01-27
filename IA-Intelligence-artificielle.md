@@ -76,7 +76,9 @@ fails
 
 Official, permalinks
 * OpenAi https://platform.openai.com/docs/guides/prompt-engineering
+* Google AI https://ai.google.dev/docs/prompt_best_practices
 * microsoft https://github.com/microsoft/promptbase
+* 2023 https://www.14islands.com/journal/the-art-of-prompting
 
 
 * 2023/12 +++ https://minimaxir.com/2023/12/chatgpt-structured-data/
