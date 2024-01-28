@@ -27,6 +27,11 @@ https://docs.python.org/3/tutorial/introduction.html
 ## Sécurité
 
 
+## Installation
+* https://anaconda.org/
+* venv
+
+
 ## Utilisation
 
 
