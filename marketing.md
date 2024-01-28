@@ -2,6 +2,9 @@ Voir aussi [[produit]], [[entrepreneuriat]]...
 
 ## Concepts
 
+Overall https://draft.dev/learn/marketing-checklist
+
+
 * brand
   * https://medium.com/gaia-voice/the-most-common-branding-mistakes-4258110fd2be 
     * Branding is about finding one’s style
