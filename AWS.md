@@ -10,12 +10,24 @@ http://aws.amazon.com/
 * +++ explanation diagrams https://www.awsgeek.com/
   * element table https://www.awsgeek.com/Periodic-Table-of-Amazon-Web-Services/
 
+
 ### Concepts
 * official glossary https://docs.aws.amazon.com/glossary/latest/reference/glos-chap.html
 * ++ "getting started guide" https://aws.amazon.com/getting-started/cloud-essentials/
 
 Words
-* IAM
+* IAM "Identity and Access Management" https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies.html
+  * AWS account root user
+    * As a best practice, do not use the root user for everyday tasks.
+  * SCP Service control policies enable you to centrally control permissions for the accounts in your organization. An SCP is not the best choice for granting temporary permissions to an individual employee.
+  * IAM identity, policy, user, group
+  * IAM user = identity within your AWS account that has specific permissions for a single person or application
+    * ideally avoid long-term cred, instead rely on temp creds. also rotate keys regularly
+    * Temporary IAM user permissions – An IAM user or role can assume an IAM role to temporarily take on different permissions for a specific task
+  * IAM policy = a document that grants or denies permissions to AWS services and resources
+    * Although you can attach IAM policies to an IAM group, this would not be the best choice for this scenario of an employee only needs to be granted temporary permissions.
+  * IAM group = an identity that specifies a collection of IAM users. You can't sign in as a group
+  * IAM role = an identity that has specific permissions. It is similar to an IAM user, but is not associated with a specific person. An IAM role is an identity that you can assume to gain temporary access to permissions. When someone assumes an IAM role, they abandon all permissions that they had under a previous role and assume the permissions of the new role. IAM roles are ideal for situations in which access to services or resources needs to be granted temporarily instead of long-term.
 * "pay as you go"
 * "undifferentiated heavy lifting of IT"
   * vs. install, manage, update, scale, hnadle fail over and availabitity
