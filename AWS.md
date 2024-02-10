@@ -81,6 +81,19 @@ Words
     * Quantum ledger (QLDB) = immutable
     * Data Warehouse: Redshift
     * ElastiCache caching layers
+* AWS Cloud Adoption Framework
+  * perspectives: business, governance, Ops, People
+
+### core services
+* Elastic Compute Cloud (EC2)
+  * + related instance store or EBS
+* Elastic Kubernetes Service (EKS)
+* Simple Storage Service (S3) = objects
+* Elastic Block Storage EBS = files ATTACHED TO A COMPUTE
+* Elastic File System (EFS) = shared files region level
+* Aurora = compatible MySQL & PostgreSQL
+* Redshift = Data Warehouse
+* SageMaker = Machine Learning
 
 
 
