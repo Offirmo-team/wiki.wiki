@@ -74,7 +74,7 @@ Words
     * NON relational, NoSQL:
       * NOT use SQL
       * fast, scalable
-      * DynamoDB
+      * DynamoDB = key/value
         * has an accelerator
       * DocumentDb = Mongo
     * Neptune = graph
@@ -85,6 +85,7 @@ Words
   * perspectives: business, governance, Ops, People
 
 ### core services
+* Cloudfront = CDN
 * Elastic Compute Cloud (EC2)
   * + related instance store or EBS
 * Elastic Kubernetes Service (EKS)
@@ -94,6 +95,13 @@ Words
 * Aurora = compatible MySQL & PostgreSQL
 * Redshift = Data Warehouse
 * SageMaker = Machine Learning
+* security:
+  * AWS guard duty = intelligent threat detection
+  * AWS shield = DDOS
+  * AWS inspector = best practices
+  * AWS WAF = firewall
+  * security group = virtual firewall = feature of EC2
+  * ACL = subnet level = section of a VPC
 
 
 
