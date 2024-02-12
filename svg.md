@@ -15,7 +15,7 @@ Voir aussi [[html]], [[css]]
 ### syntaxe
 * +++ http://alistapart.com/article/practical-svg
 * official doc https://developer.mozilla.org/en-US/docs/Web/SVG
-* viewport vs. viewbox
+* viewport (width, height) vs. viewbox, also WIDTH HEIGTH
 * responsive SVG
 * <foreignObject> ?? https://developer.mozilla.org/en-US/docs/Web/SVG/Element/foreignObject
 
