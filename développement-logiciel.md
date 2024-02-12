@@ -113,7 +113,7 @@ Voir page dédiée [[Sécurité]].
 
 
 ## apprendre et progresser
-
+* (non testé) https://aws.amazon.com/fr/training/aws-cloud-institute/
 * https://noidea.dog/staff-resources STAFF ENGINEER’S PATH RESOURCE LIST
 
 ### veille
