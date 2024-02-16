@@ -18,6 +18,7 @@ Voir aussi [[typographie]], [[design]], [[VR réalité virtuelle]]...
   * https://www.smashingmagazine.com/2016/09/the-thumb-zone-designing-for-mobile-users/
   * https://www.smashingmagazine.com/2012/02/finger-friendly-design-ideal-mobile-touchscreen-target-sizes/
     *  The average width of an adult thumb (...) converts to 72 pixels.
+* design systems https://designsystems.surf
 
 
 ## Bonnes pratiques
