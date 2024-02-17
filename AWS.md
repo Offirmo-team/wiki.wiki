@@ -2,7 +2,11 @@
 
 **A**mazon **W**eb **S**ervices Voir aussi [[cloud]], [[kubernetes]], [[serverless]], [[virtualisation]]...
 
-http://aws.amazon.com/
+Liens rapides:
+* https://aws.amazon.com/
+* https://aws.amazon.com/marketplace
+* https://explore.skillbuilder.aws/
+
 
 ## Introduction
 
@@ -16,10 +20,10 @@ http://aws.amazon.com/
 * ++ "getting started guide" https://aws.amazon.com/getting-started/cloud-essentials/
 
 Words
+* workload = collection of resources and code that delivers business value, such as an application or backend process
 * IAM "Identity and Access Management" https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies.html
   * AWS account root user
     * As a best practice, do not use the root user for everyday tasks.
-  * SCP Service control policies enable you to centrally control permissions for the accounts in your organization. An SCP is not the best choice for granting temporary permissions to an individual employee.
   * IAM identity, policy, user, group
   * IAM user = identity within your AWS account that has specific permissions for a single person or application
     * ideally avoid long-term cred, instead rely on temp creds. also rotate keys regularly
@@ -28,6 +32,8 @@ Words
     * Although you can attach IAM policies to an IAM group, this would not be the best choice for this scenario of an employee only needs to be granted temporary permissions.
   * IAM group = an identity that specifies a collection of IAM users. You can't sign in as a group
   * IAM role = an identity that has specific permissions. It is similar to an IAM user, but is not associated with a specific person. An IAM role is an identity that you can assume to gain temporary access to permissions. When someone assumes an IAM role, they abandon all permissions that they had under a previous role and assume the permissions of the new role. IAM roles are ideal for situations in which access to services or resources needs to be granted temporarily instead of long-term.
+  * IAM Identity Center = SSO
+  * SCP Service control policies enable you to centrally control permissions for the accounts in your organization. An SCP is not the best choice for granting temporary permissions to an individual employee.
 * "pay as you go"
 * "undifferentiated heavy lifting of IT"
   * vs. install, manage, update, scale, hnadle fail over and availabitity
@@ -120,11 +126,16 @@ Sources
 * https://aws.amazon.com/registration-confirmation/
 
 #### Certifications https://aws.amazon.com/blogs/training-and-certification/steps-to-start-your-aws-certification-journey/
+Liens rapides:
+* https://www.aws.training/Certification
+* https://cp.certmetrics.com/amazon/en/schedule/schedule-exam
 
-https://www.aws.training/Certification
+
 
 1. Foundational
   * AWS Certified Cloud Practitioner https://aws.amazon.com/certification/certified-cloud-practitioner/
+    * official practice questions https://explore.skillbuilder.aws/learn/course/internal/view/elearning/14050/exam-prep-official-question-set-aws-certified-cloud-practitioner-clf-c02-english
+    * free training [1](https://www.w3schools.com/quiztest/quiztest.php?qtest=AWSCE)
 2. Associate
   * AWS Certified Solutions Architect (SAA-C03)
   * AWS Certified Developer
