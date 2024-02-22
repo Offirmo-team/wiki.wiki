@@ -42,6 +42,7 @@ Web frameworks C++ :
 http://www.informit.com/promotions/promotion.aspx?promo=136685
 
 Intéressants :
+* +++ [LLVM](https://en.wikipedia.org/wiki/LLVM) https://llvm.org/
 * http://cpp.developpez.com/redaction/data/pages/rubrique/cpp/gotw/index/
 * wikipédia : http://en.wikipedia.org/wiki/C%2B%2B
 * https://github.com/google/re2
