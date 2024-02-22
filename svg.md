@@ -20,8 +20,8 @@ Voir aussi [[html]], [[css]]
 * <foreignObject> ?? https://developer.mozilla.org/en-US/docs/Web/SVG/Element/foreignObject
 
 #### groupage
-* groupe = g
-  * combo with transform `<g transform="translate(x y)">`
+* groupe = g https://developer.mozilla.org/en-US/docs/Web/SVG/Element/g
+  * combo with [transform](https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/transform) `<g transform="translate(x y)">`
 * nested svg https://www.sarasoueidan.com/blog/mimic-relative-positioning-in-svg/
 
 
