@@ -15,6 +15,7 @@ Une base de données "couteau suisse". Fonctionalités:
 
 
 Récent:
+* 2022/07 https://shekhargulati.com/2022/07/08/my-notes-on-gitlabs-postgres-schema-design/
 * 2019 https://modern-sql.com/blog/2019-02/postgresql-11
 
 
