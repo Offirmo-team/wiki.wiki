@@ -17,6 +17,7 @@ Voir aussi [[gestion de projet]], [[management]], [[produit]], [[marketing]]...
 
 * VC scale?
 * Fortune 5M but profitable?
+  * +++ https://smallbusinessprogramming.com/how-to-be-a-wildly-successful-small-business-programmer/
 * 1 person?
   * 2023 +++ https://read.engineerscodex.com/p/10-lessons-from-software-side-ventures
 
