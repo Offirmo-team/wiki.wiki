@@ -134,8 +134,6 @@ Liens rapides:
 
 1. Foundational
   * AWS Certified Cloud Practitioner https://aws.amazon.com/certification/certified-cloud-practitioner/
-    * official practice questions https://explore.skillbuilder.aws/learn/course/internal/view/elearning/14050/exam-prep-official-question-set-aws-certified-cloud-practitioner-clf-c02-english
-    * free training [1](https://www.w3schools.com/quiztest/quiztest.php?qtest=AWSCE)
 2. Associate
   * AWS Certified Solutions Architect (SAA-C03)
   * AWS Certified Developer
@@ -202,3 +200,30 @@ Concepts
 
 ## Problèmes rencontrés
 
+
+## bachotage AWS CCP
+* https://d1.awsstatic.com/training-and-certification/docs-cloud-practitioner/AWS-Certified-Cloud-Practitioner_Exam-Guide.pdf
+* official practice questions https://explore.skillbuilder.aws/learn/course/internal/view/elearning/14050/exam-prep-official-question-set-aws-certified-cloud-practitioner-clf-c02-english
+* free training https://www.w3schools.com/quiztest/quiztest.php?qtest=AWSCE
+
+
+
+The exam has the following content domains and weightings:
+• Domain 1: Cloud Concepts (24% of scored content)
+• Domain 2: Security and Compliance (30% of scored content)
+• Domain 3: Cloud Technology and Services (34% of scored content)
+• Domain 4: Billing, Pricing, and Support (12% of scored content)
+
+
+Support plans: https://aws.amazon.com/premiumsupport/plans/
+* Basic (no tech support)
+* Dev =
+* Biz = Trusted Advisor, phone support
+* Enterprise on ramp = TAM
+* Enterprise =
+
+Dev activity
+* CodeCommit = git
+* CodePipeline = CD
+* CodeBuild = CI
+* CodeArtifact = stores builds? = npm proxy
