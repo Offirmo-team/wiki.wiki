@@ -23,6 +23,7 @@ Concepts
     * private cloud
     * hybrid cloud
     * public Cloud
+* Elasticity = the ability to dynamically adjust the capacity of a service or resource based on demand. Scaling can be vertical (e.g. increase instance size) or horizontal (e.g. add more EC2 instances).
 * cloud portability
   * https://www.infoworld.com/article/3095894/why-cloud-workload-portability-is-a-pipe-dream.html
   * Each public cloud has its own nuances, and those nuances make portability ... less portable
