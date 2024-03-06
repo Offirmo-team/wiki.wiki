@@ -29,7 +29,15 @@ https://docs.python.org/3/tutorial/introduction.html
 
 ## Installation
 * https://anaconda.org/
-* venv
+* venv https://virtualenv.pypa.io/en/latest/index.html
+
+```
+virtualenv .venv
+source .venv/bin/activate
+pip install --upgrade pip
+pip install -r requirements.txt
+pip install numpy
+```
 
 
 ## Utilisation
@@ -38,4 +46,4 @@ https://docs.python.org/3/tutorial/introduction.html
 
 ## écosystème
 
-* https://virtualenv.pypa.io/en/latest/index.html
+* 
