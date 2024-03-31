@@ -25,6 +25,14 @@ Overall https://draft.dev/learn/marketing-checklist
 
 Influenceur: https://mobile.twitter.com/tibo_maker/status/1475508036164886528
 
+2023 "MKT1 method"
+* https://newsletter.mkt1.co
+* Growth Marketing Strategy Series
+  * 1 [How to build your growth (marketing) strategy](https://newsletter.mkt1.co/p/how-to-build-your-growth-marketing)
+  * 2 [How to choose the right marketing channels for your startup](https://newsletter.mkt1.co/p/marketing-channels)
+  * 3 [How to run effective campaigns](https://newsletter.mkt1.co/p/how-to-run-effective-campaigns)
+
+
 2020 challenge
 - https://slashdot.org/story/20/12/05/194244/does-digital-advertising-actually-work
 - https://www.inputmag.com/culture/uber-burned-through-100-million-thanks-to-digital-ad-fraud
