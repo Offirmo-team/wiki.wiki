@@ -15,6 +15,12 @@ Your first two questions when assessing any future product decision should alway
 
 
 ## Concepts
+* PMF
+  * pre-PMF https://www.growthunhinged.com/p/the-pre-pmf-guide-to-product-management
+  * PMF https://www.june.so/blog/reaching-product-market-fit
+    * some level of PMF
+    * Strong PMF
+  * lost PMF
 * the build trap +++ https://userpilot.com/blog/product-feature-death-cycle/
   * "Product Death Cycle" 
   * myth of the ‘killer feature’
@@ -22,7 +28,11 @@ Your first two questions when assessing any future product decision should alway
   * https://jtbd.info/5-tips-for-writing-a-job-story-7c9092911fc9
   * https://jtbd.info/replacing-the-user-story-with-the-job-story-af7cdee10c27
 * MVP Making sense of MVP (Minimum Viable Product) – and why I prefer Earliest Testable/Usable/Lovable https://getpocket.com/read/1173423602
-  * Snowflake!!
+  * Snowflake method!!
+  * Also: [ref(https://www.growthunhinged.com/p/the-pre-pmf-guide-to-product-management)
+    1. Are you solving a real problem? 
+    1. Is your solution the right one?
+    1. Are you aiming at the right group of people?
   * MVP vs MLP "The MVP failed because “minimum” was taken too seriously, and “viability” is often dropped from the equation.
 MLPs focus on solving problems, without sacrificing usability and viability." https://www.forbes.com/sites/forbesbusinesscouncil/2020/09/04/minimum-lovable-product-the-evolution-of-minimum-viable-product/?sh=5f2636665344
     1. Bring design to the table early. Rather than building your product and then handing it over to your designers to "pretty up" at the end, work with them from the start. Even if it's best working product in the world, with terrible UX design, it's doomed to fail.
