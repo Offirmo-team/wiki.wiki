@@ -9,6 +9,9 @@ Voir aussi [[gestion de projet]], [[management]], [[produit]], [[marketing]]...
   * marketing is the hardest
   * "A common way of marketing is “building in public.” Indie hackers will share the journey of building their product. Screenshots of MRR (monthly recurring revenue) commonly bring the most engagement on social media platforms."
 
+* scene
+  * https://www.reddit.com/r/SaaS/
+  * 
 
 
 ## Most important
