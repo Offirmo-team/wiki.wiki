@@ -18,6 +18,7 @@ Changements récents
 Références
 * 2022 modern tutorial https://javascript.info/
 * https://github.com/ericelliott/essential-javascript-links
+* free ebook https://eloquentjavascript.net/
 
 Meta
 * https://kryogenix.org/code/browser/everyonehasjs.html
