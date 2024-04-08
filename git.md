@@ -137,13 +137,14 @@ Ensuite, on peut lister les branches présentes sur le serveur
 git branch -r
 ```
 
-Et choisir une branche et créez en une instance locale, cf. http://stackoverflow.com/questions/67699/how-do-i-clone-all-remote-branches-with-git
+Et choisir une branche et créez en une instance locale, cf. https://stackoverflow.com/a/48137430/587407
 ```bash
-git checkout -b v0.5_dev origin/v0.5_dev
+git fetch <origin name> <remote branch name>:<local branch name>
+
 ```
 Et enfin, créez votre propre branche sur la base de celle-ci
 ```bash
-git checkout -b v0.5_dev_YEJ
+git checkout <local branch name > (local branch name should the name that you given fetching)
 ```
 
 ## Utilisation locale
