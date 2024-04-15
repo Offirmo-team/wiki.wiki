@@ -14,8 +14,8 @@ Voir -> [[REST]], [[GraphQL]]
 
 
 ## Design
-* framework https://google.aip.dev/
-* method https://www.apiopscycles.com/
+* framework " Focused design documents for flexible API development" https://google.aip.dev/
+* "method for lean api development" https://www.apiopscycles.com/
 1. Business model: Use API Canvases. Find the right value proposition to your API. Define impact to business model.
 2. Lean Architecture: Follow the Minimum Viable API Architecture process
 3. Build API: Prototype, build or scale depending on what architecture phase you are on.
