@@ -59,7 +59,7 @@ Concepts:
 * type system
   * scalars https://graphql.org/learn/schema/#scalar-types
     * default `Int` (32, signed) `Float` `String` `Boolean` `ID` (string, not human readable)
-    * custom XXX danger!!
+    * custom XXX danger! need to be clearly specified: https://scalars.graphql.org/
   * object, "root" object
   * interfaces
   * unions
@@ -67,7 +67,7 @@ Concepts:
 * aliases https://graphql.org/learn/queries/#aliases
 * fragments https://graphql.org/learn/queries/#fragments
 * mutations https://graphql.org/learn/queries/#mutations
-* introspection
+* introspection https://graphql.org/learn/introspection/
 
 
 
