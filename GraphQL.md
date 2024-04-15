@@ -1,6 +1,76 @@
 Voir aussi [[REST]], [[API web]]
 
 ## Intro
+A sort of "backend for frontend"
+
+Official page: https://graphql.org/learn/
+
+```
+query HeroNameAndFriends {
+  hero {
+    name
+    friends {
+      name
+    }
+  }
+}
+
+query HeroNameAndFriends($episode: Episode = JEDI) {
+  hero(episode: $episode) {
+    name
+    friends {
+      name
+    }
+  }
+} + { "episode": "JEDI" }
+
+query HeroComparison($first: Int = 3) {
+  leftComparison: hero(episode: EMPIRE) {
+    ...comparisonFields
+  }
+  rightComparison: hero(episode: JEDI) {
+    ...comparisonFields
+  }
+}
+
+fragment comparisonFields on Character {
+  name
+  friendsConnection(first: $first) {
+    totalCount
+    edges {
+      node {
+        name
+      }
+    }
+  }
+}
+```
+Concepts:
+* GraphQL =
+  1. "query" a query language for your API
+  1. "service" a server-side runtime for executing queries using a type system you define for your data. 
+* queries https://graphql.org/learn/queries/
+  * operation name = optional naming of the query
+  * variables
+    * variables dictionary = passed along with the query
+  * directives
+    * `@include(if: Boolean)` Only include this field in the result if the argument is true
+    * `@skip(if: Boolean)` Skip this field if the argument is true
+* type system
+  * scalars https://graphql.org/learn/schema/#scalar-types
+    * default `Int` (32, signed) `Float` `String` `Boolean` `ID` (string, not human readable)
+    * custom XXX danger!!
+  * object, "root" object
+  * interfaces
+  * unions
+* fields, sub-selection of fields
+* aliases https://graphql.org/learn/queries/#aliases
+* fragments https://graphql.org/learn/queries/#fragments
+* mutations https://graphql.org/learn/queries/#mutations
+* introspection
+
+
+
 * https://www.taniarascia.com/introduction-to-graphql/
 * https://graphql.guide/
 * https://www.graphql.de/blog/scalars-in-depth/
