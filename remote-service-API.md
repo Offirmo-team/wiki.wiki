@@ -10,12 +10,28 @@ Voir -> [[REST]], [[GraphQL]]
 ## Sécurité
 * tokens
 * DoS : rate limit ?
-* authorization model: APIs may be called directly by users, or by a first or third party app on behalf of the user. The authentication method used in a request determines what scopes, grants, and permissions have to be checked to ensure access controls to UGC are adequately enforced.
+* Authorization = type of business logic that describes whether a given user/session/context has permission to perform an action or see a piece of data. For example: “Only authors can see their drafts”
+* authorization model: APIs may be called:
+  * directly by users
+  * or by a first or third party app on behalf of the user
+* The authentication method used in a request determines what scopes, grants, and permissions have to be checked to ensure access controls to UGC are adequately enforced.
 
 
 ## Design
+
+Methods
 * framework " Focused design documents for flexible API development" https://google.aip.dev/
 * "method for lean api development" https://www.apiopscycles.com/
+
+Best practices
+* +++ from GraphQL
+  * https://graphql.org/learn/thinking-in-graphs/
+  * 
+* consider GraphQL
+* consider BFFE "how client use data" vs "how the legacy system stores it"
+
+
+Important points:
 1. Business model: Use API Canvases. Find the right value proposition to your API. Define impact to business model.
 2. Lean Architecture: Follow the Minimum Viable API Architecture process
 3. Build API: Prototype, build or scale depending on what architecture phase you are on.
@@ -24,10 +40,14 @@ Voir -> [[REST]], [[GraphQL]]
 6. Mind the Developer Experience: Support and build developer community
 7. Measure business and technical KPIs to reach goals
 8. Learn from the results and improve your API and the process. Or learn the method for first time.
-* request naming: "endpoints receive requests for which we cannot easily track down an owner. This is problematic for understanding who and what is consuming these endpoints" -> return an error if no name
+
+Important concepts
+* naming "Naming things is a hard but important part of building intuitive APIs" good practices https://graphql.org/learn/thinking-in-graphs/#shared-language
+* versioning? (see GraphQl)
+* "request naming": "endpoints receive requests for which we cannot easily track down an owner. This is problematic for understanding who and what is consuming these endpoints" -> return an error if no name
 * response shape
 * resilience to errors: https://graphql.org/learn/best-practices/#nullability
-* pagination: https://graphql.org/learn/pagination/
+* pagination: https://graphql.org/learn/pagination/ also relay's "connections" https://relay.dev/docs/guides/graphql-server-specification/#connections
 * indirection: value + meta (ex. cursor)
 
 
@@ -94,6 +114,8 @@ Strong bidirectional communication - Live coding on Twitch, live API health dash
 http://tools.ietf.org/html/rfc6838
 
 ### status codes
++++ https://graphql.org/learn/serving-over-http/
+
 * +++ http://racksburg.com/choosing-an-http-status-code/
   * "a convention is being established among widely used APIs" https://gist.github.com/vkostyukov/32c84c0c01789425c29a
 * officiel
