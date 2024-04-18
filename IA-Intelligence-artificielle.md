@@ -29,6 +29,7 @@ Unclean
 * 2019 https://news.slashdot.org/story/19/11/10/027230/the-dangers-of-black-box-ai
 
 fails
+* 2024 https://macbidouille.com/news/2024/04/05/amazon-fresh-lechec-de-leur-ia
 * 2021/07 https://slashdot.org/story/21/07/18/017240/what-ever-happened-to-ibms-watson
 * 2021/05 https://www.chess.com/article/view/10-positions-chess-engines-just-dont-understand
 * 2021 https://www.theverge.com/2021/3/8/22319173/openai-machine-vision-adversarial-typographic-attacka-clip-multimodal-neuron
