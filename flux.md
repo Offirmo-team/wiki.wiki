@@ -10,6 +10,11 @@ Concepts:
 * Action
 * View
 
+![fluxiny_the_dispatcher](https://github.com/Offirmo-team/wiki/assets/603503/915b20a7-7112-4ec1-a0f3-ae1c4892c0df)
+![flux-simple-f8-diagram-explained-1300w](https://github.com/Offirmo-team/wiki/assets/603503/a27ddb42-ead2-4d24-bb24-45906022c564)
+
+
+
 Intros
 * https://medium.com/code-cartoons/a-cartoon-guide-to-flux-6157355ab207
 * **officiel** https://facebookarchive.github.io/flux/
