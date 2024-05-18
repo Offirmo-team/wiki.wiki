@@ -19,6 +19,10 @@ Voir -> [[REST]], [[GraphQL]]
 
 ## Design
 
+Type
+* http
+* websocket https://meta.stackexchange.com/questions/218343/how-do-the-stack-exchange-websockets-work-what-are-all-the-options-you-can-send
+
 Methods
 * framework " Focused design documents for flexible API development" https://google.aip.dev/
 * "method for lean api development" https://www.apiopscycles.com/
@@ -26,9 +30,8 @@ Methods
 Best practices
 * +++ from GraphQL
   * https://graphql.org/learn/thinking-in-graphs/
-  * 
 * consider GraphQL
-* consider BFFE "how client use data" vs "how the legacy system stores it"
+* consider BFFE "how client use data" (high level) vs "how the system stores it" (low level)
 
 
 Important points:
