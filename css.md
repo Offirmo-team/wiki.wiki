@@ -435,6 +435,7 @@ Texte monoligne avec ellipse si dépassement
 ```
 
 ### Typographie
+Voir aussi [[typographie]]
 
 #### polices / fontes
 * INSTALL LOCALE FORTEMENT RECOMMENDEE (même si Google fonts)
