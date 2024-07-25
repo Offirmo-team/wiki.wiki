@@ -437,6 +437,8 @@ Texte monoligne avec ellipse si dépassement
 ### Typographie
 Voir aussi [[typographie]]
 
+"typography is impossible" +++ https://medium.engineering/typography-is-impossible-5872b0c7f891
+
 #### polices / fontes
 * INSTALL LOCALE FORTEMENT RECOMMENDEE (même si Google fonts)
   * utiliser npm ex. https://fontsource.org/fonts/noto-sans/install
