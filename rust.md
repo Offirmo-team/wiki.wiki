@@ -18,3 +18,6 @@ https://www.rust-lang.org/
 
 ## Securité
 https://anssi-fr.github.io/rust-guide/
+
+## apprendre
+https://codereview.stackexchange.com/questions/290967/beginner-rust-todo-app
