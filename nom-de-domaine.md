@@ -12,6 +12,7 @@ Voir aussi [[hébergement]]
   * Setting up a www subdomain alongside an apex domain is recommended for HTTPS secured websites
 * i18n https://en.wikipedia.org/wiki/Internationalized_domain_name
 * fully qualified
+* IP https://en.wikipedia.org/wiki/Regional_Internet_registry
 
 
 
