@@ -10,6 +10,4 @@ Voir aussi [[nom de domaine]]
 * related websites https://developers.google.com/privacy-sandbox/3pcd/related-website-sets
 * origin
   * same origin
-* [[domaine]]
-  * public suffix list https://publicsuffix.org/
-  * 
+* [[domaine|nom de domaine]]
