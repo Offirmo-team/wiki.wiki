@@ -30,6 +30,11 @@ Voir aussi [[hébergement]]
 * whois https://who.is/whois/  or https://www.ovhcloud.com/fr/domains/whois/
 * dig
 * https://zonemaster.net/en/run-test
+* DNS
+  * https://www.zonemaster.net/domain_check
+  * https://www.ultratools.com/tools/dnsLookupResult
+  * http://mxtoolbox.com/SuperTool.aspx
+  * http://www.dnsstuff.com/tools
 
 
 ## cycle de vie
