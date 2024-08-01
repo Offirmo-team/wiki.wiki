@@ -13,6 +13,8 @@ Voir aussi [[hébergement]]
 * i18n https://en.wikipedia.org/wiki/Internationalized_domain_name
 * fully qualified
 * IP https://en.wikipedia.org/wiki/Regional_Internet_registry
+* DNS
+  * records https://www.cloudflare.com/en-gb/learning/dns/dns-records/
 
 
 
