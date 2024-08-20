@@ -68,6 +68,20 @@ Some:
 
 
 ## Futur et tendances
+
+Companies:
+* https://www.glassdoor.com.au/Explore/top-software-engineer-companies-sydney_IO.4,21_IL.32,38_IM962.htm
+* https://www.linkedin.com/pulse/top-companies-2023-50-best-workplaces-grow-your-career-us/
+* https://fortune.com/ranking/best-companies/
+* https://people.com/human-interest-people-100-companies-that-care-7749999
+* https://www.greatplacetowork.com/best-workplaces/technology/2023
+* https://www.linkedin.com/pulse/linkedin-top-companies-2024-50-best-large-workplaces-grow-hmgye/
+* https://www.bosch.com/stories/smartwork/
+* https://www.xero.com/au/
+
+
+
+
 * 2019 https://ia.acs.org.au/article/2019/the-tech-talent-shortage-is-real.html
 * http://www.zdnet.com/article/which-programming-languages-are-most-popular-and-what-does-that-even-mean/
 * http://www.lemonde.fr/campus/article/2016/09/19/les-developpeurs-rois-du-marche-de-l-emploi-en-france_4999772_4401467.html
