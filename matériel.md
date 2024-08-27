@@ -95,7 +95,7 @@ Vente d'occasion:
   * i7-4770HQ @ 2.20GHz 1902 / 8918 http://www.cpubenchmark.net/cpu.php?cpu=Intel+Core+i7-4770HQ+%40+2.20GHz&id=2399
 
 #### périphériques
-* docks https://www.caldigit.com/
+* docks https://www.caldigit.com/  https://www.caldigit.com/ts3-plus/
 * http://www.ldlc.com/fiche/PB00092068.html
 * https://www.kickstarter.com/projects/movo-photo/movo-webmic-hd-pro-all-in-one-hd-webcam-mic-and-led-light/comments
 
