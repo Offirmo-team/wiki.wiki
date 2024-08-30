@@ -21,10 +21,15 @@ Voir aussi [[hébergement]]
 ## TOSORT
 
 ### choix registrar
+* AWS
+* OVH
 * http://www.registrarowl.com/
 * prix http://www.registrarowl.com/report_registrar_price_comparison.php?filter_selected=1&fltr_ctry=&fltr_ctype=1
 * sécurité http://ejohn.org/blog/low-cost-com-domains-with-whois-privacy/
 
+### choix extension
+* prix AWS https://d32ze2gidvkk54.cloudfront.net/Amazon_Route_53_Domain_Registration_Pricing_20140731.pdf
+  * moins chers = .link .click
 
 ### outils
 * whois https://who.is/whois/  or https://www.ovhcloud.com/fr/domains/whois/
