@@ -30,6 +30,8 @@ Voir aussi [[hébergement]]
 ### choix extension
 * prix AWS https://d32ze2gidvkk54.cloudfront.net/Amazon_Route_53_Domain_Registration_Pricing_20140731.pdf
   * moins chers = .link .click
+* ATTENTION à la qualité du registrar
+  * ex. pas de .io https://en.wikipedia.org/wiki/.io "In the post-incident review  we discovered that the .io TLD has a pretty poor record of reliability - historically they've had about one major fault each year."
 
 ### outils
 * whois https://who.is/whois/  or https://www.ovhcloud.com/fr/domains/whois/
