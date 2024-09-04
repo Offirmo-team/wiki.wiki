@@ -13,7 +13,7 @@ Voir aussi [[html]], [[css]]
 * 2016 http://codepen.io/eltonmesquita/post/svg-a-little-about-my-experience
 
 ### syntaxe
-* +++ http://alistapart.com/article/practical-svg
+* +++ http://alistapart.com/article/practical-svg ALSO FULL BOOK https://practical-svg.chriscoyier.net/chapter/practical-svg-ebook-3/
 * official doc https://developer.mozilla.org/en-US/docs/Web/SVG
 * viewport (width, height) vs. viewbox, also WIDTH HEIGTH
 * responsive SVG
