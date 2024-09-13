@@ -50,10 +50,6 @@ Voir aussi [[appli web#Sécurité]]
 * dev-tool
   * chrome https://chrome.google.com/webstore/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi/
 
-### next
-À ESSAYER !!! https://zeit.co/blog/next2
-
-
 ## concepts
 
 * jsx
@@ -72,7 +68,11 @@ Voir aussi [[appli web#Sécurité]]
 * stateless functions https://facebook.github.io/react/docs/reusable-components.html#stateless-functions
 * events https://levelup.gitconnected.com/how-exactly-does-react-handles-events-71e8b5e359f2
 * HOC Higher Order Components https://www.sitepoint.com/react-higher-order-components/
-* good practices http://jxnblk.com/writing/posts/defining-component-apis-in-react/
+* hooks
+
+
+good practices
+* http://jxnblk.com/writing/posts/defining-component-apis-in-react/
 
 
 ## Utilisation
@@ -444,6 +444,7 @@ react n'est qu'un composant, il faut bâtir sa stack. Recommendations ?
 * liste https://github.com/brillout/awesome-react-components
 
 Bons:
+* common hooks https://usehooks-ts.com/introduction
 * https://addyosmani.com/blog/react-window/
 * https://github.com/klarna/higher-order-components
 * https://github.com/acdlite/recompose/blob/master/docs/API.md
