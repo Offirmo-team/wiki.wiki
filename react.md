@@ -3,7 +3,8 @@ Voir aussi [[flux]], [[Jest]], [[enzyme]], [[redux]], [[reactive programming]], 
 ## Introduction
 
 officiel 
-* site https://reactjs.org/
+* site https://react.dev/
+  * doc https://react.dev/reference/react
 * repo https://github.com/facebook/react
 
 Quick ref:
