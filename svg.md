@@ -59,7 +59,9 @@ document.createElementNS('http://www.w3.org/2000/svg', 'svg')
 
 ## Outils
 
-online https://www.svgviewer.dev/
+online
+* https://www.svgviewer.dev/
+* https://svg.wtf/
 
 
 ### [[Inkscape]]
