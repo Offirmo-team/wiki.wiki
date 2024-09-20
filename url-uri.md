@@ -11,3 +11,10 @@ Voir aussi [[nom de domaine]]
 * origin
   * same origin
 * [[domaine|nom de domaine]]
+
+
+ARI
+Amazon identifier
+
+
+AI hallucinated URLs = 404
