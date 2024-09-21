@@ -51,6 +51,7 @@ related to naming...
   * fat link = point to multiple resources
   * deep link = link to a sub-rsrc ex. Google Images
   * rel https://en.wikipedia.org/wiki/Nofollow
+  * content negotiation https://en.wikipedia.org/wiki/Content_negotiation
 * related websites https://developers.google.com/privacy-sandbox/3pcd/related-website-sets
 * origin
   * same origin
