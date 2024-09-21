@@ -9,6 +9,9 @@ related to naming...
   * a resource can be anything that has identity, such as a document, an image, or a service
   * a resource doesn't have to be retrievable or accessible (ex. namespace)
   * https://en.wikipedia.org/wiki/Resource_Description_Framework
+* identifier
+  * persistent = long-lasting reference to a document, file, web page, or other object https://en.wikipedia.org/wiki/Digital_object_identifier
+  * "digital object" 
 * URI = Uniform Resource Identifier https://en.wikipedia.org/wiki/Uniform_Resource_Identifier
   * a character string that identifies a resource
   * https://datatracker.ietf.org/doc/html/rfc3986
@@ -28,17 +31,22 @@ related to naming...
   * URI with a bigger character set 
 * URN = Uniform Resource Name https://en.wikipedia.org/wiki/Uniform_Resource_Name
   * = URI that identifies a resource by name in a particular namespace. For example, in the [International Standard Book Number](https://en.wikipedia.org/wiki/International_Standard_Book_Number) (ISBN) system, ISBN 0-486-27557-4 identifies a specific edition of the [William Shakespeare](https://en.wikipedia.org/wiki/William_Shakespeare) play [Romeo and Juliet](https://en.wikipedia.org/wiki/Romeo_and_Juliet). The URN for that edition would be urn:isbn:0-486-27557-4. However, it gives no information as to where to find a copy of that book. (not URL = locator)
+* URC (never adopted) https://en.wikipedia.org/wiki/Uniform_Resource_Characteristic
 * URL = uniform resource **locator** https://en.wikipedia.org/wiki/URL
   * = one type of URI which provide a means of locating and retrieving information resources on a network
   * A URN is analogous to a person's name, while a URL is analogous to their street address
   * "bare" urls = the URL with no other information https://en.wikipedia.org/wiki/Wikipedia:Bare_URLs
   * "clean" URLs https://en.wikipedia.org/wiki/Clean_URL
-    * slug
+    * slug, short, pretty or fancy URLs
+  * URL rewriting https://en.wikipedia.org/wiki/Rewrite_engine
+  * PURL https://en.wikipedia.org/wiki/Persistent_uniform_resource_locator https://purl.archive.org/
 * hyperlink https://en.wikipedia.org/wiki/Hyperlink
   * legal issues! https://en.wikipedia.org/wiki/Copyright_aspects_of_hyperlinking_and_framing
 * link
+  * citation https://en.wikipedia.org/wiki/Citation
   * anchor https://developer.mozilla.org/en-US/docs/Web/HTML/Element/a
   * link rot https://en.wikipedia.org/wiki/Wikipedia:Link_rot
+  * permalink = a URL that is intended to remain unchanged for many years into the future, yielding a hyperlink that is less susceptible to link rot https://en.wikipedia.org/wiki/Permalink
   * skip link https://developer.mozilla.org/en-US/docs/Web/HTML/Element/a#skip_links
   * fat link = point to multiple resources
   * deep link = link to a sub-rsrc ex. Google Images
