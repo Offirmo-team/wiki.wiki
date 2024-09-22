@@ -15,8 +15,9 @@ related to naming...
 * URI = Uniform Resource Identifier https://en.wikipedia.org/wiki/Uniform_Resource_Identifier
   * a character string that identifies a resource
     * examples `mailto:santa@northpole.org` `file:///C:/foo.html`
-  * https://datatracker.ietf.org/doc/html/rfc3986
-    * characters are restricted to a subset of ASCII
+  * +++ https://datatracker.ietf.org/doc/html/rfc3986
+    * "transcription" characters are restricted to a subset of ASCII
+    * Identification vs. Interaction
   * The format of URIs allows various more specialized kinds of resource identifiers to be incorporated into the URI space of identifiers
   * URI = scheme ":" ["//" authority] path ["?" query] ["#" fragment]
     * scheme = names a particular way of identifying a certain kind of resource, such as mailto for email addresses or file for file names.
@@ -78,6 +79,7 @@ related to naming...
       * help = Link to context-sensitive help. default cursor will be help instead of pointer.
       * terms-of-service, privacy-policy
   * content negotiation https://en.wikipedia.org/wiki/Content_negotiation
+  * webmention protocol https://en.wikipedia.org/wiki/Webmention
 * related websites https://developers.google.com/privacy-sandbox/3pcd/related-website-sets
 * origin
   * same origin
