@@ -36,6 +36,7 @@ related to naming...
 * URL = uniform resource **locator** https://en.wikipedia.org/wiki/URL
   * = one type of URI which provide a means of locating and retrieving information resources on a network
   * A URN is analogous to a person's name, while a URL is analogous to their street address
+  * data URLs https://developer.mozilla.org/en-US/docs/Web/URI/Schemes/data
   * "bare" urls = the URL with no other information https://en.wikipedia.org/wiki/Wikipedia:Bare_URLs
   * "clean" URLs https://en.wikipedia.org/wiki/Clean_URL
     * slug, short, pretty or fancy URLs
