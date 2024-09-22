@@ -9,21 +9,23 @@ related to naming...
   * a resource can be anything that has identity, such as a document, an image, or a service
   * a resource doesn't have to be retrievable or accessible (ex. namespace)
   * https://en.wikipedia.org/wiki/Resource_Description_Framework
+  * can be real (book) or digital https://en.wikipedia.org/wiki/Digital_object_identifier
 * identifier
-  * persistent = long-lasting reference to a document, file, web page, or other object https://en.wikipedia.org/wiki/Digital_object_identifier
-  * "digital object" 
+  * persistent = long-lasting reference to a document, file, web page, or other object
 * URI = Uniform Resource Identifier https://en.wikipedia.org/wiki/Uniform_Resource_Identifier
   * a character string that identifies a resource
+    * examples `mailto:santa@northpole.org` `file:///C:/foo.html`
   * https://datatracker.ietf.org/doc/html/rfc3986
     * characters are restricted to a subset of ASCII
-  * URI = scheme ":" ["//" authority] path ["?" query] ["#" fragment]
-    * authority = [userinfo "@"] host [":" port]
-  * examples `mailto:santa@northpole.org` `file:///C:/foo.html`
   * The format of URIs allows various more specialized kinds of resource identifiers to be incorporated into the URI space of identifiers
-  * The first part of a URI is a scheme that names a particular way of identifying a certain kind of resource, such as mailto for email addresses or file for file names.
-    * known schemes https://www.iana.org/assignments/uri-schemes/uri-schemes.xhtml
-    * Apple URL schemes https://developer.apple.com/library/archive/featuredarticles/iPhoneURLScheme_Reference/Introduction/Introduction.html
-  * The second part of a URI, separated from the first part by a colon, is the scheme-specific part. It is a resource identifier consistent with the scheme in the first part, as in the URIs
+  * URI = scheme ":" ["//" authority] path ["?" query] ["#" fragment]
+    * scheme = names a particular way of identifying a certain kind of resource, such as mailto for email addresses or file for file names.
+      * known schemes https://www.iana.org/assignments/uri-schemes/uri-schemes.xhtml
+      * Apple URL schemes https://developer.apple.com/library/archive/featuredarticles/iPhoneURLScheme_Reference/Introduction/Introduction.html
+    * scheme-specific part = The second part of a URI, separated from the first part by a colon. It is a resource identifier consistent with the scheme in the first part, as in the URIs
+      * authority = [userinfo "@"] host [":" port] https://developer.mozilla.org/en-US/docs/Web/URI/Authority
+      * fragment https://developer.mozilla.org/en-US/docs/Web/URI/Fragment
+        * https://developer.mozilla.org/en-US/docs/Web/URI/Fragment/Text_fragments
   * URI can be absolute or relative, hence need for resolution
   * URI normalization https://en.wikipedia.org/wiki/URI_normalization
   * "Cool URIs for the Semantic Web" https://www.w3.org/TR/cooluris/
@@ -31,13 +33,16 @@ related to naming...
 * IRI = Internationalized Resource Identifier https://en.wikipedia.org/wiki/Internationalized_Resource_Identifier
   * URI with a bigger character set 
 * URN = Uniform Resource Name https://en.wikipedia.org/wiki/Uniform_Resource_Name
-  * = URI that identifies a resource by name in a particular namespace. For example, in the [International Standard Book Number](https://en.wikipedia.org/wiki/International_Standard_Book_Number) (ISBN) system, ISBN 0-486-27557-4 identifies a specific edition of the [William Shakespeare](https://en.wikipedia.org/wiki/William_Shakespeare) play [Romeo and Juliet](https://en.wikipedia.org/wiki/Romeo_and_Juliet). The URN for that edition would be urn:isbn:0-486-27557-4. However, it gives no information as to where to find a copy of that book. (not URL = locator)
+  * = URI with the specific `urn:` schem
+  * = identifies a resource by name in a particular namespace. For example, in the [International Standard Book Number](https://en.wikipedia.org/wiki/International_Standard_Book_Number) (ISBN) system, ISBN 0-486-27557-4 identifies a specific edition of the [William Shakespeare](https://en.wikipedia.org/wiki/William_Shakespeare) play [Romeo and Juliet](https://en.wikipedia.org/wiki/Romeo_and_Juliet). The URN for that edition would be urn:isbn:0-486-27557-4. However, it gives no information as to where to find a copy of that book. (not URL = locator)
 * URC (never adopted) https://en.wikipedia.org/wiki/Uniform_Resource_Characteristic
 * URL = uniform resource **locator** https://en.wikipedia.org/wiki/URL
   * = one type of URI which provide a means of locating and retrieving information resources on a network
+    * protocol
+      * custom https://developer.mozilla.org/en-US/docs/Web/API/Navigator/registerProtocolHandler
   * A URN is analogous to a person's name, while a URL is analogous to their street address
   * data URLs https://developer.mozilla.org/en-US/docs/Web/URI/Schemes/data
-  * javascript URLs (not recommended)
+  * javascript URLs (not recommended) https://developer.mozilla.org/en-US/docs/Web/URI/Schemes/javascript
   * object URLs (file API) https://developer.mozilla.org/en-US/docs/Web/API/URL/createObjectURL_static
   * "bare" urls = the URL with no other information https://en.wikipedia.org/wiki/Wikipedia:Bare_URLs
   * "clean" URLs https://en.wikipedia.org/wiki/Clean_URL
