@@ -1,4 +1,4 @@
-Voir aussi [[nom de domaine]]
+Voir aussi [[nom de domaine]], [[hypermedia]]...
 
 ## Intro
 related to naming...
@@ -10,7 +10,7 @@ related to naming...
   * a resource doesn't have to be retrievable or accessible (ex. namespace)
   * https://en.wikipedia.org/wiki/Resource_Description_Framework
   * can be real (book) or digital https://en.wikipedia.org/wiki/Digital_object_identifier
-* identifier
+* identifier https://www.sciencedirect.com/topics/computer-science/resource-identifier
   * persistent = long-lasting reference to a document, file, web page, or other object
 * URI = Uniform Resource Identifier https://en.wikipedia.org/wiki/Uniform_Resource_Identifier
   * a character string that identifies a resource
@@ -49,8 +49,10 @@ related to naming...
     * slug, short, pretty or fancy URLs
   * URL rewriting https://en.wikipedia.org/wiki/Rewrite_engine
   * PURL https://en.wikipedia.org/wiki/Persistent_uniform_resource_locator https://purl.archive.org/
+  * URL verification "launch engine" https://launch.epi.app/launch
 * hyperlink https://en.wikipedia.org/wiki/Hyperlink
   * legal issues! https://en.wikipedia.org/wiki/Copyright_aspects_of_hyperlinking_and_framing
+  * hyper text transfer protocol https://en.wikipedia.org/wiki/HTTP
 * link
   * citation https://en.wikipedia.org/wiki/Citation
   * anchor https://developer.mozilla.org/en-US/docs/Web/HTML/Element/a
@@ -62,6 +64,7 @@ related to naming...
   * link relation https://en.wikipedia.org/wiki/Nofollow
     * = descriptive attribute attached to a hyperlink in order to define the type of the link, or the relationship between the source and destination resources
     * a bit messy
+    * nofollow https://en.wikipedia.org/wiki/Nofollow
   * content negotiation https://en.wikipedia.org/wiki/Content_negotiation
 * related websites https://developers.google.com/privacy-sandbox/3pcd/related-website-sets
 * origin
