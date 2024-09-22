@@ -59,7 +59,9 @@ related to naming...
   * skip link https://developer.mozilla.org/en-US/docs/Web/HTML/Element/a#skip_links
   * fat link = point to multiple resources
   * deep link = link to a sub-rsrc ex. Google Images
-  * rel https://en.wikipedia.org/wiki/Nofollow
+  * link relation https://en.wikipedia.org/wiki/Nofollow
+    * = descriptive attribute attached to a hyperlink in order to define the type of the link, or the relationship between the source and destination resources
+    * a bit messy
   * content negotiation https://en.wikipedia.org/wiki/Content_negotiation
 * related websites https://developers.google.com/privacy-sandbox/3pcd/related-website-sets
 * origin
