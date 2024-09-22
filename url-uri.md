@@ -33,8 +33,12 @@ related to naming...
       * fragment https://developer.mozilla.org/en-US/docs/Web/URI/Fragment
         * NOT in scope of scheme
         * https://developer.mozilla.org/en-US/docs/Web/URI/Fragment/Text_fragments
-  * URI can be absolute or relative, hence need for resolution
-    * URI cascade: Default Base URI (application-dependent) -> URI used to retrieve the entity -> Base URI of the encapsulating entity -> Base URI embedded in content ->_relative-reference
+  * URI **cascade** = URI can be absolute or relative, hence need for resolution
+    1. Default Base URI (application-dependent)
+    1. URI used to retrieve the entity
+    1. Base URI of the encapsulating entity
+    1. Base URI embedded in content
+    1. relative-reference
   * URI normalization https://en.wikipedia.org/wiki/URI_normalization
   * "Cool URIs for the Semantic Web" https://www.w3.org/TR/cooluris/
   * encoding https://en.wikipedia.org/wiki/Percent-encoding
