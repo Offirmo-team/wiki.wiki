@@ -56,15 +56,27 @@ related to naming...
 * link
   * citation https://en.wikipedia.org/wiki/Citation
   * anchor https://developer.mozilla.org/en-US/docs/Web/HTML/Element/a
+  * link https://developer.mozilla.org/en-US/docs/Web/HTML/Element/link
   * link rot https://en.wikipedia.org/wiki/Wikipedia:Link_rot
   * permalink = a URL that is intended to remain unchanged for many years into the future, yielding a hyperlink that is less susceptible to link rot https://en.wikipedia.org/wiki/Permalink
   * skip link https://developer.mozilla.org/en-US/docs/Web/HTML/Element/a#skip_links
   * fat link = point to multiple resources
   * deep link = link to a sub-rsrc ex. Google Images
-  * link relation https://en.wikipedia.org/wiki/Nofollow
+  * link relation https://developer.mozilla.org/en-US/docs/Web/HTML/Attributes/rel
     * = descriptive attribute attached to a hyperlink in order to define the type of the link, or the relationship between the source and destination resources
     * a bit messy
-    * nofollow https://en.wikipedia.org/wiki/Nofollow
+    * can be combined
+    * full list https://www.iana.org/assignments/link-relations/link-relations.xhtml
+    * notable:
+      * nofollow, ugc, sponsored https://en.wikipedia.org/wiki/Nofollow
+      * alternate Alternate representations of the current document
+      * author = Author of the current document or article.
+      * bookmark = Permalink for the nearest ancestor section.
+      * external = The referenced document is not part of the same site as the current document. can be used with attribute selectors to style external links in a way that indicates to the user that they will be leaving the current site.
+      * me = Indicates that the current document represents the person who owns the linked content.
+      * next/prev = Indicates that the current document is a part of a series and that the next/prev document in the series is the referenced document
+      * help = Link to context-sensitive help. default cursor will be help instead of pointer.
+      * terms-of-service, privacy-policy
   * content negotiation https://en.wikipedia.org/wiki/Content_negotiation
 * related websites https://developers.google.com/privacy-sandbox/3pcd/related-website-sets
 * origin
