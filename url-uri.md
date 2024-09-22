@@ -38,6 +38,7 @@ related to naming...
   * URI normalization https://en.wikipedia.org/wiki/URI_normalization
   * "Cool URIs for the Semantic Web" https://www.w3.org/TR/cooluris/
   * encoding https://en.wikipedia.org/wiki/Percent-encoding
+  * "URI design" https://www.w3.org/Provider/Style/URI
 * IRI = Internationalized Resource Identifier https://en.wikipedia.org/wiki/Internationalized_Resource_Identifier
   * URI with a bigger character set 
 * URN = Uniform Resource Name https://en.wikipedia.org/wiki/Uniform_Resource_Name
