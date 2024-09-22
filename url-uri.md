@@ -58,7 +58,8 @@ related to naming...
     * slug, short, pretty or fancy URLs
   * URL rewriting https://en.wikipedia.org/wiki/Rewrite_engine
   * PURL https://en.wikipedia.org/wiki/Persistent_uniform_resource_locator https://purl.archive.org/
-  * URL verification "launch engine" https://launch.epi.app/launch
+  * tool -- URL verification "launch engine" https://launch.epi.app/launch
+  * tool -- redirect checker https://www.redirectchecker.org/
 * hyperlink https://en.wikipedia.org/wiki/Hyperlink
   * legal issues! https://en.wikipedia.org/wiki/Copyright_aspects_of_hyperlinking_and_framing
   * hyper text transfer protocol https://en.wikipedia.org/wiki/HTTP
