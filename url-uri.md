@@ -18,6 +18,7 @@ related to naming...
   * +++ https://datatracker.ietf.org/doc/html/rfc3986
     * "transcription" characters are restricted to a subset of ASCII
     * Identification vs. Interaction
+    * hierarchical (tree) with `/`
   * The format of URIs allows various more specialized kinds of resource identifiers to be incorporated into the URI space of identifiers
   * URI = scheme ":" ["//" authority] path ["?" query] ["#" fragment]
     * scheme = names a particular way of identifying a certain kind of resource, such as mailto for email addresses or file for file names.
@@ -25,9 +26,15 @@ related to naming...
       * Apple URL schemes https://developer.apple.com/library/archive/featuredarticles/iPhoneURLScheme_Reference/Introduction/Introduction.html
     * scheme-specific part = The second part of a URI, separated from the first part by a colon. It is a resource identifier consistent with the scheme in the first part, as in the URIs
       * authority = [userinfo "@"] host [":" port] https://developer.mozilla.org/en-US/docs/Web/URI/Authority
+      * path
+        * beware of path traversal!
+      * query = IN SCOPE of the scheme
+        * not defined, often KV store (complex, redefinitions etc.)
       * fragment https://developer.mozilla.org/en-US/docs/Web/URI/Fragment
+        * NOT in scope of scheme
         * https://developer.mozilla.org/en-US/docs/Web/URI/Fragment/Text_fragments
   * URI can be absolute or relative, hence need for resolution
+    * URI cascade: Default Base URI (application-dependent) -> URI used to retrieve the entity -> Base URI of the encapsulating entity -> Base URI embedded in content ->_relative-reference
   * URI normalization https://en.wikipedia.org/wiki/URI_normalization
   * "Cool URIs for the Semantic Web" https://www.w3.org/TR/cooluris/
   * encoding https://en.wikipedia.org/wiki/Percent-encoding
