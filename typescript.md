@@ -14,6 +14,7 @@ https://www.typescriptlang.org/
 * https://www.typescriptlang.org/docs/tutorial.html
 
 News
+* 2024 https://bloomberg.github.io/ts-blank-space/
 * blog https://devblogs.microsoft.com/typescript/
 * +++ https://blog.mariusschulz.com/2017/12/01/typescript-2-4-weak-type-detection
 
