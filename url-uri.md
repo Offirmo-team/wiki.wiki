@@ -10,6 +10,7 @@ related to naming...
   * a resource doesn't have to be retrievable or accessible (ex. namespace)
   * https://en.wikipedia.org/wiki/Resource_Description_Framework
   * can be real (book) or digital https://en.wikipedia.org/wiki/Digital_object_identifier
+  * "Web architects must understand that resources are just consistent mappings from an identifier to some set of views on server-side state. If one view doesn’t suit your needs, then feel free to create a different resource that provides a better view (for any definition of “better”). These views need not have anything to do with how the information is stored on the server, or even what kind of state it ultimately reflects. It just needs to be understandable (and actionable) by the recipient." (Roy Fielding https://roy.gbiv.com/untangled/2008/paper-tigers-and-hidden-dragons )
 * identifier https://www.sciencedirect.com/topics/computer-science/resource-identifier
   * persistent = long-lasting reference to a document, file, web page, or other object
 * URI = Uniform Resource Identifier https://en.wikipedia.org/wiki/Uniform_Resource_Identifier
