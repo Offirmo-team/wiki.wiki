@@ -14,6 +14,7 @@ Concepts
 
 
 ### advocacy
+* facepalm https://programming.earthonline.us/interviewer-what-is-the-difference-between-0-3-and-0-0-0-in-python-f642a0c93a11
 
 ### nouvelles
 
