@@ -8,8 +8,6 @@ Concepts
 * nesting
 * atomic CSS https://css-tricks.com/lets-define-exactly-atomic-css/
 * BEM
-
-
 ```css
 :root {
    --safe-area-inset-top:    env(safe-area-inset-top,    0px);
@@ -59,6 +57,9 @@ Tools
 * animations https://greensock.com/
 * shadow https://shadows.brumm.af/
 
+
+Nouveautés:
+* 2024 https://www.joshwcomeau.com/css/has/
 
 
 ## Introduction
