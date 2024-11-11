@@ -139,3 +139,10 @@ Voir [[swagger]]
 ## à trier
 * https://medium.com/@scbarrus/graphql-is-the-king-long-live-the-king-r-i-p-rest-cf04ce38f6c
 * https://konghq.com/ kong API proxy
+
+* ++ JSON-pure https://mmikowski.github.io/the_lie/
+  * https://mmikowski.github.io/json-pure/
+
+* Microsoft https://github.com/microsoft/api-guidelines/blob/vNext/graph/Guidelines-deprecated.md
+  * https://github.com/microsoft/api-guidelines/blob/vNext/azure/Guidelines.md
+  * https://github.com/microsoft/api-guidelines/blob/vNext/graph/GuidelinesGraph.md
