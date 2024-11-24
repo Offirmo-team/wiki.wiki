@@ -11,20 +11,6 @@ https://www.jetbrains.com/webstorm/documentation/WebStorm_ReferenceCard.pdf
 
 ### Préparation
 
-#### Ubuntu
-http://confluence.jetbrains.com/display/IDEADEV/Inotify+Watches+Limit
-
-```bash
-sudo sysctl fs.inotify.max_user_watches=524288
-```
-http://askubuntu.com/questions/148171/dropbox-error-echo-100000-sudo-tee-proc-sys-fs-inotify-max-user-watches
-```bash
-sudo vim /etc/sysctl.conf
-fs.inotify.max_user_watches=524288
-```
-
-bug ibus ? http://stackoverflow.com/questions/33651898/resolving-ibus-issue-ibus-prior-to-1-5-11-may-cause-input-problems
-
 
 ### install
 via Jetbrain toolbox via brew
@@ -195,3 +181,19 @@ http://hamletdarcy.blogspot.fr/2008/02/10-tips-to-increase-intellij-idea.html
 * can’t type &
   * raccourci spécial pendant search & replace
 * AltGr + X = pas de `}`
+
+
+
+#### Ubuntu
+http://confluence.jetbrains.com/display/IDEADEV/Inotify+Watches+Limit
+
+```bash
+sudo sysctl fs.inotify.max_user_watches=524288
+```
+http://askubuntu.com/questions/148171/dropbox-error-echo-100000-sudo-tee-proc-sys-fs-inotify-max-user-watches
+```bash
+sudo vim /etc/sysctl.conf
+fs.inotify.max_user_watches=524288
+```
+
+bug ibus ? http://stackoverflow.com/questions/33651898/resolving-ibus-issue-ibus-prior-to-1-5-11-may-cause-input-problems
