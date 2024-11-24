@@ -72,25 +72,30 @@ Editor
   * [ ] change font size on ctrl+wheel
   * [ ] move fragments with d&d
   * On Save
-    * [x] ensure an empty line at the end of a file
-    * remove trailing spaces on: *all lines*
+    * [x] remove trailing spaces on: *all lines*
+      * [ ] keep trailing on caret line
+    * [x] remove trailing blank lines
+    * [x] ensure end with a line break
   * Auto Import
     * [x] Unambiguous imports
   * Appearance
+    * [x] highlight occurence of selected text (or TODO different color?)
     * [x] Show whitespaces
   * Code Folding
     * [ ] collapse by default -> rien
   * Editor tabs
     * placement : left
-    * [x] use small font
+    * ~~[x] use small font~~
     * [x] mark modified tabs
-    * ??? [ ] show tab tooltips
     * tab limit : 100
 * Font
-  * [change] Fira Code (retina) 12, line spacing 1.1
+  * [x] enable ligatures
+  * Optional change
+    * Fira Code (retina) 12, line spacing 1.1
     * or Source Code Pro 13
 * Color Scheme: Solarized light
   * General
+    
     * Text > Whitespaces : 230/230/230 E6E6E6 OR D6D6D6 (solarized)
   * Debugger
     * Execution point background : 97BEFF
