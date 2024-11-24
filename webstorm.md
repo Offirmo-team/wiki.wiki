@@ -63,7 +63,7 @@ Editor
     * [x] remove trailing blank lines
     * [x] ensure end with a line break
   * Auto Import
-    * [x] Unambiguous imports
+    * [ ] Unambiguous imports <-- NOO or greedily re-import on paste!
   * Appearance
     * [x] highlight occurence of selected text (or TODO different color?) 2024/11 doesn't work well
     * [x] Show whitespaces
@@ -95,7 +95,7 @@ Editor
   * margin 120
   * [ ] wrap on typing.   NOO
   * default indent : tabs 3/3/0
-  * JavaScript, TypeScript
+  * JavaScript **+ TypeScript (set from: JS)**
     * smart tabs size 3, [x] indent *
     * Spaces: Within / ES6 Imports
     * Ponctuation: **Don't** use semicolon **always**, **single** quotes **always**, trailing comma **add when multiline**
