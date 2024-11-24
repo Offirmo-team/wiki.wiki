@@ -11,13 +11,15 @@ via Jetbrains toolbox via brew
 ### Réglages (2024.3)
 
 Directly in UI
+* top bar: (right click) change project color 543D46
 * top left
   * show: bookmarks, GitHub copilot
+  * * autoscroll from / to
 * Bottom bar:
   * "show memory indicator"
   * Help -> change memory settings
 * open new tabs at the end
-* autoscroll from / to
+
 
 
 Appearance & behavior
@@ -39,6 +41,8 @@ Appearance & behavior
   * [ ] confirm before exiting
   * [ ] save files when switching...
   * [ ] back up files before saving
+* File Colors
+  * [ ] enable file colors = too bright + unneeded
 
 Keymap
 * Mac OS X 10.5+
