@@ -79,7 +79,7 @@ Editor
   * Auto Import
     * [x] Unambiguous imports
   * Appearance
-    * [x] highlight occurence of selected text (or TODO different color?)
+    * [x] highlight occurence of selected text (or TODO different color?) 2024/11 doesn't work well
     * [x] Show whitespaces
   * Code Folding
     * [ ] collapse by default -> rien
@@ -88,6 +88,8 @@ Editor
     * ~~[x] use small font~~
     * [x] mark modified tabs
     * tab limit : 100
+* Code editing
+  * [x] highlight: usage of element at caret ???
 * Font
   * [x] enable ligatures
   * Optional change
@@ -95,7 +97,7 @@ Editor
     * or Source Code Pro 13
 * Color Scheme: Solarized light
   * General
-    
+    * Editor > Tabs > Selected tab *bold* + `EEE8D5` (solarized bg)
     * Text > Whitespaces : 230/230/230 E6E6E6 OR D6D6D6 (solarized)
   * Debugger
     * Execution point background : 97BEFF
@@ -108,14 +110,12 @@ Editor
     * smart tabs size 3, [x] indent *
     * Spaces: Within / ES6 Imports
     * Ponctuation: **Don't** use semicolon **always**, **single** quotes **always**, trailing comma **add when multiline**
-    * 
 * Inspections
   * Internationalisation
     * non ASCII characters weak warning only for identifiers
   * Javascript
     * Code style issues
       * [ ] Unterminated statement
-      $ [ ] unneeded last commas (x2)
     * Naming conventions: disable all
 * File encodings
   * tout UTF8
@@ -124,30 +124,16 @@ Editor
 
 Plugins
 ```
-## Downloaded
-.env files support
+## Installed > /downloaded
 .ignore
-Awesome Console
-BashSupport
-CMD support
-?? Color Ide  <- for interface to follow editor color
-?? CommonJS AutoComplete
-?? Css alphabetical Rearranger
-Dilbert Daily Strip
-??Docker Integration
-??Dust
-??ESLint
-Grep Console  <-- + activer "ansi colors" http://stackoverflow.com/a/14584030/587407
-Ini
-??Inspection-JS
-??Ionic Framework ?
-Key promoter X
+Browserlist
+Debug to cursor
+github-copilot-intellij
 Lines sorter
-Override File Language
-??Require.js plugin
-Show as...
-??SnakeYAML ?
-Solarized Themes
+
+Show as... (for debugger)
+Awesome Console -> clickable links in console
+Solarized Themes 4lex4
 ```
 
 Version Control
