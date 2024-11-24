@@ -74,6 +74,9 @@ Editor
     * ~~[x] use small font~~
     * [x] mark modified tabs
     * tab limit : 100
+  * Smart Keys
+    * Javascript
+      * [x] start template $
 * Code editing
   * [x] highlight: usage of element at caret ???
 * Font
