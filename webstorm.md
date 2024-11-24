@@ -1,4 +1,4 @@
-IDE pour [[appli web]], [[javascript]]. Voir aussi [[dev env]], [[warp]]
+IDE pour [[appli web]], [[javascript]]. Voir aussi [[dev env]], [[warp terminal]]
 
 ## Introduction
 * Site officiel : http://www.jetbrains.com/webstorm/
