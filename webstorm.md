@@ -27,19 +27,32 @@ bug ibus ? http://stackoverflow.com/questions/33651898/resolving-ibus-issue-ibus
 
 
 ### install
-via Jetbrain toolbox
+via Jetbrain toolbox via brew
 
 
 ### Réglages
 
-#### 2021.2
+#### 2024.3
+
+Bottom bar:
+* "show memory indicator"
+* Help -> change memory settings
 
 Appearance & behavior
 * Appearance
-  * (linux) Override default fonts by : InputSansCompressed 11
-  * side-by-side left and right?
-  * Widescreen tool window layout
-  * ?? Show memory indicator
+  * Theme: Light with light header
+  * Accessibility
+    * Use custom font: Fira Sans Condensed 14 (linux) InputSansCompressed 11
+  * UI Options
+    * [x] Compact mode
+    * [ ] D&D with alt only
+    * [x] Use project color
+  * Tree Views
+    * [x] show indent guides
+    * [x] Use smaller indents
+  * Tool Windows
+    * [x] side-by-side left and right?
+    * [x] Widescreen tool window layout
 * System settings
   * [ ] confirm before exiting
   * [ ] save files when switching...
@@ -56,10 +69,11 @@ Keymap
 
 Editor
 * General
-  * [x] change font size on ctrl+wheel
+  * [ ] change font size on ctrl+wheel
   * [ ] move fragments with d&d
-  * [x] ensure an empty line at the end of a file on Save
-  * On save: remove trailing spaces on: *all lines*
+  * On Save
+    * [x] ensure an empty line at the end of a file
+    * remove trailing spaces on: *all lines*
   * Auto Import
     * [x] Unambiguous imports
   * Appearance
