@@ -1,28 +1,24 @@
 IDE pour [[appli web]], [[javascript]]. Voir aussi [[dev env]]
 
+## Introduction
 * Site officiel : http://www.jetbrains.com/webstorm/
 * Blog http://blog.jetbrains.com/webstorm/
 
-## Introduction
-https://www.jetbrains.com/webstorm/documentation/WebStorm_ReferenceCard.pdf
-
-
 ## Installation
 
-### Préparation
+via Jetbrains toolbox via brew
 
+### Réglages (2024.3)
 
-### install
-via Jetbrain toolbox via brew
+Directly in UI
+* top left
+  * show: bookmarks, GitHub copilot
+* Bottom bar:
+  * "show memory indicator"
+  * Help -> change memory settings
+* open new tabs at the end
+* autoscroll from / to
 
-
-### Réglages
-
-#### 2024.3
-
-Bottom bar:
-* "show memory indicator"
-* Help -> change memory settings
 
 Appearance & behavior
 * Appearance
@@ -124,43 +120,28 @@ Solarized Themes 4lex4
 
 Version Control
 * Show directories with changed descendants
-* (add the repos)
 
 Languages & Frameworks
 * Javascript
   * ECMA 6
 * Markdown: default layout Editor only
 
-Réglages directement dans l'éditeur
-* open new tabs at the end
-* autoscroll from / to
-
-
-
-## Projet
-
-### Création
-...
-
-### Config
-
-#### git
-* projet
-  * VCS -> "add unregistered git root"
-
-#### env node
-* project
-  * Javascript
-    * Libraries
-
-
-## Utilisation
-
-### navigation
-http://hadihariri.com/2014/06/24/no-tabs-in-intellij-idea/
+Advanced Settings:
+* Editor
+  * [x] Don't copy/cut empty lines
+* Editor Tabs
+  * perform X with double-click on editor tab
 
 
 ## Problèmes rencontrés
+
+### keyboard
+* brackets: ’’
+  * réglage macos keyboard
+  * disposition bépo apostrophe typographique :((((
+* can’t type &
+  * raccourci spécial pendant search & replace
+* AltGr + X = pas de `}`
 
 ### pas de refresh des tests unitaires karma
 https://youtrack.jetbrains.com/issue/WEB-12496#comment=27-843303
@@ -174,15 +155,8 @@ https://youtrack.jetbrains.com/issue/IDEA-78860
 ### perfs
 http://hamletdarcy.blogspot.fr/2008/02/10-tips-to-increase-intellij-idea.html
 
-### keyboard
-* brackets: ’’
-  * réglage macos keyboard
-  * disposition bépo apostrophe typographique :((((
-* can’t type &
-  * raccourci spécial pendant search & replace
-* AltGr + X = pas de `}`
 
-
+## TOSORT
 
 #### Ubuntu
 http://confluence.jetbrains.com/display/IDEADEV/Inotify+Watches+Limit
