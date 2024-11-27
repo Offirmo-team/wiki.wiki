@@ -10,7 +10,7 @@ Appearance
 * Blocks
   * compact mode
 * text
-  * Fira code 
+  * Fira code 12 1.1
 
 Features
 * [ ] show changelog after update
