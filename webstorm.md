@@ -14,7 +14,8 @@ Directly in UI
 * top bar: (right click) change project color 543D46
 * top left
   * show: bookmarks, GitHub copilot
-  * * autoscroll from / to
+  * autoscroll from / to
+  * File Nesting -> `.ts` -> add `_spec.ts`
 * Bottom bar:
   * "show memory indicator"
   * Help -> change memory settings
@@ -26,7 +27,7 @@ Appearance & behavior
 * Appearance
   * Theme: Light with light header
   * Accessibility
-    * Use custom font: Fira Sans Condensed 14 (linux) InputSansCompressed 11
+    * Use custom font: Fira Sans Condensed 14 or InputSansCompressed 11
   * UI Options
     * [x] Compact mode
     * [ ] D&D with alt only
@@ -46,8 +47,10 @@ Appearance & behavior
 
 Keymap
 * Mac OS X 10.5+
-* (macOS) remove "editor actions > Delete line" with pomme + backspace
-* (macOS) remove "go to definition" with altgr + space
+* Bépo
+  * (macOS) remove "pomme + backspace" 
+  * (macOS) remove "altgr + space" = `_`
+  * (macOS) remove "altgr + X" = `}`
 * (macOS) change run commands à la "Chrome"
   * "Run > Resume program" de "alt + pomme + R" à F8
   * "Run > step over" de "alt + pomme + R" à F10
