@@ -51,6 +51,7 @@ Keymap
   * (macOS) remove "pomme + backspace" 
   * (macOS) remove "altgr + space" = `_`
   * (macOS) remove "altgr + X" = `}`
+  * (macOS) remove "altgr + K" = `~`
 * (macOS) change run commands à la "Chrome"
   * "Run > Resume program" de "alt + pomme + R" à F8
   * "Run > step over" de "alt + pomme + R" à F10
@@ -120,8 +121,17 @@ Plugins
 .ignore
 Browserlist
 Debug to cursor
+Extra ToolWindow Colorful Icons
+Favourite Directory
 github-copilot-intellij
+Indent Rainbow
+lastedited
 Lines sorter
+ProjectTree Color Highlighter PATCHED
+Rainbow Brackets Lite - Free
+Rainbow CSV
+TreeInfotip
+
 
 Show as... (for debugger)
 Awesome Console -> clickable links in console
