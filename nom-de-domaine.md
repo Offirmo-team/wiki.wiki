@@ -6,7 +6,9 @@ Voir aussi [[hébergement]]
 * **name** = generic
   * **hostname**
   * local vs global
-* **top level** domain (tld) = SINGLE terminal segment, ex. `.fr` https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains
+* **top level** domain (TLD) https://en.wikipedia.org/wiki/Top-level_domain
+  * = SINGLE terminal segment, ex. `.fr` https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains
+  * 
 * **suffix** = terminal section which MAY have several segments, ex `.com.au` https://publicsuffix.org/
 * **apex** domain vs. "www **subdomain variant**" ([ref](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site#configuring-an-apex-domain-and-the-www-subdomain-variant))
   * Setting up a www subdomain alongside an apex domain is recommended for HTTPS secured websites
