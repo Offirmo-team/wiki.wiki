@@ -38,12 +38,13 @@ related to naming...
       * **authority** = [userinfo "@"] host [":" port] https://developer.mozilla.org/en-US/docs/Web/URI/Authority
       * **path**
         * beware of path traversal!
-      * **query** "query component" = IN SCOPE of the scheme
+      * **query** "query component"
+        * **IN SCOPE of the scheme** so the scheme MAY define its format, **but http doesn't**
         * https://stackoverflow.com/a/39294675/587407
-        * not defined, often KV store but not always: implicit booleans, redefinitions = array etc.)
+        * http: not defined, often KV store but not always: implicit booleans, redefinitions = array etc.)
         * a possible definition: https://developer.mozilla.org/en-US/docs/Web/API/URLSearchParams
       * **fragment** https://developer.mozilla.org/en-US/docs/Web/URI/Fragment
-        * NOT in scope of scheme
+        * **NOT** in scope of scheme
         * https://developer.mozilla.org/en-US/docs/Web/URI/Fragment/Text_fragments
   * **URI _cascade_** = URI can be absolute or relative, hence need for resolution
     1. Default Base URI (application-dependent)
