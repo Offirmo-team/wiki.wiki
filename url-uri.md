@@ -38,8 +38,10 @@ related to naming...
       * **authority** = [userinfo "@"] host [":" port] https://developer.mozilla.org/en-US/docs/Web/URI/Authority
       * **path**
         * beware of path traversal!
-      * **query** = IN SCOPE of the scheme
-        * not defined, often KV store (complex, redefinitions etc.)
+      * **query** "query component" = IN SCOPE of the scheme
+        * https://stackoverflow.com/a/39294675/587407
+        * not defined, often KV store but not always: implicit booleans, redefinitions = array etc.)
+        * a possible definition: https://developer.mozilla.org/en-US/docs/Web/API/URLSearchParams
       * **fragment** https://developer.mozilla.org/en-US/docs/Web/URI/Fragment
         * NOT in scope of scheme
         * https://developer.mozilla.org/en-US/docs/Web/URI/Fragment/Text_fragments
