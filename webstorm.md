@@ -112,6 +112,10 @@ Editor
     * Naming conventions: disable all
 * File encodings
   * tout UTF8
+* Live Templates: add in "JavaScript": applicable "everywhere", [x] reformat to style
+  * `clog` -> `console.log(\`XXX $END$\`)` 
+  * `cerr` -> `console.log(\`XXX $END$`\)` 
+  * `NIMP` -> `throw new Error(\`Not implemented!\`)` 
 * Spelling
   * add custom dics
 
