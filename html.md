@@ -46,12 +46,12 @@ newWindow.location.replace(url)
 
 ## bases
 
-### hyperliens
+### hyperliens / link / anchor
 https://developer.mozilla.org/en-US/docs/Web/HTML/Element/a
 
 ```html
 
-<a href="foo.html">...</a>
+<a href="foo.html" target="_blank">...</a>
 
 
 <a download href="README.md">download</a>
