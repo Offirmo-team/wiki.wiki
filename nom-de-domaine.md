@@ -9,6 +9,7 @@ Voir aussi [[hébergement]]
 * **top level** domain (TLD) https://en.wikipedia.org/wiki/Top-level_domain
   * = SINGLE terminal segment, ex. `.fr` https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains
   * **effective* top-level domain* (eTLD) (public suffix list) https://developer.mozilla.org/en-US/docs/Glossary/eTLD
+    * eTLD+1 means an eTLD plus the next part of the domain name = all domains under each of these domains belong to the same organization
 * **suffix** = terminal section which MAY have several segments, ex `.com.au` https://publicsuffix.org/
 * **apex** domain vs. "www **subdomain variant**" ([ref](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site#configuring-an-apex-domain-and-the-www-subdomain-variant))
   * Setting up a www subdomain alongside an apex domain is recommended for HTTPS secured websites
