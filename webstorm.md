@@ -46,7 +46,10 @@ Appearance & behavior
   * [ ] enable file colors = too bright + unneeded
 
 Keymap
-* Mac OS X 10.5+
+* MacOs (copy)
+* remove all conflicting shortcuts (listed at the bottom) then close & re-open
+* Navigation:
+  * back & forward: clear then assign extra mouse buttons
 * Bépo
   * (macOS) remove "pomme + backspace" 
   * (macOS) remove "altgr + space" = `_`
@@ -60,14 +63,16 @@ Keymap
 Editor
 * General
   * [ ] change font size on ctrl+wheel
-  * [ ] move fragments with d&d
+  * [ ] move code fragments with d&d
+  * Rich-Text Copy
+    * [ ] copy as rich text (can't see any use)
   * On Save
     * [x] remove trailing spaces on: *all lines*
       * [ ] keep trailing on caret line
     * [x] remove trailing blank lines
     * [x] ensure end with a line break
   * Auto Import
-    * [ ] Unambiguous imports <-- NOO or greedily re-import on paste!
+    * [ ] Unambiguous imports on the fly <-- NOO or greedily re-import on paste!
   * Appearance
     * [x] highlight occurence of selected text (or TODO different color?) 2024/11 doesn't work well
     * [x] Show whitespaces
@@ -98,11 +103,21 @@ Editor
   * unix separators
   * margin 120
   * [ ] wrap on typing.   NOO
-  * default indent : tabs 3/3/0
+  * default indent : tabs 3/3/3
   * JavaScript **+ TypeScript (set from: JS)**
-    * smart tabs size 3, [x] indent *
-    * Spaces: Within / ES6 Imports
-    * Ponctuation: **Don't** use semicolon **always**, **single** quotes **always**, trailing comma **add when multiline**
+    * Tabs and indents
+      * smart tabs size 3, [x] indent *
+    * Spaces
+      * Within / ES6 Imports
+    * Wrapping and Braces
+      * 
+    * Ponctuation
+      * **Don't use** semicolon **always**
+      * Use **single** quotes **always**
+      * trailing comma **add when multiline**
+    * Imports
+      * use file extension: always
+      * [ ] use directory imports (not with new native modules + node type stripping)
 * Inspections
   * Internationalisation
     * non ASCII characters weak warning only for identifiers
@@ -113,30 +128,33 @@ Editor
 * File encodings
   * tout UTF8
 * Live Templates: add in "JavaScript": applicable "everywhere", [x] reformat to style
+  * [ ] assert, ius
   * `clog` -> ``console.log(`XXX $END$`)``
-  * `cerr` -> ``console.log(`XXX $END$`)``
-  * `NIMP` -> ``throw new Error(`Not implemented!`)``
-* Spelling
-  * add custom dics
+  * `cerr` -> ``console.error(`XXX $END$`)``
+  * `nimp` -> ``throw new Error(`Not implemented!`)``
+  * `xlog` -> ``console.xlog(`$END$`)``
+  * `xerr` -> ``console.xerror(`$END$`)``
+* Natural Languages
+  * Spelling
+    * add custom dics
 
 Plugins
 ```
 ## Installed > /downloaded
 .ignore
-Browserlist
-Debug to cursor
-Extra ToolWindow Colorful Icons
-Favourite Directory
-github-copilot-intellij
+GitHub Copilot
 Indent Rainbow
-lastedited
 Lines sorter
 ProjectTree Color Highlighter PATCHED
 Rainbow Brackets Lite - Free
-Rainbow CSV
-TreeInfotip
 
-
+~lastedited~
+~Browserlist~
+~Debug to cursor~
+~Extra ToolWindow Colorful Icons~
+~Favourite Directory~
+~Rainbow CSV~
+~TreeInfotip~
 Show as... (for debugger)
 Awesome Console -> clickable links in console
 Solarized Themes 4lex4
