@@ -287,11 +287,11 @@ On peut aussi donner plusieurs classes :
   * `:nth-of-type(<1..n>)`
   * `:nth-last-of-type(<1..n>)`
   * `:only-of-type`
-
-
-### pseudo-selectors
-* `:is()` `:where()` https://css-irl.info/simpler-block-styling-in-wordpress-with-is-and-where/
-
+* ~parent `:has()` https://developer.mozilla.org/en-US/docs/Web/CSS/:has
+* pseudo-selectors (aggregators) https://css-irl.info/simpler-block-styling-in-wordpress-with-is-and-where/
+  * `:is()` https://developer.mozilla.org/en-US/docs/Web/CSS/:is
+  * `:not()` https://developer.mozilla.org/en-US/docs/Web/CSS/:not
+  * `:where()` https://developer.mozilla.org/en-US/docs/Web/CSS/:where
 
 
 ## intégration javascript
