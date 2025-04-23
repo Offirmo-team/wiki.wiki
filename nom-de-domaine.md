@@ -18,7 +18,7 @@ Voir aussi [[hébergement]]
 * IP https://en.wikipedia.org/wiki/Regional_Internet_registry
 * DNS
   * records https://www.cloudflare.com/en-gb/learning/dns/dns-records/
-
+* **marginal** = not `.com` https://paulgraham.com/name.html
 
 
 ## TOSORT
