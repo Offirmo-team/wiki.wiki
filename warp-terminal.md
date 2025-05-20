@@ -4,7 +4,7 @@
 
 Appearance
 * Input
-  * Input position: start top / classic
+  * bottom (warp mode)
 * Prompt
   * remove user@machine
 * Blocks
@@ -13,9 +13,11 @@ Appearance
   * Fira code 12 1.1
 
 Features
-* [ ] show changelog after update
-* Session
-  * desktop notif if command takes longer
+* General
+  * [ ] recommend AI prompts on tab (conflict??)
+  * [ ] show changelog after update
 * Editor
-  * Tab key behavior
+  * Tab key behavior -> Accept autosuggestion
+* Notifications
+  * all
 
