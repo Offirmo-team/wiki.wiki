@@ -119,11 +119,6 @@ related to naming...
 
 
 
-
-
-
-
-
 ## flavors
 
 ### ARI  Archetypal Resource Identifier
@@ -131,6 +126,9 @@ related to naming...
 https://epiarc.org/concepts
 
 
+## tools
+
+- https://radar.cloudflare.com/scan
 
 
 ## TOSORT
