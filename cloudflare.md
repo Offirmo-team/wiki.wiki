@@ -4,7 +4,8 @@ See also [[cloud]]...
 ## Intro
 
 Concepts https://developers.cloudflare.com/fundamentals/
-* workers platform: the name of the overall **platform** = "A serverless platform for building, deploying, and scaling apps across Cloudflare's global network with a single command — no infrastructure to manage, no complex configuration" https://developers.cloudflare.com/workers/
+- domain: ideally managed by cloudflare
+- workers platform: the name of the overall **platform** = "A serverless platform for building, deploying, and scaling apps across Cloudflare's global network with a single command — no infrastructure to manage, no complex configuration" https://developers.cloudflare.com/workers/
   * wrangler: A command line tool for building Cloudflare Workers https://developers.cloudflare.com/workers/wrangler/
   * Storage
     * Durable Objects: Scalable stateful storage for real-time coordination.
@@ -21,7 +22,7 @@ Concepts https://developers.cloudflare.com/fundamentals/
   * Media
     * Cache / CDN: Global caching for high-performance, low-latency delivery.
     * Images: Streamlined image infrastructure from a single API.
-* Cloudflare Access: https://developers.cloudflare.com/cloudflare-one/applications/configure-apps/
+- Cloudflare Access: https://developers.cloudflare.com/cloudflare-one/applications/configure-apps/
 
 
 ### References
