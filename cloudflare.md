@@ -1,5 +1,6 @@
 See also [[cloud]]...
 
+**[Dashboard↗](https://dash.cloudflare.com/)**
 
 ## Intro
 
