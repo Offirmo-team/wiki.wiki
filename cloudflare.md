@@ -6,6 +6,7 @@ See also [[cloud]]...
 Concepts https://developers.cloudflare.com/fundamentals/
 - domain: ideally managed by cloudflare
 - workers platform: the name of the overall **platform** = "A serverless platform for building, deploying, and scaling apps across Cloudflare's global network with a single command — no infrastructure to manage, no complex configuration" https://developers.cloudflare.com/workers/
+  * worker: automatically provisioned geographically close to where it is first requested, starts up quickly when needed, and shuts down when idle. You can have millions of them around the world.
   * wrangler: A command line tool for building Cloudflare Workers https://developers.cloudflare.com/workers/wrangler/
   * Storage
     * Durable Objects: Scalable stateful storage for real-time coordination.
@@ -23,10 +24,16 @@ Concepts https://developers.cloudflare.com/fundamentals/
     * Cache / CDN: Global caching for high-performance, low-latency delivery.
     * Images: Streamlined image infrastructure from a single API.
 - Cloudflare Access: https://developers.cloudflare.com/cloudflare-one/applications/configure-apps/
-
+- Durable objects = very special concept
+  - concepts: is a singleton, "gates" when accessing storage, in-memory, eviction, hibernation
+  - https://developers.cloudflare.com/durable-objects/
+  - https://developers.cloudflare.com/durable-objects/reference/in-memory-state/
+  - https://blog.cloudflare.com/durable-objects-easy-fast-correct-choose-three/
+  - https://where.durableobjects.live/
 
 ### References
 
+* reference architectures https://developers.cloudflare.com/reference-architecture/
 * news https://blog.cloudflare.com/
 * https://developers.cloudflare.com/
 
