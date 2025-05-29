@@ -3,8 +3,9 @@
 **A**mazon **W**eb **S**ervices Voir aussi [[cloud]], [[kubernetes]], [[serverless]], [[virtualisation]]...
 
 Liens rapides:
+* **[Dashboard↗](https://ap-southeast-2.console.aws.amazon.com/console/home)**
 * https://aws.amazon.com/
-* https://aws.amazon.com/marketplace
+  * https://aws.amazon.com/marketplace
 * https://explore.skillbuilder.aws/
 
 
