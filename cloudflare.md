@@ -26,10 +26,13 @@ Concepts https://developers.cloudflare.com/fundamentals/
     * Images: Streamlined image infrastructure from a single API.
 - Cloudflare Access: https://developers.cloudflare.com/cloudflare-one/applications/configure-apps/
 - Durable objects = very special concept
-  - concepts: is a singleton, "gates" when accessing storage, in-memory, eviction, hibernation
+  - concepts: is a **singleton**, having **async blocking "gates" when accessing storage**, in-memory temporary persistence, eviction, hibernation
   - https://developers.cloudflare.com/durable-objects/
+  - https://developers.cloudflare.com/durable-objects/what-are-durable-objects/
   - https://developers.cloudflare.com/durable-objects/reference/in-memory-state/
-  - https://blog.cloudflare.com/durable-objects-easy-fast-correct-choose-three/
+  - live chat demo https://github.com/cloudflare/workers-chat-demo/
+  - 2021/08 https://blog.cloudflare.com/durable-objects-easy-fast-correct-choose-three/
+  - 2020/09 https://blog.cloudflare.com/introducing-workers-durable-objects/
   - https://where.durableobjects.live/
 
 ### References
