@@ -93,6 +93,7 @@ Words
 
 ### core services
 * Cloudfront = CDN
+  * Lambda@edge https://aws.amazon.com/lambda/edge/
 * Elastic Compute Cloud (EC2)
   * + related instance store or EBS
 * Elastic Kubernetes Service (EKS)
