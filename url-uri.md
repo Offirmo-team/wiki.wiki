@@ -43,6 +43,7 @@ related to naming...
         * https://stackoverflow.com/a/39294675/587407
         * http: not defined, often KV store but not always: implicit booleans, redefinitions = array etc.)
         * a possible definition: https://developer.mozilla.org/en-US/docs/Web/API/URLSearchParams
+        some known: `ref`, `utm_*` https://en.wikipedia.org/wiki/UTM_parameters
       * **fragment** https://developer.mozilla.org/en-US/docs/Web/URI/Fragment
         * **NOT** in scope of scheme
         * https://developer.mozilla.org/en-US/docs/Web/URI/Fragment/Text_fragments
