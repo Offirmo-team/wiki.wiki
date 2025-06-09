@@ -7,9 +7,13 @@ http://www.json.org/ + in JavaScript https://developer.mozilla.org/en-US/docs/We
 Is it a subset?
 * http://timelessrepo.com/json-isnt-a-javascript-subset
 
+Complements
+- array "better than CSV" https://jsonlines.org/
+
 Alternatives
 - relaxed versions:
-  - JSON for humans https://json5.org/
+  - JSON5 "for humans" https://json5.org/
+  - superjson 
   - https://github.com/timjansen/hanson
   - http://hjson.org/ JS: https://github.com/hjson/hjson-js
   - with comments https://www.npmjs.com/package/jsonc-parser
