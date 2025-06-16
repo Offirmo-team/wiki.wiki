@@ -15,7 +15,8 @@ Directly in UI
 * top left
   * show: bookmarks, GitHub copilot
   * autoscroll from / to
-  * File Nesting -> `.ts` -> add `_spec.ts`
+  * Appearance -> File Nesting
+    *  `.ts` -> `.cjs; .cjs.map; .d.ts; .d.ts.map; .js; .js.map; .mjs; .mjs.map; .stories.ts; .stories.tsx; .tests.ts`
 * Bottom bar:
   * "show memory indicator"
   * Help -> change memory settings
