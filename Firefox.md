@@ -24,9 +24,7 @@ Général
 #### Indispensables
 * [uMatrix](https://addons.mozilla.org/en-US/firefox/addon/umatrix/) (or [uBlock](https://addons.mozilla.org/en-US/firefox/addon/ublock-origin/))
 * Dashlane / LastPass
-* pushbullet
-* privacy badger https://addons.mozilla.org/en-US/firefox/addon/privacy-badger17/
-* Tree Tabs
+* Side+tree Tabs
   * https://addons.mozilla.org/en-US/firefox/addon/sidebery/
     * settings:
       * Navigation bar
@@ -35,10 +33,6 @@ Général
       * Styles editor: Tabs -> Tabs height = 22px, Tabs Indent 24px
       * Mouse
         * Backward activation : none!
-  * https://addons.mozilla.org/en-US/firefox/addon/tree-style-tab/
-    * settings...
-  * https://addons.mozilla.org/en-US/firefox/addon/tree-tabs/
-    * settings...
 * RightToClick https://addons.mozilla.org/fr/firefox/addon/righttoclick/
 * https://addons.mozilla.org/en-US/firefox/addon/enhancer-for-youtube/
 
