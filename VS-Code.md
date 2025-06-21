@@ -1,4 +1,4 @@
-Un IDE. Voir aussi [[Webstorm]]
+Un IDE. Voir aussi [[Webstorm]], [[Cursor]]...
 
 > **[⬇️ Download](https://code.visualstudio.com/download)**
 
