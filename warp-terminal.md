@@ -1,5 +1,8 @@
 
 
+> **[⬇️ Download](https://www.warp.dev/download)**
+
+
 ## Réglages
 
 Appearance
