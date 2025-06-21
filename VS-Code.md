@@ -1,5 +1,8 @@
 Un IDE. Voir aussi [[Webstorm]]
 
+> **[⬇️ Download](https://code.visualstudio.com/download)**
+
+
 ## Concepts
 * https://code.visualstudio.com/docs/editor/workspaces
 
