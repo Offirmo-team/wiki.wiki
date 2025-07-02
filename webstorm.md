@@ -21,8 +21,14 @@ Directly in UI
   * "show memory indicator"
   * Help -> change memory settings
 * open new tabs at the end
+* in editor:
+  * disable "refactor" thingy
+  * disable the "?" thingy
 
 
+
+Directories
+* excluded folders node_modules;.turbo;.wrangler;~~tosort
 
 Appearance & behavior
 * Appearance
@@ -111,7 +117,7 @@ Editor
     * Spaces
       * Within / ES6 Imports
     * Wrapping and Braces
-      * 
+      * space around braces
     * Ponctuation
       * **Don't use** semicolon **always**
       * Use **single** quotes **always**
