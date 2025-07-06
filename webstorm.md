@@ -8,7 +8,7 @@ IDE pour [[appli web]], [[javascript]]. Voir aussi [[dev env]], [[warp terminal]
 
 via Jetbrains toolbox via brew
 
-### Réglages (2024.3)
+### Réglages (2025.1)
 
 Directly in UI
 * top bar: (right click) change project color 543D46
@@ -25,10 +25,6 @@ Directly in UI
   * disable "refactor" thingy
   * disable the "?" thingy
 
-
-
-Directories
-* excluded folders node_modules;.turbo;.wrangler;~~tosort
 
 Appearance & behavior
 * Appearance
@@ -169,6 +165,11 @@ Solarized Themes 4lex4
 
 Version Control
 * Show directories with changed descendants
+
+
+Directories
+* excluded folders node_modules;.turbo;.wrangler;~~tosort
+
 
 Languages & Frameworks
 * Javascript
