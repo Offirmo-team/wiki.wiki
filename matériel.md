@@ -124,12 +124,15 @@ https://linux.slashdot.org/story/21/10/15/2031242/pine64-announces-updated-pinep
 
 
 ### changement
+
+ESSAYER DE NE PAS UTILISER l'ANCIEN TÉLÉPHONE (pour simuler une perte)
+
 * mises à jour des 2 côtés
 * copie des réglages généraux
 * copie de réglages particuliers
   * photos: disable iCloud!
   * camera: disable lives! format: most compatible!
-  * disable bg app refresh fro: 9gag, games, noisy apps, rarely used apps
+  * TARGETED disable bg app refresh for: 9gag, games, noisy apps, rarely used apps
 * sauvegarder! (photos etc.)
   * open browser tabs
   * alarm clocks
