@@ -15,14 +15,18 @@ https://github.com/drduh/macOS-Security-and-Privacy-Guide (couvre aussi l'instal
 ## Réglages
 
 ### Système
-Last: Ventura 13.3
+Last: Tahoe 26.4
 
 Général
-* Language & Region
-  * Australia
-  * Preferred languages: add french
+* software updates
 * Date & Time
   * 24h
+* Language & Region
+  * Preferred languages: add french
+  * USA (most vanilla/compatible possible)
+  * measurement system: metric
+  * First day of the week: Monday
+  * Date format YYYY-MM-DD
 
 Appearance
 * sidebar icon size: small
@@ -45,13 +49,18 @@ Desktop & Dock
   * [ ] displays have separate spaces
   * dashboard: Off (saves GPU)
   * shortcuts: remove them all
+* Wallpaper
+  * simple color #593C46
+
+* Users & Groups
+  * create a dedicated user "brew" (admin)
 
 Keyboard
 * Raccourcis
   * tout enlever!!!
 * Input sources
   * add Bépo (French 1+ or Other 0+)
-  * ATTENTION ajouterun nouveau clavier ACTIVE DES RACCOURCIS POUR CHANGER, les enlever!
+  * ATTENTION ajouter un nouveau clavier ACTIVE DES RACCOURCIS POUR CHANGER, les enlever!
 
 
 Trackpad
