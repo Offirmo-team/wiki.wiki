@@ -6,6 +6,7 @@ online emulation
 * https://system7.app/
 * https://macos8.app/
 * https://blog.persistent.info/2022/03/blog-post.html
+* https://linearmouse.app/
 
 
 ## Sécurité
@@ -61,6 +62,9 @@ Keyboard
 * Input sources
   * add Bépo (French 1+ or Other 0+)
   * ATTENTION ajouter un nouveau clavier ACTIVE DES RACCOURCIS POUR CHANGER, les enlever!
+  * "All input sources"
+    * [x] show input menu in menu bar
+    * [ ] Add period with double space https://www.reddit.com/r/MacOS/comments/1519uwt/how_do_i_turn_off_period_after_double_space/
 
 
 Trackpad
