@@ -8,7 +8,7 @@ IDE pour [[appli web]], [[javascript]]. Voir aussi [[dev env]], [[warp terminal]
 
 via Jetbrains toolbox via brew
 
-### Réglages (2025.1)
+### Réglages (2026.1)
 
 Directly in UI
 * top bar: (right click) change project color 543D46
@@ -17,10 +17,12 @@ Directly in UI
   * autoscroll from / to
   * Appearance -> File Nesting
     *  `.ts` -> `.cjs; .cjs.map; .d.ts; .d.ts.map; .js; .js.map; .mjs; .mjs.map; .stories.ts; .stories.tsx; .tests.ts`
+    *  `.tsx` -> `.d.ts; .d.ts.map; .js; .js.map; .jsx; .jsx.map; .stories.tsx`
 * Bottom bar:
-  * "show memory indicator"
+  * [x] "memory indicator"
   * Help -> change memory settings
-* open new tabs at the end
+* in tab bar
+  * tab behavior -> open new tabs at the end
 * in editor:
   * disable "refactor" thingy
   * disable the "?" thingy
@@ -47,6 +49,9 @@ Appearance & behavior
   * [ ] back up files before saving
 * File Colors
   * [ ] enable file colors = too bright + unneeded
+* Notifications
+  * system notifs > "Dependencies from package.json = no notif, no tool
+
 
 Keymap
 * MacOs (copy)
@@ -79,6 +84,9 @@ Editor
   * Appearance
     * [x] highlight occurence of selected text (or TODO different color?) 2024/11 doesn't work well
     * [x] Show whitespaces
+    * [ ] show intention bulb
+
+
   * Code Folding
     * [ ] collapse by default -> rien
   * Editor tabs
