@@ -56,7 +56,7 @@ Appearance & behavior
 Keymap
 * MacOs (copy)
 * remove all conflicting shortcuts (listed at the bottom) then close & re-open
-* Navigation:
+* Main Menu > Navigate:
   * back & forward: clear then assign extra mouse buttons
 * Bépo
   * (macOS) remove "pomme + backspace" 
@@ -91,7 +91,6 @@ Editor
     * [ ] collapse by default -> rien
   * Editor tabs
     * placement : left
-    * ~~[x] use small font~~
     * [x] mark modified tabs
     * tab limit : 100
   * Smart Keys
@@ -119,7 +118,8 @@ Editor
     * Tabs and indents
       * smart tabs size 3, [x] indent *
     * Spaces
-      * Within / ES6 Imports
+      * Within
+        * ES6 Imports
     * Wrapping and Braces
       * space around braces
     * Ponctuation
@@ -152,10 +152,16 @@ Editor
 Plugins
 ```
 ## Installed > /downloaded
+.gitattributes support
 .ignore
+Claude Code
 GitHub Copilot
+Gruvbox - Theme
 Indent Rainbow
+JetBrains AI Assistant
 Lines sorter
+Mise
+Oxc
 ProjectTree Color Highlighter PATCHED
 Rainbow Brackets Lite - Free
 
