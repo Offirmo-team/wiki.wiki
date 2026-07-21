@@ -19,7 +19,7 @@ Features
 * General
   * [ ] recommend AI prompts on tab (conflict??)
   * [ ] show changelog after update
-* Editor
+* Terminal Input
   * Tab key behavior -> Accept autosuggestion
 * Notifications
   * all
