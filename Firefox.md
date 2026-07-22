@@ -30,7 +30,7 @@ Général
       * Navigation bar
         * enabled elements: remove "create panel button"
       * Appearance: font size XXS
-      * Styles editor: Tabs -> Tabs height = 22px, Tabs Indent 24px
+      * Styles editor: Tabs -> Tabs height = 22px, Tabs Indent 20px
       * Mouse
         * Backward activation : none!
 * RightToClick https://addons.mozilla.org/fr/firefox/addon/righttoclick/
