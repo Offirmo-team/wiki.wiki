@@ -14,9 +14,24 @@ https://github.com/anthropics/claude-code/blob/main/plugins/README.md
 
 https://www.anthropic.com/features/making-of-claude-code
 
-### Certif
+### Trainings / Skilljar
+Home = either
+* normal https://anthropic.skilljar.com/
+* partners https://anthropic-partners.skilljar.com/
 
-https://anthropic-partners.skilljar.com/claude-certified-architect-foundations-certification
+### Certifications
+
+Home = https://anthropic-partners.skilljar.com/page/partner-certifications
+
+1. Claude Certified Associate – Foundations Foundations $99 USD
+2. Claude Certified Developer – Foundations Foundations $125 USD
+3. Claude Certified Architect – Foundations Foundations $125 USD
+  * https://anthropic-partners.skilljar.com/claude-certified-architect-foundations-certification/486716
+  * 
+4. Claude Certified Architect – Professional Professional $175 USD
+  * https://anthropic-partners.skilljar.com/claude-certified-architect-professional-certification/486751
+  * 
+
 
 https://github.com/paullarionov/claude-certified-architect
 
