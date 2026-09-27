@@ -34,6 +34,7 @@ La plupart du temps, utiliser `/docs` pour plus do flexibilité
 Custom domain
 * concepts
   * verified domain = to do at the org/user level "Verifying your custom domain prevents other GitHub users from using your domain with their repositories" https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/verifying-your-custom-domain-for-github-pages
+    * for org https://docs.github.com/en/organizations/managing-organization-settings/verifying-or-approving-a-domain-for-your-organization
   * apex https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/about-custom-domains-and-github-pages#using-an-apex-domain-for-your-github-pages-site
   * per-account or per-org pages (less flexible) = domain will be used by all repos https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/about-custom-domains-and-github-pages#using-a-custom-domain-across-multiple-repositories
     utiliser repo special `<account/org>.github.io` https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#types-of-github-pages-sites
