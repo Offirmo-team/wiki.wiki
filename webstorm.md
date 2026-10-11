@@ -14,15 +14,16 @@ Directly in UI
 * top bar: (right click) change project color 543D46
 * top left
   * show: bookmarks, GitHub copilot
-  * autoscroll from / to
+  * Behavior
+    * open files/dir with single click
+    * always select
+    * ?? autoscroll from / to
   * Appearance -> File Nesting
-    *  `.ts` -> `.cjs; .cjs.map; .d.ts; .d.ts.map; .js; .js.map; .mjs; .mjs.map; .stories.ts; .stories.tsx; .tests.ts`
+    *  `.ts` -> `.cjs; .cjs.map; .d.ts; .d.ts.map; .js; .js.map; .mjs; .mjs.map; .stories.ts; .stories.tsx; .tests.ts; .test.ts`
     *  `.tsx` -> `.d.ts; .d.ts.map; .js; .js.map; .jsx; .jsx.map; .stories.tsx`
 * Bottom bar:
   * [x] "memory indicator"
   * Help -> change memory settings
-* in tab bar
-  * tab behavior -> open new tabs at the end
 * in editor:
   * disable "refactor" thingy
   * disable the "?" thingy
@@ -30,27 +31,30 @@ Directly in UI
 
 Appearance & behavior
 * Appearance
-  * Theme: Light with light header
+  * Theme: Islands light
+    * editor color: Solarized? (Tyler Thraikill ?)
   * Accessibility
     * Use custom font: Fira Sans Condensed 14 or InputSansCompressed 11
   * UI Options
     * [x] Compact mode
+    * [x] always show full path
     * [ ] D&D with alt only
     * [x] Use project color
   * Tree Views
     * [x] show indent guides
     * [x] Use smaller indents
   * Tool Windows
-    * [x] side-by-side left and right?
+    * [x] side-by-side left + right
     * [x] Widescreen tool window layout
 * System settings
+  * Open project in:  new window
   * [ ] confirm before exiting
   * [ ] save files when switching...
   * [ ] back up files before saving
 * File Colors
   * [ ] enable file colors = too bright + unneeded
 * Notifications
-  * system notifs > "Dependencies from package.json = no notif, no tool
+  * "Dependencies from package.json = no notif, no tool
 
 
 Keymap
@@ -85,8 +89,6 @@ Editor
     * [x] highlight occurence of selected text (or TODO different color?) 2024/11 doesn't work well
     * [x] Show whitespaces
     * [ ] show intention bulb
-
-
   * Code Folding
     * [ ] collapse by default -> rien
   * Editor tabs
@@ -124,7 +126,7 @@ Editor
       * space around braces
     * Ponctuation
       * **Don't use** semicolon **always**
-      * Use **single** quotes **always**
+      * Use **double** quotes **always**
       * trailing comma **add when multiline**
     * Imports
       * use file extension: always
@@ -152,6 +154,7 @@ Editor
 Plugins
 ```
 ## Installed > /downloaded
+.env files
 .gitattributes support
 .ignore
 Claude Code
@@ -163,7 +166,7 @@ Lines sorter
 Mise
 Oxc
 ProjectTree Color Highlighter PATCHED
-Rainbow Brackets Lite - Free
+Rainbow Brackets (Lite - Free)
 
 ~lastedited~
 ~Browserlist~
@@ -178,7 +181,10 @@ Solarized Themes 4lex4
 ```
 
 Version Control
-* Show directories with changed descendants
+* Confirmation
+  * Do not add
+* git
+  * Automatically exclude ignored from analysis
 
 
 Directories
@@ -189,6 +195,10 @@ Languages & Frameworks
 * Javascript
   * ECMA 6
 * Markdown: default layout Editor only
+
+Tool
+* oxfmt on save
+
 
 Advanced Settings:
 * Editor
